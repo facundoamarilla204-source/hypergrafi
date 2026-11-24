@@ -1,18 +1,25 @@
 import React from "react";
-import { useCurrentFrame, useVideoConfig } from "remotion";
-import { BRAND_COLORS, FONT_BODY, FONT_DISPLAY } from "../theme/brand";
+import { Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import {
+  BRAND_ASSETS,
+  BRAND_COLORS,
+  FONT_BODY,
+  FONT_DISPLAY,
+} from "../theme/brand";
 import { fadeSlideUp } from "../animations/motion";
 
 interface EditorialHeaderProps {
   tag: string;
   category?: string;
   delayFrames?: number;
+  showLogo?: boolean;
 }
 
 export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
   tag,
   category,
   delayFrames = 2,
+  showLogo = true,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -22,36 +29,93 @@ export const EditorialHeader: React.FC<EditorialHeaderProps> = ({
       style={{
         ...fadeSlideUp(frame, fps, delayFrames, 16),
         display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
+        flexDirection: "column",
+        gap: 14,
         borderBottom: `1.5px solid ${BRAND_COLORS.hairline}`,
-        paddingBottom: 20,
+        paddingBottom: 18,
       }}
     >
-      <span
+      {showLogo && (
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+          }}
+        >
+          <div
+            style={{
+              width: 310,
+              height: 68,
+              overflow: "hidden",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "flex-start",
+            }}
+          >
+            <Img
+              src={staticFile(BRAND_ASSETS.logoHorizontal)}
+              style={{
+                width: 340,
+                height: 340,
+                objectFit: "contain",
+                marginLeft: -26,
+                marginTop: 8,
+              }}
+            />
+          </div>
+          {category && (
+            <span
+              style={{
+                fontFamily: FONT_BODY,
+                fontSize: 22,
+                fontWeight: 700,
+                letterSpacing: "0.1em",
+                textTransform: "uppercase",
+                color: BRAND_COLORS.graphiteMuted,
+                backgroundColor: "rgba(30, 30, 30, 0.05)",
+                padding: "8px 18px",
+                borderRadius: 999,
+              }}
+            >
+              {category}
+            </span>
+          )}
+        </div>
+      )}
+
+      <div
         style={{
-          fontFamily: FONT_BODY,
-          fontSize: 28,
-          fontWeight: 700,
-          letterSpacing: "0.12em",
-          textTransform: "uppercase",
-          color: BRAND_COLORS.red,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
         }}
       >
-        {tag}
-      </span>
-      {category && (
         <span
           style={{
             fontFamily: FONT_BODY,
-            fontSize: 28,
-            fontWeight: 600,
-            color: BRAND_COLORS.graphiteMuted,
+            fontSize: 26,
+            fontWeight: 800,
+            letterSpacing: "0.12em",
+            textTransform: "uppercase",
+            color: BRAND_COLORS.red,
           }}
         >
-          {category}
+          {tag}
         </span>
-      )}
+        {!showLogo && category && (
+          <span
+            style={{
+              fontFamily: FONT_BODY,
+              fontSize: 28,
+              fontWeight: 600,
+              color: BRAND_COLORS.graphiteMuted,
+            }}
+          >
+            {category}
+          </span>
+        )}
+      </div>
     </div>
   );
 };

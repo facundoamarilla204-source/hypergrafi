@@ -7,7 +7,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "render:demo": "remotion render StyleTestDemo exports/style-test-demo.mp4",
-    "render:ep01": "remotion render 01-BoletoVsEscritura exports/01-boleto-vs-escritura.mp4"
+    "render:ep01": "remotion render 01-BoletoVsEscritura exports/01-boleto-vs-escritura.mp4",
+    "render:ep02": "remotion render 02-VentaEnSucesion exports/02-venta-en-sucesion.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.539",

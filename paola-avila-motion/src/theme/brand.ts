@@ -7,7 +7,7 @@ export const { fontFamily: FONT_DISPLAY } = loadNewsreader("normal", {
 });
 
 export const { fontFamily: FONT_BODY } = loadManrope("normal", {
-  weights: ["400", "500", "600", "700"],
+  weights: ["400", "500", "600", "700", "800"],
   subsets: ["latin"],
 });
 
