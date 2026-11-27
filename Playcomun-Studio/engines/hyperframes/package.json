@@ -1,0 +1,11 @@
+{
+  "name": "playcomun-studio-hyperframes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Configuración y scripts fijados del motor HyperFrames para Playcomun Studio (Fase 5.3)",
+  "scripts": {
+    "check:catalog": "npx --yes hyperframes@0.9.102 check catalog",
+    "render:catalog": "npx --yes hyperframes@0.9.102 render catalog --quality looks --output ../../tests/smoke/output/catalog-hyperframes.mp4",
+    "preview:catalog": "npx --yes hyperframes@0.9.102 preview catalog"
+  }
+}

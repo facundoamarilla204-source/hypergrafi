@@ -1,0 +1,31 @@
+{
+  "id": "PC-20261127-DAILY-001",
+  "series": "Daily",
+  "pillar": "Tecnología y digitalización",
+  "title": "3 señales de que tu negocio necesita digitalizarse",
+  "engine": "hyperframes",
+  "engineVersion": "0.9.102",
+  "status": "synced-with-voiceover-pending-review",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 35,
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "audioSampleRate": 48000
+  },
+  "voiceover": {
+    "file": "audio/voiceover.mp3",
+    "durationSec": 33.88,
+    "captionsMode": "phrase-synced-to-speech-pauses"
+  },
+  "scenes": [
+    { "id": "s1", "name": "Gancho inicial", "startSec": 0, "durationSec": 4.5 },
+    { "id": "s2", "name": "01. Todo en papel", "startSec": 4.5, "durationSec": 5.4 },
+    { "id": "s3", "name": "02. Preguntas repetidas", "startSec": 9.9, "durationSec": 5.6 },
+    { "id": "s4", "name": "03. Números poco claros", "startSec": 15.5, "durationSec": 5.65 },
+    { "id": "s5", "name": "Digitalizar es simplificar", "startSec": 21.15, "durationSec": 7.9 },
+    { "id": "s6", "name": "Cierre y CTA", "startSec": 29.05, "durationSec": 5.95 }
+  ]
+}

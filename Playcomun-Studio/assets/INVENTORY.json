@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-27",
+  "brand": [
+    {
+      "id": "playcomun-logo-horizontal",
+      "path": "assets/logos/logo.png",
+      "format": "PNG",
+      "dimensions": "1046x357",
+      "alpha": true,
+      "source": "playcomunapps-promo/assets/logo.png",
+      "license": "Propiedad de Playcomun",
+      "status": "APROBADO"
+    },
+    {
+      "id": "playcomun-favicon",
+      "path": "assets/logos/favicon.png",
+      "format": "PNG",
+      "dimensions": "512x512",
+      "alpha": true,
+      "source": "playcomunapps-promo/assets/favicon.png",
+      "license": "Propiedad de Playcomun",
+      "status": "VERIFICADO"
+    },
+    {
+      "id": "playcomun-otter-laptop",
+      "path": "assets/mascot/otter.png",
+      "format": "PNG",
+      "dimensions": "1536x1024",
+      "alpha": true,
+      "source": "playcomunapps-promo/assets/otter.png",
+      "license": "Propiedad de Playcomun",
+      "status": "APROBADO"
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Plus Jakarta Sans",
+      "weights": [700, 800],
+      "files": [
+        "assets/fonts/plus-jakarta-sans-latin-700-normal.woff2",
+        "assets/fonts/plus-jakarta-sans-latin-800-normal.woff2",
+        "assets/fonts/plus-jakarta-sans-latin-ext-700-normal.woff2",
+        "assets/fonts/plus-jakarta-sans-latin-ext-800-normal.woff2"
+      ],
+      "source": "@fontsource/plus-jakarta-sans (Google Fonts oficial)",
+      "license": "SIL Open Font License 1.1 (assets/fonts/LICENSE-PlusJakartaSans.txt)",
+      "commercialUse": true,
+      "status": "VERIFICADO"
+    },
+    {
+      "family": "Work Sans",
+      "weights": [500, 600],
+      "files": [
+        "assets/fonts/work-sans-latin-500-normal.woff2",
+        "assets/fonts/work-sans-latin-600-normal.woff2",
+        "assets/fonts/work-sans-latin-ext-500-normal.woff2",
+        "assets/fonts/work-sans-latin-ext-600-normal.woff2"
+      ],
+      "source": "@fontsource/work-sans (Google Fonts oficial)",
+      "license": "SIL Open Font License 1.1 (assets/fonts/LICENSE-WorkSans.txt)",
+      "commercialUse": true,
+      "status": "VERIFICADO"
+    }
+  ],
+  "audio": {
+    "music": [
+      {
+        "id": "tech-editorial-bed-40s",
+        "path": "assets/music/tech-editorial-bed-40s.wav",
+        "format": "WAV 48kHz 16-bit mono",
+        "durationSec": 40,
+        "mood": "tecnologico-editorial-minimalista",
+        "energy": "baja",
+        "source": "Sintesis original interna (Python wave/math)",
+        "license": "Original Playcomun Studio (uso libre comercial)",
+        "status": "VERIFICADO_PRUEBAS"
+      }
+    ],
+    "sfx": [
+      { "id": "whoosh", "path": "assets/sfx/whoosh.wav", "function": "transicion", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "click", "path": "assets/sfx/click.wav", "function": "ui-interaccion", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "pop", "path": "assets/sfx/pop.wav", "function": "aparicion-elemento", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "impact", "path": "assets/sfx/impact.wav", "function": "enfasis-dato", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "riser", "path": "assets/sfx/riser.wav", "function": "anticipacion", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "chime", "path": "assets/sfx/chime.wav", "function": "cierre-cta", "source": "Sintesis original interna", "license": "Original Playcomun Studio" },
+      { "id": "typing", "path": "assets/sfx/typing.wav", "function": "escritura-codigo", "source": "Sintesis original interna", "license": "Original Playcomun Studio" }
+    ]
+  },
+  "missingForFuturePhases": [
+    "Version vectorial SVG del logotipo de Playcomun y variantes monocromaticas",
+    "Poses adicionales de la nutria original (senialando, celebrando, pensativa)",
+    "Pistas musicales comerciales producidas externamente con licencia documentada"
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "p1",
+    "startMs": 300,
+    "endMs": 4200,
+    "words": [
+      { "word": "Diseño,", "startMs": 300, "endMs": 900 },
+      { "word": "ritmo", "startMs": 900, "endMs": 1450 },
+      { "word": "y", "startMs": 1450, "endMs": 1750 },
+      { "word": "claridad", "startMs": 1750, "endMs": 2450 },
+      { "word": "en", "startMs": 2450, "endMs": 2750 },
+      { "word": "español", "startMs": 2750, "endMs": 3450 },
+      { "word": "argentino.", "startMs": 3450, "endMs": 4200 }
+    ]
+  }
+]

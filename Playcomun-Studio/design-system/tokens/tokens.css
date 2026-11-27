@@ -1,0 +1,74 @@
+/* Playcomun Studio — Design Tokens CSS (generado desde tokens.json) */
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  /* Colores aprobados */
+  --pc-bg: #FFFFFF;
+  --pc-primary: #7C3AED;
+  --pc-secondary: #A78BFA;
+  --pc-surface: #F5F3FF;
+  --pc-text: #111111;
+
+  /* Colores semánticos subordinados */
+  --pc-text-muted: #4B5563;
+  --pc-border: #DDD6FE;
+  --pc-border-subtle: #E5E7EB;
+  --pc-success: #10B981;
+  --pc-warning: #F59E0B;
+  --pc-danger: #EF4444;
+  --pc-on-primary: #FFFFFF;
+
+  /* Tipografía */
+  --pc-font-display: "Plus Jakarta Sans", sans-serif;
+  --pc-font-body: "Work Sans", sans-serif;
+
+  /* Espaciado y radios */
+  --pc-space-xs: 12px;
+  --pc-space-sm: 20px;
+  --pc-space-md: 32px;
+  --pc-space-lg: 48px;
+  --pc-space-xl: 72px;
+
+  --pc-radius-sm: 12px;
+  --pc-radius-md: 20px;
+  --pc-radius-lg: 28px;
+  --pc-radius-xl: 36px;
+  --pc-radius-pill: 999px;
+
+  /* Zonas seguras Instagram Reels */
+  --pc-safe-top: 220px;
+  --pc-safe-bottom: 360px;
+  --pc-safe-left: 76px;
+  --pc-safe-right: 136px;
+}

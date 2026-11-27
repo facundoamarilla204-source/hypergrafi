@@ -1,0 +1,16 @@
+{
+  "targetSampleRateHz": 48000,
+  "targetLoudnessLUFS": -14,
+  "targetTruePeakDBTP": -1,
+  "narrationMode": "manual-elevenlabs-file",
+  "mixing": {
+    "voiceoverVolume": 1.0,
+    "musicBaseVolume": 0.16,
+    "musicDuckedVolume": 0.06,
+    "sfxVolume": 0.24,
+    "fadeInMs": 400,
+    "fadeOutMs": 700,
+    "duckAttackMs": 120,
+    "duckReleaseMs": 280
+  }
+}

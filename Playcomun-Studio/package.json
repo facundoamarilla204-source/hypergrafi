@@ -1,0 +1,17 @@
+{
+  "name": "playcomun-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scripts de acceso rápido en la raíz de Playcomun Studio (delega en engines/ y productions/)",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.9.102 preview productions/2026/11/PC-20261127-DAILY-001/source --port=3030 --force-new",
+    "daily001": "npx --yes hyperframes@0.9.102 preview productions/2026/11/PC-20261127-DAILY-001/source --port=3030 --force-new",
+    "dev:remotion": "npm --prefix engines/remotion run dev",
+    "render:remotion:catalog": "npm --prefix engines/remotion run render:catalog",
+    "dev:hf:catalog": "npx --yes hyperframes@0.9.102 preview engines/hyperframes/catalog --port=3031 --force-new",
+    "render:hf:catalog": "npm --prefix engines/hyperframes run render:catalog",
+    "dev:daily-001": "npx --yes hyperframes@0.9.102 preview productions/2026/11/PC-20261127-DAILY-001/source --port=3030 --force-new",
+    "check:daily-001": "npx --yes hyperframes@0.9.102 check productions/2026/11/PC-20261127-DAILY-001/source",
+    "render:daily-001": "npx --yes hyperframes@0.9.102 render productions/2026/11/PC-20261127-DAILY-001/source --quality looks --output productions/2026/11/PC-20261127-DAILY-001/renders/PC-20261127-DAILY-001-draft.mp4"
+  }
+}

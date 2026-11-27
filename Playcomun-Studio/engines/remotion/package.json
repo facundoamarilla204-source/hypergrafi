@@ -1,0 +1,26 @@
+{
+  "name": "playcomun-studio-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Motor Remotion de Playcomun Studio (Fase 5.2)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render:smoke": "remotion render src/index.ts SmokeTest ../../tests/smoke/output/smoke-remotion.mp4",
+    "render:catalog": "remotion render src/index.ts DesignSystemCatalog ../../tests/smoke/output/catalog-remotion.mp4",
+    "still:tests": "remotion still src/index.ts TestTypographyStress ../../tests/smoke/output/frames/test-typo-stress.png --frame=75 && remotion still src/index.ts TestComparisonAndCTA ../../tests/smoke/output/frames/test-comparison-cta.png --frame=75"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "@fontsource/work-sans": "^5.3.0",
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

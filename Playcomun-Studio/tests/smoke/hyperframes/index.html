@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Playcomun Studio — Smoke Test HyperFrames</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #FFFFFF;
+        color: #111111;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #FFFFFF;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 160px 88px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 12px 28px;
+        border-radius: 999px;
+        background: #F5F3FF;
+        color: #7C3AED;
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        margin-bottom: 36px;
+      }
+      .hero-title {
+        margin: 0;
+        font-size: 92px;
+        font-weight: 800;
+        line-height: 1.06;
+        text-align: center;
+        color: #111111;
+      }
+      .accent-bar {
+        width: 180px;
+        height: 10px;
+        border-radius: 999px;
+        background: #7C3AED;
+        margin-top: 40px;
+      }
+      .scene2-wrap {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 36px;
+        align-items: center;
+      }
+      .section-heading {
+        margin: 0 0 12px 0;
+        font-size: 54px;
+        font-weight: 700;
+        color: #111111;
+        text-align: center;
+      }
+      .card {
+        width: 100%;
+        max-width: 820px;
+        padding: 40px 44px;
+        border-radius: 28px;
+        background: #F5F3FF;
+        border: 2px solid #DDD6FE;
+        display: flex;
+        align-items: center;
+        gap: 32px;
+      }
+      .icon-box {
+        width: 84px;
+        height: 84px;
+        border-radius: 20px;
+        background: #7C3AED;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .card-title {
+        margin: 0;
+        font-size: 40px;
+        font-weight: 700;
+        color: #111111;
+      }
+      .card-sub {
+        margin: 8px 0 0 0;
+        font-size: 26px;
+        font-weight: 500;
+        color: #4B5563;
+      }
+      .wipe-line {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 8px;
+        background: #7C3AED;
+        pointer-events: none;
+      }
+      .outro-title {
+        margin: 0;
+        font-size: 74px;
+        font-weight: 800;
+        line-height: 1.12;
+        text-align: center;
+        color: #111111;
+        max-width: 860px;
+      }
+      .outro-sub {
+        margin: 32px 0 0 0;
+        font-size: 30px;
+        font-weight: 600;
+        color: #7C3AED;
+        letter-spacing: 0.04em;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="smoke-hyperframes"
+      data-start="0"
+      data-width="1080"
+      data-height="1920"
+      data-duration="8"
+    >
+      <audio id="smoke-audio" src="./smoke-audio.wav" data-start="0" data-duration="8"></audio>
+
+      <!-- Escena 1: 0 a 2.5s -->
+      <section id="scene-1" class="clip" data-start="0" data-duration="2.5">
+        <div id="s1-inner" style="display:flex;flex-direction:column;align-items:center;">
+          <div id="s1-badge" class="badge">Prueba Técnica · HyperFrames</div>
+          <h1 id="s1-title" class="hero-title">Playcomun Studio</h1>
+          <div id="s1-bar" class="accent-bar"></div>
+        </div>
+      </section>
+
+      <!-- Transición simple entre Escena 1 y Escena 2 -->
+      <div id="transition-bar" class="wipe-line" data-start="2.25" data-duration="0.5"></div>
+
+      <!-- Escena 2: 2.5 a 5.5s -->
+      <section id="scene-2" class="clip" data-start="2.5" data-duration="3.0">
+        <div class="scene2-wrap">
+          <h2 id="s2-heading" class="section-heading">Pilares del sistema</h2>
+
+          <div id="card-diseno" class="card">
+            <div class="icon-box">
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+                <rect x="6" y="6" width="14" height="14" rx="4" stroke="#FFFFFF" stroke-width="3.5" />
+                <circle cx="31" cy="13" r="7" stroke="#FFFFFF" stroke-width="3.5" />
+                <path d="M6 34L17 24L27 34L38 22" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="card-title">Diseño</p>
+              <p class="card-sub">Identidad clara en Light Mode</p>
+            </div>
+          </div>
+
+          <div id="card-tecnologia" class="card">
+            <div class="icon-box">
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+                <path d="M15 14L7 22L15 30M29 14L37 22L29 30M24 10L20 34" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="card-title">Tecnología</p>
+              <p class="card-sub">Motores modulares reproducibles</p>
+            </div>
+          </div>
+
+          <div id="card-automatizacion" class="card">
+            <div class="icon-box">
+              <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+                <circle cx="22" cy="22" r="7" stroke="#FFFFFF" stroke-width="3.5" />
+                <path d="M22 6V11M22 33V38M6 22H11M33 22H38M11 11L15 15M29 29L33 33M33 11L29 15M15 29L11 33" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="card-title">Automatización</p>
+              <p class="card-sub">Render y control de calidad guiado</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Escena 3: 5.5 a 8.0s -->
+      <section id="scene-3" class="clip" data-start="5.5" data-duration="2.5">
+        <div id="s3-inner" style="display:flex;flex-direction:column;align-items:center;">
+          <div id="s3-ring" style="width:96px;height:96px;border-radius:28px;background:#7C3AED;margin-bottom:44px;display:flex;align-items:center;justify-content:center;">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <polygon points="18,12 38,24 18,36" fill="#FFFFFF" />
+            </svg>
+          </div>
+          <h2 id="s3-title" class="outro-title">Sistema de producción audiovisual</h2>
+          <p id="s3-sub" class="outro-sub">Playcomun · Fase 5.2</p>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      // Escena 1 (0 - 2.5s)
+      tl.fromTo("#s1-badge", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.1);
+      tl.fromTo("#s1-title", { y: 40, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.65, ease: "power3.out" }, 0.2);
+      tl.fromTo("#s1-bar", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.55, ease: "power3.out" }, 0.55);
+      tl.to("#s1-inner", { y: -32, opacity: 0, duration: 0.35, ease: "power2.in" }, 2.1);
+
+      // Transición (2.25 - 2.75s)
+      tl.fromTo("#transition-bar", { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: 0.22, ease: "power2.inOut" }, 2.25);
+      tl.to("#transition-bar", { scaleX: 0, transformOrigin: "right center", duration: 0.22, ease: "power2.inOut" }, 2.48);
+
+      // Escena 2 (2.5 - 5.5s)
+      tl.fromTo("#s2-heading", { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 2.6);
+      tl.fromTo("#card-diseno", { x: -48, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 2.85);
+      tl.fromTo("#card-tecnologia", { x: -48, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 3.15);
+      tl.fromTo("#card-automatizacion", { x: -48, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 3.45);
+      tl.to(".scene2-wrap", { y: -24, opacity: 0, duration: 0.35, ease: "power2.in" }, 5.1);
+
+      // Escena 3 (5.5 - 8.0s)
+      tl.fromTo("#s3-ring", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power3.out" }, 5.6);
+      tl.fromTo("#s3-title", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 5.8);
+      tl.fromTo("#s3-sub", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 6.15);
+      tl.to("#s3-inner", { scale: 1.03, duration: 1.2, ease: "sine.inOut" }, 6.6);
+
+      window.__timelines["smoke-hyperframes"] = tl;
+    </script>
+  </body>
+</html>

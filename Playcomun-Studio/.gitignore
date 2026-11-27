@@ -1,0 +1,28 @@
+# Playcomun Studio — .gitignore
+node_modules/
+**/node_modules/
+.remotion/
+**/.remotion/
+.hyperframes/
+**/.hyperframes/
+.thumbnails/
+**/.thumbnails/
+.waveform-cache/
+**/.waveform-cache/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+dist/
+build/
+# Salidas pesadas generadas en render (mantener tests/smoke/output solo si se versiona manualmente)
+exports/**/*.mp4
+productions/**/renders/
+productions/**/previews/
+# Junctions NTFS locales hacia assets/audio compartidos
+engines/hyperframes/catalog/assets
+productions/**/source/assets
+productions/**/source/audio
+productions/**/cover/assets
