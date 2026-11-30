@@ -1,0 +1,46 @@
+{
+  "id": "PC-20261130-DAILY-003",
+  "series": "Daily",
+  "pillar": "Diseño y desarrollo web con criterio",
+  "title": "Tu página web no debería ser solamente bonita",
+  "engine": "remotion",
+  "engineVersion": "4.0.539",
+  "status": "synced-with-voiceover-pending-review",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 41.2,
+    "durationInFrames": 1236,
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000
+  },
+  "voiceover": {
+    "file": "audio/voiceover.mp3",
+    "assetCopy": "assets/audio/pc-20261130-daily-003-voiceover.mp3",
+    "durationSec": 39.63,
+    "status": "INTEGRADO_SINCRONIZADO",
+    "captionsStyle": "karaoke-work-sans-600-violet-active"
+  },
+  "scenes": [
+    { "id": "s1-hook", "name": "Hook", "startSec": 0.0, "durationSec": 3.15 },
+    { "id": "s2-problem", "name": "El Problema", "startSec": 3.15, "durationSec": 9.75 },
+    { "id": "s3-communication", "name": "Comunicación y Confianza", "startSec": 12.9, "durationSec": 7.15 },
+    { "id": "s4-ux", "name": "Experiencia de Usuario", "startSec": 20.05, "durationSec": 3.8 },
+    { "id": "s5-conversion", "name": "Conversión", "startSec": 23.85, "durationSec": 3.15 },
+    { "id": "s6-outro", "name": "Cierre de Marca", "startSec": 27.0, "durationSec": 14.2 }
+  ],
+  "deliverables": {
+    "sourceDir": "engines/remotion/src/productions/PC-20261130-DAILY-003",
+    "finalVideo": "productions/2026/11/PC-20261130-DAILY-003/renders/PC-20261130-DAILY-003-final.mp4",
+    "exportVideo": "exports/2026/11/PC-20261130-DAILY-003/video.mp4",
+    "cover": "productions/2026/11/PC-20261130-DAILY-003/cover/cover.png",
+    "exportCover": "exports/2026/11/PC-20261130-DAILY-003/cover.png",
+    "script": "productions/2026/11/PC-20261130-DAILY-003/script.md",
+    "captions": "productions/2026/11/PC-20261130-DAILY-003/captions.json",
+    "qualityReport": "productions/2026/11/PC-20261130-DAILY-003/quality-report.md"
+  }
+}

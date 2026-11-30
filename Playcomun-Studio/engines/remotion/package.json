@@ -7,6 +7,10 @@
     "dev": "remotion studio src/index.ts",
     "render:smoke": "remotion render src/index.ts SmokeTest ../../tests/smoke/output/smoke-remotion.mp4",
     "render:catalog": "remotion render src/index.ts DesignSystemCatalog ../../tests/smoke/output/catalog-remotion.mp4",
+    "render:daily002": "remotion render src/index.ts PC-20261130-DAILY-002 ../../productions/2026/11/PC-20261130-DAILY-002/renders/PC-20261130-DAILY-002-draft.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p",
+    "still:daily002:cover": "remotion still src/index.ts Cover-PC-20261130-DAILY-002 ../../productions/2026/11/PC-20261130-DAILY-002/cover/cover.png",
+    "render:daily003": "remotion render src/index.ts PC-20261130-DAILY-003 ../../productions/2026/11/PC-20261130-DAILY-003/renders/PC-20261130-DAILY-003-draft.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p",
+    "still:daily003:cover": "remotion still src/index.ts Cover-PC-20261130-DAILY-003 ../../productions/2026/11/PC-20261130-DAILY-003/cover/cover.png",
     "still:tests": "remotion still src/index.ts TestTypographyStress ../../tests/smoke/output/frames/test-typo-stress.png --frame=75 && remotion still src/index.ts TestComparisonAndCTA ../../tests/smoke/output/frames/test-comparison-cta.png --frame=75"
   },
   "dependencies": {

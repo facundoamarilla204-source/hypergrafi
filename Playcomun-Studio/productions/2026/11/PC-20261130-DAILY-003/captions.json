@@ -1,0 +1,30 @@
+{
+  "productionId": "PC-20261130-DAILY-003",
+  "status": "SYNCED_WITH_VOICEOVER",
+  "voiceoverDurationSec": 39.63,
+  "style": {
+    "fontFamily": "Work Sans",
+    "fontWeight": 600,
+    "maxLines": 2,
+    "activeColor": "#7C3AED",
+    "baseColor": "#111111",
+    "safeZoneBottomPx": 215
+  },
+  "phrases": [
+    { "id": "p1", "startMs": 40, "endMs": 2830, "text": "Tu página web no debería ser solamente bonita." },
+    { "id": "p2", "startMs": 3390, "endMs": 5730, "text": "Una página web puede verse increíble," },
+    { "id": "p3", "startMs": 6080, "endMs": 9040, "text": "pero si no consigue resultados, algo está fallando." },
+    { "id": "p4a", "startMs": 9470, "endMs": 11350, "text": "Una buena web tiene que hacer mucho más" },
+    { "id": "p4b", "startMs": 11350, "endMs": 12700, "text": "que mostrar información." },
+    { "id": "p5", "startMs": 13130, "endMs": 15660, "text": "Tiene que comunicar claramente qué ofrecés," },
+    { "id": "p6a", "startMs": 15960, "endMs": 17950, "text": "transmitir confianza y ayudar a tus visitantes" },
+    { "id": "p6b", "startMs": 17950, "endMs": 19880, "text": "a encontrar lo que buscan." },
+    { "id": "p7", "startMs": 20250, "endMs": 22040, "text": "También tiene que funcionar rápido," },
+    { "id": "p8a", "startMs": 22390, "endMs": 24150, "text": "adaptarse a celulares y tener llamados a la acción" },
+    { "id": "p8b", "startMs": 24150, "endMs": 26790, "text": "que inviten a dar el siguiente paso." },
+    { "id": "p9", "startMs": 27200, "endMs": 30030, "text": "Porque no se trata solamente de tener una web bonita." },
+    { "id": "p10", "startMs": 30450, "endMs": 33300, "text": "Se trata de tener una web que trabaje para tu negocio." },
+    { "id": "p11a", "startMs": 33760, "endMs": 36700, "text": "En Playcomun combinamos diseño y desarrollo" },
+    { "id": "p11b", "startMs": 36700, "endMs": 39630, "text": "para crear experiencias digitales que generan resultados." }
+  ]
+}

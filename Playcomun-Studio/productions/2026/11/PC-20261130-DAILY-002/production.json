@@ -1,0 +1,44 @@
+{
+  "id": "PC-20261130-DAILY-002",
+  "series": "Daily",
+  "pillar": "Soluciones digitales para negocios",
+  "title": "¿Qué necesita tu negocio: una página web, una tienda online o una aplicación?",
+  "engine": "remotion",
+  "engineVersion": "4.0.539",
+  "status": "synced-with-voiceover-pending-review",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 47.0,
+    "durationInFrames": 1410,
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "codec": "h264",
+    "audioCodec": "aac",
+    "audioSampleRate": 48000
+  },
+  "voiceover": {
+    "file": "audio/voiceover.mp3",
+    "assetCopy": "assets/audio/pc-20261130-daily-002-voiceover.mp3",
+    "durationSec": 45.32,
+    "status": "INTEGRADO_SINCRONIZADO",
+    "captionsStyle": "karaoke-work-sans-600-violet-active"
+  },
+  "scenes": [
+    { "id": "s1", "name": "Hook", "startSec": 0.0, "durationSec": 7.3 },
+    { "id": "s2", "name": "Página Web", "startSec": 7.3, "durationSec": 6.35 },
+    { "id": "s3", "name": "Tienda Online", "startSec": 13.65, "durationSec": 5.35 },
+    { "id": "s4", "name": "Aplicación", "startSec": 19.0, "durationSec": 5.0 },
+    { "id": "s5", "name": "Sistema Personalizado", "startSec": 24.0, "durationSec": 8.9 },
+    { "id": "s6", "name": "Cierre de Marca", "startSec": 32.9, "durationSec": 14.1 }
+  ],
+  "deliverables": {
+    "sourceDir": "engines/remotion/src/productions/PC-20261130-DAILY-002",
+    "finalVideo": "productions/2026/11/PC-20261130-DAILY-002/renders/PC-20261130-DAILY-002-final.mp4",
+    "exportVideo": "exports/2026/11/PC-20261130-DAILY-002/video.mp4",
+    "cover": "productions/2026/11/PC-20261130-DAILY-002/cover/cover.png",
+    "exportCover": "exports/2026/11/PC-20261130-DAILY-002/cover.png",
+    "qualityReport": "productions/2026/11/PC-20261130-DAILY-002/quality-report.md"
+  }
+}
