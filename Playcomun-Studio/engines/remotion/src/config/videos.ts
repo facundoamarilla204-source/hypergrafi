@@ -1,8 +1,10 @@
 import React from "react";
 import { Video001 } from "../compositions/Video001";
-import { Video002 } from "../compositions/Video002";
-import { Video003 } from "../compositions/Video003";
 import { Video004 } from "../compositions/Video004";
+import { QueNecesitaTuNegocioReel } from "../productions/PC-20261130-DAILY-002/QueNecesitaTuNegocioReel";
+import { getVideo02TotalFrames } from "../productions/PC-20261130-DAILY-002/config";
+import { TuWebNoDeberiaSerBonitaReel } from "../productions/PC-20261130-DAILY-003/TuWebNoDeberiaSerBonitaReel";
+import { getVideo03TotalFrames } from "../productions/PC-20261130-DAILY-003/config";
 
 export type ProductionStatus =
   | "En producción"
@@ -80,33 +82,34 @@ export const PLAYCOMUN_VIDEOS: VideoCatalogEntry[] = [
   },
   {
     id: "Video002-QueNecesitaTuNegocio",
-    code: "PC-20261027-TOOLS-002",
-    title: "Video 002 — ¿Qué necesita tu negocio: web, tienda online o aplicación?",
-    category: "Tools",
+    code: "PC-20261130-DAILY-002",
+    title: "Video 002 — ¿Qué necesita tu negocio: página web, tienda online o aplicación?",
+    category: "Daily",
     description:
-      "Guía comparativa para elegir entre sitio web, aplicación web o plataforma SaaS según la etapa del negocio.",
-    component: Video002,
-    durationInFrames: 900,
+      "Guía comparativa en Remotion para elegir entre página web, tienda online o aplicación según la etapa del negocio.",
+    component: QueNecesitaTuNegocioReel,
+    durationInFrames: getVideo02TotalFrames(),
     fps: 30,
     width: 1080,
     height: 1920,
-    status: "Finalizado",
-    engineOrigin: "hyperframes-integrated",
-    sourceRef: "../PlaycomunWeb-que-necesita-tu-negocio",
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+    sourceRef: "productions/2026/11/PC-20261130-DAILY-002",
   },
   {
     id: "Video003-TuPaginaWebNoSoloBonita",
-    code: "PC-202612-DESIGN-003",
+    code: "PC-20261130-DAILY-003",
     title: "Video 003 — Tu página web no debería ser solamente bonita",
-    category: "Design",
+    category: "Daily",
     description:
-      "Reel educativo sobre diseño estratégico orientado a conversión y claridad comercial (pendiente de desarrollo de escenas).",
-    component: Video003,
-    durationInFrames: 900,
+      "Reel educativo en Remotion sobre diseño estratégico orientado a conversión, claridad y resultados reales.",
+    component: TuWebNoDeberiaSerBonitaReel,
+    durationInFrames: getVideo03TotalFrames(),
     fps: 30,
     width: 1080,
     height: 1920,
-    status: "En producción",
-    engineOrigin: "remotion-placeholder",
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+    sourceRef: "productions/2026/11/PC-20261130-DAILY-003",
   },
 ];

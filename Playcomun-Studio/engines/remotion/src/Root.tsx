@@ -1,5 +1,5 @@
 import React from "react";
-import { Composition, Folder } from "remotion";
+import { Composition, Folder, Still } from "remotion";
 import { PLAYCOMUN_VIDEOS } from "./config/videos";
 import { SmokeTest } from "./smoke/SmokeTest";
 import { DesignSystemCatalog } from "./design-system/catalog/DesignSystemCatalog";
@@ -7,6 +7,8 @@ import {
   TestComparisonAndCTA,
   TestTypographyStress,
 } from "./design-system/catalog/ComponentTests";
+import { CoverQueNecesitaTuNegocio } from "./productions/PC-20261130-DAILY-002/CoverComposition";
+import { CoverTuWebNoDeberiaSerBonita } from "./productions/PC-20261130-DAILY-003/CoverComposition";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -23,6 +25,18 @@ export const RemotionRoot: React.FC = () => {
             height={video.height}
           />
         ))}
+        <Still
+          id="Cover-PC-20261130-DAILY-002"
+          component={CoverQueNecesitaTuNegocio}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="Cover-PC-20261130-DAILY-003"
+          component={CoverTuWebNoDeberiaSerBonita}
+          width={1080}
+          height={1920}
+        />
       </Folder>
 
       <Folder name="DesignSystem">

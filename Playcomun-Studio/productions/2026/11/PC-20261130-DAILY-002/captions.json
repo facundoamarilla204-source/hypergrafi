@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "status": "pending-voiceover-timestamps",
+  "style": {
+    "fontFamily": "Work Sans",
+    "fontWeight": 600,
+    "baseColor": "#111111",
+    "activeColor": "#7C3AED"
+  },
+  "phrases": []
+}
