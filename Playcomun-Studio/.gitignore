@@ -19,6 +19,7 @@ dist/
 build/
 # Salidas pesadas generadas en render (mantener tests/smoke/output solo si se versiona manualmente)
 exports/**/*.mp4
+engines/remotion/out/
 productions/**/renders/
 productions/**/previews/
 # Junctions NTFS locales hacia assets/audio compartidos

@@ -1,10 +1,17 @@
 {
   "name": "playcomun-studio-remotion",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Motor Remotion de Playcomun Studio (Fase 5.2)",
+  "description": "Motor principal Remotion Studio de Playcomun Studio",
   "scripts": {
     "dev": "remotion studio src/index.ts",
+    "build": "tsc --noEmit && remotion compositions src/index.ts",
+    "compositions": "remotion compositions src/index.ts",
+    "render": "remotion render src/index.ts",
+    "render:video001": "remotion render src/index.ts Video001-TresSenalesDigitalizarse ../../exports/Video001-TresSenalesDigitalizarse.mp4",
+    "render:video002": "remotion render src/index.ts Video002-QueNecesitaTuNegocio ../../exports/Video002-QueNecesitaTuNegocio.mp4",
+    "render:video003": "remotion render src/index.ts Video003-TuPaginaWebNoSoloBonita ../../exports/Video003-TuPaginaWebNoSoloBonita.mp4",
+    "render:video004": "remotion render src/index.ts Video004-SistemaGestionGimnasios ../../exports/Video004-SistemaGestionGimnasios.mp4",
     "render:smoke": "remotion render src/index.ts SmokeTest ../../tests/smoke/output/smoke-remotion.mp4",
     "render:catalog": "remotion render src/index.ts DesignSystemCatalog ../../tests/smoke/output/catalog-remotion.mp4",
     "still:tests": "remotion still src/index.ts TestTypographyStress ../../tests/smoke/output/frames/test-typo-stress.png --frame=75 && remotion still src/index.ts TestComparisonAndCTA ../../tests/smoke/output/frames/test-comparison-cta.png --frame=75"

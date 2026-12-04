@@ -1,0 +1,39 @@
+{
+  "id": "PC-20261203-LAB-001",
+  "series": "Lab",
+  "pillar": "Tecnología y digitalización",
+  "title": "Cómo funciona un sistema digital de gestión para gimnasios",
+  "engine": "hyperframes",
+  "engineVersion": "0.9.102",
+  "status": "visual-draft-pending-voiceover",
+  "functionalReference": "FitAdmi (inspeccionado internamente: DashboardHome, MembersManager, DniCheckInView, attendanceService — sin marca ni capturas de FitAdmi)",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 48,
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "audioSampleRate": 48000
+  },
+  "cover": {
+    "width": 1080,
+    "height": 1350,
+    "aspectRatio": "4:5",
+    "file": "cover/cover.png"
+  },
+  "voiceover": {
+    "file": "audio/voiceover.mp3",
+    "status": "pending-manual-elevenlabs",
+    "captionsMode": "karaoke-word-level-work-sans-600"
+  },
+  "scenes": [
+    { "id": "s1", "name": "Hook — ¿Cómo se administra un gimnasio?", "startSec": 0.0, "durationSec": 5.0 },
+    { "id": "s2", "name": "La complejidad de administrar", "startSec": 5.0, "durationSec": 6.5 },
+    { "id": "s3", "name": "Panel principal", "startSec": 11.5, "durationSec": 6.0 },
+    { "id": "s4", "name": "Gestión de socios y membresías", "startSec": 17.5, "durationSec": 8.0 },
+    { "id": "s5", "name": "Control de asistencia por DNI", "startSec": 25.5, "durationSec": 11.0 },
+    { "id": "s6", "name": "Todo centralizado", "startSec": 36.5, "durationSec": 6.0 },
+    { "id": "s7", "name": "Cierre Playcomun", "startSec": 42.5, "durationSec": 5.5 }
+  ]
+}
