@@ -22,10 +22,30 @@ import { CorrectorTecladoVideo } from "./videos/07-corrector-teclado/CorrectorTe
 import { CORRECTOR_TECLADO_CONFIG } from "./videos/07-corrector-teclado/script";
 import { AirtagRastreadorVideo } from "./videos/08-airtag-rastreador/AirtagRastreadorVideo";
 import { AIRTAG_RASTREADOR_CONFIG } from "./videos/08-airtag-rastreador/script";
+import { CamaraTermicaVideo } from "./videos/09-camara-termica/CamaraTermicaVideo";
+import { CAMARA_TERMICA_CONFIG } from "./videos/09-camara-termica/script";
+import { ShazamCancionesVideo } from "./videos/10-shazam-canciones/ShazamCancionesVideo";
+import { SHAZAM_CANCIONES_CONFIG } from "./videos/10-shazam-canciones/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech10ShazamCanciones"
+        component={ShazamCancionesVideo}
+        durationInFrames={SHAZAM_CANCIONES_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech09CamaraTermica"
+        component={CamaraTermicaVideo}
+        durationInFrames={CAMARA_TERMICA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech08AirtagRastreador"
         component={AirtagRastreadorVideo}

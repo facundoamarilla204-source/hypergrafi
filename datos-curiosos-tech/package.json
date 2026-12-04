@@ -17,6 +17,8 @@
     "render:trafico": "remotion render src/index.ts Tech06TraficoMaps out/tech-06-trafico-maps.mp4",
     "render:teclado": "remotion render src/index.ts Tech07CorrectorTeclado out/tech-07-corrector-teclado.mp4",
     "render:airtag": "remotion render src/index.ts Tech08AirtagRastreador out/tech-08-airtag-rastreador.mp4",
+    "render:camara": "remotion render src/index.ts Tech09CamaraTermica out/tech-09-camara-termica.mp4",
+    "render:shazam": "remotion render src/index.ts Tech10ShazamCanciones out/tech-10-shazam-canciones.mp4",
     "still:s1": "remotion still src/index.ts TechCuriosidadesShort out/frame-s1.png --frame=180",
     "still:s2": "remotion still src/index.ts TechCuriosidadesShort out/frame-s2.png --frame=540",
     "still:s3": "remotion still src/index.ts TechCuriosidadesShort out/frame-s3.png --frame=900"
