@@ -1,0 +1,86 @@
+{
+  "id": "tech-911-sin-senal",
+  "title": "Cómo llama tu celular al 911 sin señal",
+  "topicTag": "CÓMO FUNCIONA POR DENTRO",
+  "fps": 60,
+  "scenes": [
+    {
+      "id": "scene-01-bloqueo",
+      "durationSec": 6,
+      "tone": "coral",
+      "accentTone": "cyan",
+      "subtitle": "Cuando tu celular dice SIN SEÑAL, en realidad SÍ detecta antenas.",
+      "keywords": ["SIN", "SEÑAL,", "SÍ"],
+      "contextBadge": "RED PROPIA: BLOQUEADA • 0 BARRAS",
+      "badgeSublabel": "TU SIM RECHAZA ANTENAS DE OTROS OPERADORES",
+      "visualMode": "blocked-signal",
+      "camera": {
+        "fromScale": 0.96,
+        "toScale": 1.03,
+        "fromX": -10,
+        "toX": 8,
+        "fromY": 10,
+        "toY": -6,
+        "rotateDeg": 0.6
+      },
+      "telemetry": {
+        "phoneStatus": "SIN SERVICIO",
+        "signalBars": 0,
+        "frequencyLabel": "850 MHZ",
+        "carrierLabel": "OPERADOR LOCAL"
+      }
+    },
+    {
+      "id": "scene-02-protocolo",
+      "durationSec": 6,
+      "tone": "amber",
+      "accentTone": "cyan",
+      "subtitle": "Al marcar 911, tu chip IGNORA la SIM y dispara una alerta de EMERGENCIA.",
+      "keywords": ["911,", "IGNORA", "EMERGENCIA."],
+      "contextBadge": "PROTOCOLO: E911 • BÚSQUEDA MULTI-BANDA",
+      "badgeSublabel": "MODEM BASEBAND LIBERA TODAS LAS FRECUENCIAS",
+      "visualMode": "emergency-override",
+      "camera": {
+        "fromScale": 1.05,
+        "toScale": 0.98,
+        "fromX": 0,
+        "toX": 0,
+        "fromY": -8,
+        "toY": 8,
+        "rotateDeg": -0.5
+      },
+      "telemetry": {
+        "phoneStatus": "MODO E911",
+        "signalBars": 2,
+        "frequencyLabel": "700 / 900 / 1800 MHZ",
+        "carrierLabel": "OVERRIDE SIM"
+      }
+    },
+    {
+      "id": "scene-03-conexion",
+      "durationSec": 6,
+      "tone": "emerald",
+      "accentTone": "cyan",
+      "subtitle": "Cualquier antena CERCANA está obligada por ley a CONECTAR tu llamada.",
+      "keywords": ["CERCANA", "CONECTAR"],
+      "contextBadge": "CONEXIÓN ACTIVA • PRIORIDAD 900 MHZ",
+      "badgeSublabel": "ENLACE DE EMERGENCIA SIN COSTO NI ROAMING",
+      "visualMode": "external-handshake",
+      "camera": {
+        "fromScale": 0.95,
+        "toScale": 1.02,
+        "fromX": 10,
+        "toX": -8,
+        "fromY": 6,
+        "toY": -6,
+        "rotateDeg": 0.4
+      },
+      "telemetry": {
+        "phoneStatus": "911 CONECTADO",
+        "signalBars": 4,
+        "frequencyLabel": "900 MHZ",
+        "carrierLabel": "ANTENA EXTERNA"
+      }
+    }
+  ]
+}

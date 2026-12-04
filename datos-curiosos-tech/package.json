@@ -1,0 +1,36 @@
+{
+  "name": "datos-curiosos-tech",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de producción de videos verticales (1080x1920, 60fps) de datos curiosos de tecnología en Remotion — estética Dark Tech Glow & Vector Motion",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "generate:sfx": "node scripts/generate-sfx.mjs",
+    "render:demo": "remotion render src/index.ts TechCuriosidadesShort out/tech-curiosidades-demo.mp4",
+    "render:faceid": "remotion render src/index.ts Tech01FaceID out/tech-01-face-id.mp4",
+    "render:borrar": "remotion render src/index.ts Tech02BorrarArchivo out/tech-02-borrar-archivo.mp4",
+    "render:gps": "remotion render src/index.ts Tech03GpsSinInternet out/tech-03-gps-sin-internet.mp4",
+    "render:anc": "remotion render src/index.ts Tech04CancelacionRuido out/tech-04-cancelacion-ruido.mp4",
+    "render:reloj": "remotion render src/index.ts Tech05RelojPulsaciones out/tech-05-reloj-pulsaciones.mp4",
+    "render:trafico": "remotion render src/index.ts Tech06TraficoMaps out/tech-06-trafico-maps.mp4",
+    "render:teclado": "remotion render src/index.ts Tech07CorrectorTeclado out/tech-07-corrector-teclado.mp4",
+    "render:airtag": "remotion render src/index.ts Tech08AirtagRastreador out/tech-08-airtag-rastreador.mp4",
+    "still:s1": "remotion still src/index.ts TechCuriosidadesShort out/frame-s1.png --frame=180",
+    "still:s2": "remotion still src/index.ts TechCuriosidadesShort out/frame-s2.png --frame=540",
+    "still:s3": "remotion still src/index.ts TechCuriosidadesShort out/frame-s3.png --frame=900"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

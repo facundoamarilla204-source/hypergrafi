@@ -1,0 +1,103 @@
+import React from "react";
+import { Composition } from "remotion";
+import {
+  getTotalScriptFrames,
+  TechCuriosidadesShort,
+} from "./compositions/TechCuriosidadesShort";
+import { VIDEO_CONFIG } from "./theme/palette";
+import { BLUEPRINT_VIDEO } from "./theme/tokens";
+import { FaceIDVideo } from "./videos/01-face-id/FaceIDVideo";
+import { FACE_ID_CONFIG } from "./videos/01-face-id/script";
+import { BorrarArchivoVideo } from "./videos/02-borrar-archivo/BorrarArchivoVideo";
+import { BORRAR_CONFIG } from "./videos/02-borrar-archivo/script";
+import { GpsSinInternetVideo } from "./videos/03-gps-sin-internet/GpsSinInternetVideo";
+import { GPS_CONFIG } from "./videos/03-gps-sin-internet/script";
+import { CancelacionRuidoVideo } from "./videos/04-cancelacion-ruido/CancelacionRuidoVideo";
+import { ANC_CONFIG } from "./videos/04-cancelacion-ruido/script";
+import { RelojPulsacionesVideo } from "./videos/05-reloj-pulsaciones/RelojPulsacionesVideo";
+import { PULSE_WATCH_CONFIG } from "./videos/05-reloj-pulsaciones/script";
+import { TraficoMapsVideo } from "./videos/06-trafico-maps/TraficoMapsVideo";
+import { TRAFICO_MAPS_CONFIG } from "./videos/06-trafico-maps/script";
+import { CorrectorTecladoVideo } from "./videos/07-corrector-teclado/CorrectorTecladoVideo";
+import { CORRECTOR_TECLADO_CONFIG } from "./videos/07-corrector-teclado/script";
+import { AirtagRastreadorVideo } from "./videos/08-airtag-rastreador/AirtagRastreadorVideo";
+import { AIRTAG_RASTREADOR_CONFIG } from "./videos/08-airtag-rastreador/script";
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition
+        id="Tech08AirtagRastreador"
+        component={AirtagRastreadorVideo}
+        durationInFrames={AIRTAG_RASTREADOR_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech07CorrectorTeclado"
+        component={CorrectorTecladoVideo}
+        durationInFrames={CORRECTOR_TECLADO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech06TraficoMaps"
+        component={TraficoMapsVideo}
+        durationInFrames={TRAFICO_MAPS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech05RelojPulsaciones"
+        component={RelojPulsacionesVideo}
+        durationInFrames={PULSE_WATCH_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech04CancelacionRuido"
+        component={CancelacionRuidoVideo}
+        durationInFrames={ANC_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech03GpsSinInternet"
+        component={GpsSinInternetVideo}
+        durationInFrames={GPS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech02BorrarArchivo"
+        component={BorrarArchivoVideo}
+        durationInFrames={BORRAR_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech01FaceID"
+        component={FaceIDVideo}
+        durationInFrames={FACE_ID_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="TechCuriosidadesShort"
+        component={TechCuriosidadesShort}
+        durationInFrames={getTotalScriptFrames()}
+        fps={VIDEO_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+    </>
+  );
+};
