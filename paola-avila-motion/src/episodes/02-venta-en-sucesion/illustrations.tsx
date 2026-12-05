@@ -395,13 +395,13 @@ export const SuccessionDeskKeysGraphic: React.FC<{ startFrame?: number }> = ({
   });
 
   const keysSpring = spring({
-    frame: Math.max(0, local - 14),
+    frame: Math.max(0, local - 10),
     fps,
     config: { damping: 16, stiffness: 150 },
   });
 
   const questionSpring = spring({
-    frame: Math.max(0, local - 28),
+    frame: Math.max(0, local - 20),
     fps,
     config: { damping: 18, stiffness: 155 },
   });

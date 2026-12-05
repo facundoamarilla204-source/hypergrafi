@@ -115,8 +115,8 @@ export const VentaEnSucesionReel: React.FC = () => {
       {[
         s1.from + 14,
         s1.from + 38,
-        s2.from + 16,
-        s2.from + 28,
+        s2.from + 12,
+        s2.from + 24,
         s3.from + 12,
         s3.from + 28,
         s4.from + 40,
