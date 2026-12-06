@@ -12,6 +12,8 @@
     "render:video002": "npm --prefix engines/remotion run render:video002",
     "render:video003": "npm --prefix engines/remotion run render:video003",
     "render:video004": "npm --prefix engines/remotion run render:video004",
+    "render:video005": "npm --prefix engines/remotion run render:video005",
+    "still:video005:cover": "npm --prefix engines/remotion run still:video005:cover",
     "dev:remotion": "npm --prefix engines/remotion run dev",
     "render:remotion:catalog": "npm --prefix engines/remotion run render:catalog",
     "dev:hf:catalog": "npx --yes hyperframes@0.9.102 preview engines/hyperframes/catalog --port=3031 --force-new",

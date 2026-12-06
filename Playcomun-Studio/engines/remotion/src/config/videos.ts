@@ -1,6 +1,7 @@
 import React from "react";
 import { Video001 } from "../compositions/Video001";
 import { Video004 } from "../compositions/Video004";
+import { Video005, VIDEO005_TOTAL_FRAMES } from "../compositions/Video005";
 import { QueNecesitaTuNegocioReel } from "../productions/PC-20261130-DAILY-002/QueNecesitaTuNegocioReel";
 import { getVideo02TotalFrames } from "../productions/PC-20261130-DAILY-002/config";
 import { TuWebNoDeberiaSerBonitaReel } from "../productions/PC-20261130-DAILY-003/TuWebNoDeberiaSerBonitaReel";
@@ -48,6 +49,22 @@ export interface VideoCatalogEntry {
  * Para agregar un nuevo video: crear src/compositions/Video00X/ y registrar una entrada aquí.
  */
 export const PLAYCOMUN_VIDEOS: VideoCatalogEntry[] = [
+  {
+    id: "Video005-SistemaGestionComplejosDeportivos",
+    code: "PC-20261205-LAB-002",
+    title: "Video 005 — Sistema de gestión para complejos deportivos",
+    category: "Lab",
+    description:
+      "Demostración audiovisual completa de un sistema de gestión para complejos deportivos: canchas, horarios, combinación de espacios, reservas online, señas con bloqueo temporal, adicionales, turnos fijos, WhatsApp y gestión multicomplejo.",
+    component: Video005,
+    durationInFrames: VIDEO005_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+    sourceRef: "productions/2026/12/PC-20261205-LAB-002",
+  },
   {
     id: "Video004-SistemaGestionGimnasios",
     code: "PC-20261203-LAB-001",

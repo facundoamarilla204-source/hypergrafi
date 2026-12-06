@@ -1,0 +1,49 @@
+{
+  "id": "PC-20261205-LAB-002",
+  "compositionId": "Video005-SistemaGestionComplejosDeportivos",
+  "coverCompositionId": "Cover-Video005-ComplejosDeportivos",
+  "series": "Lab",
+  "pillar": "Tecnología y digitalización",
+  "title": "Cómo funciona un sistema digital de gestión para complejos deportivos",
+  "engine": "remotion",
+  "engineVersion": "4.0.539",
+  "status": "En revisión",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSec": 104.2,
+    "totalFrames": 3126,
+    "pixelFormat": "yuv420p",
+    "colorSpace": "bt709",
+    "audioSampleRate": 48000
+  },
+  "cover": {
+    "width": 1080,
+    "height": 1350,
+    "aspectRatio": "4:5",
+    "file": "cover/cover.png"
+  },
+  "voiceover": {
+    "file": "assets/videos/Video005/voiceover.mp3",
+    "status": "integrated-user-voiceover",
+    "durationSec": 102.61,
+    "captionsMode": "karaoke-word-level-work-sans-600"
+  },
+  "music": {
+    "file": "assets/videos/Video005/bg-music.wav",
+    "volume": 0.06
+  },
+  "scenes": [
+    { "id": "s1", "name": "Escena 1 — Hook y el desafío de administrar un complejo", "fromFrame": 0, "durationFrames": 680, "startSec": 0.0, "durationSec": 22.67 },
+    { "id": "s2", "name": "Escena 2 — Panel de administración", "fromFrame": 680, "durationFrames": 241, "startSec": 22.67, "durationSec": 8.03 },
+    { "id": "s3", "name": "Escena 3 — Gestión de canchas, horarios y combinación", "fromFrame": 921, "durationFrames": 284, "startSec": 30.7, "durationSec": 9.47 },
+    { "id": "s4", "name": "Escena 4 — Reservas online (móvil)", "fromFrame": 1205, "durationFrames": 415, "startSec": 40.17, "durationSec": 13.83 },
+    { "id": "s5", "name": "Escena 5 — Servicios adicionales (parrillas y quinchos)", "fromFrame": 1620, "durationFrames": 170, "startSec": 54.0, "durationSec": 5.67 },
+    { "id": "s6", "name": "Escena 6 — Señas, bloqueo temporal (10 min) y sincronización al panel", "fromFrame": 1790, "durationFrames": 270, "startSec": 59.67, "durationSec": 9.0 },
+    { "id": "s7", "name": "Escena 7 — Turnos fijos semanales", "fromFrame": 2060, "durationFrames": 215, "startSec": 68.67, "durationSec": 7.17 },
+    { "id": "s8", "name": "Escena 8 — Comunicación directa por WhatsApp", "fromFrame": 2275, "durationFrames": 226, "startSec": 75.83, "durationSec": 7.53 },
+    { "id": "s9", "name": "Escena 9 — Administración de varios complejos", "fromFrame": 2501, "durationFrames": 223, "startSec": 83.37, "durationSec": 7.43 },
+    { "id": "s10", "name": "Escena 10 — Solución conectada y cierre Playcomun", "fromFrame": 2724, "durationFrames": 402, "startSec": 90.8, "durationSec": 13.4 }
+  ]
+}

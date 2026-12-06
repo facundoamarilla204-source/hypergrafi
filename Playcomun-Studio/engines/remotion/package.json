@@ -12,6 +12,8 @@
     "render:video002": "remotion render src/index.ts Video002-QueNecesitaTuNegocio ../../exports/Video002-QueNecesitaTuNegocio.mp4",
     "render:video003": "remotion render src/index.ts Video003-TuPaginaWebNoSoloBonita ../../exports/Video003-TuPaginaWebNoSoloBonita.mp4",
     "render:video004": "remotion render src/index.ts Video004-SistemaGestionGimnasios ../../exports/Video004-SistemaGestionGimnasios.mp4",
+    "render:video005": "remotion render src/index.ts Video005-SistemaGestionComplejosDeportivos ../../exports/Video005-SistemaGestionComplejosDeportivos.mp4",
+    "still:video005:cover": "remotion still src/index.ts Cover-Video005-ComplejosDeportivos ../../productions/2026/12/PC-20261205-LAB-002/cover/cover.png",
     "render:smoke": "remotion render src/index.ts SmokeTest ../../tests/smoke/output/smoke-remotion.mp4",
     "render:catalog": "remotion render src/index.ts DesignSystemCatalog ../../tests/smoke/output/catalog-remotion.mp4",
     "render:daily002": "remotion render src/index.ts PC-20261130-DAILY-002 ../../productions/2026/11/PC-20261130-DAILY-002/renders/PC-20261130-DAILY-002-draft.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p",

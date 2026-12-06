@@ -9,6 +9,7 @@ import {
 } from "./design-system/catalog/ComponentTests";
 import { CoverQueNecesitaTuNegocio } from "./productions/PC-20261130-DAILY-002/CoverComposition";
 import { CoverTuWebNoDeberiaSerBonita } from "./productions/PC-20261130-DAILY-003/CoverComposition";
+import { CoverComplejosDeportivos } from "./compositions/Video005/CoverComposition";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -25,6 +26,12 @@ export const RemotionRoot: React.FC = () => {
             height={video.height}
           />
         ))}
+        <Still
+          id="Cover-Video005-ComplejosDeportivos"
+          component={CoverComplejosDeportivos}
+          width={1080}
+          height={1350}
+        />
         <Still
           id="Cover-PC-20261130-DAILY-002"
           component={CoverQueNecesitaTuNegocio}
