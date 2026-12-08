@@ -9,7 +9,9 @@
     "render:demo": "remotion render StyleTestDemo exports/style-test-demo.mp4",
     "render:ep01": "remotion render 01-BoletoVsEscritura exports/01-boleto-vs-escritura.mp4",
     "render:ep02": "remotion render 02-VentaEnSucesion exports/02-venta-en-sucesion.mp4",
-    "render:ep02:cover": "remotion still 02-VentaEnSucesion-Portada exports/02-venta-en-sucesion-portada.png"
+    "render:ep02:cover": "remotion still 02-VentaEnSucesion-Portada exports/02-venta-en-sucesion-portada.png",
+    "render:ep03": "remotion render 03-GastosAlComprar exports/03-gastos-al-comprar.mp4",
+    "render:ep03:cover": "remotion still 03-GastosAlComprar-Portada exports/03-gastos-al-comprar-portada.png"
   },
   "dependencies": {
     "@remotion/cli": "4.0.539",

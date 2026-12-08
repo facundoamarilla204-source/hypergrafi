@@ -1,0 +1,293 @@
+{
+  "provider": "reference-tts-paulina-es",
+  "note": "Reemplazable en un comando ejecutando scripts/generate-ep03-elevenlabs.mjs con ELEVENLABS_API_KEY.",
+  "audioDurationSec": 53.328,
+  "videoDurationSec": 53.978,
+  "scenes": [
+    {
+      "sceneId": "01-gancho",
+      "startSec": 0.0,
+      "endSec": 6.033,
+      "durationSec": 6.033
+    },
+    {
+      "sceneId": "02-precio-no-es-todo",
+      "startSec": 6.033,
+      "endSec": 12.043,
+      "durationSec": 6.01
+    },
+    {
+      "sceneId": "03-escrituracion",
+      "startSec": 12.043,
+      "endSec": 20.166,
+      "durationSec": 8.123
+    },
+    {
+      "sceneId": "04-honorarios",
+      "startSec": 20.166,
+      "endSec": 25.381,
+      "durationSec": 5.215
+    },
+    {
+      "sceneId": "05-quien-paga",
+      "startSec": 25.381,
+      "endSec": 33.799,
+      "durationSec": 8.418
+    },
+    {
+      "sceneId": "06-planificar",
+      "startSec": 33.799,
+      "endSec": 40.122,
+      "durationSec": 6.323
+    },
+    {
+      "sceneId": "07-pregunta",
+      "startSec": 40.122,
+      "endSec": 44.124,
+      "durationSec": 4.002
+    },
+    {
+      "sceneId": "08-cierre",
+      "startSec": 44.124,
+      "endSec": 53.978,
+      "durationSec": 9.854
+    }
+  ],
+  "fragments": [
+    {
+      "id": "s01_f01",
+      "sceneId": "01-gancho",
+      "text": "¿Estás pensando en comprar una casa o un departamento?",
+      "highlights": [
+        "comprar",
+        "casa",
+        "departamento?"
+      ],
+      "startSec": 0.22,
+      "endSec": 3.342,
+      "durationSec": 3.122,
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "s01_f02",
+      "sceneId": "01-gancho",
+      "text": "¡Hay algo que tenés que saber antes de dar el paso!",
+      "highlights": [
+        "tenés",
+        "saber",
+        "paso!"
+      ],
+      "startSec": 3.482,
+      "endSec": 5.893,
+      "durationSec": 2.412,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s02_f01",
+      "sceneId": "02-precio-no-es-todo",
+      "text": "El precio publicado no es lo único que vas a tener que pagar.",
+      "highlights": [
+        "precio",
+        "publicado",
+        "único",
+        "pagar."
+      ],
+      "startSec": 6.173,
+      "endSec": 9.272,
+      "durationSec": 3.099,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "s02_f02",
+      "sceneId": "02-precio-no-es-todo",
+      "text": "También existen gastos propios de la operación.",
+      "highlights": [
+        "gastos",
+        "propios",
+        "operación."
+      ],
+      "startSec": 9.432,
+      "endSec": 11.903,
+      "durationSec": 2.471,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s03_f01",
+      "sceneId": "03-escrituracion",
+      "text": "Por ejemplo, los gastos de escrituración,",
+      "highlights": [
+        "gastos",
+        "escrituración,"
+      ],
+      "startSec": 12.183,
+      "endSec": 14.531,
+      "durationSec": 2.348,
+      "pauseAfterSec": 0.1
+    },
+    {
+      "id": "s03_f02",
+      "sceneId": "03-escrituracion",
+      "text": "que incluyen honorarios del escribano,",
+      "highlights": [
+        "honorarios",
+        "escribano,"
+      ],
+      "startSec": 14.631,
+      "endSec": 16.437,
+      "durationSec": 1.806,
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "s03_f03",
+      "sceneId": "03-escrituracion",
+      "text": "certificados, tasas",
+      "highlights": [
+        "certificados,",
+        "tasas"
+      ],
+      "startSec": 16.577,
+      "endSec": 18.241,
+      "durationSec": 1.664,
+      "pauseAfterSec": 0.12
+    },
+    {
+      "id": "s03_f04",
+      "sceneId": "03-escrituracion",
+      "text": "y los impuestos que correspondan.",
+      "highlights": [
+        "impuestos"
+      ],
+      "startSec": 18.361,
+      "endSec": 20.026,
+      "durationSec": 1.665,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s04_f01",
+      "sceneId": "04-honorarios",
+      "text": "Además, pueden existir honorarios inmobiliarios,",
+      "highlights": [
+        "honorarios",
+        "inmobiliarios,"
+      ],
+      "startSec": 20.306,
+      "endSec": 23.182,
+      "durationSec": 2.876,
+      "pauseAfterSec": 0.1
+    },
+    {
+      "id": "s04_f02",
+      "sceneId": "04-honorarios",
+      "text": "según las condiciones de la operación.",
+      "highlights": [
+        "condiciones",
+        "operación."
+      ],
+      "startSec": 23.282,
+      "endSec": 25.241,
+      "durationSec": 1.96,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s05_f01",
+      "sceneId": "05-quien-paga",
+      "text": "Y atención: no todos estos gastos los paga siempre la misma parte.",
+      "highlights": [
+        "atención:",
+        "no",
+        "todos",
+        "misma",
+        "parte."
+      ],
+      "startSec": 25.521,
+      "endSec": 29.333,
+      "durationSec": 3.811,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "s05_f02",
+      "sceneId": "05-quien-paga",
+      "text": "Depende del tipo de operación, la normativa y los acuerdos correspondientes.",
+      "highlights": [
+        "operación,",
+        "normativa",
+        "acuerdos"
+      ],
+      "startSec": 29.493,
+      "endSec": 33.659,
+      "durationSec": 4.166,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s06_f01",
+      "sceneId": "06-planificar",
+      "text": "Por eso, antes de comprar, pedí un detalle de los gastos",
+      "highlights": [
+        "comprar,",
+        "detalle",
+        "gastos"
+      ],
+      "startSec": 33.939,
+      "endSec": 37.246,
+      "durationSec": 3.306,
+      "pauseAfterSec": 0.12
+    },
+    {
+      "id": "s06_f02",
+      "sceneId": "06-planificar",
+      "text": "y calculá cuánto dinero vas a necesitar en total.",
+      "highlights": [
+        "calculá",
+        "total."
+      ],
+      "startSec": 37.366,
+      "endSec": 39.982,
+      "durationSec": 2.616,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "s07_f01",
+      "sceneId": "07-pregunta",
+      "text": "¿Estás buscando tu primera propiedad y no sabés por dónde empezar?",
+      "highlights": [
+        "primera",
+        "propiedad",
+        "empezar?"
+      ],
+      "startSec": 40.262,
+      "endSec": 43.974,
+      "durationSec": 3.712,
+      "pauseAfterSec": 0.3
+    },
+    {
+      "id": "s08_f01",
+      "sceneId": "08-cierre",
+      "text": "En Paola Avila Propiedades podemos orientarte para que tomes una decisión informada y sin sorpresas.",
+      "highlights": [
+        "Paola",
+        "Avila",
+        "Propiedades",
+        "informada",
+        "sorpresas."
+      ],
+      "startSec": 44.274,
+      "endSec": 49.909,
+      "durationSec": 5.635,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "s08_f02",
+      "sceneId": "08-cierre",
+      "text": "¡Dejanos tu consulta o escribinos por privado!",
+      "highlights": [
+        "consulta",
+        "escribinos",
+        "privado!"
+      ],
+      "startSec": 50.089,
+      "endSec": 52.83,
+      "durationSec": 2.742,
+      "pauseAfterSec": 0.45
+    }
+  ]
+}
