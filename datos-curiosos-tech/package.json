@@ -19,6 +19,8 @@
     "render:airtag": "remotion render src/index.ts Tech08AirtagRastreador out/tech-08-airtag-rastreador.mp4",
     "render:camara": "remotion render src/index.ts Tech09CamaraTermica out/tech-09-camara-termica.mp4",
     "render:shazam": "remotion render src/index.ts Tech10ShazamCanciones out/tech-10-shazam-canciones.mp4",
+    "render:cajero": "remotion render src/index.ts Tech11CajeroBilleteFalso out/tech-11-cajero-billete-falso.mp4",
+    "render:rayas": "remotion render src/index.ts Tech12RayasFilmarPantalla out/tech-12-rayas-filmar-pantalla.mp4",
     "still:s1": "remotion still src/index.ts TechCuriosidadesShort out/frame-s1.png --frame=180",
     "still:s2": "remotion still src/index.ts TechCuriosidadesShort out/frame-s2.png --frame=540",
     "still:s3": "remotion still src/index.ts TechCuriosidadesShort out/frame-s3.png --frame=900"

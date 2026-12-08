@@ -26,10 +26,30 @@ import { CamaraTermicaVideo } from "./videos/09-camara-termica/CamaraTermicaVide
 import { CAMARA_TERMICA_CONFIG } from "./videos/09-camara-termica/script";
 import { ShazamCancionesVideo } from "./videos/10-shazam-canciones/ShazamCancionesVideo";
 import { SHAZAM_CANCIONES_CONFIG } from "./videos/10-shazam-canciones/script";
+import { CajeroBilleteFalsoVideo } from "./videos/11-cajero-billete-falso/CajeroBilleteFalsoVideo";
+import { CAJERO_BILLETE_CONFIG } from "./videos/11-cajero-billete-falso/script";
+import { RayasFilmarPantallaVideo } from "./videos/12-rayas-filmar-pantalla/RayasFilmarPantallaVideo";
+import { RAYAS_PANTALLA_CONFIG } from "./videos/12-rayas-filmar-pantalla/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech12RayasFilmarPantalla"
+        component={RayasFilmarPantallaVideo}
+        durationInFrames={RAYAS_PANTALLA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech11CajeroBilleteFalso"
+        component={CajeroBilleteFalsoVideo}
+        durationInFrames={CAJERO_BILLETE_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech10ShazamCanciones"
         component={ShazamCancionesVideo}
