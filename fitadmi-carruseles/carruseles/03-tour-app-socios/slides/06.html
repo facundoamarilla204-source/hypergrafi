@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 03 Tour App para Socios — Slide 06</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .tools-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .tool-card {
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 56px 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+    .tool-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .tool-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 5px;
+    }
+    .tool-desc {
+      font-size: 16px;
+      line-height: 1.45;
+      color: var(--text-dark-secondary);
+    }
+    .mini-preview {
+      min-width: 240px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--light-surface-2);
+      border: 1px solid var(--light-border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .mini-preview--dark {
+      background: #121417;
+      border-color: #2A2F38;
+      color: #F8FAFC;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">06 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">HERRAMIENTAS INTEGRADAS</div>
+        <h2 class="headline headline--section">
+          Check-in QR, reserva de clases y <span class="text-accent">comunicados.</span>
+        </h2>
+        <p class="subtitle">
+          Todo lo que pasa en el día a día de tu gimnasio queda centralizado en el celular de cada socio.
+        </p>
+      </div>
+
+      <div class="tools-list">
+        <div class="fa-card tool-card">
+          <div class="tool-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/></svg>
+          </div>
+          <div>
+            <div class="tool-title">Lector QR e historial de asistencias</div>
+            <div class="tool-desc">El socio escanea el QR de recepción desde la app, valida su ingreso y consulta sus visitas del mes.</div>
+          </div>
+          <div class="mini-preview mini-preview--dark">
+            <span class="fa-badge fa-badge--success-dark" style="font-size:11px;padding:3px 9px;align-self:flex-start;">Asistencia registrada</span>
+            <div style="font-family:var(--font-display);font-size:15px;font-weight:700;color:#F8FAFC;">Hoy · 18:32 hs</div>
+            <div style="font-size:12px;color:#9CA3AF;">14 asistencias este mes</div>
+          </div>
+        </div>
+
+        <div class="fa-card tool-card">
+          <div class="tool-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <div class="tool-title">Reserva de clases con cupo real</div>
+            <div class="tool-desc">Elige fecha, revisa lugares disponibles y reserva o cancela su turno desde "Mis Reservas".</div>
+          </div>
+          <div class="mini-preview">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-family:var(--font-display);font-size:15px;font-weight:800;color:#0D0F12;">Funcional 19:00</span>
+              <span class="fa-badge fa-badge--brand" style="font-size:11px;padding:2px 8px;">3 cupos</span>
+            </div>
+            <div style="font-size:12px;color:#4B525E;">Jueves 10 dic • Reservado</div>
+          </div>
+        </div>
+
+        <div class="fa-card tool-card">
+          <div class="tool-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+          </div>
+          <div>
+            <div class="tool-title">Comunicados del gimnasio</div>
+            <div class="tool-desc">Publicá feriados, cambios de horarios o novedades y llegan directo a la pantalla del socio.</div>
+          </div>
+          <div class="mini-preview">
+            <div style="font-size:11px;font-weight:700;color:#FF6B00;text-transform:uppercase;">Aviso oficial</div>
+            <div style="font-family:var(--font-display);font-size:14.5px;font-weight:800;color:#0D0F12;">Horario especial feriado</div>
+            <div style="font-size:12px;color:#4B525E;">Abierto de 9 a 14 hs</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        06 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

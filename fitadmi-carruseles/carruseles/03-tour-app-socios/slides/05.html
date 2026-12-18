@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 03 Tour App para Socios — Slide 05</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .progress-phone {
+      background: #0B0D10;
+      border: 2px solid #2D333E;
+      border-radius: 30px;
+      padding: 16px;
+      box-shadow: 0 32px 68px -18px rgba(0, 0, 0, 0.72);
+    }
+    .progress-screen {
+      background: #14181F;
+      border: 1px solid #242A34;
+      border-radius: 22px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .kpi-box {
+      background: #1B2029;
+      border: 1px solid #29303C;
+      border-radius: 16px;
+      padding: 15px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .kpi-box--pr {
+      background: linear-gradient(135deg, #241913 0%, #171B22 100%);
+      border-color: rgba(255, 107, 0, 0.35);
+    }
+    .kpi-lbl {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94A3B8;
+    }
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      color: #F8FAFC;
+      line-height: 1.05;
+    }
+    .kpi-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #9CA3AF;
+    }
+    .kpi-sub--ok {
+      color: #34D399;
+    }
+    .chart-and-muscle {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 14px;
+    }
+    .chart-panel {
+      background: #1B2029;
+      border: 1px solid #29303C;
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .muscle-panel {
+      background: #1B2029;
+      border: 1px solid #29303C;
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .muscle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 9px;
+      border-bottom: 1px solid #262C37;
+      font-size: 13.5px;
+    }
+    .muscle-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">05 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">MI PROGRESO</div>
+        <h2 class="headline headline--section">
+          Peso corporal, volumen y <span class="text-accent">evolución de cargas.</span>
+        </h2>
+        <p class="subtitle">
+          Cada entrenamiento que carga el socio actualiza sus métricas, récords personales y gráficos semana a semana.
+        </p>
+      </div>
+
+      <div class="progress-phone">
+        <div class="progress-screen">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2.4"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+              <span style="font-family:var(--font-display);font-size:19px;font-weight:800;color:#F8FAFC;">Mi progreso</span>
+            </div>
+            <span class="fa-badge fa-badge--brand" style="font-size:11px;color:#FF7A1A;">Datos reales del cuaderno</span>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <span class="kpi-lbl">Peso corporal</span>
+              <div class="kpi-val">76.4 <span style="font-size:13px;color:#94A3B8;">kg</span></div>
+              <span class="kpi-sub kpi-sub--ok">-1.8 kg desde el inicio</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-lbl">Volumen sem.</span>
+              <div class="kpi-val">48 <span style="font-size:13px;color:#94A3B8;">ser.</span></div>
+              <span class="kpi-sub kpi-sub--ok">+6 vs sem. anterior</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-lbl">Entrenamientos</span>
+              <div class="kpi-val">3 <span style="font-size:15px;color:#94A3B8;">/ 4</span></div>
+              <span class="kpi-sub">Sesiones esta semana</span>
+            </div>
+            <div class="kpi-box kpi-box--pr">
+              <span class="kpi-lbl" style="color:#FF7A1A;">Mejor registro</span>
+              <div class="kpi-val">85 <span style="font-size:13px;color:#CBD5E1;">kg</span></div>
+              <span class="kpi-sub" style="color:#E5E7EB;">Press Banca × 8</span>
+            </div>
+          </div>
+
+          <div class="chart-and-muscle">
+            <div class="chart-panel">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div>
+                  <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#94A3B8;">Progreso de carga máxima</div>
+                  <div style="font-family:var(--font-display);font-size:17px;font-weight:800;color:#F8FAFC;margin-top:2px;">Press Banca Plano</div>
+                </div>
+                <span class="fa-badge fa-badge--success-dark" style="font-size:12px;">+15 kg en 4 sem.</span>
+              </div>
+
+              <svg viewBox="0 0 460 155" width="100%" height="155" style="margin-top:4px;">
+                <line x1="36" y1="22" x2="442" y2="22" stroke="#262C37" stroke-dasharray="4 4" />
+                <line x1="36" y1="62" x2="442" y2="62" stroke="#262C37" stroke-dasharray="4 4" />
+                <line x1="36" y1="102" x2="442" y2="102" stroke="#262C37" stroke-dasharray="4 4" />
+                <text x="8" y="26" fill="#707885" font-size="11" font-family="JetBrains Mono, monospace">85</text>
+                <text x="8" y="66" fill="#707885" font-size="11" font-family="JetBrains Mono, monospace">77</text>
+                <text x="8" y="106" fill="#707885" font-size="11" font-family="JetBrains Mono, monospace">70</text>
+
+                <defs>
+                  <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.32" />
+                    <stop offset="100%" stop-color="#FF6B00" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M 66 102 L 184 78 L 302 52 L 420 24 L 420 124 L 66 124 Z" fill="url(#chartFill)" />
+                <path d="M 66 102 L 184 78 L 302 52 L 420 24" fill="none" stroke="#FF6B00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                <circle cx="66" cy="102" r="5.5" fill="#14181F" stroke="#FF6B00" stroke-width="3" />
+                <circle cx="184" cy="78" r="5.5" fill="#14181F" stroke="#FF6B00" stroke-width="3" />
+                <circle cx="302" cy="52" r="5.5" fill="#14181F" stroke="#FF6B00" stroke-width="3" />
+                <circle cx="420" cy="24" r="6.5" fill="#FF6B00" stroke="#FFFFFF" stroke-width="2.5" />
+
+                <text x="48" y="144" fill="#94A3B8" font-size="11" font-family="Inter, sans-serif" font-weight="600">Sem. 1</text>
+                <text x="166" y="144" fill="#94A3B8" font-size="11" font-family="Inter, sans-serif" font-weight="600">Sem. 2</text>
+                <text x="284" y="144" fill="#94A3B8" font-size="11" font-family="Inter, sans-serif" font-weight="600">Sem. 3</text>
+                <text x="402" y="144" fill="#FF7A1A" font-size="11" font-family="Inter, sans-serif" font-weight="700">Sem. 4</text>
+              </svg>
+            </div>
+
+            <div class="muscle-panel">
+              <div>
+                <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#94A3B8;">Volumen por músculo</div>
+                <div style="font-family:var(--font-display);font-size:16px;font-weight:800;color:#F8FAFC;margin-top:2px;">Semana 4</div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:9px;">
+                <div class="muscle-row"><span style="color:#E5E7EB;font-weight:600;">Pecho</span><span class="mono" style="font-weight:700;color:#F8FAFC;">14 ser.</span></div>
+                <div class="muscle-row"><span style="color:#E5E7EB;font-weight:600;">Espalda</span><span class="mono" style="font-weight:700;color:#F8FAFC;">12 ser.</span></div>
+                <div class="muscle-row"><span style="color:#E5E7EB;font-weight:600;">Piernas</span><span class="mono" style="font-weight:700;color:#F8FAFC;">12 ser.</span></div>
+                <div class="muscle-row"><span style="color:#E5E7EB;font-weight:600;">Hombros</span><span class="mono" style="font-weight:700;color:#F8FAFC;">10 ser.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        05 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

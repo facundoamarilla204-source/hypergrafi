@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 04 Cómo arrancar en FitAdmi — Slide 02</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin: auto 0;
+    }
+    .checklist-card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .check-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+    }
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .check-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: var(--light-surface-2);
+      border: 1px solid var(--light-border);
+    }
+    .check-row--core {
+      background: #FFFFFF;
+      border-color: rgba(255, 107, 0, 0.3);
+    }
+    .check-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .check-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .check-circle--done {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+    .check-circle--later {
+      background: var(--light-surface);
+      color: var(--text-dark-muted);
+      border: 1px solid var(--light-border);
+    }
+    .check-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+    .check-sub {
+      font-size: 13.5px;
+      color: var(--text-dark-muted);
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">02 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">SIN EMPEZAR DE CERO</div>
+        <h2 class="headline headline--section">
+          No hace falta configurar <span class="text-accent">todo el primer día.</span>
+        </h2>
+        <p class="subtitle">
+          FitAdmi te guía con una lista de configuración inicial para que empieces por lo esencial y sumes el resto a tu ritmo.
+        </p>
+      </div>
+
+      <div class="fa-card checklist-card">
+        <div class="check-banner">
+          <div>
+            <div style="font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:0.06em;color:var(--accent);text-transform:uppercase;">Configuración Inicial en el Panel</div>
+            <div style="font-family:var(--font-display);font-size:19px;font-weight:800;color:var(--text-dark);margin-top:2px;">Arrancás con 3 pasos esenciales</div>
+          </div>
+          <span class="fa-badge fa-badge--brand">Progreso 3 / 5</span>
+        </div>
+
+        <div class="check-list">
+          <div class="check-row check-row--core">
+            <div class="check-left">
+              <div class="check-circle check-circle--done"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div>
+                <div class="check-title">Definir datos base del gimnasio</div>
+                <div class="check-sub">Solo el nombre comercial es obligatorio para empezar.</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--success">Esencial</span>
+          </div>
+
+          <div class="check-row check-row--core">
+            <div class="check-left">
+              <div class="check-circle check-circle--done"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div>
+                <div class="check-title">Crear planes de membresía</div>
+                <div class="check-sub">Tus cuotas actuales con precio y duración en días.</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--success">Esencial</span>
+          </div>
+
+          <div class="check-row check-row--core">
+            <div class="check-left">
+              <div class="check-circle check-circle--done"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div>
+                <div class="check-title">Cargar o importar clientes activos</div>
+                <div class="check-sub">Traés tu planilla actual de Excel o CSV sin tipiar todo.</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--success">Esencial</span>
+          </div>
+
+          <div class="check-row">
+            <div class="check-left">
+              <div class="check-circle check-circle--later"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/></svg></div>
+              <div>
+                <div class="check-title">Entrenadores y productos de inventario</div>
+                <div class="check-sub">Se habilitan cuando quieras sumar rutinas o ventas.</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--neutral">Opcional</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        02 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

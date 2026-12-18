@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — Carrusel 01 — Slide 01</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .hero-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      margin: auto 0;
+    }
+    .preview-panel {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      background: linear-gradient(180deg, #1B1F26 0%, #15181D 100%);
+      border: 1px solid #2A2F38;
+      border-radius: 22px;
+      box-shadow: 0 28px 60px -15px rgba(0, 0, 0, 0.65);
+    }
+    .preview-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .preview-dots {
+      display: flex;
+      gap: 7px;
+    }
+    .preview-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #2D333D;
+    }
+    .preview-dots span:first-child { background: #FF6B00; }
+    .kpi-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .kpi-mini {
+      background: #121417;
+      border: 1px solid #262B34;
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .kpi-mini-label {
+      font-size: 14px;
+      color: var(--text-light-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .kpi-mini-val {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+    .kpi-mini-sub {
+      font-size: 13px;
+      color: var(--text-light-muted);
+    }
+    .alert-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.24);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="bg-grid-dark"></div>
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">01 / 09</span>
+    </header>
+
+    <main class="slide-content hero-wrap">
+      <div>
+        <div class="eyebrow-tag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></svg>
+          Gestión para Gimnasios
+        </div>
+        <h1 class="headline headline--cover">
+          ¿Tu gimnasio sigue manejándose con <span class="text-accent">planillas y cuadernos</span>?
+        </h1>
+        <p class="subtitle">
+          Descubrí cómo ordenar socios, cobros, caja diaria y clases desde un solo lugar, sin perder plata ni tiempo en recepción.
+        </p>
+      </div>
+
+      <div class="preview-panel">
+        <div class="preview-top">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="preview-dots"><span></span><span></span><span></span></div>
+            <span style="font-size:14px;font-weight:600;color:#A1A8B3;">Panel de Administración</span>
+          </div>
+          <span class="fa-badge fa-badge--success-dark">
+            <span style="width:7px;height:7px;border-radius:50%;background:#34D399;"></span>
+            Caja abierta
+          </span>
+        </div>
+
+        <div class="kpi-mini-grid">
+          <div class="kpi-mini">
+            <div class="kpi-mini-label">
+              <span>Membresías Activas</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </div>
+            <div class="kpi-mini-val">148</div>
+            <div class="kpi-mini-sub">Al día este mes</div>
+          </div>
+          <div class="kpi-mini">
+            <div class="kpi-mini-label">
+              <span>Por vencer</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+            </div>
+            <div class="kpi-mini-val" style="color:#FF7A1A;">12</div>
+            <div class="kpi-mini-sub">Próximos 7 días</div>
+          </div>
+          <div class="kpi-mini">
+            <div class="kpi-mini-label">
+              <span>Ingresos hoy</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="kpi-mini-val" style="color:#34D399;">$296k</div>
+            <div class="kpi-mini-sub">Efectivo y transf.</div>
+          </div>
+        </div>
+
+        <div class="alert-strip">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/></svg>
+            <span style="font-size:15px;font-weight:600;color:#F8FAFC;">Check-in por QR o DNI + App para socios incluida</span>
+          </div>
+          <span style="font-size:14px;font-weight:700;color:#FF7A1A;">Todo en 1</span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        Deslizá para ver más
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

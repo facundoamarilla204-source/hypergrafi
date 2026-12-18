@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 02 Fuga de Cuotas — Slide 01</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .hero-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      margin: auto 0;
+    }
+    .saas-detail-card {
+      padding: 28px 30px;
+      border-radius: 22px;
+      background: linear-gradient(180deg, #1B1F26 0%, #15181D 100%);
+      border: 1px solid #2A2F38;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 28px 60px -15px rgba(0, 0, 0, 0.65);
+    }
+    .geo-bars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .geo-slot {
+      background: #121417;
+      border: 1px solid #262B34;
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .geo-line {
+      height: 8px;
+      border-radius: 9999px;
+      background: #262B34;
+    }
+    .geo-line--short { width: 58%; }
+    .geo-line--accent { width: 76%; background: rgba(255, 107, 0, 0.55); }
+    .geo-line--ok { width: 82%; background: rgba(52, 211, 153, 0.45); }
+    .status-pill-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.24);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">01 / 08</span>
+    </header>
+
+    <main class="slide-content hero-wrap">
+      <div>
+        <div class="eyebrow-tag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+          GESTIÓN DE CUOTAS
+        </div>
+        <h1 class="headline headline--cover" style="font-size:58px;">
+          3 errores al cobrar cuotas que te hacen perder tiempo <span class="text-accent">(y plata)</span> todos los meses.
+        </h1>
+        <p class="subtitle">
+          Cuando el control depende de planillas o memoria, los vencimientos se pasan sin que nadie lo note.
+        </p>
+      </div>
+
+      <div class="saas-detail-card">
+        <div class="status-pill-row">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <span style="width:9px;height:9px;border-radius:50%;background:#FF6B00;"></span>
+            <span style="font-size:16px;font-weight:600;color:#F8FAFC;">Control de vencimientos • Vista centralizada</span>
+          </div>
+          <span class="fa-badge fa-badge--brand" style="color:#FF7A1A;">FitAdmi</span>
+        </div>
+
+        <div class="geo-bars">
+          <div class="geo-slot">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-size:13px;font-weight:600;color:#A1A8B3;">Error 01</span>
+              <span style="width:8px;height:8px;border-radius:50%;background:#F87171;"></span>
+            </div>
+            <div class="geo-line"></div>
+            <div class="geo-line geo-line--short"></div>
+          </div>
+          <div class="geo-slot">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-size:13px;font-weight:600;color:#A1A8B3;">Error 02</span>
+              <span style="width:8px;height:8px;border-radius:50%;background:#FF7A1A;"></span>
+            </div>
+            <div class="geo-line geo-line--accent"></div>
+            <div class="geo-line geo-line--short"></div>
+          </div>
+          <div class="geo-slot">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-size:13px;font-weight:600;color:#A1A8B3;">Error 03</span>
+              <span style="width:8px;height:8px;border-radius:50%;background:#34D399;"></span>
+            </div>
+            <div class="geo-line geo-line--ok"></div>
+            <div class="geo-line geo-line--short"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        01 / 08 • Deslizá para ver cuáles son
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

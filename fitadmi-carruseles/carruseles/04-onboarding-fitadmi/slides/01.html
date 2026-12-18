@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 04 Cómo arrancar en FitAdmi — Slide 01</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .cover-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+      margin: auto 0;
+    }
+    .flow-card {
+      padding: 28px 30px;
+      border-radius: 24px;
+      background: linear-gradient(180deg, #1B1F26 0%, #14171C 100%);
+      border: 1px solid #2A2F38;
+      box-shadow: 0 28px 60px -16px rgba(0, 0, 0, 0.68);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .flow-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #262C37;
+    }
+    .flow-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .flow-step {
+      background: #121417;
+      border: 1px solid #262B34;
+      border-radius: 16px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .flow-step--highlight {
+      border-color: rgba(255, 107, 0, 0.42);
+      background: linear-gradient(180deg, rgba(255, 107, 0, 0.08) 0%, #121417 100%);
+    }
+    .flow-num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: #FF7A1A;
+    }
+    .flow-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: #F8FAFC;
+      line-height: 1.25;
+    }
+    .flow-desc {
+      font-size: 13px;
+      line-height: 1.4;
+      color: #9CA3AF;
+    }
+    .flow-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      font-size: 15px;
+      color: #D1D5DB;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">01 / 08</span>
+    </header>
+
+    <main class="slide-content cover-wrap">
+      <div>
+        <div class="eyebrow-tag">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          GUÍA DE INICIO • ONBOARDING
+        </div>
+        <h1 class="headline headline--cover" style="font-size:56px;">
+          Cómo pasar tu gimnasio a FitAdmi <span class="text-accent">sin frenar tu operación diaria.</span>
+        </h1>
+        <p class="subtitle">
+          No arrancás de cero: cargás lo que ya usás hoy y ordenás tu gestión de forma progresiva.
+        </p>
+      </div>
+
+      <div class="flow-card">
+        <div class="flow-head">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="width:9px;height:9px;border-radius:50%;background:#FF6B00;"></span>
+            <span style="font-family:var(--font-display);font-size:18px;font-weight:700;color:#F8FAFC;">Ruta real de puesta en marcha</span>
+          </div>
+          <span class="fa-badge fa-badge--brand" style="color:#FF7A1A;">4 pasos simples</span>
+        </div>
+
+        <div class="flow-steps">
+          <div class="flow-step flow-step--highlight">
+            <span class="flow-num">PASO 01</span>
+            <div class="flow-title">Cuenta y gimnasio</div>
+            <div class="flow-desc">Creás tu cuenta y definís el nombre comercial.</div>
+          </div>
+
+          <div class="flow-step">
+            <span class="flow-num">PASO 02</span>
+            <div class="flow-title">Planes y cuotas</div>
+            <div class="flow-desc">Cargás nombre, precio y duración en días.</div>
+          </div>
+
+          <div class="flow-step">
+            <span class="flow-num">PASO 03</span>
+            <div class="flow-title">Importar Excel</div>
+            <div class="flow-desc">Subís tu planilla .xlsx o .csv con vista previa.</div>
+          </div>
+
+          <div class="flow-step">
+            <span class="flow-num">PASO 04</span>
+            <div class="flow-title">Control diario</div>
+            <div class="flow-desc">Asistencias por DNI/QR y vencimientos al día.</div>
+          </div>
+        </div>
+
+        <div class="flow-foot">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.4"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Sin cerrar recepción ni perder tu base actual de socios.</span>
+          </div>
+          <span class="mono" style="font-size:13px;font-weight:700;color:#34D399;">Paso a paso</span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        01 / 08 • Deslizá para ver el paso a paso
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

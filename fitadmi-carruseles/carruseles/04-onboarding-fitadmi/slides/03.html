@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 04 Cómo arrancar en FitAdmi — Slide 03</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .config-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .panel-box {
+      background: #191C21;
+      border: 1px solid #2A2F38;
+      border-radius: 22px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .panel-box--accent {
+      border-color: rgba(255, 107, 0, 0.34);
+    }
+    .field-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: #A1A8B3;
+    }
+    .field-input {
+      background: #121417;
+      border: 1px solid #2A2F38;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #F8FAFC;
+    }
+    .field-input--req {
+      border-color: rgba(255, 107, 0, 0.45);
+    }
+    .req-pill {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #FF7A1A;
+      text-transform: uppercase;
+    }
+    .opt-pill {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #707885;
+      text-transform: uppercase;
+    }
+    .opt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">03 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">PASO 01 • CUENTA Y GIMNASIO</div>
+        <h2 class="headline headline--section">
+          Creá tu cuenta y definí la <span class="text-accent">base de tu gimnasio.</span>
+        </h2>
+        <p class="subtitle">
+          Te registrás con tu correo, confirmás tu cuenta y completás los datos básicos del establecimiento. Lo opcional lo sumás después.
+        </p>
+      </div>
+
+      <div class="config-grid">
+        <div class="panel-box panel-box--accent">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-family:var(--font-display);font-size:18px;font-weight:800;color:#F8FAFC;">Registro inicial</span>
+              <span class="fa-badge fa-badge--brand" style="font-size:11px;color:#FF7A1A;">Obligatorio</span>
+            </div>
+
+            <div class="field-block">
+              <div class="field-label"><span>Nombre completo</span><span class="req-pill">Req.</span></div>
+              <div class="field-input field-input--req">Lucas Fernández</div>
+            </div>
+
+            <div class="field-block">
+              <div class="field-label"><span>Correo electrónico</span><span class="req-pill">Req.</span></div>
+              <div class="field-input field-input--req">admin@ironclub.com.ar</div>
+            </div>
+
+            <div class="field-block">
+              <div class="field-label"><span>Contraseña (mín. 6 car.)</span><span class="req-pill">Req.</span></div>
+              <div class="field-input mono">••••••••••</div>
+            </div>
+          </div>
+
+          <div style="padding:12px 14px;border-radius:12px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.22);font-size:13px;color:#D1D5DB;">
+            Verificación por email para proteger el acceso a tu panel.
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-family:var(--font-display);font-size:18px;font-weight:800;color:#F8FAFC;">Identidad del Gimnasio</span>
+              <span class="fa-badge fa-badge--success-dark" style="font-size:11px;">Editable siempre</span>
+            </div>
+
+            <div class="field-block">
+              <div class="field-label"><span>Nombre Comercial del Gimnasio *</span><span class="req-pill">Obligatorio</span></div>
+              <div class="field-input field-input--req">Iron Club Gym</div>
+            </div>
+
+            <div class="opt-grid">
+              <div class="field-block">
+                <div class="field-label"><span>Divisa de cobros</span><span class="opt-pill">Default</span></div>
+                <div class="field-input mono">ARS ($)</div>
+              </div>
+              <div class="field-block">
+                <div class="field-label"><span>Teléfono / WhatsApp</span><span class="opt-pill">Opcional</span></div>
+                <div class="field-input">+54 11 4521-8890</div>
+              </div>
+            </div>
+
+            <div class="field-block">
+              <div class="field-label"><span>Dirección física y horarios de apertura</span><span class="opt-pill">Opcional</span></div>
+              <div class="field-input">Av. Corrientes 1234 · Lun a Sáb 07:00 - 22:00</div>
+            </div>
+          </div>
+
+          <div style="font-size:13.5px;color:#A1A8B3;line-height:1.45;">
+            Razón social, correo de contacto y horarios también se muestran en la App para Socios cuando los cargás.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        03 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

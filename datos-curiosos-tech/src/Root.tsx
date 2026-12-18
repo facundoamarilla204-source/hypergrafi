@@ -30,10 +30,110 @@ import { CajeroBilleteFalsoVideo } from "./videos/11-cajero-billete-falso/Cajero
 import { CAJERO_BILLETE_CONFIG } from "./videos/11-cajero-billete-falso/script";
 import { RayasFilmarPantallaVideo } from "./videos/12-rayas-filmar-pantalla/RayasFilmarPantallaVideo";
 import { RAYAS_PANTALLA_CONFIG } from "./videos/12-rayas-filmar-pantalla/script";
+import { AlarmaRopaTiendaVideo } from "./videos/13-alarma-ropa-tienda/AlarmaRopaTiendaVideo";
+import { ALARMA_ROPA_CONFIG } from "./videos/13-alarma-ropa-tienda/script";
+import { TocadiscosViniloVideo } from "./videos/14-tocadiscos-vinilo/TocadiscosViniloVideo";
+import { TOCADISCOS_VINILO_CONFIG } from "./videos/14-tocadiscos-vinilo/script";
+import { ComoFuncionaNfcVideo } from "./videos/15-como-funciona-nfc/ComoFuncionaNfcVideo";
+import { COMO_FUNCIONA_NFC_CONFIG } from "./videos/15-como-funciona-nfc/script";
+import { DisyuntorCorteLuzVideo } from "./videos/16-disyuntor-corte-luz/DisyuntorCorteLuzVideo";
+import { DISYUNTOR_CORTE_LUZ_CONFIG } from "./videos/16-disyuntor-corte-luz/script";
+import { VecinoRobaWifiVideo } from "./videos/17-vecino-roba-wifi/VecinoRobaWifiVideo";
+import { VECINO_ROBA_WIFI_CONFIG } from "./videos/17-vecino-roba-wifi/script";
+import { MicroondasCalorVideo } from "./videos/18-microondas-calor/MicroondasCalorVideo";
+import { MICROONDAS_CALOR_CONFIG } from "./videos/18-microondas-calor/script";
+import { PrimerBugLiteralVideo } from "./videos/19-primer-bug-literal/PrimerBugLiteralVideo";
+import { PRIMER_BUG_LITERAL_CONFIG } from "./videos/19-primer-bug-literal/script";
+import { DiscoDuro5mbVideo } from "./videos/20-disco-duro-5mb/DiscoDuro5mbVideo";
+import { DISCO_DURO_5MB_CONFIG } from "./videos/20-disco-duro-5mb/script";
+import { PrimeraWebEnLineaVideo } from "./videos/21-primera-web-en-linea/PrimeraWebEnLineaVideo";
+import { PRIMERA_WEB_CONFIG } from "./videos/21-primera-web-en-linea/script";
+import { PrimeraWebcamCafeteraVideo } from "./videos/22-primera-webcam-cafetera/PrimeraWebcamCafeteraVideo";
+import { PRIMERA_WEBCAM_CONFIG } from "./videos/22-primera-webcam-cafetera/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech22PrimeraWebcamCafetera"
+        component={PrimeraWebcamCafeteraVideo}
+        durationInFrames={PRIMERA_WEBCAM_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech21PrimeraWebEnLinea"
+        component={PrimeraWebEnLineaVideo}
+        durationInFrames={PRIMERA_WEB_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech20DiscoDuro5mb"
+        component={DiscoDuro5mbVideo}
+        durationInFrames={DISCO_DURO_5MB_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech19PrimerBugLiteral"
+        component={PrimerBugLiteralVideo}
+        durationInFrames={PRIMER_BUG_LITERAL_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech18MicroondasCalor"
+        component={MicroondasCalorVideo}
+        durationInFrames={MICROONDAS_CALOR_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech17VecinoRobaWifi"
+        component={VecinoRobaWifiVideo}
+        durationInFrames={VECINO_ROBA_WIFI_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech16DisyuntorCorteLuz"
+        component={DisyuntorCorteLuzVideo}
+        durationInFrames={DISYUNTOR_CORTE_LUZ_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech15ComoFuncionaNfc"
+        component={ComoFuncionaNfcVideo}
+        durationInFrames={COMO_FUNCIONA_NFC_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech14TocadiscosVinilo"
+        component={TocadiscosViniloVideo}
+        durationInFrames={TOCADISCOS_VINILO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech13AlarmaRopaTienda"
+        component={AlarmaRopaTiendaVideo}
+        durationInFrames={ALARMA_ROPA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech12RayasFilmarPantalla"
         component={RayasFilmarPantallaVideo}

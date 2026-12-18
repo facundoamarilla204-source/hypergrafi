@@ -1,0 +1,9 @@
+{
+  "tts": {
+    "provider": "elevenlabs-cli",
+    "voiceId": "qnvusyIjzlSoWYJ0C2Nm",
+    "voiceName": "Facundo - Rhythmic and Expressive",
+    "model": "eleven_v4_turbo",
+    "outputDir": "assets/audio"
+  }
+}

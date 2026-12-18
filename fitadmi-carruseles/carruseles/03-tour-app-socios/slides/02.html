@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 03 Tour App para Socios — Slide 02</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      margin: auto 0;
+    }
+    .split-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    .steps-card {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 3px;
+    }
+    .step-desc {
+      font-size: 14.5px;
+      line-height: 1.42;
+      color: var(--text-dark-muted);
+    }
+    .pwa-pill-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--light-surface-2);
+      border: 1px solid var(--light-border);
+    }
+    .phone-light {
+      background: #121417;
+      border-radius: 30px;
+      padding: 14px;
+      box-shadow: 0 24px 50px -14px rgba(18, 20, 23, 0.28);
+      display: flex;
+      flex-direction: column;
+    }
+    .phone-light-screen {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+    .url-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 9999px;
+      background: #F3F4F6;
+      border: 1px solid #E5E7EB;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: #2B3038;
+    }
+    .mock-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #2B3038;
+      margin-bottom: 5px;
+    }
+    .mock-input {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: 10px;
+      border: 1.5px solid #E5E7EB;
+      background: #F8F9FA;
+      font-size: 14px;
+      font-weight: 600;
+      color: #0D0F12;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .mock-input--code {
+      font-family: var(--font-mono);
+      letter-spacing: 0.12em;
+      border-color: rgba(255, 107, 0, 0.45);
+      background: rgba(255, 107, 0, 0.05);
+      color: #0D0F12;
+    }
+    .mock-submit {
+      width: 100%;
+      padding: 12px;
+      border-radius: 11px;
+      background: #121417;
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">02 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">ACCESO SIMPLE • PWA</div>
+        <h2 class="headline headline--section">
+          Se instala directo desde el navegador, <span class="text-accent">sin tiendas.</span>
+        </h2>
+        <p class="subtitle">
+          Funciona en Android y iPhone como una app instalada en la pantalla de inicio, sin descargas pesadas ni aprobaciones externas.
+        </p>
+      </div>
+
+      <div class="split-grid">
+        <div class="fa-card steps-card">
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div class="step-row">
+              <div class="step-num">01</div>
+              <div>
+                <div class="step-title">Abrí fitadmi.com.ar/app</div>
+                <div class="step-desc">El socio entra desde Chrome o Safari y toca "Agregar a pantalla de inicio".</div>
+              </div>
+            </div>
+
+            <div class="step-row">
+              <div class="step-num">02</div>
+              <div>
+                <div class="step-title">Código de tu gimnasio</div>
+                <div class="step-desc">Ingresá el código público único que generás desde tu panel de FitAdmi.</div>
+              </div>
+            </div>
+
+            <div class="step-row">
+              <div class="step-num">03</div>
+              <div>
+                <div class="step-title">Vinculación con DNI</div>
+                <div class="step-desc">Con su DNI y email, la app lo conecta directo a su ficha de socio activa.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pwa-pill-bar">
+            <span style="font-size:13px;font-weight:700;color:var(--text-dark);">Compatible con</span>
+            <div style="display:flex;gap:8px;">
+              <span class="fa-badge fa-badge--neutral" style="font-size:12px;padding:4px 10px;">Android</span>
+              <span class="fa-badge fa-badge--neutral" style="font-size:12px;padding:4px 10px;">iPhone</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="phone-light">
+          <div class="phone-light-screen">
+            <div class="url-bar">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.4"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              fitadmi.com.ar/app
+            </div>
+
+            <div style="text-align:center;margin:4px 0;">
+              <div style="width:42px;height:42px;border-radius:9999px;background:rgba(255,107,0,0.12);color:#FF6B00;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </div>
+              <div style="font-family:var(--font-display);font-size:20px;font-weight:800;color:#0D0F12;">Vincular Gimnasio</div>
+              <div style="font-size:12.5px;color:#4B525E;margin-top:2px;">Ingresá los datos para vincular tu cuenta.</div>
+            </div>
+
+            <div class="mock-field">
+              <label>Código del Gimnasio</label>
+              <div class="mock-input mock-input--code">
+                <span>IRON24</span>
+                <span class="fa-badge fa-badge--brand" style="font-size:11px;padding:2px 8px;">Verificado</span>
+              </div>
+            </div>
+
+            <div class="mock-field">
+              <label>Email</label>
+              <div class="mock-input">martin.gomez@email.com</div>
+            </div>
+
+            <div class="mock-field">
+              <label>DNI</label>
+              <div class="mock-input mono">38412905</div>
+            </div>
+
+            <div class="mock-submit">Vincular y Crear cuenta</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        02 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

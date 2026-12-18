@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — Carrusel 01 — Slide 05</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .access-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .access-card {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .qr-box {
+      background: #FFFFFF;
+      border: 2px solid var(--light-border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .dni-display {
+      background: var(--graphite);
+      color: #F8FAFC;
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .dni-input-sim {
+      background: #1B1F26;
+      border: 1px solid rgba(255, 107, 0, 0.45);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-family: var(--font-mono);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #FFFFFF;
+      text-align: center;
+    }
+    .checkin-result {
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.30);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">05 / 09</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">04 · Control de acceso</div>
+        <h2 class="headline headline--section">
+          Check-in en segundos: por <span class="text-accent">QR dinámico</span> o por <span class="text-accent">DNI</span>
+        </h2>
+        <p class="subtitle">
+          Validá el ingreso en recepción automáticamente y frená el acceso cuando una membresía está vencida.
+        </p>
+      </div>
+
+      <div class="access-grid">
+        <!-- QR Dinámico -->
+        <div class="fa-card access-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:var(--font-display);font-weight:700;font-size:19px;">Check-in QR</span>
+            <span class="fa-badge fa-badge--success">Código activo</span>
+          </div>
+
+          <div class="qr-box">
+            <!-- Clean Geometric QR SVG -->
+            <svg width="164" height="164" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="34" height="34" rx="6" stroke="#121417" stroke-width="6"/>
+              <rect x="17" y="17" width="12" height="12" rx="2" fill="#FF6B00"/>
+              <rect x="80" y="6" width="34" height="34" rx="6" stroke="#121417" stroke-width="6"/>
+              <rect x="91" y="17" width="12" height="12" rx="2" fill="#121417"/>
+              <rect x="6" y="80" width="34" height="34" rx="6" stroke="#121417" stroke-width="6"/>
+              <rect x="17" y="91" width="12" height="12" rx="2" fill="#121417"/>
+              <rect x="52" y="10" width="8" height="8" rx="1.5" fill="#121417"/>
+              <rect x="64" y="10" width="8" height="18" rx="1.5" fill="#121417"/>
+              <rect x="52" y="26" width="8" height="14" rx="1.5" fill="#FF6B00"/>
+              <rect x="10" y="52" width="18" height="8" rx="1.5" fill="#121417"/>
+              <rect x="36" y="52" width="16" height="8" rx="1.5" fill="#121417"/>
+              <rect x="58" y="52" width="16" height="16" rx="3" fill="#FF6B00"/>
+              <rect x="82" y="52" width="12" height="8" rx="1.5" fill="#121417"/>
+              <rect x="102" y="52" width="12" height="20" rx="1.5" fill="#121417"/>
+              <rect x="52" y="76" width="8" height="16" rx="1.5" fill="#121417"/>
+              <rect x="68" y="76" width="18" height="8" rx="1.5" fill="#121417"/>
+              <rect x="92" y="80" width="22" height="10" rx="1.5" fill="#FF6B00"/>
+              <rect x="52" y="100" width="22" height="12" rx="1.5" fill="#121417"/>
+              <rect x="82" y="98" width="12" height="14" rx="1.5" fill="#121417"/>
+              <rect x="102" y="98" width="12" height="14" rx="1.5" fill="#121417"/>
+            </svg>
+
+            <div style="display:flex;align-items:center;gap:10px;">
+              <svg width="26" height="26" viewBox="0 0 36 36" style="transform:rotate(-90deg);">
+                <circle cx="18" cy="18" r="14" fill="none" stroke="#E5E7EB" stroke-width="3.5"/>
+                <circle cx="18" cy="18" r="14" fill="none" stroke="#16A34A" stroke-width="3.5" stroke-dasharray="88" stroke-dashoffset="22" stroke-linecap="round"/>
+              </svg>
+              <span style="font-size:14px;font-weight:600;color:var(--text-dark-secondary);">Se renueva automáticamente</span>
+            </div>
+          </div>
+
+          <div style="font-size:15px;line-height:1.45;color:var(--text-dark-secondary);">
+            El socio escanea el código desde su app al llegar y registra su asistencia al instante.
+          </div>
+        </div>
+
+        <!-- Ingreso por DNI -->
+        <div class="fa-card access-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-family:var(--font-display);font-weight:700;font-size:19px;">Ingreso por DNI</span>
+            <span class="fa-badge fa-badge--brand">Recepción</span>
+          </div>
+
+          <div class="dni-display">
+            <span style="font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:#A1A8B3;">Ingresá tu DNI</span>
+            <div class="dni-input-sim">38452190</div>
+            <div class="checkin-result">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              <div>
+                <div style="font-weight:700;font-size:15px;color:#34D399;">¡Bienvenido, Matías!</div>
+                <div style="font-size:13px;color:#D1D5DB;">Plan Libre · Asistencia registrada</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size:15px;line-height:1.45;color:var(--text-dark-secondary);">
+            Ideal para tablet o PC en mostrador: auto-validación sin apretar Enter y alerta inmediata si venció.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <span class="footer-url">fitadmi.com.ar</span>
+    </footer>
+  </div>
+</body>
+</html>

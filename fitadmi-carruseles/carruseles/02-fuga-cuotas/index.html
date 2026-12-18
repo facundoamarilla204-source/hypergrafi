@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitAdmi — Carrusel 02: Fuga de Cuotas (Vista previa)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 24px;
+      background: #0D0F12;
+      color: #F8FAFC;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    p {
+      text-align: center;
+      color: #9CA3AF;
+      margin-bottom: 32px;
+      font-size: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 28px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .frame-wrap {
+      background: #191C21;
+      border: 1px solid #2A2F38;
+      border-radius: 16px;
+      padding: 12px;
+    }
+    .frame-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #FF7A1A;
+      margin-bottom: 10px;
+    }
+    .scale-box {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 10px;
+      position: relative;
+    }
+    iframe {
+      width: 1080px;
+      height: 1350px;
+      border: 0;
+      transform-origin: top left;
+      transform: scale(0.3333);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>FitAdmi — Carrusel 02: Fuga de Cuotas (8 placas)</h1>
+  <p>Formato 1080×1350px (4:5) · Exportación: <code>npm run export -- 02-fuga-cuotas</code></p>
+  <div class="grid">
+    <div class="frame-wrap"><div class="frame-label">Slide 01</div><div class="scale-box"><iframe src="./slides/01.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 02</div><div class="scale-box"><iframe src="./slides/02.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 03</div><div class="scale-box"><iframe src="./slides/03.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 04</div><div class="scale-box"><iframe src="./slides/04.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 05</div><div class="scale-box"><iframe src="./slides/05.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 06</div><div class="scale-box"><iframe src="./slides/06.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 07</div><div class="scale-box"><iframe src="./slides/07.html"></iframe></div></div>
+    <div class="frame-wrap"><div class="frame-label">Slide 08</div><div class="scale-box"><iframe src="./slides/08.html"></iframe></div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 02 Fuga de Cuotas — Slide 04</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      margin: auto 0;
+    }
+    .preventive-card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .preventive-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--light-border-subtle);
+    }
+    .expiring-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 22px;
+      border-radius: 16px;
+      background: var(--light-bg);
+      border: 1px solid var(--light-border);
+    }
+    .avatar-sm {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">04 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">ERROR 03</div>
+        <h2 class="headline headline--section">
+          Enterarte tarde de los <span class="text-accent">vencimientos</span> de la semana.
+        </h2>
+        <p class="subtitle">
+          Si no tenés una vista clara de las membresías que están por vencer, perdés la oportunidad de avisar a tiempo y ordenar la cobranza antes de que el alumno deje de venir.
+        </p>
+      </div>
+
+      <div class="fa-card preventive-card">
+        <div class="preventive-head">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+            <span style="font-family:var(--font-display);font-weight:700;font-size:18px;color:var(--text-dark);">Membresías próximas a vencer</span>
+          </div>
+          <span class="fa-badge fa-badge--warning">Seguimiento preventivo</span>
+        </div>
+
+        <div class="expiring-row">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div class="avatar-sm" style="background:#FF6B00;color:#121417;">CR</div>
+            <div>
+              <div style="font-weight:700;font-size:18px;color:var(--text-dark);">Camila Ruiz</div>
+              <div style="font-size:15px;color:var(--text-dark-secondary);">Pase Libre</div>
+            </div>
+          </div>
+          <span class="fa-badge fa-badge--warning" style="padding:8px 14px;font-size:14px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Vence en 2 días
+          </span>
+        </div>
+
+        <div class="expiring-row">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div class="avatar-sm" style="background:#121417;color:#F8FAFC;">TH</div>
+            <div>
+              <div style="font-weight:700;font-size:18px;color:var(--text-dark);">Tomás Herrera</div>
+              <div style="font-size:15px;color:var(--text-dark-secondary);">Plan Musculación</div>
+            </div>
+          </div>
+          <span class="fa-badge fa-badge--warning" style="padding:8px 14px;font-size:14px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Vence en 4 días
+          </span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot dot--active"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        04 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

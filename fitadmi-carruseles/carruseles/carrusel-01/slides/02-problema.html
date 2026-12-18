@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — Carrusel 01 — Slide 02</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      margin: auto 0;
+    }
+    .pain-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .pain-card {
+      padding: 26px 28px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .pain-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pain-icon--error {
+      background: var(--error-bg);
+      border: 1px solid var(--error-border);
+      color: var(--error);
+    }
+    .pain-icon--warning {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning);
+    }
+    .pain-icon--brand {
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+    }
+    .pain-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+    .pain-desc {
+      font-size: 18px;
+      line-height: 1.45;
+      color: var(--text-dark-secondary);
+    }
+    .bottom-note {
+      padding: 18px 24px;
+      border-radius: 16px;
+      background: #121417;
+      color: #F8FAFC;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 17px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">02 / 09</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">01 · El problema</div>
+        <h2 class="headline headline--section">
+          El desorden administrativo te hace <span class="text-accent">perder plata</span> sin darte cuenta
+        </h2>
+        <p class="subtitle">
+          Cuando llevás todo en Excel, cuadernos o chats sueltos, los errores se repiten todos los meses.
+        </p>
+      </div>
+
+      <div class="pain-list">
+        <div class="fa-card pain-card">
+          <div class="pain-icon pain-icon--error">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          </div>
+          <div>
+            <div class="pain-title">Cuotas vencidas que pasan de largo</div>
+            <div class="pain-desc">Socios que siguen entrenando con el plan vencido porque nadie tiene el estado a mano en la puerta.</div>
+          </div>
+        </div>
+
+        <div class="fa-card pain-card">
+          <div class="pain-icon pain-icon--warning">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+          </div>
+          <div>
+            <div class="pain-title">Cierres de caja que no cierran</div>
+            <div class="pain-desc">Cobros en efectivo y transferencias mezclados, sin registro claro de inscripciones ni ventas del día.</div>
+          </div>
+        </div>
+
+        <div class="fa-card pain-card">
+          <div class="pain-icon pain-icon--brand">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div>
+            <div class="pain-title">Recepción colapsada de consultas</div>
+            <div class="pain-desc">Mensajes constantes preguntando horarios de clases, cupos disponibles o cuál era su rutina del día.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-note">
+        <span>¿La solución? Centralizar toda la operación diaria.</span>
+        <span style="color:#FF7A1A;font-family:var(--font-mono);">→ FitAdmi</span>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <span class="footer-url">fitadmi.com.ar</span>
+    </footer>
+  </div>
+</body>
+</html>

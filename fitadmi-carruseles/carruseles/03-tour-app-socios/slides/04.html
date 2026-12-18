@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 03 Tour App para Socios — Slide 04</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin: auto 0;
+    }
+    .routine-stage {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .phone-card {
+      background: #121417;
+      border-radius: 30px;
+      padding: 14px;
+      box-shadow: 0 24px 50px -14px rgba(18, 20, 23, 0.25);
+      display: flex;
+      flex-direction: column;
+    }
+    .phone-body {
+      background: #F8F9FA;
+      border-radius: 20px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+    .plan-hero {
+      background: #121417;
+      border-radius: 18px;
+      padding: 16px;
+      color: #F8FAFC;
+    }
+    .plan-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .plan-chip {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+    .plan-chip-lbl {
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #9CA3AF;
+      font-weight: 700;
+    }
+    .plan-chip-val {
+      font-size: 13px;
+      font-weight: 700;
+      color: #F8FAFC;
+      margin-top: 2px;
+    }
+    .ex-card {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .ex-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .ex-m {
+      background: #F8F9FA;
+      border: 1px solid #E5E7EB;
+      border-radius: 10px;
+      padding: 7px 6px;
+      text-align: center;
+    }
+    .ex-m span {
+      display: block;
+      font-size: 9px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #6B7280;
+    }
+    .ex-m strong {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 800;
+      color: #0D0F12;
+    }
+    .open-nb-btn {
+      background: #121417;
+      color: #FFFFFF;
+      border-radius: 12px;
+      padding: 11px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .notebook-card {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .set-header {
+      display: grid;
+      grid-template-columns: 54px 1fr 1fr 28px;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-dark-muted);
+      padding: 0 8px;
+    }
+    .set-row {
+      display: grid;
+      grid-template-columns: 54px 1fr 1fr 28px;
+      gap: 8px;
+      align-items: center;
+      padding: 9px 8px;
+      border-radius: 12px;
+      background: rgba(255, 107, 0, 0.06);
+      border: 1px solid rgba(255, 107, 0, 0.2);
+    }
+    .set-input {
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 8px;
+      padding: 7px 6px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: #0D0F12;
+    }
+    .set-check {
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      background: #FF6B00;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">04 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">RUTINA Y CUADERNO</div>
+        <h2 class="headline headline--section">
+          Consultá tu rutina y registrá <span class="text-accent">cada serie.</span>
+        </h2>
+        <p class="subtitle">
+          El socio ve los días y ejercicios asignados por su entrenador, y anota peso y repeticiones reales desde el Cuaderno.
+        </p>
+      </div>
+
+      <div class="routine-stage">
+        <div class="phone-card">
+          <div class="phone-body">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-family:var(--font-display);font-size:18px;font-weight:800;color:#0D0F12;">Mi Rutina</span>
+              <span class="fa-badge fa-badge--brand" style="font-size:11px;padding:4px 10px;">Progreso</span>
+            </div>
+
+            <div class="plan-hero">
+              <div style="display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#FF7A1A;margin-bottom:6px;">
+                <span style="width:6px;height:6px;border-radius:50%;background:#FF6B00;"></span>
+                Plan Activo
+              </div>
+              <div style="font-family:var(--font-display);font-size:20px;font-weight:800;">Hipertrofia 4 Días</div>
+              <div class="plan-chips">
+                <div class="plan-chip">
+                  <div class="plan-chip-lbl">Objetivo</div>
+                  <div class="plan-chip-val">Fuerza e hipertrofia</div>
+                </div>
+                <div class="plan-chip">
+                  <div class="plan-chip-lbl">Nivel</div>
+                  <div class="plan-chip-val">Intermedio</div>
+                </div>
+                <div class="plan-chip">
+                  <div class="plan-chip-lbl">Duración</div>
+                  <div class="plan-chip-val">8 semanas</div>
+                </div>
+                <div class="plan-chip">
+                  <div class="plan-chip-lbl">Días</div>
+                  <div class="plan-chip-val">4 días</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ex-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <div>
+                  <div style="font-size:11px;font-weight:700;color:#FF6B00;text-transform:uppercase;">Día 1 • Empuje</div>
+                  <div style="font-family:var(--font-display);font-size:16px;font-weight:800;color:#0D0F12;margin-top:2px;">Press Banca Plano</div>
+                </div>
+                <span class="fa-badge fa-badge--info" style="font-size:10px;padding:3px 8px;">Pecho</span>
+              </div>
+              <div class="ex-metrics">
+                <div class="ex-m"><span>Series</span><strong>4</strong></div>
+                <div class="ex-m"><span>Reps</span><strong>8-10</strong></div>
+                <div class="ex-m"><span>Peso</span><strong>75kg</strong></div>
+                <div class="ex-m"><span>Pausa</span><strong style="color:#FF6B00;">90s</strong></div>
+              </div>
+            </div>
+
+            <div class="open-nb-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/></svg>
+              Abrir Cuaderno
+            </div>
+          </div>
+        </div>
+
+        <div class="fa-card notebook-card">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div>
+                <div style="font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.06em;">Cuaderno de entrenamiento</div>
+                <div style="font-family:var(--font-display);font-size:21px;font-weight:800;color:var(--text-dark);margin-top:2px;">Press Banca Plano</div>
+              </div>
+              <span class="fa-badge fa-badge--neutral" style="font-size:12px;">Semana 3</span>
+            </div>
+
+            <div class="set-header">
+              <span style="text-align:center;">Serie</span>
+              <span style="text-align:center;">Peso (kg)</span>
+              <span style="text-align:center;">Reps</span>
+              <span></span>
+            </div>
+
+            <div class="set-row">
+              <div class="mono" style="text-align:center;font-weight:700;color:#2B3038;">S1</div>
+              <div class="set-input">75</div>
+              <div class="set-input">10</div>
+              <div class="set-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="set-row">
+              <div class="mono" style="text-align:center;font-weight:700;color:#2B3038;">S2</div>
+              <div class="set-input">77.5</div>
+              <div class="set-input">8</div>
+              <div class="set-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+
+            <div class="set-row">
+              <div class="mono" style="text-align:center;font-weight:700;color:#2B3038;">S3</div>
+              <div class="set-input">80</div>
+              <div class="set-input">8</div>
+              <div class="set-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+            </div>
+          </div>
+
+          <div style="padding:14px 16px;border-radius:14px;background:var(--light-surface-2);border:1px solid var(--light-border);font-size:14px;line-height:1.45;color:var(--text-dark-secondary);">
+            <strong>Sin planillas en papel:</strong> cada serie guardada queda asociada a la semana y actualiza el progreso del socio.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot dot--active"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        04 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

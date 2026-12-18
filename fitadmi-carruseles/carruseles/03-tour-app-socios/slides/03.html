@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 03 Tour App para Socios — Slide 03</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin: auto 0;
+    }
+    .membership-stage {
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .phone-frame {
+      background: #0B0D10;
+      border: 2px solid #2D333E;
+      border-radius: 32px;
+      padding: 15px;
+      box-shadow: 0 30px 64px -16px rgba(0, 0, 0, 0.72);
+    }
+    .phone-inner {
+      background: #14181F;
+      border: 1px solid #242A34;
+      border-radius: 22px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .app-topbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      color: #F8FAFC;
+    }
+    .hero-plan-card {
+      background: linear-gradient(135deg, #1E2532 0%, #0C1119 100%);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      border-radius: 20px;
+      padding: 18px;
+    }
+    .date-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .date-box {
+      background: #1B2029;
+      border: 1px solid #29303C;
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .date-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: #94A3B8;
+      margin-bottom: 4px;
+    }
+    .date-val {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .plan-meta-row {
+      background: #1B2029;
+      border: 1px solid #29303C;
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .side-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .payments-card {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pay-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #121417;
+      border: 1px solid #262B34;
+    }
+    .benefit-pill {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: rgba(255, 107, 0, 0.08);
+      border: 1px solid rgba(255, 107, 0, 0.26);
+      font-size: 15.5px;
+      line-height: 1.45;
+      color: #E5E7EB;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">03 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">MEMBRESÍA Y CUOTAS</div>
+        <h2 class="headline headline--section">
+          Plan activo y vencimiento <span class="text-accent">al instante.</span>
+        </h2>
+        <p class="subtitle">
+          Cada socio consulta su estado de cuota, días restantes e historial de pagos sin tener que escribir por WhatsApp.
+        </p>
+      </div>
+
+      <div class="membership-stage">
+        <div class="phone-frame">
+          <div class="phone-inner">
+            <div class="app-topbar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2.4"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+              Mi Membresía
+            </div>
+
+            <div class="hero-plan-card">
+              <span class="fa-badge fa-badge--success-dark" style="font-size:11px;padding:4px 10px;border-radius:9999px;text-transform:uppercase;">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                Activa
+              </span>
+              <div style="font-family:var(--font-display);font-size:24px;font-weight:800;color:#F8FAFC;margin-top:12px;">Plan Full Mensual</div>
+              <div style="font-size:13px;color:#94A3B8;margin-top:2px;">Detalles de tu plan actual</div>
+
+              <div style="margin-top:14px;">
+                <div style="font-size:11px;color:#94A3B8;font-weight:600;">Días restantes</div>
+                <div style="display:flex;align-items:baseline;gap:6px;margin-top:2px;">
+                  <span style="font-family:var(--font-display);font-size:38px;font-weight:800;line-height:1;color:#F8FAFC;">18</span>
+                  <span style="font-size:16px;color:#94A3B8;font-weight:600;">/ 30</span>
+                </div>
+              </div>
+
+              <div style="width:100%;height:7px;border-radius:9999px;background:rgba(255,255,255,0.1);margin-top:14px;overflow:hidden;">
+                <div style="width:40%;height:100%;background:#34D399;border-radius:9999px;"></div>
+              </div>
+            </div>
+
+            <div class="date-grid">
+              <div class="date-box">
+                <div class="date-label">Inscripción</div>
+                <div class="date-val">01 dic 2026</div>
+              </div>
+              <div class="date-box">
+                <div class="date-label">Vencimiento</div>
+                <div class="date-val">31 dic 2026</div>
+              </div>
+            </div>
+
+            <div class="plan-meta-row">
+              <div>
+                <div style="font-size:11px;color:#94A3B8;font-weight:600;">Valor del plan</div>
+                <div class="mono" style="font-size:16px;font-weight:700;color:#F8FAFC;margin-top:2px;">$38.000</div>
+              </div>
+              <span class="fa-badge fa-badge--success-dark" style="font-size:12px;">Al día</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-column">
+          <div class="fa-card-dark payments-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-family:var(--font-display);font-size:18px;font-weight:700;color:#F8FAFC;">Historial de pagos</span>
+              <span class="fa-badge fa-badge--brand" style="font-size:12px;color:#FF7A1A;">Sincronizado</span>
+            </div>
+
+            <div class="pay-row">
+              <div>
+                <div style="font-size:14px;font-weight:700;color:#F8FAFC;">Membresía · Dic</div>
+                <div style="font-size:12px;color:#9CA3AF;margin-top:2px;">01 dic · 10:15 hs</div>
+              </div>
+              <div style="text-align:right;">
+                <div class="mono" style="font-size:15px;font-weight:700;color:#34D399;">$38.000</div>
+                <div style="font-size:11px;color:#34D399;font-weight:600;">Pagado</div>
+              </div>
+            </div>
+
+            <div class="pay-row">
+              <div>
+                <div style="font-size:14px;font-weight:700;color:#F8FAFC;">Membresía · Nov</div>
+                <div style="font-size:12px;color:#9CA3AF;margin-top:2px;">01 nov · 09:42 hs</div>
+              </div>
+              <div style="text-align:right;">
+                <div class="mono" style="font-size:15px;font-weight:700;color:#34D399;">$38.000</div>
+                <div style="font-size:11px;color:#34D399;font-weight:600;">Pagado</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefit-pill">
+            <strong style="color:#FF7A1A;">Cero dudas en recepción:</strong> el socio ve exactamente qué plan tiene, cuándo vence y cada pago registrado.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        03 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

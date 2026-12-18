@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 04 Cómo arrancar en FitAdmi — Slide 07</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .dash-frame {
+      background: #191C21;
+      border: 1px solid #2A2F38;
+      border-radius: 24px;
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 0 28px 60px -16px rgba(0, 0, 0, 0.65);
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .kpi-tile {
+      background: #121417;
+      border: 1px solid #262B34;
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .kpi-tile--ok { border-color: rgba(52, 211, 153, 0.28); }
+    .kpi-tile--warn { border-color: rgba(217, 119, 6, 0.3); }
+    .kpi-tile--brand { border-color: rgba(255, 107, 0, 0.34); }
+    .kpi-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9CA3AF;
+    }
+    .kpi-num {
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 800;
+      color: #F8FAFC;
+      margin-top: 6px;
+      line-height: 1.05;
+    }
+    .lower-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .sub-panel {
+      background: #121417;
+      border: 1px solid #262B34;
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .alert-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: #191C21;
+      border: 1px solid #262C37;
+      font-size: 13.5px;
+      color: #E5E7EB;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--dark">
+    <div class="glow-orange-top"></div>
+    <div class="glow-orange-bottom"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipo.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">07 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">TODO EN UN ÚNICO PANEL</div>
+        <h2 class="headline headline--section">
+          El estado real de tu gimnasio, <span class="text-accent">en una sola pantalla.</span>
+        </h2>
+        <p class="subtitle">
+          Apenas terminás la carga inicial, tu inicio centraliza socios, vencimientos, ingresos del mes y alertas operativas.
+        </p>
+      </div>
+
+      <div class="dash-frame">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #262C37;">
+          <span style="font-family:var(--font-display);font-size:18px;font-weight:800;color:#F8FAFC;">Panel Principal • Iron Club Gym</span>
+          <span class="fa-badge fa-badge--success-dark" style="font-size:12px;">Operación activa</span>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi-tile kpi-tile--ok">
+            <div class="kpi-lbl">Activos</div>
+            <div class="kpi-num" style="color:#34D399;">124</div>
+            <div style="font-size:11.5px;color:#9CA3AF;margin-top:4px;">Cuota vigente</div>
+          </div>
+          <div class="kpi-tile kpi-tile--warn">
+            <div class="kpi-lbl">Por vencer</div>
+            <div class="kpi-num" style="color:#F59E0B;">9</div>
+            <div style="font-size:11.5px;color:#9CA3AF;margin-top:4px;">Próximos días</div>
+          </div>
+          <div class="kpi-tile">
+            <div class="kpi-lbl">Vencidas</div>
+            <div class="kpi-num" style="color:#F87171;">5</div>
+            <div style="font-size:11.5px;color:#9CA3AF;margin-top:4px;">Para renovar</div>
+          </div>
+          <div class="kpi-tile kpi-tile--brand">
+            <div class="kpi-lbl">Ingresos mes</div>
+            <div class="kpi-num" style="font-size:24px;color:#FF7A1A;">$4,7M</div>
+            <div style="font-size:11.5px;color:#9CA3AF;margin-top:4px;">Cobros registrados</div>
+          </div>
+        </div>
+
+        <div class="lower-grid">
+          <div class="sub-panel">
+            <div style="font-family:var(--font-display);font-size:15px;font-weight:700;color:#F8FAFC;">Alertas operativas</div>
+            <div class="alert-item">
+              <span>Membresías por vencer</span>
+              <span class="fa-badge fa-badge--warning" style="font-size:11.5px;padding:3px 9px;">9 socios</span>
+            </div>
+            <div class="alert-item">
+              <span>Membresías vencidas</span>
+              <span class="fa-badge fa-badge--danger-dark" style="font-size:11.5px;padding:3px 9px;">5 socios</span>
+            </div>
+          </div>
+
+          <div class="sub-panel">
+            <div style="font-family:var(--font-display);font-size:15px;font-weight:700;color:#F8FAFC;">Actividad reciente</div>
+            <div class="alert-item">
+              <span>Nuevo socio vinculado</span>
+              <span class="mono" style="font-size:12px;color:#9CA3AF;">Hoy</span>
+            </div>
+            <div class="alert-item">
+              <span>Cobro de renovación</span>
+              <span class="mono" style="font-size:12px;color:#34D399;">+$38.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        07 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

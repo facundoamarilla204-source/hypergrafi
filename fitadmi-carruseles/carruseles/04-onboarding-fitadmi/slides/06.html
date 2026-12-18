@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — 04 Cómo arrancar en FitAdmi — Slide 06</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .checkin-card {
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .modes-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .mode-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--light-surface-2);
+      border: 1px solid var(--light-border);
+    }
+    .mode-pill--dark {
+      background: #121417;
+      border-color: #2A2F38;
+      color: #F8FAFC;
+    }
+    .mode-ic {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent-bg);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .member-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .member-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: #FFFFFF;
+      border: 1px solid var(--light-border);
+    }
+    .member-row--expired {
+      background: rgba(220, 38, 38, 0.03);
+      border-color: rgba(220, 38, 38, 0.25);
+    }
+    .avatar-sq {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #121417;
+      color: #F8FAFC;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">06 / 08</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">PASO 04 • CONTROL DIARIO</div>
+        <h2 class="headline headline--section">
+          Recepción lista para asistencias y <span class="text-accent">vencimientos.</span>
+        </h2>
+        <p class="subtitle">
+          Apenas cargás tus socios, ya registrás ingresos por DNI o código QR y ves el estado real de cada cuota al instante.
+        </p>
+      </div>
+
+      <div class="fa-card checkin-card">
+        <div class="modes-bar">
+          <div class="mode-pill mode-pill--dark">
+            <div class="mode-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="18" height="14" x="3" y="5" rx="2"/><line x1="7" x2="11" y1="10" y2="10"/><line x1="7" x2="17" y1="14" y2="14"/></svg></div>
+            <div>
+              <div style="font-family:var(--font-display);font-size:16px;font-weight:700;">Check-in por DNI</div>
+              <div style="font-size:12.5px;color:#9CA3AF;">Búsqueda rápida en mostrador</div>
+            </div>
+          </div>
+
+          <div class="mode-pill">
+            <div class="mode-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/></svg></div>
+            <div>
+              <div style="font-family:var(--font-display);font-size:16px;font-weight:700;color:var(--text-dark);">Check-in con QR</div>
+              <div style="font-size:12.5px;color:var(--text-dark-muted);">El socio escanea desde la app</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="member-rows">
+          <div class="member-row">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div class="avatar-sq">CR</div>
+              <div>
+                <div style="font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--text-dark);">Camila Rojas</div>
+                <div style="font-size:13.5px;color:var(--text-dark-muted);">Mensual Full · 16 días restantes</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--success">Activa • Ingreso OK</span>
+          </div>
+
+          <div class="member-row">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div class="avatar-sq">DL</div>
+              <div>
+                <div style="font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--text-dark);">Diego López</div>
+                <div style="font-size:13.5px;color:var(--text-dark-muted);">Pase 3 Veces/Sem · Vence en 2 días</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--warning">Por vencer</span>
+          </div>
+
+          <div class="member-row member-row--expired">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div class="avatar-sq">NS</div>
+              <div>
+                <div style="font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--text-dark);">Nicolás Silva</div>
+                <div style="font-size:13.5px;color:var(--text-dark-muted);">Mensual Full · Aviso antes de confirmar</div>
+              </div>
+            </div>
+            <span class="fa-badge fa-badge--danger">Cuota vencida</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="swipe-pill">
+        06 / 08 • Seguí deslizando
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

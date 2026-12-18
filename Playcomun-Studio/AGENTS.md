@@ -32,3 +32,9 @@
 - **Fase 5.4:** Workflows de scaffold, render y auditoría.
 - **Fase 5.5:** Piloto Daily real.
 - **Fase 5.6:** Validación y operación diaria.
+
+## 5. Configuración de Voz y Audio (ElevenLabs CLI)
+Al generar locuciones (`voiceover`) para producciones de `Playcomun-Studio` usando el CLI de **ElevenLabs** (`elevenlabs text-to-speech convert`, autenticado vía OAuth en Windows Credential Manager y configurado en `voiceover.config.json`), usar siempre esta configuración por defecto salvo que el director indique lo contrario:
+- **Voice ID:** `qnvusyIjzlSoWYJ0C2Nm` (`Facundo - Rhythmic and Expressive`)
+- **Modelo (`--model-id`):** `eleven_v4_turbo` (Eleven v4 Turbo)
+- **Carpeta de salida de audios:** `assets/audio/`

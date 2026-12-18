@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>FitAdmi — Carrusel 01 — Slide 08</title>
+  <link rel="stylesheet" href="../../../shared/styles.css" />
+  <style>
+    .content-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin: auto 0;
+    }
+    .pwa-layout {
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    .phone-frame {
+      background: #0B1220;
+      border: 4px solid #1F2937;
+      border-radius: 30px;
+      padding: 22px;
+      color: #F8FAFC;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 24px 48px -12px rgba(18, 20, 23, 0.25);
+    }
+    .phone-card {
+      background: #111827;
+      border: 1px solid #263244;
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .feature-pills {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .pwa-feat {
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .pwa-feat-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-bg);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide slide--light">
+    <div class="bg-grid-light"></div>
+    <div class="glow-light-subtle"></div>
+
+    <header class="slide-header">
+      <img src="../../../assets/logotipotemaclaro.png" alt="FitAdmi" class="brand-logo" />
+      <span class="slide-counter">08 / 09</span>
+    </header>
+
+    <main class="slide-content content-stack">
+      <div>
+        <div class="eyebrow-tag">07 · App para socios</div>
+        <h2 class="headline headline--section">
+          Tus socios también tienen su <span class="text-accent">propia app</span>, sin descargar nada
+        </h2>
+        <p class="subtitle">
+          Acceso directo desde el celular (PWA) para ver su rutina, reservar clases y controlar su membresía.
+        </p>
+      </div>
+
+      <div class="pwa-layout">
+        <!-- Phone Mockup faithful to [data-pwa-theme="dark"] -->
+        <div class="phone-frame">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div>
+              <div style="font-size:12px;color:#7F8998;">Hola, Matías</div>
+              <div style="font-family:var(--font-display);font-weight:700;font-size:17px;">Mi Gimnasio</div>
+            </div>
+            <span class="fa-badge fa-badge--success-dark" style="font-size:12px;">Plan Activo</span>
+          </div>
+
+          <div class="phone-card" style="border-color:rgba(255,122,26,0.35);background:linear-gradient(135deg,#111827 0%,#1A1F2E 100%);">
+            <div style="font-size:12px;color:#FF7A1A;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;">Mi membresía</div>
+            <div style="font-family:var(--font-display);font-weight:700;font-size:18px;margin-top:4px;">Plan Libre Mensual</div>
+            <div style="font-size:13px;color:#B8C0CC;margin-top:4px;">Vence en 18 días · Al día</div>
+          </div>
+
+          <div class="phone-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+              <span style="font-weight:700;font-size:14px;">Cuaderno de entrenamiento</span>
+              <span style="font-size:12px;color:#FF7A1A;font-weight:600;">Hoy</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:#B8C0CC;">
+              <div style="display:flex;justify-content:space-between;">
+                <span>Press Banca</span>
+                <span class="mono" style="color:#F8FAFC;">4×10 · 60 kg</span>
+              </div>
+              <div style="display:flex;justify-content:space-between;">
+                <span>Sentadilla</span>
+                <span class="mono" style="color:#F8FAFC;">4×8 · 85 kg</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone-card" style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-size:13px;font-weight:600;">Próxima clase · 18:00 hs</span>
+            <span style="font-size:12px;color:#34D399;font-weight:700;">Reservada ✓</span>
+          </div>
+        </div>
+
+        <!-- Real PWA Modules -->
+        <div class="feature-pills">
+          <div class="fa-card pwa-feat">
+            <div class="pwa-feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:17px;">Mi rutina &amp; Cuaderno</div>
+              <div style="font-size:14px;color:var(--text-dark-secondary);">Ven la rutina asignada y registran peso y repeticiones.</div>
+            </div>
+          </div>
+
+          <div class="fa-card pwa-feat">
+            <div class="pwa-feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:17px;">Clases y reservas</div>
+              <div style="font-size:14px;color:var(--text-dark-secondary);">Consultan el cronograma y reservan su lugar en el acto.</div>
+            </div>
+          </div>
+
+          <div class="fa-card pwa-feat">
+            <div class="pwa-feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:17px;">Mi progreso &amp; Asistencias</div>
+              <div style="font-size:14px;color:var(--text-dark-secondary);">Historial de asistencias, evolución semanal y pagos.</div>
+            </div>
+          </div>
+
+          <div class="fa-card pwa-feat">
+            <div class="pwa-feat-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:700;font-size:17px;">Comunicados del gimnasio</div>
+              <div style="font-size:14px;color:var(--text-dark-secondary);">Novedades y avisos directos sin depender de redes sociales.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="slide-footer">
+      <div class="dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot dot--active"></span><span class="dot"></span>
+      </div>
+      <span class="footer-url">fitadmi.com.ar</span>
+    </footer>
+  </div>
+</body>
+</html>
