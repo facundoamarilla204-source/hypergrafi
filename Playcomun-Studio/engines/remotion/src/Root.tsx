@@ -10,6 +10,10 @@ import {
 import { CoverQueNecesitaTuNegocio } from "./productions/PC-20261130-DAILY-002/CoverComposition";
 import { CoverTuWebNoDeberiaSerBonita } from "./productions/PC-20261130-DAILY-003/CoverComposition";
 import { CoverComplejosDeportivos } from "./compositions/Video005/CoverComposition";
+import { CoverTutorial01 } from "./compositions/Tutorial01/CoverTutorial01";
+import { CoverTutorial02 } from "./compositions/Tutorial02/CoverTutorial02";
+import { CoverTutorial03 } from "./compositions/Tutorial03/CoverTutorial03";
+import { CoverVideo04 } from "./compositions/Video04WhatsAppLink/CoverVideo04";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +30,30 @@ export const RemotionRoot: React.FC = () => {
             height={video.height}
           />
         ))}
+        <Still
+          id="CoverVideo04"
+          component={CoverVideo04}
+          width={1080}
+          height={1350}
+        />
+        <Still
+          id="CoverTutorial03"
+          component={CoverTutorial03}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="CoverTutorial02"
+          component={CoverTutorial02}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="CoverTutorial01"
+          component={CoverTutorial01}
+          width={1080}
+          height={1350}
+        />
         <Still
           id="Cover-Video005-ComplejosDeportivos"
           component={CoverComplejosDeportivos}

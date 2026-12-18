@@ -2,6 +2,13 @@ import React from "react";
 import { Video001 } from "../compositions/Video001";
 import { Video004 } from "../compositions/Video004";
 import { Video005, VIDEO005_TOTAL_FRAMES } from "../compositions/Video005";
+import { Tutorial01PageSpeed, TUTORIAL01_TOTAL_FRAMES } from "../compositions/Tutorial01";
+import { Video02Squoosh, VIDEO02_TOTAL_FRAMES } from "../compositions/Tutorial02";
+import { Video03DevTools, VIDEO03_TOTAL_FRAMES } from "../compositions/Tutorial03";
+import {
+  Video04WhatsAppLink,
+  VIDEO04_WA_TOTAL_FRAMES,
+} from "../compositions/Video04WhatsAppLink";
 import { QueNecesitaTuNegocioReel } from "../productions/PC-20261130-DAILY-002/QueNecesitaTuNegocioReel";
 import { getVideo02TotalFrames } from "../productions/PC-20261130-DAILY-002/config";
 import { TuWebNoDeberiaSerBonitaReel } from "../productions/PC-20261130-DAILY-003/TuWebNoDeberiaSerBonitaReel";
@@ -23,7 +30,7 @@ export interface VideoCatalogEntry {
   /** Título legible de la pieza */
   title: string;
   /** Categoría o serie editorial */
-  category: "Daily" | "Tools" | "Design" | "AI" | "News" | "Lab" | "Tips" | "VS";
+  category: "Daily" | "Tools" | "Design" | "AI" | "News" | "Lab" | "Tips" | "VS" | "Tutorials";
   /** Descripción breve de la producción */
   description: string;
   /** Componente React registrado en Remotion */
@@ -49,6 +56,66 @@ export interface VideoCatalogEntry {
  * Para agregar un nuevo video: crear src/compositions/Video00X/ y registrar una entrada aquí.
  */
 export const PLAYCOMUN_VIDEOS: VideoCatalogEntry[] = [
+  {
+    id: "Video04WhatsAppLink",
+    code: "PC-VIDEO-04",
+    title: "Playcomun — Cómo crear un link directo de WhatsApp con mensaje personalizado en 10 segundos",
+    category: "Daily",
+    description:
+      "Reel educativo vertical sobre cómo armar un link directo de WhatsApp (wa.me/549...) con mensaje prearmado (?text=...) en 10 segundos.",
+    component: Video04WhatsAppLink,
+    durationInFrames: VIDEO04_WA_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En producción",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "Video03DevTools",
+    code: "PC-TUTORIAL-03",
+    title: "Playcomun Tutorials 03 — ¿Tu web se ve bien en celular o se rompe?",
+    category: "Tutorials",
+    description:
+      "Reel educativo vertical sobre cómo probar una página web en distintos celulares usando Google Chrome DevTools (F12 → Modo dispositivo).",
+    component: Video03DevTools,
+    durationInFrames: VIDEO03_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En producción",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "Video02Squoosh",
+    code: "PC-TUTORIAL-02",
+    title: "Playcomun Tutorials — Video 06: ¿Tu web carga lento? Achicá tus fotos sin perder calidad.",
+    category: "Tutorials",
+    description:
+      "Reel educativo vertical sobre cómo optimizar y comprimir imágenes gratis a WebP con Squoosh.app (de 3.2 MB a 140 KB, -96% de peso sin perder calidad).",
+    component: Video02Squoosh,
+    durationInFrames: VIDEO02_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En producción",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "Tutorial01-PageSpeedInsights",
+    code: "PC-TUTORIAL-01",
+    title: "Playcomun Tutorials 01 — ¿Qué tan rápida es tu página web? Aprendé a comprobarlo.",
+    category: "Tutorials",
+    description:
+      "Reel educativo vertical sobre cómo medir la velocidad y el rendimiento de una página web con Google PageSpeed Insights usando playcomun.com como caso real.",
+    component: Tutorial01PageSpeed,
+    durationInFrames: TUTORIAL01_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En producción",
+    engineOrigin: "remotion-native",
+  },
   {
     id: "Video005-SistemaGestionComplejosDeportivos",
     code: "PC-20261205-LAB-002",
