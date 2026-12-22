@@ -1,4 +1,4 @@
-# Informe de Control de Calidad — PC-20261130-DAILY-003
+    # Informe de Control de Calidad — PC-20261130-DAILY-003
 
 - **Título:** Tu página web no debería ser solamente bonita
 - **Estado de la producción:** `SINCRONIZADO CON LOCUCIÓN — PENDIENTE DE APROBACIÓN FINAL`

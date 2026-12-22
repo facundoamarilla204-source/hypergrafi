@@ -31,6 +31,7 @@
     "render:celular": "remotion render src/index.ts Tech29ElCelularNosEscucha out/tech-29-el-celular-nos-escucha.mp4",
     "render:aviones": "remotion render src/index.ts Tech30AvionesCurvaMapa out/tech-30-aviones-curva-mapa.mp4",
     "render:tilde": "remotion render src/index.ts Tech31TildeAzulWhatsapp out/tech-31-tilde-azul-whatsapp.mp4",
+    "render:mate": "remotion render src/index.ts Tech32MateLavadoAguaHervida out/tech-32-mate-lavado-agua-hervida.mp4",
     "still:s1": "remotion still src/index.ts TechCuriosidadesShort out/frame-s1.png --frame=180",
     "still:s2": "remotion still src/index.ts TechCuriosidadesShort out/frame-s2.png --frame=540",
     "still:s3": "remotion still src/index.ts TechCuriosidadesShort out/frame-s3.png --frame=900"

@@ -48,10 +48,20 @@ import { AvionesCurvaMapaVideo } from "./videos/30-aviones-curva-mapa/AvionesCur
 import { AVIONES_CURVA_CONFIG } from "./videos/30-aviones-curva-mapa/script";
 import { TildeAzulWhatsappVideo } from "./videos/31-tilde-azul-whatsapp/TildeAzulWhatsappVideo";
 import { TILDE_AZUL_CONFIG } from "./videos/31-tilde-azul-whatsapp/script";
+import { MateLavadoAguaHervidaVideo } from "./videos/32-mate-lavado-agua-hervida/MateLavadoAguaHervidaVideo";
+import { MATE_LAVADO_CONFIG } from "./videos/32-mate-lavado-agua-hervida/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech32MateLavadoAguaHervida"
+        component={MateLavadoAguaHervidaVideo}
+        durationInFrames={MATE_LAVADO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech31TildeAzulWhatsapp"
         component={TildeAzulWhatsappVideo}
