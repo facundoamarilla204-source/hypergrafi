@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrusel 03 — Cómo mejorar la jerarquía de tu web | Playcomun Studio</title>
+  <link rel="stylesheet" href="../shared/brand-system.css" />
+  <style>
+    /* ==========================================================================
+       Carrusel 03 — Sistema Dinámico Editorial Playcomun
+       Referencia visual: grilla arquitectónica sutil, mockups con profundidad,
+       capas superpuestas, conectores punteados y lectura instantánea.
+       ========================================================================== */
+
+    .slide {
+      background:
+        radial-gradient(circle at 85% 12%, rgba(167, 139, 250, 0.14) 0%, rgba(248, 247, 253, 0) 48%),
+        radial-gradient(circle at 15% 88%, rgba(124, 58, 237, 0.08) 0%, rgba(248, 247, 253, 0) 46%),
+        #F7F5FC;
+      padding: 68px 82px 58px;
+      justify-content: space-between;
+    }
+
+    /* Líneas de grilla arquitectónica (como en la referencia) */
+    .slide::before,
+    .slide::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .slide::before {
+      top: 0;
+      bottom: 0;
+      left: 56px;
+      right: 56px;
+      border-left: 1px solid rgba(124, 58, 237, 0.10);
+      border-right: 1px solid rgba(124, 58, 237, 0.10);
+    }
+
+    .slide::after {
+      left: 0;
+      right: 0;
+      top: 52px;
+      bottom: 48px;
+      border-top: 1px solid rgba(124, 58, 237, 0.10);
+      border-bottom: 1px solid rgba(124, 58, 237, 0.10);
+    }
+
+    .slide > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Slide de cierre en violeta */
+    .slide--violeta {
+      background:
+        radial-gradient(circle at 88% 15%, rgba(167, 139, 250, 0.42) 0%, rgba(124, 58, 237, 0) 52%),
+        radial-gradient(circle at 12% 90%, rgba(91, 33, 182, 0.55) 0%, rgba(124, 58, 237, 0) 50%),
+        var(--primary);
+    }
+
+    .slide--violeta::before {
+      border-left-color: rgba(255, 255, 255, 0.15);
+      border-right-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .slide--violeta::after {
+      border-top-color: rgba(255, 255, 255, 0.15);
+      border-bottom-color: rgba(255, 255, 255, 0.15);
+    }
+
+    /* --- Header --- */
+    .slide__header {
+      padding: 4px 0 0;
+    }
+
+    .brand-logo {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    .slide--violeta .brand-logo {
+      filter: brightness(0) invert(1);
+    }
+
+    .slide-center-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .slide[data-slide="03"] .hero-block,
+    .slide[data-slide="04"] .hero-block,
+    .slide[data-slide="05"] .hero-block {
+      margin-top: 36px;
+    }
+
+    .slide__index {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      color: #6B7280;
+    }
+
+    .slide--violeta .slide__index {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* --- Tipografía Hero --- */
+    .hero-block {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 68px;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-align: left;
+    }
+
+    .hero-title--md {
+      font-size: 56px;
+      line-height: 1.05;
+    }
+
+    .hero-sub {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-style: italic;
+      font-size: 32px;
+      line-height: 1.3;
+      color: var(--primary);
+      text-align: left;
+    }
+
+    .slide--violeta .hero-title {
+      color: var(--blanco);
+    }
+
+    .slide--violeta .hero-sub {
+      color: #EDE9FE;
+    }
+
+    .rule-kicker {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    /* --- Etiquetas ANTES / DESPUÉS (pilares del comparativo) --- */
+    .state-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 20px;
+      border-radius: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      width: fit-content;
+    }
+
+    .state-pill--before {
+      background: #E5E7EB;
+      color: #4B5563;
+    }
+
+    .state-pill--after {
+      background: var(--primary);
+      color: var(--blanco);
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.28);
+    }
+
+    /* --- Ventanas de navegador realistas --- */
+    .browser {
+      background: var(--blanco);
+      border-radius: 18px;
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .browser--before {
+      border: 1px solid #D9DCE3;
+      box-shadow: 0 12px 32px rgba(17, 17, 17, 0.06);
+      background: #F6F7F9;
+    }
+
+    .browser--after {
+      border: 2px solid var(--accent);
+      box-shadow: 0 26px 64px rgba(124, 58, 237, 0.16), 0 6px 18px rgba(17, 17, 17, 0.05);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF8FF 100%);
+    }
+
+    .browser__bar {
+      height: 36px;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #E5E7EB;
+      background: #FFFFFF;
+    }
+
+    .browser--after .browser__bar {
+      border-bottom-color: var(--border);
+    }
+
+    .bar-left,
+    .bar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bar-logo-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .bar-pill {
+      height: 8px;
+      border-radius: 99px;
+      background: #D1D5DB;
+    }
+
+    .browser--after .bar-pill {
+      background: #DDD6FE;
+    }
+
+    /* --- Botones en mockups --- */
+    .ui-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 17px;
+      padding: 11px 20px;
+      line-height: 1;
+    }
+
+    .ui-btn--blue { background: #3B82F6; color: #FFFFFF; }
+    .ui-btn--purple { background: #8B5CF6; color: #FFFFFF; }
+    .ui-btn--red { background: #EF4444; color: #FFFFFF; }
+    .ui-btn--amber { background: #F59E0B; color: #FFFFFF; }
+    .ui-btn--primary {
+      background: var(--primary);
+      color: var(--blanco);
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.30);
+    }
+    .ui-btn--ghost {
+      background: var(--blanco);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+    }
+
+    /* --- CTA flotante inferior (como en referencia) --- */
+    .floating-cta {
+      align-self: center;
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 36px;
+      background: var(--blanco);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(124, 58, 237, 0.08);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 24px;
+      color: var(--ink);
+    }
+
+    .floating-cta__arrow {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 26px;
+    }
+
+    /* --- Footer centrado con dots (como en referencia) --- */
+    .slide__footer--dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: 8px;
+      border-top: none;
+    }
+
+    .dots {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #D8D0F0;
+    }
+
+    .dot--active {
+      background: var(--primary);
+      transform: scale(1.15);
+    }
+
+    .slide--violeta .dot {
+      background: rgba(255, 255, 255, 0.32);
+    }
+
+    .slide--violeta .dot--active {
+      background: var(--blanco);
+    }
+
+    /* --- Escenario dinámico con capas superpuestas (Slide 01) --- */
+    .stage-cover {
+      position: relative;
+      height: 490px;
+      width: 100%;
+    }
+
+    .cover-before-wrap {
+      position: absolute;
+      left: 0;
+      top: 52px;
+      width: 520px;
+      z-index: 1;
+    }
+
+    .cover-after-wrap {
+      position: absolute;
+      right: -82px;
+      top: 84px;
+      width: 640px;
+      z-index: 2;
+    }
+
+    /* Conector punteado estilo anotación UX */
+    .callout-connector {
+      position: absolute;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* --- Tarjetas limpias elevadas --- */
+    .elevated-card {
+      background: var(--blanco);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 30px;
+      box-shadow: 0 12px 30px rgba(124, 58, 237, 0.06);
+    }
+
+    /* --- Slide 02: Diagnóstico visual --- */
+    .diag-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .gaze-badge {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--blanco);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 19px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+      border: 3px solid var(--blanco);
+    }
+
+    .pill-row-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .mini-stat-card {
+      background: var(--blanco);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 22px;
+      box-shadow: 0 10px 24px rgba(124, 58, 237, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+    }
+
+    .mini-stat-card__num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--primary);
+    }
+
+    .mini-stat-card__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .mini-stat-card__text {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 1.38;
+      color: var(--texto-secundario);
+    }
+
+    /* --- Slide 03, 04, 05: Escenarios superpuestos --- */
+    .overlap-stage {
+      position: relative;
+      width: 100%;
+      height: 610px;
+    }
+
+    /* --- Slide 05: Espaciado visual --- */
+    .space-tag {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #EDE9FE;
+      color: var(--primary);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+
+    /* --- Slide 07: Filas comparativas flotantes --- */
+    .diff-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .diff-row {
+      display: grid;
+      grid-template-columns: 1fr 48px 1.12fr;
+      align-items: center;
+      background: var(--blanco);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 26px;
+      box-shadow: 0 10px 26px rgba(124, 58, 237, 0.06);
+    }
+
+    .diff-row__bad {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 1.3;
+      color: #6B7280;
+      text-decoration: line-through;
+      text-decoration-color: rgba(107, 114, 128, 0.45);
+    }
+
+    .diff-row__arrow {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 26px;
+      color: var(--primary);
+      text-align: center;
+    }
+
+    .diff-row__good {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 23px;
+      line-height: 1.28;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+
+    /* --- Slide 08: Cierre --- */
+    .closing-card {
+      background: var(--blanco);
+      border-radius: 22px;
+      padding: 34px 40px;
+      box-shadow: 0 28px 64px rgba(17, 17, 17, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .closing-card__url {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 38px;
+      letter-spacing: -0.025em;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .closing-card__sub {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 21px;
+      color: var(--texto-secundario);
+      margin-top: 6px;
+    }
+
+    .closing-card__btn {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      background: var(--primary);
+      color: var(--blanco);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="carousel-canvas">
+
+    <!-- ==================== SLIDE 01/08 — PORTADA ==================== -->
+    <section class="slide" data-slide="01">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">01 / 08</span>
+      </header>
+
+      <div class="hero-block" style="margin-top: 10px;">
+        <h1 class="hero-title">
+          CÓMO MEJORAR<br />
+          LA JERARQUÍA<br />
+          DE TU WEB
+        </h1>
+        <p class="hero-sub">
+          El antes y después de un diseño<br />que realmente vende
+        </p>
+      </div>
+
+      <div class="stage-cover">
+        <!-- Etiqueta ANTES -->
+        <div style="position:absolute; left:0; top:0; z-index:2;">
+          <span class="state-pill state-pill--before">ANTES</span>
+        </div>
+
+        <!-- Browser ANTES (atrás a la izquierda) -->
+        <div class="cover-before-wrap">
+          <div class="browser browser--before">
+            <div class="browser__bar">
+              <div class="bar-left"><span class="bar-pill" style="width:74px;"></span></div>
+              <div class="bar-right">
+                <span class="bar-pill" style="width:32px;"></span>
+                <span class="bar-pill" style="width:32px;"></span>
+                <span class="bar-pill" style="width:32px;"></span>
+              </div>
+            </div>
+            <div style="padding: 36px 32px 28px; text-align:center;">
+              <div style="height:14px; width:64%; background:#D1D5DB; border-radius:6px; margin:0 auto 12px;"></div>
+              <div style="height:10px; width:46%; background:#E5E7EB; border-radius:6px; margin:0 auto 18px;"></div>
+              <div style="font-size:12px; line-height:1.5; color:#6B7280; max-width:340px; margin:0 auto 18px;">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </div>
+              <div style="display:flex; justify-content:center; gap:10px; margin-bottom:14px;">
+                <span class="ui-btn ui-btn--blue" style="padding:9px 22px; font-size:12px;">Ver más</span>
+                <span class="ui-btn ui-btn--purple" style="padding:9px 22px; font-size:12px;">Precios</span>
+                <span class="ui-btn ui-btn--red" style="padding:9px 22px; font-size:12px;">Contacto</span>
+              </div>
+              <div style="height:26px; width:108px; border:1px solid #D1D5DB; border-radius:6px; margin:0 auto 24px; background:#FFFFFF;"></div>
+              <div style="display:grid; grid-template-columns:1fr 2fr; gap:16px; border-top:1px solid #E5E7EB; padding-top:18px;">
+                <div style="height:56px; background:#E5E7EB; border-radius:8px;"></div>
+                <div style="display:flex; flex-direction:column; gap:8px; justify-content:center;">
+                  <div style="height:10px; width:82%; background:#D1D5DB; border-radius:4px;"></div>
+                  <div style="height:8px; width:62%; background:#E5E7EB; border-radius:4px;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Etiqueta DESPUÉS + Conector punteado -->
+        <div style="position:absolute; left:466px; top:12px; z-index:4;">
+          <span class="state-pill state-pill--after">DESPUÉS</span>
+        </div>
+        <svg class="callout-connector" width="120" height="132" viewBox="0 0 120 132" style="left:608px; top:32px;">
+          <path d="M 0 2 L 62 2 L 62 118" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-dasharray="5 5" />
+          <circle cx="62" cy="120" r="6" fill="#A78BFA" />
+        </svg>
+
+        <!-- Browser DESPUÉS (al frente a la derecha, sangrando sutilmente) -->
+        <div class="cover-after-wrap">
+          <div class="browser browser--after">
+            <div class="browser__bar" style="height:42px; padding:0 22px;">
+              <div class="bar-left">
+                <span class="bar-logo-dot"></span>
+                <span class="bar-pill" style="width:68px;"></span>
+              </div>
+              <div class="bar-right">
+                <span class="bar-pill" style="width:36px;"></span>
+                <span class="bar-pill" style="width:36px;"></span>
+                <span class="bar-pill" style="width:36px;"></span>
+              </div>
+            </div>
+            <div style="padding:36px 36px 40px; display:grid; grid-template-columns:1.18fr 0.82fr; gap:24px; align-items:center;">
+              <div style="text-align:left; display:flex; flex-direction:column; gap:14px;">
+                <div style="font-family:var(--font-display); font-weight:800; font-size:38px; line-height:1.08; letter-spacing:-0.025em; color:var(--ink);">
+                  Cómo Mejorar<br />La Jerarquía<br />de tu Web
+                </div>
+                <div style="font-size:17px; line-height:1.42; color:var(--texto-secundario);">
+                  El antes y después de un diseño que realmente vende
+                </div>
+                <div style="margin-top:8px;">
+                  <span class="ui-btn ui-btn--primary" style="padding:13px 34px; font-size:15px;">Empezar ahora</span>
+                </div>
+              </div>
+              <div style="background:#FFFFFF; border:1px solid var(--border); border-radius:14px; padding:14px; box-shadow:0 8px 24px rgba(124,58,237,0.08); display:flex; flex-direction:column; gap:12px;">
+                <div style="height:104px; border-radius:10px; background:linear-gradient(135deg,#EDE9FE,#F5F3FF); display:flex; align-items:center; justify-content:center;">
+                  <div style="width:52px; height:36px; border-radius:6px; background:#DDD6FE;"></div>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                  <div style="height:54px; border-radius:8px; background:#F3F0FF;"></div>
+                  <div style="display:flex; flex-direction:column; gap:6px; justify-content:center;">
+                    <div style="height:7px; background:#DDD6FE; border-radius:4px;"></div>
+                    <div style="height:7px; width:75%; background:#EDE9FE; border-radius:4px;"></div>
+                    <div style="height:14px; width:65%; background:#C4B5FD; border-radius:5px; margin-top:4px;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="floating-cta">
+        <span>Deslizá para ver el análisis paso a paso</span>
+        <span class="floating-cta__arrow">&rarr;</span>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 02/08 — EL DIAGNÓSTICO ==================== -->
+    <section class="slide" data-slide="02">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">02 / 08</span>
+      </header>
+
+      <div class="hero-block" style="gap: 14px;">
+        <div style="font-family:var(--font-display); font-weight:800; font-size:104px; line-height:0.92; letter-spacing:-0.04em; color:var(--primary);">3 SEG</div>
+        <div class="hero-sub" style="font-size:36px; font-weight:600; line-height:1.2;">es todo lo que tenés antes de que se vayan</div>
+        <h2 class="hero-title hero-title--md" style="margin-top:4px;">
+          SI TODO GRITA AL MISMO TIEMPO, NADIE LEE NADA
+        </h2>
+      </div>
+
+      <div class="diag-stage">
+        <!-- Mockup visual con recorrido caótico del ojo -->
+        <div class="browser browser--before" style="position:relative; padding:42px 32px 28px; background:#FFFFFF; border-color:var(--border); overflow:visible;">
+          <svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none;" viewBox="0 0 916 260">
+            <path d="M 270 30 Q 458 -10 560 30 Q 720 65 858 30" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-dasharray="6 6" />
+          </svg>
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; position:relative;">
+            <div style="position:relative; background:#F3F4F6; border:1px solid #D1D5DB; border-radius:12px; padding:22px; height:110px; display:flex; align-items:center; justify-content:center; font-weight:600; color:#4B5563; font-size:19px;">
+              Banner promo
+              <span class="gaze-badge" style="right:-14px; top:-20px;">?</span>
+            </div>
+            <div style="position:relative; background:#F3F4F6; border:1px solid #D1D5DB; border-radius:12px; padding:22px; height:110px; display:flex; align-items:center; justify-content:center; font-weight:600; color:#4B5563; font-size:19px;">
+              Texto largo sin foco
+              <span class="gaze-badge" style="right:-14px; top:-20px;">?</span>
+            </div>
+            <div style="position:relative; background:#F3F4F6; border:1px solid #D1D5DB; border-radius:12px; padding:22px; height:110px; display:flex; align-items:center; justify-content:center; font-weight:600; color:#4B5563; font-size:19px;">
+              Pop-up + 4 botones
+              <span class="gaze-badge" style="right:-14px; top:-20px;">?</span>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:24px; padding-top:18px; border-top:1px dashed #E5E7EB;">
+            <span style="font-weight:600; font-size:19px; color:#6B7280;">Recorrido visual sin jerarquía</span>
+            <span style="font-family:var(--font-display); font-weight:700; font-size:19px; color:var(--primary);">Resultado: rebote inmediato</span>
+          </div>
+        </div>
+
+        <!-- 3 tarjetas escaneables -->
+        <div class="pill-row-3">
+          <div class="mini-stat-card">
+            <span class="mini-stat-card__num">01</span>
+            <div class="mini-stat-card__title">Sin entrada</div>
+            <div class="mini-stat-card__text">El ojo no sabe dónde empezar a leer.</div>
+          </div>
+          <div class="mini-stat-card">
+            <span class="mini-stat-card__num">02</span>
+            <div class="mini-stat-card__title">Todo compite</div>
+            <div class="mini-stat-card__text">Títulos y botones pesan lo mismo.</div>
+          </div>
+          <div class="mini-stat-card">
+            <span class="mini-stat-card__num">03</span>
+            <div class="mini-stat-card__title">Fricción alta</div>
+            <div class="mini-stat-card__text">Pensar de más cierra la pestaña.</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 03/08 — REGLA 1: TITULAR ==================== -->
+    <section class="slide" data-slide="03">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">03 / 08</span>
+      </header>
+
+      <div class="hero-block">
+        <span class="rule-kicker">Regla 01 · Titular y promesa</span>
+        <h2 class="hero-title hero-title--md">
+          DECÍ EL BENEFICIO EN UNA SOLA LÍNEA
+        </h2>
+        <p class="hero-sub">Cambiá el relleno genérico por una promesa concreta.</p>
+      </div>
+
+      <div class="slide-center-area">
+        <div class="overlap-stage" style="height:680px;">
+          <!-- ANTES arriba izquierda -->
+          <div style="position:absolute; left:0; top:10px; width:720px; z-index:1;">
+            <span class="state-pill state-pill--before" style="margin-bottom:14px; font-size:20px; padding:10px 22px;">ANTES</span>
+            <div class="browser browser--before">
+              <div class="browser__bar" style="height:40px;">
+                <div class="bar-left"><span class="bar-pill" style="width:68px;"></span></div>
+                <div class="bar-right"><span class="bar-pill" style="width:32px;"></span><span class="bar-pill" style="width:32px;"></span></div>
+              </div>
+              <div style="padding:36px 40px 44px;">
+                <div style="font-size:30px; font-weight:600; color:#6B7280; margin-bottom:12px;">
+                  Bienvenidos a nuestra web oficial
+                </div>
+                <div style="font-size:21px; line-height:1.5; color:#9CA3AF;">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Soluciones integrales de calidad y compromiso desde 2018.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESPUÉS abajo derecha superpuesto -->
+          <div style="position:absolute; right:0; bottom:10px; width:820px; z-index:2;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+              <span class="state-pill state-pill--after" style="font-size:20px; padding:10px 22px;">DESPUÉS</span>
+              <span style="font-family:var(--font-body); font-weight:600; font-size:21px; color:var(--primary);">1 línea de beneficio + subtítulo corto</span>
+            </div>
+            <div class="browser browser--after">
+              <div class="browser__bar" style="height:44px;">
+                <div class="bar-left"><span class="bar-logo-dot"></span><span class="bar-pill" style="width:74px;"></span></div>
+                <div class="bar-right"><span class="bar-pill" style="width:36px;"></span><span class="bar-pill" style="width:36px;"></span></div>
+              </div>
+              <div style="padding:44px 46px 48px; display:flex; flex-direction:column; gap:16px;">
+                <div style="font-family:var(--font-display); font-weight:800; font-size:46px; line-height:1.08; letter-spacing:-0.025em; color:var(--ink);">
+                  Convertí visitas en consultas reales.
+                </div>
+                <div style="font-size:25px; line-height:1.42; color:var(--texto-secundario);">
+                  Rediseñamos tu web en 3 semanas con foco en claridad y ventas.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 04/08 — REGLA 2: CTA ÚNICO ==================== -->
+    <section class="slide" data-slide="04">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">04 / 08</span>
+      </header>
+
+      <div class="hero-block">
+        <span class="rule-kicker">Regla 02 · CTA único</span>
+        <h2 class="hero-title hero-title--md">
+          UN SOLO BOTÓN PRINCIPAL POR PANTALLA
+        </h2>
+        <p class="hero-sub">Cuando 4 botones compiten, el usuario no hace clic en ninguno.</p>
+      </div>
+
+      <div class="slide-center-area">
+        <div class="overlap-stage" style="height:660px;">
+          <!-- ANTES arriba -->
+          <div style="position:absolute; left:0; top:8px; width:820px; z-index:1;">
+            <span class="state-pill state-pill--before" style="margin-bottom:14px; font-size:20px; padding:10px 22px;">ANTES · 4 ACCIONES COMPITIENDO</span>
+            <div class="browser browser--before" style="padding:38px 40px;">
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+                <span class="ui-btn ui-btn--blue" style="padding:20px 24px; font-size:25px;">Ver servicios</span>
+                <span class="ui-btn ui-btn--purple" style="padding:20px 24px; font-size:25px;">Ver precios</span>
+                <span class="ui-btn ui-btn--red" style="padding:20px 24px; font-size:25px;">Descargar PDF</span>
+                <span class="ui-btn ui-btn--amber" style="padding:20px 24px; font-size:25px;">Contactanos</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESPUÉS abajo derecha -->
+          <div style="position:absolute; right:0; bottom:8px; width:830px; z-index:2;">
+            <span class="state-pill state-pill--after" style="margin-bottom:14px; font-size:20px; padding:10px 22px;">DESPUÉS · 1 FOCO CLARO</span>
+            <div class="browser browser--after" style="padding:44px 46px; position:relative;">
+              <div style="font-family:var(--font-display); font-weight:700; font-size:32px; color:var(--ink); margin-bottom:24px;">
+                ¿Listo para ordenar tu web?
+              </div>
+              <div style="display:flex; align-items:center; gap:22px;">
+                <span class="ui-btn ui-btn--primary" style="padding:22px 38px; font-size:25px;">Agendar diagnóstico &rarr;</span>
+                <span class="ui-btn ui-btn--ghost" style="padding:22px 32px; font-size:24px;">Ver casos</span>
+              </div>
+              <div style="margin-top:24px; font-size:20px; font-weight:600; color:var(--primary);">
+                Acción principal en #7C3AED · Secundaria discreta
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 05/08 — REGLA 3: RITMO Y AIRE ==================== -->
+    <section class="slide" data-slide="05">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">05 / 08</span>
+      </header>
+
+      <div class="hero-block">
+        <span class="rule-kicker">Regla 03 · Ritmo y aire</span>
+        <h2 class="hero-title hero-title--md">
+          EL ESPACIO EN BLANCO HACE LEÍBLE TU WEB
+        </h2>
+        <p class="hero-sub">Cambiá bloques apelotonados por tarjetas limpias y escaneables.</p>
+      </div>
+
+      <div class="slide-center-area">
+        <div style="position:relative; height:640px; width:100%;">
+          <!-- ANTES izquierda atrás -->
+          <div style="position:absolute; left:0; top:24px; width:430px; z-index:1;">
+            <span class="state-pill state-pill--before" style="margin-bottom:16px; font-size:20px; padding:10px 22px;">ANTES</span>
+            <div class="browser browser--before" style="padding:18px;">
+              <div style="border:2px solid #4B5563; padding:16px; font-size:18px; line-height:1.35; color:#4B5563; background:#FFFFFF;">
+                <strong>Diseño Web:</strong> Páginas rápidas y adaptables a celulares.
+              </div>
+              <div style="border:2px solid #4B5563; border-top:none; padding:16px; font-size:18px; line-height:1.35; color:#4B5563; background:#FFFFFF;">
+                <strong>SEO Técnico:</strong> Etiquetas, velocidad y estructura para Google.
+              </div>
+              <div style="border:2px solid #4B5563; border-top:none; padding:16px; font-size:18px; line-height:1.35; color:#4B5563; background:#FFFFFF;">
+                <strong>Soporte:</strong> Mantenimiento mensual y cambios rápidos.
+              </div>
+            </div>
+          </div>
+
+          <!-- DESPUÉS derecha al frente -->
+          <div style="position:absolute; right:0; top:76px; width:535px; z-index:2;">
+            <span class="state-pill state-pill--after" style="margin-bottom:16px; font-size:20px; padding:10px 22px;">DESPUÉS · INFOCARDS LIMPIAS</span>
+            <div class="browser browser--after" style="padding:34px; display:flex; flex-direction:column; gap:20px;">
+              <div style="background:#FFFFFF; border:1px solid var(--border); border-radius:16px; padding:26px 28px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                  <span style="font-family:var(--font-display); font-weight:700; font-size:26px; color:var(--ink);">Diseño que convierte</span>
+                  <span class="space-tag" style="font-size:15px; padding:4px 10px;">24px pad</span>
+                </div>
+                <div style="font-size:21px; line-height:1.42; color:var(--texto-secundario);">
+                  Jerarquía clara y lectura fluida en mobile.
+                </div>
+              </div>
+
+              <div style="display:flex; align-items:center; justify-content:center; gap:10px;">
+                <span style="height:1px; flex:1; border-top:1.5px dashed #C4B5FD;"></span>
+                <span class="space-tag" style="font-size:15px; padding:4px 10px;">20px gap</span>
+                <span style="height:1px; flex:1; border-top:1.5px dashed #C4B5FD;"></span>
+              </div>
+
+              <div style="background:#FFFFFF; border:1px solid var(--border); border-radius:16px; padding:26px 28px;">
+                <div style="font-family:var(--font-display); font-weight:700; font-size:26px; color:var(--ink); margin-bottom:8px;">
+                  SEO técnico de base
+                </div>
+                <div style="font-size:21px; line-height:1.42; color:var(--texto-secundario);">
+                  Velocidad real y estructura limpia.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 06/08 — REGLA 4: TIPOGRAFÍA ==================== -->
+    <section class="slide" data-slide="06">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">06 / 08</span>
+      </header>
+
+      <div class="hero-block">
+        <span class="rule-kicker">Regla 04 · Contraste tipográfico</span>
+        <h2 class="hero-title hero-title--md">
+          ESCALA CLARA PARA GUIAR EL OJO EN Z / F
+        </h2>
+        <p class="hero-sub">Separación real entre H1, subtítulo y cuerpo en Work Sans.</p>
+      </div>
+
+      <!-- Tarjeta visual con recorrido Z numerado -->
+      <div class="browser browser--after" style="padding:38px 42px; position:relative;">
+        <svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none;" viewBox="0 0 916 440">
+          <path d="M 86 92 L 770 92 L 120 226 L 760 226 L 160 356" fill="none" stroke="#C4B5FD" stroke-width="3" stroke-dasharray="7 7" />
+        </svg>
+
+        <div style="position:relative; display:flex; flex-direction:column; gap:30px;">
+          <div style="display:flex; align-items:flex-start; gap:20px;">
+            <span class="gaze-badge" style="position:static; flex-shrink:0;">1</span>
+            <div>
+              <div style="font-size:16px; font-weight:700; color:var(--primary); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px;">H1 · Plus Jakarta Sans 800 · 56–72px</div>
+              <div style="font-family:var(--font-display); font-weight:800; font-size:44px; line-height:1.06; letter-spacing:-0.03em; color:var(--ink);">
+                Atrapá el foco en 1 segundo.
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; align-items:flex-start; gap:20px;">
+            <span class="gaze-badge" style="position:static; flex-shrink:0;">2</span>
+            <div>
+              <div style="font-size:16px; font-weight:700; color:var(--primary); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px;">Subtítulo · Work Sans 600 · 28px</div>
+              <div style="font-family:var(--font-body); font-weight:600; font-size:28px; line-height:1.3; color:var(--ink);">
+                Aterriza el contexto y explica qué hacés.
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; align-items:flex-start; gap:20px;">
+            <span class="gaze-badge" style="position:static; flex-shrink:0;">3</span>
+            <div>
+              <div style="font-size:16px; font-weight:700; color:var(--primary); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px;">Cuerpo · Work Sans 500 · 20–22px</div>
+              <div style="font-family:var(--font-body); font-weight:500; font-size:22px; line-height:1.42; color:var(--texto-secundario);">
+                Detalle escaneable que acompaña el clic sin cansar la vista.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 07/08 — RESUMEN COMPARATIVO ==================== -->
+    <section class="slide" data-slide="07">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">07 / 08</span>
+      </header>
+
+      <div class="hero-block">
+        <h2 class="hero-title hero-title--md">
+          CHECKLIST RÁPIDO PARA GUARDAR
+        </h2>
+        <p class="hero-sub">Error común vs. decisión senior en 10 segundos.</p>
+      </div>
+
+      <div class="diff-list">
+        <div style="display:grid; grid-template-columns:1fr 48px 1.12fr; padding:0 26px;">
+          <span class="state-pill state-pill--before">Error común</span>
+          <span></span>
+          <span class="state-pill state-pill--after">Decisión senior</span>
+        </div>
+
+        <div class="diff-row">
+          <div class="diff-row__bad">Titular genérico o relleno</div>
+          <div class="diff-row__arrow">&rarr;</div>
+          <div class="diff-row__good">Beneficio concreto en 1 línea</div>
+        </div>
+
+        <div class="diff-row">
+          <div class="diff-row__bad">3 o 4 botones peleándose</div>
+          <div class="diff-row__arrow">&rarr;</div>
+          <div class="diff-row__good">1 CTA principal en #7C3AED</div>
+        </div>
+
+        <div class="diff-row">
+          <div class="diff-row__bad">Bloques pegados sin aire</div>
+          <div class="diff-row__arrow">&rarr;</div>
+          <div class="diff-row__good">Espaciado consistente e InfoCards</div>
+        </div>
+
+        <div class="diff-row">
+          <div class="diff-row__bad">Textos casi del mismo tamaño</div>
+          <div class="diff-row__arrow">&rarr;</div>
+          <div class="diff-row__good">Escala clara H1, subtítulo y cuerpo</div>
+        </div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 08/08 — CIERRE PLAYCOMUN ==================== -->
+    <section class="slide slide--violeta" data-slide="08">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index">08 / 08</span>
+      </header>
+
+      <div class="hero-block" style="gap:28px; margin-top:20px;">
+        <h2 class="hero-title" style="font-size:66px;">
+          AUDITAMOS Y REDISEÑAMOS TU WEB PARA QUE CONVIERTA.
+        </h2>
+        <p class="hero-sub" style="font-size:32px; max-width:800px;">
+          Jerarquía visual clara, diseño UX/UI a medida y foco en resultados reales.
+        </p>
+      </div>
+
+      <div class="closing-card">
+        <div>
+          <div class="closing-card__url">playcomun.com</div>
+          <div class="closing-card__sub">Escribinos por DM o pedí tu auditoría web</div>
+        </div>
+        <div class="closing-card__btn">&rarr;</div>
+      </div>
+
+      <footer class="slide__footer--dots">
+        <div class="dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot dot--active"></span>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+</body>
+</html>

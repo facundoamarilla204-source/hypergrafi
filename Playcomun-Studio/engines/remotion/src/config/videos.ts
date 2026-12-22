@@ -2,6 +2,14 @@ import React from "react";
 import { Video001 } from "../compositions/Video001";
 import { Video004 } from "../compositions/Video004";
 import { Video005, VIDEO005_TOTAL_FRAMES } from "../compositions/Video005";
+import {
+  ReelGimnasiosSistemaPropio,
+  REEL_GIMNASIOS_TOTAL_FRAMES,
+} from "../compositions/ReelGimnasiosSistemaPropio";
+import {
+  ReelGimnasiosClaro,
+  REEL_GIMNASIOS_CLARO_TOTAL_FRAMES,
+} from "../compositions/ReelGimnasiosClaro";
 import { QueNecesitaTuNegocioReel } from "../productions/PC-20261130-DAILY-002/QueNecesitaTuNegocioReel";
 import { getVideo02TotalFrames } from "../productions/PC-20261130-DAILY-002/config";
 import { TuWebNoDeberiaSerBonitaReel } from "../productions/PC-20261130-DAILY-003/TuWebNoDeberiaSerBonitaReel";
@@ -49,6 +57,36 @@ export interface VideoCatalogEntry {
  * Para agregar un nuevo video: crear src/compositions/Video00X/ y registrar una entrada aquí.
  */
 export const PLAYCOMUN_VIDEOS: VideoCatalogEntry[] = [
+  {
+    id: "ReelGimnasiosClaro",
+    code: "PC-20261221-GYM-002",
+    title: "Reel Gimnasios (Modo Claro) — Sistema propio para cuotas y cobros",
+    category: "Lab",
+    description:
+      "Reel vertical en modo claro editorial Playcomun con voz eleven_v4_turbo sobre cómo resolvimos el caos de cuotas, panel de estados, rutinas personalizadas y app de socios con un sistema propio.",
+    component: ReelGimnasiosClaro,
+    durationInFrames: REEL_GIMNASIOS_CLARO_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "ReelGimnasiosSistemaPropio",
+    code: "PC-20261221-GYM-001",
+    title: "Reel Gimnasios — Sistema propio para cuotas, vencimientos y cobros",
+    category: "Lab",
+    description:
+      "Reel vertical en modo oscuro Playcomun sobre cómo resolvimos el caos de cuotas, vencimientos automáticos, comprobantes y caja en vivo para gimnasios con un sistema propio.",
+    component: ReelGimnasiosSistemaPropio,
+    durationInFrames: REEL_GIMNASIOS_TOTAL_FRAMES,
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+  },
   {
     id: "Video005-SistemaGestionComplejosDeportivos",
     code: "PC-20261205-LAB-002",

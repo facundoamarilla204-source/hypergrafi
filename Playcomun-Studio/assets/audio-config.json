@@ -2,7 +2,15 @@
   "targetSampleRateHz": 48000,
   "targetLoudnessLUFS": -14,
   "targetTruePeakDBTP": -1,
-  "narrationMode": "manual-elevenlabs-file",
+  "narrationMode": "elevenlabs-cli",
+  "elevenlabs": {
+    "voiceId": "qnvusyIjzlSoWYJ0C2Nm",
+    "voiceName": "Facundo - Rhythmic and Expressive",
+    "locale": "es-AR",
+    "modelId": "eleven_v4_turbo",
+    "expressiveModelId": "eleven_v4",
+    "outputFormat": "mp3_44100_128"
+  },
   "mixing": {
     "voiceoverVolume": 1.0,
     "musicBaseVolume": 0.16,

@@ -10,6 +10,8 @@ import {
 import { CoverQueNecesitaTuNegocio } from "./productions/PC-20261130-DAILY-002/CoverComposition";
 import { CoverTuWebNoDeberiaSerBonita } from "./productions/PC-20261130-DAILY-003/CoverComposition";
 import { CoverComplejosDeportivos } from "./compositions/Video005/CoverComposition";
+import { CoverReelGimnasios } from "./compositions/ReelGimnasiosSistemaPropio/CoverReelGimnasios";
+import { CoverReelGimnasiosClaro } from "./compositions/ReelGimnasiosClaro/CoverReelGimnasiosClaro";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +28,18 @@ export const RemotionRoot: React.FC = () => {
             height={video.height}
           />
         ))}
+        <Still
+          id="CoverReelGimnasiosClaro"
+          component={CoverReelGimnasiosClaro}
+          width={1080}
+          height={1350}
+        />
+        <Still
+          id="CoverReelGimnasios"
+          component={CoverReelGimnasios}
+          width={1080}
+          height={1350}
+        />
         <Still
           id="Cover-Video005-ComplejosDeportivos"
           component={CoverComplejosDeportivos}
