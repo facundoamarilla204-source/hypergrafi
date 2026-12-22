@@ -14,6 +14,8 @@ import { CoverTutorial01 } from "./compositions/Tutorial01/CoverTutorial01";
 import { CoverTutorial02 } from "./compositions/Tutorial02/CoverTutorial02";
 import { CoverTutorial03 } from "./compositions/Tutorial03/CoverTutorial03";
 import { CoverVideo04 } from "./compositions/Video04WhatsAppLink/CoverVideo04";
+import { CoverReelGimnasios } from "./compositions/ReelGimnasiosSistemaPropio/CoverReelGimnasios";
+import { CoverReelGimnasiosClaro } from "./compositions/ReelGimnasiosClaro/CoverReelGimnasiosClaro";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -30,6 +32,18 @@ export const RemotionRoot: React.FC = () => {
             height={video.height}
           />
         ))}
+        <Still
+          id="CoverReelGimnasiosClaro"
+          component={CoverReelGimnasiosClaro}
+          width={1080}
+          height={1350}
+        />
+        <Still
+          id="CoverReelGimnasios"
+          component={CoverReelGimnasios}
+          width={1080}
+          height={1350}
+        />
         <Still
           id="CoverVideo04"
           component={CoverVideo04}
@@ -52,7 +66,7 @@ export const RemotionRoot: React.FC = () => {
           id="CoverTutorial01"
           component={CoverTutorial01}
           width={1080}
-          height={1350}
+          height={1920}
         />
         <Still
           id="Cover-Video005-ComplejosDeportivos"

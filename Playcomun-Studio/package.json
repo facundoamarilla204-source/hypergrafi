@@ -22,5 +22,8 @@
     "check:daily-001": "npx --yes hyperframes@0.9.102 check productions/2026/11/PC-20261127-DAILY-001/source",
     "render:daily-001": "npx --yes hyperframes@0.9.102 render productions/2026/11/PC-20261127-DAILY-001/source --quality looks --output productions/2026/11/PC-20261127-DAILY-001/renders/PC-20261127-DAILY-001-draft.mp4",
     "dev:hf:lab-001": "npx --yes hyperframes@0.9.102 preview productions/2026/12/PC-20261203-LAB-001/source --port=3032 --force-new"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
   }
 }

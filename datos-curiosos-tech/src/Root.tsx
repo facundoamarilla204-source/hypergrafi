@@ -50,10 +50,110 @@ import { PrimeraWebEnLineaVideo } from "./videos/21-primera-web-en-linea/Primera
 import { PRIMERA_WEB_CONFIG } from "./videos/21-primera-web-en-linea/script";
 import { PrimeraWebcamCafeteraVideo } from "./videos/22-primera-webcam-cafetera/PrimeraWebcamCafeteraVideo";
 import { PRIMERA_WEBCAM_CONFIG } from "./videos/22-primera-webcam-cafetera/script";
+import { AzufreGolpeDeAireVideo } from "./videos/23-azufre-golpe-de-aire/AzufreGolpeDeAireVideo";
+import { AZUFRE_CONFIG } from "./videos/23-azufre-golpe-de-aire/script";
+import { CtrlAltSuprVideo } from "./videos/24-ctrl-alt-supr/CtrlAltSuprVideo";
+import { CTRL_ALT_CONFIG } from "./videos/24-ctrl-alt-supr/script";
+import { EmpachoTirarCueritoVideo } from "./videos/25-empacho-tirar-cuerito/EmpachoTirarCueritoVideo";
+import { EMPACHO_CONFIG } from "./videos/25-empacho-tirar-cuerito/script";
+import { AireAcondicionadoPaletasVideo } from "./videos/26-aire-acondicionado-paletas/AireAcondicionadoPaletasVideo";
+import { AIRE_CONFIG } from "./videos/26-aire-acondicionado-paletas/script";
+import { DolorHuesosLluviaVideo } from "./videos/27-dolor-huesos-lluvia/DolorHuesosLluviaVideo";
+import { HUESOS_LLUVIA_CONFIG } from "./videos/27-dolor-huesos-lluvia/script";
+import { PieDibujarUn6Video } from "./videos/28-pie-dibujar-un-6/PieDibujarUn6Video";
+import { PIE_SEIS_CONFIG } from "./videos/28-pie-dibujar-un-6/script";
+import { ElCelularNosEscuchaVideo } from "./videos/29-el-celular-nos-escucha/ElCelularNosEscuchaVideo";
+import { CELULAR_ESCUCHA_CONFIG } from "./videos/29-el-celular-nos-escucha/script";
+import { AvionesCurvaMapaVideo } from "./videos/30-aviones-curva-mapa/AvionesCurvaMapaVideo";
+import { AVIONES_CURVA_CONFIG } from "./videos/30-aviones-curva-mapa/script";
+import { TildeAzulWhatsappVideo } from "./videos/31-tilde-azul-whatsapp/TildeAzulWhatsappVideo";
+import { TILDE_AZUL_CONFIG } from "./videos/31-tilde-azul-whatsapp/script";
+import { MateLavadoAguaHervidaVideo } from "./videos/32-mate-lavado-agua-hervida/MateLavadoAguaHervidaVideo";
+import { MATE_LAVADO_CONFIG } from "./videos/32-mate-lavado-agua-hervida/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech32MateLavadoAguaHervida"
+        component={MateLavadoAguaHervidaVideo}
+        durationInFrames={MATE_LAVADO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech31TildeAzulWhatsapp"
+        component={TildeAzulWhatsappVideo}
+        durationInFrames={TILDE_AZUL_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech30AvionesCurvaMapa"
+        component={AvionesCurvaMapaVideo}
+        durationInFrames={AVIONES_CURVA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech29ElCelularNosEscucha"
+        component={ElCelularNosEscuchaVideo}
+        durationInFrames={CELULAR_ESCUCHA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech28PieDibujarUn6"
+        component={PieDibujarUn6Video}
+        durationInFrames={PIE_SEIS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech27DolorHuesosLluvia"
+        component={DolorHuesosLluviaVideo}
+        durationInFrames={HUESOS_LLUVIA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech26AireAcondicionadoPaletas"
+        component={AireAcondicionadoPaletasVideo}
+        durationInFrames={AIRE_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech25EmpachoTirarCuerito"
+        component={EmpachoTirarCueritoVideo}
+        durationInFrames={EMPACHO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech24CtrlAltSupr"
+        component={CtrlAltSuprVideo}
+        durationInFrames={CTRL_ALT_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech23AzufreGolpeDeAire"
+        component={AzufreGolpeDeAireVideo}
+        durationInFrames={AZUFRE_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech22PrimeraWebcamCafetera"
         component={PrimeraWebcamCafeteraVideo}

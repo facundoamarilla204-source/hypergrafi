@@ -1,0 +1,415 @@
+/* ==========================================================================
+   Playcomun Studio — Sistema Visual para Carruseles Instagram (4:5)
+   Formato: 1080 x 1350 px
+   Reglas de diseño:
+   - Modo claro predominante (#FFFFFF), con lavanda (#F5F3FF) o violeta (#7C3AED) puntual.
+   - Bordes finos (1px solid var(--borde)), esquinas moderadamente redondeadas, espacios generosos.
+   - Sin emojis.
+   - Sin etiquetas de categoría tipo "TUTORIAL" o "TOOL".
+   ========================================================================== */
+
+/* --- Tipografías locales (assets/fonts/) --- */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-ext-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../assets/fonts/plus-jakarta-sans-latin-ext-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-ext-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../../assets/fonts/work-sans-latin-ext-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* --- Tokens oficiales --- */
+:root {
+  /* Paleta oficial */
+  --violeta: #7C3AED;
+  --lavanda: #F5F3FF;
+  --violeta-sec: #A78BFA;
+  --negro: #111111;
+  --blanco: #FFFFFF;
+  --borde: #E9E5F5;
+
+  /* Alias semánticos */
+  --bg-light: var(--blanco);
+  --surface: var(--lavanda);
+  --primary: var(--violeta);
+  --accent: var(--violeta-sec);
+  --ink: var(--negro);
+  --border: var(--borde);
+
+  /* Tonos de apoyo */
+  --texto-secundario: #4B5563;
+  --texto-suave: #6B7280;
+
+  /* Tipografías */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Work Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Dimensiones del lienzo 4:5 */
+  --slide-width: 1080px;
+  --slide-height: 1350px;
+  --slide-pad-x: 80px;
+  --slide-pad-y: 84px;
+
+  /* Radios moderados */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Bordes finos */
+  --border-thin: 1px solid var(--borde);
+}
+
+/* --- Reset base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: #F3F4F6;
+  color: var(--negro);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Vista de revisión en navegador */
+.carousel-canvas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 24px;
+}
+
+/* --- Contenedor de cada slide (1080 x 1350 px) --- */
+.slide {
+  width: var(--slide-width);
+  height: var(--slide-height);
+  padding: var(--slide-pad-y) var(--slide-pad-x);
+  background-color: var(--blanco);
+  color: var(--negro);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.slide--lavanda {
+  background-color: var(--lavanda);
+}
+
+.slide--violeta {
+  background-color: var(--violeta);
+  color: var(--blanco);
+}
+
+/* --- Estructura interna del slide --- */
+.slide__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.slide__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  color: var(--negro);
+}
+
+.slide--violeta .slide__brand {
+  color: var(--blanco);
+}
+
+.slide__brand-logo {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.slide__index {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: var(--violeta);
+  font-variant-numeric: tabular-nums;
+}
+
+.slide--violeta .slide__index {
+  color: var(--lavanda);
+}
+
+.slide__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 36px;
+  padding: 36px 0;
+}
+
+.slide__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 28px;
+  border-top: var(--border-thin);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--texto-secundario);
+}
+
+.slide--violeta .slide__footer {
+  border-top-color: rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* --- Tipografía --- */
+.title-cover {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 76px;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--negro);
+}
+
+.title-slide {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--negro);
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 112px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--violeta);
+  font-variant-numeric: tabular-nums;
+}
+
+.slide--violeta .title-cover,
+.slide--violeta .title-slide,
+.slide--violeta .stat-number {
+  color: var(--blanco);
+}
+
+.lead {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.42;
+  color: var(--texto-secundario);
+}
+
+.body-text {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.48;
+  color: var(--negro);
+}
+
+.ui-label {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.3;
+  color: var(--negro);
+}
+
+.slide--violeta .lead,
+.slide--violeta .body-text,
+.slide--violeta .ui-label {
+  color: var(--blanco);
+}
+
+.highlight {
+  color: var(--violeta);
+}
+
+.slide--violeta .highlight {
+  color: var(--lavanda);
+}
+
+/* --- Tarjetas y bloques de contenido --- */
+.card {
+  background-color: var(--blanco);
+  border: var(--border-thin);
+  border-radius: var(--radius-md);
+  padding: 36px 40px;
+}
+
+.card--lavanda {
+  background-color: var(--lavanda);
+  border: var(--border-thin);
+  border-radius: var(--radius-md);
+  padding: 36px 40px;
+}
+
+.card__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--negro);
+  margin-bottom: 12px;
+}
+
+.card__text {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 25px;
+  line-height: 1.45;
+  color: var(--texto-secundario);
+}
+
+.stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stack-md {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* --- Indicador de paso / número de lista --- */
+.step-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 28px 32px;
+  background-color: var(--blanco);
+  border: var(--border-thin);
+  border-radius: var(--radius-md);
+}
+
+.step-row__num {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--violeta);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+  min-width: 48px;
+}
+
+/* --- Barra de progreso sutil en footer --- */
+.progress-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--borde);
+}
+
+.progress-dot--active {
+  width: 24px;
+  background-color: var(--violeta);
+}
+
+.slide--violeta .progress-dot {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.slide--violeta .progress-dot--active {
+  background-color: var(--blanco);
+}
