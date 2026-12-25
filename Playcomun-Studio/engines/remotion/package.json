@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && remotion compositions src/index.ts",
     "compositions": "remotion compositions src/index.ts",
     "render": "remotion render src/index.ts",
+    "render:playcomun-reel": "remotion render src/index.ts PlaycomunReel out/playcomun-reel.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p",
     "render:video001": "remotion render src/index.ts Video001-TresSenalesDigitalizarse ../../exports/Video001-TresSenalesDigitalizarse.mp4",
     "render:video002": "remotion render src/index.ts Video002-QueNecesitaTuNegocio ../../exports/Video002-QueNecesitaTuNegocio.mp4",
     "render:video003": "remotion render src/index.ts Video003-TuPaginaWebNoSoloBonita ../../exports/Video003-TuPaginaWebNoSoloBonita.mp4",

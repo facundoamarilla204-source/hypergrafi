@@ -14,6 +14,27 @@ import {
   REEL_GIMNASIOS_TOTAL_FRAMES,
 } from "../compositions/ReelGimnasiosSistemaPropio";
 import {
+  ReelSearchConsoleIndexacion,
+  GSC_REEL_FPS,
+  GSC_REEL_HEIGHT,
+  GSC_REEL_TOTAL_FRAMES,
+  GSC_REEL_WIDTH,
+} from "../compositions/ReelSearchConsoleIndexacion";
+import {
+  ReelSeoTecnicoIA,
+  SEO_REEL_FPS,
+  SEO_REEL_HEIGHT,
+  SEO_REEL_TOTAL_FRAMES,
+  SEO_REEL_WIDTH,
+} from "../compositions/ReelSeoTecnicoIA";
+import {
+  PlaycomunReel,
+  PLAYCOMUN_REEL_FPS,
+  PLAYCOMUN_REEL_HEIGHT,
+  PLAYCOMUN_REEL_TOTAL_FRAMES,
+  PLAYCOMUN_REEL_WIDTH,
+} from "../compositions/PlaycomunReel";
+import {
   ReelGimnasiosClaro,
   REEL_GIMNASIOS_CLARO_TOTAL_FRAMES,
 } from "../compositions/ReelGimnasiosClaro";
@@ -64,6 +85,51 @@ export interface VideoCatalogEntry {
  * Para agregar un nuevo video: crear src/compositions/Video00X/ y registrar una entrada aquí.
  */
 export const PLAYCOMUN_VIDEOS: VideoCatalogEntry[] = [
+  {
+    id: "ReelSearchConsoleIndexacion",
+    code: "PC-20261223-GSC-001",
+    title: "Playcomun — Cómo indexar tu web en Google Search Console",
+    category: "Daily",
+    description:
+      "Reel educativo vertical (82.2 s, 2465 frames @ 30 fps) sobre Google Search Console con voz eleven_v4_turbo, cámara con zoom-follow, cursor animado y subtítulos sincronizados.",
+    component: ReelSearchConsoleIndexacion,
+    durationInFrames: GSC_REEL_TOTAL_FRAMES,
+    fps: GSC_REEL_FPS,
+    width: GSC_REEL_WIDTH,
+    height: GSC_REEL_HEIGHT,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "ReelSeoTecnicoIA",
+    code: "PC-20261223-SEO-001",
+    title: "Playcomun — SEO técnico y preparación de una web para búsquedas e IA",
+    category: "Daily",
+    description:
+      "Reel educativo vertical (30 s, 900 frames @ 30 fps) sobre jerarquía HTML, texto real indexable, datos estructurados JSON-LD, base técnica y coherencia (preview sin audio).",
+    component: ReelSeoTecnicoIA,
+    durationInFrames: SEO_REEL_TOTAL_FRAMES,
+    fps: SEO_REEL_FPS,
+    width: SEO_REEL_WIDTH,
+    height: SEO_REEL_HEIGHT,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+  },
+  {
+    id: "PlaycomunReel",
+    code: "PC-20261223-SERV-001",
+    title: "Playcomun — Servicios reales (Webs, Apps y Sistemas de gestión)",
+    category: "Lab",
+    description:
+      "Reel vertical de 20 s en modo claro editorial Playcomun presentando los 3 servicios reales de playcomun.com (sin voz en off hasta aprobación visual).",
+    component: PlaycomunReel,
+    durationInFrames: PLAYCOMUN_REEL_TOTAL_FRAMES,
+    fps: PLAYCOMUN_REEL_FPS,
+    width: PLAYCOMUN_REEL_WIDTH,
+    height: PLAYCOMUN_REEL_HEIGHT,
+    status: "En revisión",
+    engineOrigin: "remotion-native",
+  },
   {
     id: "ReelGimnasiosClaro",
     code: "PC-20261221-GYM-002",

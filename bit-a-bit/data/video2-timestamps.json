@@ -1,0 +1,902 @@
+{
+  "totalDurationSec": 41.2,
+  "totalFrames": 2472,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 4.88,
+      "startFrame": 0,
+      "endFrame": 293,
+      "text": "¿Tu código en Java parece una escalera infinita de condicionales if uno adentro del otro?",
+      "words": [
+        {
+          "w": "¿Tu",
+          "startSec": 0,
+          "endSec": 0.16,
+          "startFrame": 0,
+          "endFrame": 10
+        },
+        {
+          "w": "código",
+          "startSec": 0.267,
+          "endSec": 0.48,
+          "startFrame": 16,
+          "endFrame": 29
+        },
+        {
+          "w": "en",
+          "startSec": 0.52,
+          "endSec": 0.56,
+          "startFrame": 31,
+          "endFrame": 34
+        },
+        {
+          "w": "Java",
+          "startSec": 0.64,
+          "endSec": 0.88,
+          "startFrame": 38,
+          "endFrame": 53
+        },
+        {
+          "w": "parece",
+          "startSec": 0.96,
+          "endSec": 1.2,
+          "startFrame": 58,
+          "endFrame": 72
+        },
+        {
+          "w": "una",
+          "startSec": 1.28,
+          "endSec": 1.36,
+          "startFrame": 77,
+          "endFrame": 82
+        },
+        {
+          "w": "escalera",
+          "startSec": 1.48,
+          "endSec": 1.76,
+          "startFrame": 89,
+          "endFrame": 106
+        },
+        {
+          "w": "infinita",
+          "startSec": 1.88,
+          "endSec": 2.4,
+          "startFrame": 113,
+          "endFrame": 144
+        },
+        {
+          "w": "de",
+          "startSec": 2.44,
+          "endSec": 2.48,
+          "startFrame": 146,
+          "endFrame": 149
+        },
+        {
+          "w": "condicionales",
+          "startSec": 2.56,
+          "endSec": 3.2,
+          "startFrame": 154,
+          "endFrame": 192
+        },
+        {
+          "w": "if",
+          "startSec": 3.36,
+          "endSec": 3.6,
+          "startFrame": 202,
+          "endFrame": 216
+        },
+        {
+          "w": "uno",
+          "startSec": 3.76,
+          "endSec": 3.92,
+          "startFrame": 226,
+          "endFrame": 235
+        },
+        {
+          "w": "adentro",
+          "startSec": 4,
+          "endSec": 4.4,
+          "startFrame": 240,
+          "endFrame": 264
+        },
+        {
+          "w": "del",
+          "startSec": 4.48,
+          "endSec": 4.56,
+          "startFrame": 269,
+          "endFrame": 274
+        },
+        {
+          "w": "otro?",
+          "startSec": 4.6,
+          "endSec": 4.88,
+          "startFrame": 276,
+          "endFrame": 293
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.44,
+      "endSec": 10.24,
+      "startFrame": 326,
+      "endFrame": 614,
+      "text": "Ese anidamiento vuelve difícil leer, mantener y probar cualquier método real.",
+      "words": [
+        {
+          "w": "Ese",
+          "startSec": 5.44,
+          "endSec": 5.6,
+          "startFrame": 326,
+          "endFrame": 336
+        },
+        {
+          "w": "anidamiento",
+          "startSec": 5.68,
+          "endSec": 6.24,
+          "startFrame": 341,
+          "endFrame": 374
+        },
+        {
+          "w": "vuelve",
+          "startSec": 6.28,
+          "endSec": 6.56,
+          "startFrame": 377,
+          "endFrame": 394
+        },
+        {
+          "w": "difícil",
+          "startSec": 6.68,
+          "endSec": 7.04,
+          "startFrame": 401,
+          "endFrame": 422
+        },
+        {
+          "w": "leer,",
+          "startSec": 7.12,
+          "endSec": 7.68,
+          "startFrame": 427,
+          "endFrame": 461
+        },
+        {
+          "w": "mantener",
+          "startSec": 7.8,
+          "endSec": 8.32,
+          "startFrame": 468,
+          "endFrame": 499
+        },
+        {
+          "w": "y",
+          "startSec": 8.36,
+          "endSec": 8.4,
+          "startFrame": 502,
+          "endFrame": 504
+        },
+        {
+          "w": "probar",
+          "startSec": 8.48,
+          "endSec": 8.88,
+          "startFrame": 509,
+          "endFrame": 533
+        },
+        {
+          "w": "cualquier",
+          "startSec": 8.96,
+          "endSec": 9.44,
+          "startFrame": 538,
+          "endFrame": 566
+        },
+        {
+          "w": "método",
+          "startSec": 9.52,
+          "endSec": 9.84,
+          "startFrame": 571,
+          "endFrame": 590
+        },
+        {
+          "w": "real.",
+          "startSec": 9.92,
+          "endSec": 10.24,
+          "startFrame": 595,
+          "endFrame": 614
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 10.72,
+      "endSec": 14.48,
+      "startFrame": 643,
+      "endFrame": 869,
+      "text": "La solución profesional se llama cláusula de guarda con retorno temprano.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 10.72,
+          "endSec": 10.8,
+          "startFrame": 643,
+          "endFrame": 648
+        },
+        {
+          "w": "solución",
+          "startSec": 10.88,
+          "endSec": 11.12,
+          "startFrame": 653,
+          "endFrame": 667
+        },
+        {
+          "w": "profesional",
+          "startSec": 11.2,
+          "endSec": 11.76,
+          "startFrame": 672,
+          "endFrame": 706
+        },
+        {
+          "w": "se",
+          "startSec": 11.84,
+          "endSec": 11.92,
+          "startFrame": 710,
+          "endFrame": 715
+        },
+        {
+          "w": "llama",
+          "startSec": 11.96,
+          "endSec": 12.16,
+          "startFrame": 718,
+          "endFrame": 730
+        },
+        {
+          "w": "cláusula",
+          "startSec": 12.32,
+          "endSec": 12.8,
+          "startFrame": 739,
+          "endFrame": 768
+        },
+        {
+          "w": "de",
+          "startSec": 12.84,
+          "endSec": 12.88,
+          "startFrame": 770,
+          "endFrame": 773
+        },
+        {
+          "w": "guarda",
+          "startSec": 12.96,
+          "endSec": 13.28,
+          "startFrame": 778,
+          "endFrame": 797
+        },
+        {
+          "w": "con",
+          "startSec": 13.36,
+          "endSec": 13.44,
+          "startFrame": 802,
+          "endFrame": 806
+        },
+        {
+          "w": "retorno",
+          "startSec": 13.52,
+          "endSec": 13.92,
+          "startFrame": 811,
+          "endFrame": 835
+        },
+        {
+          "w": "temprano.",
+          "startSec": 14.04,
+          "endSec": 14.48,
+          "startFrame": 842,
+          "endFrame": 869
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 14.96,
+      "endSec": 25.04,
+      "startFrame": 898,
+      "endFrame": 1502,
+      "text": "En lugar de envolver todo en tres llaves anidadas, validás primero los casos inválidos y salís de inmediato con return: si el usuario es nulo o no está activo, cortás ahí mismo.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 14.96,
+          "endSec": 15.04,
+          "startFrame": 898,
+          "endFrame": 902
+        },
+        {
+          "w": "lugar",
+          "startSec": 15.08,
+          "endSec": 15.28,
+          "startFrame": 905,
+          "endFrame": 917
+        },
+        {
+          "w": "de",
+          "startSec": 15.32,
+          "endSec": 15.36,
+          "startFrame": 919,
+          "endFrame": 922
+        },
+        {
+          "w": "envolver",
+          "startSec": 15.44,
+          "endSec": 15.76,
+          "startFrame": 926,
+          "endFrame": 946
+        },
+        {
+          "w": "todo",
+          "startSec": 15.92,
+          "endSec": 16.16,
+          "startFrame": 955,
+          "endFrame": 970
+        },
+        {
+          "w": "en",
+          "startSec": 16.24,
+          "endSec": 16.32,
+          "startFrame": 974,
+          "endFrame": 979
+        },
+        {
+          "w": "tres",
+          "startSec": 16.4,
+          "endSec": 16.48,
+          "startFrame": 984,
+          "endFrame": 989
+        },
+        {
+          "w": "llaves",
+          "startSec": 16.56,
+          "endSec": 16.8,
+          "startFrame": 994,
+          "endFrame": 1008
+        },
+        {
+          "w": "anidadas,",
+          "startSec": 16.88,
+          "endSec": 17.52,
+          "startFrame": 1013,
+          "endFrame": 1051
+        },
+        {
+          "w": "validás",
+          "startSec": 17.64,
+          "endSec": 17.92,
+          "startFrame": 1058,
+          "endFrame": 1075
+        },
+        {
+          "w": "primero",
+          "startSec": 18.04,
+          "endSec": 18.24,
+          "startFrame": 1082,
+          "endFrame": 1094
+        },
+        {
+          "w": "los",
+          "startSec": 18.32,
+          "endSec": 18.4,
+          "startFrame": 1099,
+          "endFrame": 1104
+        },
+        {
+          "w": "casos",
+          "startSec": 18.48,
+          "endSec": 18.72,
+          "startFrame": 1109,
+          "endFrame": 1123
+        },
+        {
+          "w": "inválidos",
+          "startSec": 18.8,
+          "endSec": 19.36,
+          "startFrame": 1128,
+          "endFrame": 1162
+        },
+        {
+          "w": "y",
+          "startSec": 19.44,
+          "endSec": 19.48,
+          "startFrame": 1166,
+          "endFrame": 1169
+        },
+        {
+          "w": "salís",
+          "startSec": 19.52,
+          "endSec": 19.76,
+          "startFrame": 1171,
+          "endFrame": 1186
+        },
+        {
+          "w": "de",
+          "startSec": 19.8,
+          "endSec": 19.84,
+          "startFrame": 1188,
+          "endFrame": 1190
+        },
+        {
+          "w": "inmediato",
+          "startSec": 19.92,
+          "endSec": 20.48,
+          "startFrame": 1195,
+          "endFrame": 1229
+        },
+        {
+          "w": "con",
+          "startSec": 20.56,
+          "endSec": 20.72,
+          "startFrame": 1234,
+          "endFrame": 1243
+        },
+        {
+          "w": "return:",
+          "startSec": 20.96,
+          "endSec": 21.68,
+          "startFrame": 1258,
+          "endFrame": 1301
+        },
+        {
+          "w": "si",
+          "startSec": 21.72,
+          "endSec": 21.76,
+          "startFrame": 1303,
+          "endFrame": 1306
+        },
+        {
+          "w": "el",
+          "startSec": 21.8,
+          "endSec": 21.84,
+          "startFrame": 1308,
+          "endFrame": 1310
+        },
+        {
+          "w": "usuario",
+          "startSec": 22,
+          "endSec": 22.16,
+          "startFrame": 1320,
+          "endFrame": 1330
+        },
+        {
+          "w": "es",
+          "startSec": 22.2,
+          "endSec": 22.24,
+          "startFrame": 1332,
+          "endFrame": 1334
+        },
+        {
+          "w": "nulo",
+          "startSec": 22.32,
+          "endSec": 22.64,
+          "startFrame": 1339,
+          "endFrame": 1358
+        },
+        {
+          "w": "o",
+          "startSec": 22.72,
+          "endSec": 22.8,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "w": "no",
+          "startSec": 22.84,
+          "endSec": 22.88,
+          "startFrame": 1370,
+          "endFrame": 1373
+        },
+        {
+          "w": "está",
+          "startSec": 22.96,
+          "endSec": 23.08,
+          "startFrame": 1378,
+          "endFrame": 1385
+        },
+        {
+          "w": "activo,",
+          "startSec": 23.12,
+          "endSec": 23.68,
+          "startFrame": 1387,
+          "endFrame": 1421
+        },
+        {
+          "w": "cortás",
+          "startSec": 23.72,
+          "endSec": 24.08,
+          "startFrame": 1423,
+          "endFrame": 1445
+        },
+        {
+          "w": "ahí",
+          "startSec": 24.12,
+          "endSec": 24.24,
+          "startFrame": 1447,
+          "endFrame": 1454
+        },
+        {
+          "w": "mismo.",
+          "startSec": 24.347,
+          "endSec": 25.04,
+          "startFrame": 1461,
+          "endFrame": 1502
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 25.12,
+      "endSec": 30.52,
+      "startFrame": 1507,
+      "endFrame": 1831,
+      "text": "Así el camino principal queda plano, arriba a la izquierda y limpio de leer de principio a fin.",
+      "words": [
+        {
+          "w": "Así",
+          "startSec": 25.12,
+          "endSec": 25.36,
+          "startFrame": 1507,
+          "endFrame": 1522
+        },
+        {
+          "w": "el",
+          "startSec": 25.44,
+          "endSec": 25.52,
+          "startFrame": 1526,
+          "endFrame": 1531
+        },
+        {
+          "w": "camino",
+          "startSec": 25.6,
+          "endSec": 25.84,
+          "startFrame": 1536,
+          "endFrame": 1550
+        },
+        {
+          "w": "principal",
+          "startSec": 25.92,
+          "endSec": 26.32,
+          "startFrame": 1555,
+          "endFrame": 1579
+        },
+        {
+          "w": "queda",
+          "startSec": 26.44,
+          "endSec": 26.56,
+          "startFrame": 1586,
+          "endFrame": 1594
+        },
+        {
+          "w": "plano,",
+          "startSec": 26.64,
+          "endSec": 27.2,
+          "startFrame": 1598,
+          "endFrame": 1632
+        },
+        {
+          "w": "arriba",
+          "startSec": 27.28,
+          "endSec": 27.52,
+          "startFrame": 1637,
+          "endFrame": 1651
+        },
+        {
+          "w": "a",
+          "startSec": 27.56,
+          "endSec": 27.6,
+          "startFrame": 1654,
+          "endFrame": 1656
+        },
+        {
+          "w": "la",
+          "startSec": 27.627,
+          "endSec": 27.653,
+          "startFrame": 1658,
+          "endFrame": 1659
+        },
+        {
+          "w": "izquierda",
+          "startSec": 27.68,
+          "endSec": 28.16,
+          "startFrame": 1661,
+          "endFrame": 1690
+        },
+        {
+          "w": "y",
+          "startSec": 28.24,
+          "endSec": 28.32,
+          "startFrame": 1694,
+          "endFrame": 1699
+        },
+        {
+          "w": "limpio",
+          "startSec": 28.4,
+          "endSec": 28.8,
+          "startFrame": 1704,
+          "endFrame": 1728
+        },
+        {
+          "w": "de",
+          "startSec": 28.84,
+          "endSec": 28.88,
+          "startFrame": 1730,
+          "endFrame": 1733
+        },
+        {
+          "w": "leer",
+          "startSec": 28.96,
+          "endSec": 29.2,
+          "startFrame": 1738,
+          "endFrame": 1752
+        },
+        {
+          "w": "de",
+          "startSec": 29.28,
+          "endSec": 29.36,
+          "startFrame": 1757,
+          "endFrame": 1762
+        },
+        {
+          "w": "principio",
+          "startSec": 29.4,
+          "endSec": 29.84,
+          "startFrame": 1764,
+          "endFrame": 1790
+        },
+        {
+          "w": "a",
+          "startSec": 29.867,
+          "endSec": 29.893,
+          "startFrame": 1792,
+          "endFrame": 1794
+        },
+        {
+          "w": "fin.",
+          "startSec": 29.92,
+          "endSec": 30.52,
+          "startFrame": 1795,
+          "endFrame": 1831
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 30.88,
+      "endSec": 37.92,
+      "startFrame": 1853,
+      "endFrame": 2275,
+      "text": "Criterio real: si una validación es crítica en tu dominio, en vez de solo devolver vacío, lanzá una excepción clara.",
+      "words": [
+        {
+          "w": "Criterio",
+          "startSec": 30.88,
+          "endSec": 31.28,
+          "startFrame": 1853,
+          "endFrame": 1877
+        },
+        {
+          "w": "real:",
+          "startSec": 31.36,
+          "endSec": 32.16,
+          "startFrame": 1882,
+          "endFrame": 1930
+        },
+        {
+          "w": "si",
+          "startSec": 32.24,
+          "endSec": 32.32,
+          "startFrame": 1934,
+          "endFrame": 1939
+        },
+        {
+          "w": "una",
+          "startSec": 32.4,
+          "endSec": 32.48,
+          "startFrame": 1944,
+          "endFrame": 1949
+        },
+        {
+          "w": "validación",
+          "startSec": 32.6,
+          "endSec": 33.04,
+          "startFrame": 1956,
+          "endFrame": 1982
+        },
+        {
+          "w": "es",
+          "startSec": 33.12,
+          "endSec": 33.2,
+          "startFrame": 1987,
+          "endFrame": 1992
+        },
+        {
+          "w": "crítica",
+          "startSec": 33.28,
+          "endSec": 33.6,
+          "startFrame": 1997,
+          "endFrame": 2016
+        },
+        {
+          "w": "en",
+          "startSec": 33.64,
+          "endSec": 33.68,
+          "startFrame": 2018,
+          "endFrame": 2021
+        },
+        {
+          "w": "tu",
+          "startSec": 33.76,
+          "endSec": 33.84,
+          "startFrame": 2026,
+          "endFrame": 2030
+        },
+        {
+          "w": "dominio,",
+          "startSec": 33.96,
+          "endSec": 34.48,
+          "startFrame": 2038,
+          "endFrame": 2069
+        },
+        {
+          "w": "en",
+          "startSec": 34.52,
+          "endSec": 34.56,
+          "startFrame": 2071,
+          "endFrame": 2074
+        },
+        {
+          "w": "vez",
+          "startSec": 34.64,
+          "endSec": 34.72,
+          "startFrame": 2078,
+          "endFrame": 2083
+        },
+        {
+          "w": "de",
+          "startSec": 34.8,
+          "endSec": 34.88,
+          "startFrame": 2088,
+          "endFrame": 2093
+        },
+        {
+          "w": "solo",
+          "startSec": 34.96,
+          "endSec": 35.12,
+          "startFrame": 2098,
+          "endFrame": 2107
+        },
+        {
+          "w": "devolver",
+          "startSec": 35.2,
+          "endSec": 35.52,
+          "startFrame": 2112,
+          "endFrame": 2131
+        },
+        {
+          "w": "vacío,",
+          "startSec": 35.64,
+          "endSec": 36.16,
+          "startFrame": 2138,
+          "endFrame": 2170
+        },
+        {
+          "w": "lanzá",
+          "startSec": 36.28,
+          "endSec": 36.48,
+          "startFrame": 2177,
+          "endFrame": 2189
+        },
+        {
+          "w": "una",
+          "startSec": 36.56,
+          "endSec": 36.64,
+          "startFrame": 2194,
+          "endFrame": 2198
+        },
+        {
+          "w": "excepción",
+          "startSec": 36.68,
+          "endSec": 37.12,
+          "startFrame": 2201,
+          "endFrame": 2227
+        },
+        {
+          "w": "clara.",
+          "startSec": 37.2,
+          "endSec": 37.92,
+          "startFrame": 2232,
+          "endFrame": 2275
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 38,
+      "endSec": 41.2,
+      "startFrame": 2280,
+      "endFrame": 2472,
+      "text": "Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Guardalo",
+          "startSec": 38,
+          "endSec": 38.32,
+          "startFrame": 2280,
+          "endFrame": 2299
+        },
+        {
+          "w": "para",
+          "startSec": 38.4,
+          "endSec": 38.48,
+          "startFrame": 2304,
+          "endFrame": 2309
+        },
+        {
+          "w": "cuando",
+          "startSec": 38.52,
+          "endSec": 38.64,
+          "startFrame": 2311,
+          "endFrame": 2318
+        },
+        {
+          "w": "te",
+          "startSec": 38.72,
+          "endSec": 38.8,
+          "startFrame": 2323,
+          "endFrame": 2328
+        },
+        {
+          "w": "toque",
+          "startSec": 38.88,
+          "endSec": 39.04,
+          "startFrame": 2333,
+          "endFrame": 2342
+        },
+        {
+          "w": "codear",
+          "startSec": 39.12,
+          "endSec": 39.6,
+          "startFrame": 2347,
+          "endFrame": 2376
+        },
+        {
+          "w": "y",
+          "startSec": 39.64,
+          "endSec": 39.68,
+          "startFrame": 2378,
+          "endFrame": 2381
+        },
+        {
+          "w": "seguime",
+          "startSec": 39.76,
+          "endSec": 40.16,
+          "startFrame": 2386,
+          "endFrame": 2410
+        },
+        {
+          "w": "para",
+          "startSec": 40.28,
+          "endSec": 40.4,
+          "startFrame": 2417,
+          "endFrame": 2424
+        },
+        {
+          "w": "más",
+          "startSec": 40.453,
+          "endSec": 40.56,
+          "startFrame": 2427,
+          "endFrame": 2434
+        },
+        {
+          "w": "código.",
+          "startSec": 40.693,
+          "endSec": 41.2,
+          "startFrame": 2442,
+          "endFrame": 2472
+        }
+      ]
+    }
+  ]
+}

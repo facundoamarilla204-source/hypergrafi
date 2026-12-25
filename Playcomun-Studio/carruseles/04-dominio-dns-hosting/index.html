@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrusel 04 — Dominio, DNS y hosting | Playcomun Studio</title>
+  <link rel="stylesheet" href="../shared/brand-system.css" />
+  <style>
+    /* ==========================================================================
+       Carrusel 04 — Dominio, DNS y hosting
+       Sistema Editorial Minimalista Playcomun (4:5 · 1080 x 1350 px)
+       - #FFFFFF como protagonista, superficies #F5F3FF, líneas #E9E5F5
+       - Acento principal #7C3AED, secundario #A78BFA, tinta #111111
+       - Plus Jakarta Sans (700/800) + Work Sans (500/600)
+       ========================================================================== */
+
+    .slide {
+      background-color: var(--blanco);
+      padding: 68px 80px 56px;
+      justify-content: space-between;
+      box-shadow: 0 18px 48px rgba(17, 17, 17, 0.08);
+    }
+
+    /* Marco arquitectónico sutil en #E9E5F5 */
+    .slide::before,
+    .slide::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .slide::before {
+      top: 0;
+      bottom: 0;
+      left: 52px;
+      right: 52px;
+      border-left: 1px solid var(--borde);
+      border-right: 1px solid var(--borde);
+    }
+
+    .slide::after {
+      left: 0;
+      right: 0;
+      top: 48px;
+      bottom: 44px;
+      border-top: 1px solid var(--borde);
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .slide > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* --- Header --- */
+    .slide__header {
+      padding-bottom: 8px;
+    }
+
+    .brand-logo {
+      height: 42px;
+      width: auto;
+      display: block;
+    }
+
+    .slide__index {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 21px;
+      letter-spacing: 0.06em;
+      color: var(--texto-suave);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .slide__index strong {
+      color: var(--violeta);
+      font-weight: 800;
+    }
+
+    /* --- Cuerpo central --- */
+    .slide__content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 40px;
+      padding: 24px 0;
+    }
+
+    /* --- Footer limpio --- */
+    .slide__footer {
+      padding-top: 24px;
+      border-top: 1px solid var(--borde);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 21px;
+      letter-spacing: -0.01em;
+      color: var(--negro);
+    }
+
+    .footer-domain {
+      color: var(--negro);
+      font-weight: 600;
+    }
+
+    .footer-domain span {
+      color: var(--violeta);
+    }
+
+    /* --- Tipografía editorial --- */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 20px;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--violeta);
+    }
+
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background-color: var(--violeta);
+      display: inline-block;
+    }
+
+    .cover-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 66px;
+      line-height: 1.08;
+      letter-spacing: -0.032em;
+      color: var(--negro);
+    }
+
+    .slide-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 54px;
+      line-height: 1.1;
+      letter-spacing: -0.028em;
+      color: var(--negro);
+    }
+
+    .slide-title--compact {
+      font-size: 50px;
+      line-height: 1.12;
+    }
+
+    .slide-lead {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 31px;
+      line-height: 1.44;
+      color: var(--texto-secundario);
+      max-width: 840px;
+    }
+
+    .slide-body {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.48;
+      color: var(--texto-secundario);
+    }
+
+    .accent {
+      color: var(--violeta);
+    }
+
+    .mono-inline {
+      font-family: var(--font-body);
+      font-weight: 600;
+      color: var(--violeta);
+      background-color: var(--lavanda);
+      padding: 2px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--borde);
+      white-space: nowrap;
+    }
+
+    .mono-inline--on-lav {
+      background-color: var(--blanco);
+      border-color: var(--borde);
+      color: var(--violeta);
+    }
+
+    /* --- Tarjeta de puntos cortos (#F5F3FF) --- */
+    .points-card {
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      border-radius: 20px;
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .point-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 25px;
+      line-height: 1.42;
+      color: var(--negro);
+    }
+
+    .point-bullet {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--violeta);
+      margin-top: 13px;
+      flex-shrink: 0;
+    }
+
+    /* --- Diagrama Portada (Slide 01): 3 nodos conectados --- */
+    .cover-diagram {
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      border-radius: 24px;
+      padding: 46px 40px;
+      position: relative;
+    }
+
+    .cover-nodes {
+      display: grid;
+      grid-template-columns: 1fr 72px 1fr 72px 1fr;
+      align-items: center;
+    }
+
+    .node-box {
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 18px;
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+
+    .node-box--active {
+      border-color: var(--violeta);
+      box-shadow: 0 12px 30px rgba(124, 58, 237, 0.12);
+    }
+
+    .node-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--violeta);
+    }
+
+    .node-box--active .node-badge {
+      background-color: var(--violeta);
+      border-color: var(--violeta);
+      color: var(--blanco);
+    }
+
+    .node-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      color: var(--negro);
+    }
+
+    .node-sub {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 18px;
+      color: var(--texto-suave);
+    }
+
+    .node-connector {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* --- Slide 02: Barra de navegador limpia --- */
+    .browser-diagram {
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(124, 58, 237, 0.07);
+    }
+
+    .browser-chrome {
+      padding: 20px 26px;
+      background-color: var(--lavanda);
+      border-bottom: 1px solid var(--borde);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .window-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .window-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background-color: #D8D0F0;
+    }
+
+    .window-dot--active {
+      background-color: var(--violeta-sec);
+    }
+
+    .url-bar {
+      flex: 1;
+      background-color: var(--blanco);
+      border: 1.5px solid var(--violeta);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-body);
+      font-size: 26px;
+      font-weight: 600;
+    }
+
+    .url-protocol {
+      color: var(--texto-suave);
+      font-weight: 500;
+    }
+
+    .url-domain {
+      color: var(--violeta);
+      font-weight: 600;
+    }
+
+    .browser-meta {
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background-color: var(--blanco);
+    }
+
+    .meta-col {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .meta-label {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--texto-suave);
+    }
+
+    .meta-value {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--negro);
+    }
+
+    .meta-value--muted {
+      color: #9CA3AF;
+      text-decoration: line-through;
+      font-weight: 700;
+    }
+
+    /* --- Slide 03: Diagrama de servidor (3 bloques apilados) --- */
+    .server-diagram {
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 22px;
+      padding: 32px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 16px 40px rgba(124, 58, 237, 0.06);
+    }
+
+    .server-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .server-head__title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+      color: var(--negro);
+    }
+
+    .server-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 18px;
+      color: var(--violeta);
+      background-color: var(--lavanda);
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--borde);
+    }
+
+    .server-status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: var(--violeta);
+    }
+
+    .server-rack {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-radius: 14px;
+      border: 1px solid var(--borde);
+      background-color: var(--blanco);
+    }
+
+    .server-rack--tinted {
+      background-color: var(--lavanda);
+    }
+
+    .server-rack__left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .server-rack__icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--violeta);
+      flex-shrink: 0;
+    }
+
+    .server-rack--tinted .server-rack__icon {
+      background-color: var(--blanco);
+    }
+
+    .server-rack__name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 25px;
+      color: var(--negro);
+    }
+
+    .server-rack__detail {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 19px;
+      color: var(--texto-suave);
+    }
+
+    .rack-bars {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rack-bar {
+      width: 8px;
+      height: 22px;
+      border-radius: 4px;
+      background-color: var(--borde);
+    }
+
+    .rack-bar--on {
+      background-color: var(--violeta);
+    }
+
+    .rack-bar--mid {
+      background-color: var(--violeta-sec);
+    }
+
+    /* --- Slide 04: Flujo DNS --- */
+    .dns-flow {
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 22px;
+      padding: 36px 30px;
+      box-shadow: 0 16px 40px rgba(124, 58, 237, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .dns-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 64px 0.85fr 64px 1.1fr;
+      align-items: center;
+    }
+
+    .dns-node {
+      border: 1.5px solid var(--borde);
+      border-radius: 16px;
+      padding: 24px 18px;
+      text-align: center;
+      background-color: var(--blanco);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .dns-node--center {
+      background-color: var(--violeta);
+      border-color: var(--violeta);
+      color: var(--blanco);
+      box-shadow: 0 14px 32px rgba(124, 58, 237, 0.24);
+    }
+
+    .dns-node__tag {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--texto-suave);
+    }
+
+    .dns-node--center .dns-node__tag {
+      color: #EDE9FE;
+    }
+
+    .dns-node__val {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      color: var(--negro);
+    }
+
+    .dns-node--center .dns-node__val {
+      color: var(--blanco);
+      font-size: 32px;
+    }
+
+    .dns-records {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--borde);
+    }
+
+    .dns-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      font-family: var(--font-body);
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--negro);
+    }
+
+    .dns-chip strong {
+      font-family: var(--font-display);
+      font-weight: 800;
+      color: var(--violeta);
+    }
+
+    /* --- Slide 05: Filas de estado (¿Qué pasa si falta uno?) --- */
+    .status-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .status-row {
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 20px;
+      padding: 30px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .status-row__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--borde);
+    }
+
+    .status-row__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+      color: var(--negro);
+    }
+
+    .status-triad {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .triad-pill {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--borde);
+      background-color: var(--lavanda);
+      color: var(--violeta);
+    }
+
+    .triad-pill--missing {
+      background-color: var(--negro);
+      border-color: var(--negro);
+      color: var(--blanco);
+      text-decoration: line-through;
+    }
+
+    .status-row__desc {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 25px;
+      line-height: 1.42;
+      color: var(--texto-secundario);
+    }
+
+    /* --- Slide 06: Recorrido vertical de 4 pasos --- */
+    .journey-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .journey-list::before {
+      content: "";
+      position: absolute;
+      left: 44px;
+      top: 44px;
+      bottom: 44px;
+      width: 2px;
+      background-color: var(--violeta-sec);
+      z-index: 0;
+    }
+
+    .journey-step {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background-color: var(--blanco);
+      border: 1.5px solid var(--borde);
+      border-radius: 18px;
+      padding: 24px 28px;
+    }
+
+    .journey-step--final {
+      border-color: var(--violeta);
+      background-color: var(--blanco);
+      box-shadow: 0 12px 30px rgba(124, 58, 237, 0.08);
+    }
+
+    .journey-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--lavanda);
+      border: 2px solid var(--violeta);
+      color: var(--violeta);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .journey-step--final .journey-num {
+      background-color: var(--violeta);
+      color: var(--blanco);
+    }
+
+    .journey-text {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 1.38;
+      color: var(--negro);
+    }
+
+    .journey-text strong {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--violeta);
+    }
+
+    .save-note {
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      border-left: 4px solid var(--violeta);
+      border-radius: 16px;
+      padding: 24px 30px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 1.42;
+      color: var(--negro);
+    }
+
+    /* --- Slide 07: Cierre / CTA --- */
+    .closing-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .closing-rule {
+      width: 72px;
+      height: 4px;
+      border-radius: 99px;
+      background-color: var(--violeta);
+    }
+
+    .closing-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--negro);
+    }
+
+    .closing-body-card {
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde);
+      border-radius: 22px;
+      padding: 36px 40px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.5;
+      color: var(--negro);
+    }
+  </style>
+</head>
+<body>
+  <main class="carousel-canvas">
+
+    <!-- ==================== SLIDE 01 / 07 — PORTADA ==================== -->
+    <section class="slide" data-slide="01">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>01</strong> / 07</span>
+      </header>
+
+      <div class="slide__content" style="gap: 48px; padding-bottom: 44px;">
+        <div class="stack-md">
+          <h1 class="cover-title">
+            <span class="accent">Dominio, DNS y hosting:</span><br />
+            qué es cada uno y por qué los necesitás
+          </h1>
+          <p class="slide-lead">
+            Si tu web fuera un local físico, así es como se conecta todo para que funcione.
+          </p>
+        </div>
+
+        <!-- Esquema minimalista de 3 nodos conectados por línea #7C3AED -->
+        <div class="cover-diagram">
+          <div class="cover-nodes">
+            <div class="node-box">
+              <div class="node-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3.6 9h16.8M3.6 15h16.8" />
+                  <path d="M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18" />
+                </svg>
+              </div>
+              <div class="node-title">Dominio</div>
+              <div class="node-sub">La dirección</div>
+            </div>
+
+            <div class="node-connector">
+              <svg width="68" height="24" viewBox="0 0 68 24" fill="none">
+                <line x1="2" y1="12" x2="58" y2="12" stroke="#7C3AED" stroke-width="2.5" />
+                <polyline points="52,6 60,12 52,18" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="node-box node-box--active">
+              <div class="node-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 7h12M16 3l4 4-4 4" />
+                  <path d="M16 17H4M8 13l-4 4 4 4" />
+                </svg>
+              </div>
+              <div class="node-title">DNS</div>
+              <div class="node-sub">El puente</div>
+            </div>
+
+            <div class="node-connector">
+              <svg width="68" height="24" viewBox="0 0 68 24" fill="none">
+                <line x1="2" y1="12" x2="58" y2="12" stroke="#7C3AED" stroke-width="2.5" />
+                <polyline points="52,6 60,12 52,18" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="node-box">
+              <div class="node-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="6" rx="2" />
+                  <rect x="3" y="14" width="18" height="6" rx="2" />
+                  <circle cx="7" cy="7" r="1" fill="currentColor" />
+                  <circle cx="7" cy="17" r="1" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="node-title">Hosting</div>
+              <div class="node-sub">El local</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 02 / 07 — EL DOMINIO ==================== -->
+    <section class="slide" data-slide="02">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>02</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <div class="stack-sm">
+          <span class="kicker">01 · LA DIRECCIÓN</span>
+          <h2 class="slide-title">Dominio: el nombre para que te encuentren</h2>
+          <p class="slide-body">
+            Es el texto que la gente escribe en el navegador (como <span class="mono-inline">tudominio.com</span>). Sin él, tendrían que entrar con una dirección numérica imposible de recordar.
+          </p>
+        </div>
+
+        <!-- Visual: Barra de navegador limpia destacando el dominio en #7C3AED -->
+        <div class="browser-diagram">
+          <div class="browser-chrome">
+            <div class="window-dots">
+              <span class="window-dot window-dot--active"></span>
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+            </div>
+            <div class="url-bar">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="11" width="16" height="10" rx="2" />
+                <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+              </svg>
+              <span><span class="url-protocol">https://</span><span class="url-domain">tudominio.com</span></span>
+            </div>
+          </div>
+          <div class="browser-meta">
+            <div class="meta-col">
+              <span class="meta-label">Nombre legible</span>
+              <span class="meta-value" style="color: var(--violeta);">tudominio.com</span>
+            </div>
+            <svg width="40" height="20" viewBox="0 0 40 20" fill="none">
+              <line x1="2" y1="10" x2="32" y2="10" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 4" />
+              <polyline points="27,5 34,10 27,15" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="meta-col" style="text-align: right;">
+              <span class="meta-label">En lugar de recordar</span>
+              <span class="meta-value meta-value--muted">198.51.100.42</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Puntos cortos en tarjeta #F5F3FF -->
+        <div class="points-card">
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Se renueva por año (no se compra para siempre).</span>
+          </div>
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Da identidad y permite correos propios (<span class="mono-inline mono-inline--on-lav">hola@tudominio.com</span>).</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 03 / 07 — EL HOSTING ==================== -->
+    <section class="slide" data-slide="03">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>03</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <div class="stack-sm">
+          <span class="kicker">02 · EL TERRENO Y EL LOCAL</span>
+          <h2 class="slide-title">Hosting: donde vive tu página web</h2>
+          <p class="slide-body">
+            Es un servidor encendido las 24 horas que guarda los archivos de tu sitio: código, imágenes, textos y bases de datos.
+          </p>
+        </div>
+
+        <!-- Visual: Diagrama simple de servidor con 3 bloques apilados -->
+        <div class="server-diagram">
+          <div class="server-head">
+            <span class="server-head__title">Servidor web activo</span>
+            <span class="server-status">
+              <span class="server-status-dot"></span>
+              Online 24/7
+            </span>
+          </div>
+
+          <div class="server-rack server-rack--tinted">
+            <div class="server-rack__left">
+              <div class="server-rack__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+              </div>
+              <div>
+                <div class="server-rack__name">Archivos</div>
+                <div class="server-rack__detail">Código HTML, CSS, scripts y textos</div>
+              </div>
+            </div>
+            <div class="rack-bars">
+              <span class="rack-bar rack-bar--on"></span>
+              <span class="rack-bar rack-bar--on"></span>
+              <span class="rack-bar rack-bar--mid"></span>
+            </div>
+          </div>
+
+          <div class="server-rack">
+            <div class="server-rack__left">
+              <div class="server-rack__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="8.5" cy="8.5" r="1.5" />
+                  <polyline points="21 15 16 10 5 21" />
+                </svg>
+              </div>
+              <div>
+                <div class="server-rack__name">Imágenes</div>
+                <div class="server-rack__detail">Fotos, íconos, logos y recursos visuales</div>
+              </div>
+            </div>
+            <div class="rack-bars">
+              <span class="rack-bar rack-bar--on"></span>
+              <span class="rack-bar rack-bar--mid"></span>
+              <span class="rack-bar"></span>
+            </div>
+          </div>
+
+          <div class="server-rack server-rack--tinted">
+            <div class="server-rack__left">
+              <div class="server-rack__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <div>
+                <div class="server-rack__name">Base de datos</div>
+                <div class="server-rack__detail">Productos, usuarios, consultas y contenido</div>
+              </div>
+            </div>
+            <div class="rack-bars">
+              <span class="rack-bar rack-bar--on"></span>
+              <span class="rack-bar rack-bar--on"></span>
+              <span class="rack-bar rack-bar--on"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Puntos cortos en tarjeta #F5F3FF -->
+        <div class="points-card">
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Mantiene tu web disponible todo el día.</span>
+          </div>
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Cuando alguien entra, le envía los archivos al celu o la compu.</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 04 / 07 — EL DNS ==================== -->
+    <section class="slide" data-slide="04">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>04</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <div class="stack-sm">
+          <span class="kicker">03 · EL PUENTE</span>
+          <h2 class="slide-title">DNS: el traductor que conecta todo</h2>
+          <p class="slide-body">
+            Convierte el nombre fácil de tu dominio en la dirección exacta del servidor donde está guardado tu sitio.
+          </p>
+        </div>
+
+        <!-- Visual: Flujo directo tudominio.com -> DNS -> IP del servidor -->
+        <div class="dns-flow">
+          <div class="dns-grid">
+            <div class="dns-node">
+              <span class="dns-node__tag">Dominio</span>
+              <span class="dns-node__val">tudominio.com</span>
+            </div>
+
+            <div class="node-connector">
+              <svg width="60" height="24" viewBox="0 0 60 24" fill="none">
+                <line x1="2" y1="12" x2="50" y2="12" stroke="#7C3AED" stroke-width="2.5" />
+                <polyline points="44,6 52,12 44,18" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="dns-node dns-node--center">
+              <span class="dns-node__tag">Traductor</span>
+              <span class="dns-node__val">DNS</span>
+            </div>
+
+            <div class="node-connector">
+              <svg width="60" height="24" viewBox="0 0 60 24" fill="none">
+                <line x1="2" y1="12" x2="50" y2="12" stroke="#7C3AED" stroke-width="2.5" />
+                <polyline points="44,6 52,12 44,18" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="dns-node">
+              <span class="dns-node__tag">Destino</span>
+              <span class="dns-node__val">IP del servidor</span>
+            </div>
+          </div>
+
+          <div class="dns-records">
+            <span class="dns-chip"><strong>TXT</strong> Verificación Search Console</span>
+            <span class="dns-chip"><strong>MX</strong> Correo corporativo</span>
+          </div>
+        </div>
+
+        <!-- Puntos cortos en tarjeta #F5F3FF -->
+        <div class="points-card">
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Resuelve en milisegundos adónde enviar cada visita.</span>
+          </div>
+          <div class="point-item">
+            <span class="point-bullet"></span>
+            <span>Ahí se cargan registros clave como <span class="mono-inline mono-inline--on-lav">TXT</span> (Google Search Console) y <span class="mono-inline mono-inline--on-lav">MX</span> (correo).</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 05 / 07 — QUÉ PASA SI FALTA UNO ==================== -->
+    <section class="slide" data-slide="05">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>05</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <h2 class="slide-title slide-title--compact">
+          Los tres son necesarios.<br />
+          <span class="accent">Si falla uno, tu web no anda.</span>
+        </h2>
+
+        <div class="status-list">
+          <div class="status-row">
+            <div class="status-row__top">
+              <div class="status-row__title">Sin dominio</div>
+              <div class="status-triad">
+                <span class="triad-pill triad-pill--missing">Dominio</span>
+                <span class="triad-pill">DNS</span>
+                <span class="triad-pill">Hosting</span>
+              </div>
+            </div>
+            <p class="status-row__desc">
+              Tu web existe, pero nadie la recuerda ni te encuentra fácil.
+            </p>
+          </div>
+
+          <div class="status-row">
+            <div class="status-row__top">
+              <div class="status-row__title">Sin hosting</div>
+              <div class="status-triad">
+                <span class="triad-pill">Dominio</span>
+                <span class="triad-pill">DNS</span>
+                <span class="triad-pill triad-pill--missing">Hosting</span>
+              </div>
+            </div>
+            <p class="status-row__desc">
+              Tenés el nombre registrado, pero no hay nada funcionando detrás (error al abrir).
+            </p>
+          </div>
+
+          <div class="status-row">
+            <div class="status-row__top">
+              <div class="status-row__title">Sin DNS bien configurado</div>
+              <div class="status-triad">
+                <span class="triad-pill">Dominio</span>
+                <span class="triad-pill triad-pill--missing">DNS</span>
+                <span class="triad-pill">Hosting</span>
+              </div>
+            </div>
+            <p class="status-row__desc">
+              Tenés nombre y servidor, pero no se hablan entre sí.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 06 / 07 — RESUMEN VISUAL ==================== -->
+    <section class="slide" data-slide="06">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>06</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <h2 class="slide-title">
+          El recorrido en <span class="accent">3 segundos</span>
+        </h2>
+
+        <!-- Diagrama vertical claro de 4 pasos -->
+        <div class="journey-list">
+          <div class="journey-step">
+            <span class="journey-num">1</span>
+            <p class="journey-text">
+              La persona escribe <span class="mono-inline">tudominio.com</span> (<strong>Dominio</strong>).
+            </p>
+          </div>
+
+          <div class="journey-step">
+            <span class="journey-num">2</span>
+            <p class="journey-text">
+              El navegador consulta la dirección exacta (<strong>DNS</strong>).
+            </p>
+          </div>
+
+          <div class="journey-step">
+            <span class="journey-num">3</span>
+            <p class="journey-text">
+              El servidor entrega los archivos (<strong>Hosting</strong>).
+            </p>
+          </div>
+
+          <div class="journey-step journey-step--final">
+            <span class="journey-num">4</span>
+            <p class="journey-text">
+              La web carga en pantalla.
+            </p>
+          </div>
+        </div>
+
+        <div class="save-note">
+          Si vas a contratar, guardá esta placa para saber qué estás pagando en cada renovación.
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 07 / 07 — CIERRE / CTA ==================== -->
+    <section class="slide" data-slide="07">
+      <header class="slide__header">
+        <img class="brand-logo" src="../../assets/logos/logo.png" alt="PlayComun" />
+        <span class="slide__index"><strong>07</strong> / 07</span>
+      </header>
+
+      <div class="slide__content">
+        <div class="closing-wrap">
+          <div class="closing-rule"></div>
+
+          <h2 class="closing-title">
+            ¿Tenés el dominio vencido, el DNS mal apuntado o no sabés dónde quedó tu hosting?
+          </h2>
+
+          <div class="closing-body-card">
+            Muchos sitios se caen o no aparecen en Google por no tener ordenados estos tres datos. Si querés que revisemos cómo está configurada tu web hoy, escribinos por mensaje privado con tu dominio y te decimos qué revisar primero.
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+</body>
+</html>

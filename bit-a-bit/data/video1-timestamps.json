@@ -1,0 +1,944 @@
+{
+  "totalDurationSec": 48,
+  "totalFrames": 2880,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 4.8,
+      "startFrame": 0,
+      "endFrame": 288,
+      "text": "¿Querés generar un número aleatorio del uno al diez en Java sin caer en errores de rango?",
+      "words": [
+        {
+          "w": "¿Querés",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "generar",
+          "startSec": 0.36,
+          "endSec": 0.56,
+          "startFrame": 22,
+          "endFrame": 34
+        },
+        {
+          "w": "un",
+          "startSec": 0.64,
+          "endSec": 0.72,
+          "startFrame": 38,
+          "endFrame": 43
+        },
+        {
+          "w": "número",
+          "startSec": 0.76,
+          "endSec": 1.04,
+          "startFrame": 46,
+          "endFrame": 62
+        },
+        {
+          "w": "aleatorio",
+          "startSec": 1.12,
+          "endSec": 1.6,
+          "startFrame": 67,
+          "endFrame": 96
+        },
+        {
+          "w": "del",
+          "startSec": 1.68,
+          "endSec": 1.84,
+          "startFrame": 101,
+          "endFrame": 110
+        },
+        {
+          "w": "uno",
+          "startSec": 1.92,
+          "endSec": 2,
+          "startFrame": 115,
+          "endFrame": 120
+        },
+        {
+          "w": "al",
+          "startSec": 2.08,
+          "endSec": 2.24,
+          "startFrame": 125,
+          "endFrame": 134
+        },
+        {
+          "w": "diez",
+          "startSec": 2.32,
+          "endSec": 2.48,
+          "startFrame": 139,
+          "endFrame": 149
+        },
+        {
+          "w": "en",
+          "startSec": 2.56,
+          "endSec": 2.72,
+          "startFrame": 154,
+          "endFrame": 163
+        },
+        {
+          "w": "Java",
+          "startSec": 2.8,
+          "endSec": 3.12,
+          "startFrame": 168,
+          "endFrame": 187
+        },
+        {
+          "w": "sin",
+          "startSec": 3.28,
+          "endSec": 3.52,
+          "startFrame": 197,
+          "endFrame": 211
+        },
+        {
+          "w": "caer",
+          "startSec": 3.6,
+          "endSec": 3.84,
+          "startFrame": 216,
+          "endFrame": 230
+        },
+        {
+          "w": "en",
+          "startSec": 3.88,
+          "endSec": 3.92,
+          "startFrame": 233,
+          "endFrame": 235
+        },
+        {
+          "w": "errores",
+          "startSec": 4.04,
+          "endSec": 4.24,
+          "startFrame": 242,
+          "endFrame": 254
+        },
+        {
+          "w": "de",
+          "startSec": 4.32,
+          "endSec": 4.36,
+          "startFrame": 259,
+          "endFrame": 262
+        },
+        {
+          "w": "rango?",
+          "startSec": 4.4,
+          "endSec": 4.8,
+          "startFrame": 264,
+          "endFrame": 288
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.28,
+      "endSec": 8.48,
+      "startFrame": 317,
+      "endFrame": 509,
+      "text": "Mirá cómo hacerlo bien con java punto util punto Random.",
+      "words": [
+        {
+          "w": "Mirá",
+          "startSec": 5.28,
+          "endSec": 5.44,
+          "startFrame": 317,
+          "endFrame": 326
+        },
+        {
+          "w": "cómo",
+          "startSec": 5.493,
+          "endSec": 5.6,
+          "startFrame": 330,
+          "endFrame": 336
+        },
+        {
+          "w": "hacerlo",
+          "startSec": 5.68,
+          "endSec": 5.92,
+          "startFrame": 341,
+          "endFrame": 355
+        },
+        {
+          "w": "bien",
+          "startSec": 6,
+          "endSec": 6.24,
+          "startFrame": 360,
+          "endFrame": 374
+        },
+        {
+          "w": "con",
+          "startSec": 6.32,
+          "endSec": 6.48,
+          "startFrame": 379,
+          "endFrame": 389
+        },
+        {
+          "w": "java",
+          "startSec": 6.56,
+          "endSec": 6.88,
+          "startFrame": 394,
+          "endFrame": 413
+        },
+        {
+          "w": "punto",
+          "startSec": 6.96,
+          "endSec": 7.12,
+          "startFrame": 418,
+          "endFrame": 427
+        },
+        {
+          "w": "util",
+          "startSec": 7.28,
+          "endSec": 7.68,
+          "startFrame": 437,
+          "endFrame": 461
+        },
+        {
+          "w": "punto",
+          "startSec": 7.733,
+          "endSec": 7.84,
+          "startFrame": 464,
+          "endFrame": 470
+        },
+        {
+          "w": "Random.",
+          "startSec": 8,
+          "endSec": 8.48,
+          "startFrame": 480,
+          "endFrame": 509
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 8.96,
+      "endSec": 16.68,
+      "startFrame": 538,
+      "endFrame": 1001,
+      "text": "Primero importamos Random y creamos la instancia. Detalle senior: reutilizala, no crees un new Random dentro de cada bucle.",
+      "words": [
+        {
+          "w": "Primero",
+          "startSec": 8.96,
+          "endSec": 9.28,
+          "startFrame": 538,
+          "endFrame": 557
+        },
+        {
+          "w": "importamos",
+          "startSec": 9.44,
+          "endSec": 9.84,
+          "startFrame": 566,
+          "endFrame": 590
+        },
+        {
+          "w": "Random",
+          "startSec": 9.92,
+          "endSec": 10.32,
+          "startFrame": 595,
+          "endFrame": 619
+        },
+        {
+          "w": "y",
+          "startSec": 10.4,
+          "endSec": 10.48,
+          "startFrame": 624,
+          "endFrame": 629
+        },
+        {
+          "w": "creamos",
+          "startSec": 10.56,
+          "endSec": 10.8,
+          "startFrame": 634,
+          "endFrame": 648
+        },
+        {
+          "w": "la",
+          "startSec": 10.88,
+          "endSec": 10.92,
+          "startFrame": 653,
+          "endFrame": 655
+        },
+        {
+          "w": "instancia.",
+          "startSec": 10.96,
+          "endSec": 11.64,
+          "startFrame": 658,
+          "endFrame": 698
+        },
+        {
+          "w": "Detalle",
+          "startSec": 11.84,
+          "endSec": 12.16,
+          "startFrame": 710,
+          "endFrame": 730
+        },
+        {
+          "w": "senior:",
+          "startSec": 12.24,
+          "endSec": 12.88,
+          "startFrame": 734,
+          "endFrame": 773
+        },
+        {
+          "w": "reutilizala,",
+          "startSec": 12.96,
+          "endSec": 13.92,
+          "startFrame": 778,
+          "endFrame": 835
+        },
+        {
+          "w": "no",
+          "startSec": 14,
+          "endSec": 14.16,
+          "startFrame": 840,
+          "endFrame": 850
+        },
+        {
+          "w": "crees",
+          "startSec": 14.24,
+          "endSec": 14.56,
+          "startFrame": 854,
+          "endFrame": 874
+        },
+        {
+          "w": "un",
+          "startSec": 14.64,
+          "endSec": 14.72,
+          "startFrame": 878,
+          "endFrame": 883
+        },
+        {
+          "w": "new",
+          "startSec": 14.84,
+          "endSec": 14.96,
+          "startFrame": 890,
+          "endFrame": 898
+        },
+        {
+          "w": "Random",
+          "startSec": 15.16,
+          "endSec": 15.36,
+          "startFrame": 910,
+          "endFrame": 922
+        },
+        {
+          "w": "dentro",
+          "startSec": 15.44,
+          "endSec": 15.68,
+          "startFrame": 926,
+          "endFrame": 941
+        },
+        {
+          "w": "de",
+          "startSec": 15.76,
+          "endSec": 15.8,
+          "startFrame": 946,
+          "endFrame": 948
+        },
+        {
+          "w": "cada",
+          "startSec": 15.84,
+          "endSec": 16,
+          "startFrame": 950,
+          "endFrame": 960
+        },
+        {
+          "w": "bucle.",
+          "startSec": 16.08,
+          "endSec": 16.68,
+          "startFrame": 965,
+          "endFrame": 1001
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 16.96,
+      "endSec": 26.84,
+      "startFrame": 1018,
+      "endFrame": 1610,
+      "text": "Ahora la línea clave: si escribís random punto nextInt de diez, el límite superior es exclusivo, así que devuelve de cero a nueve, nunca el diez.",
+      "words": [
+        {
+          "w": "Ahora",
+          "startSec": 16.96,
+          "endSec": 17.28,
+          "startFrame": 1018,
+          "endFrame": 1037
+        },
+        {
+          "w": "la",
+          "startSec": 17.32,
+          "endSec": 17.36,
+          "startFrame": 1039,
+          "endFrame": 1042
+        },
+        {
+          "w": "línea",
+          "startSec": 17.44,
+          "endSec": 17.68,
+          "startFrame": 1046,
+          "endFrame": 1061
+        },
+        {
+          "w": "clave:",
+          "startSec": 17.76,
+          "endSec": 18.48,
+          "startFrame": 1066,
+          "endFrame": 1109
+        },
+        {
+          "w": "si",
+          "startSec": 18.52,
+          "endSec": 18.56,
+          "startFrame": 1111,
+          "endFrame": 1114
+        },
+        {
+          "w": "escribís",
+          "startSec": 18.64,
+          "endSec": 19.04,
+          "startFrame": 1118,
+          "endFrame": 1142
+        },
+        {
+          "w": "random",
+          "startSec": 19.28,
+          "endSec": 19.68,
+          "startFrame": 1157,
+          "endFrame": 1181
+        },
+        {
+          "w": "punto",
+          "startSec": 19.76,
+          "endSec": 20,
+          "startFrame": 1186,
+          "endFrame": 1200
+        },
+        {
+          "w": "nextInt",
+          "startSec": 20.24,
+          "endSec": 20.88,
+          "startFrame": 1214,
+          "endFrame": 1253
+        },
+        {
+          "w": "de",
+          "startSec": 20.96,
+          "endSec": 21.04,
+          "startFrame": 1258,
+          "endFrame": 1262
+        },
+        {
+          "w": "diez,",
+          "startSec": 21.12,
+          "endSec": 21.76,
+          "startFrame": 1267,
+          "endFrame": 1306
+        },
+        {
+          "w": "el",
+          "startSec": 21.84,
+          "endSec": 21.92,
+          "startFrame": 1310,
+          "endFrame": 1315
+        },
+        {
+          "w": "límite",
+          "startSec": 22,
+          "endSec": 22.24,
+          "startFrame": 1320,
+          "endFrame": 1334
+        },
+        {
+          "w": "superior",
+          "startSec": 22.32,
+          "endSec": 22.72,
+          "startFrame": 1339,
+          "endFrame": 1363
+        },
+        {
+          "w": "es",
+          "startSec": 22.8,
+          "endSec": 22.88,
+          "startFrame": 1368,
+          "endFrame": 1373
+        },
+        {
+          "w": "exclusivo,",
+          "startSec": 22.96,
+          "endSec": 23.84,
+          "startFrame": 1378,
+          "endFrame": 1430
+        },
+        {
+          "w": "así",
+          "startSec": 23.92,
+          "endSec": 24.04,
+          "startFrame": 1435,
+          "endFrame": 1442
+        },
+        {
+          "w": "que",
+          "startSec": 24.08,
+          "endSec": 24.16,
+          "startFrame": 1445,
+          "endFrame": 1450
+        },
+        {
+          "w": "devuelve",
+          "startSec": 24.24,
+          "endSec": 24.56,
+          "startFrame": 1454,
+          "endFrame": 1474
+        },
+        {
+          "w": "de",
+          "startSec": 24.6,
+          "endSec": 24.64,
+          "startFrame": 1476,
+          "endFrame": 1478
+        },
+        {
+          "w": "cero",
+          "startSec": 24.8,
+          "endSec": 24.96,
+          "startFrame": 1488,
+          "endFrame": 1498
+        },
+        {
+          "w": "a",
+          "startSec": 25.12,
+          "endSec": 25.28,
+          "startFrame": 1507,
+          "endFrame": 1517
+        },
+        {
+          "w": "nueve,",
+          "startSec": 25.32,
+          "endSec": 25.84,
+          "startFrame": 1519,
+          "endFrame": 1550
+        },
+        {
+          "w": "nunca",
+          "startSec": 25.88,
+          "endSec": 26.16,
+          "startFrame": 1553,
+          "endFrame": 1570
+        },
+        {
+          "w": "el",
+          "startSec": 26.2,
+          "endSec": 26.24,
+          "startFrame": 1572,
+          "endFrame": 1574
+        },
+        {
+          "w": "diez.",
+          "startSec": 26.32,
+          "endSec": 26.84,
+          "startFrame": 1579,
+          "endFrame": 1610
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 27.04,
+      "endSec": 40,
+      "startFrame": 1622,
+      "endFrame": 2400,
+      "text": "Por eso sumamos uno: nextInt de diez más uno. Así obtenés del uno al diez, ambos incluidos. Y si tu app tiene múltiples hilos, usá ThreadLocalRandom; para tokens de seguridad, SecureRandom.",
+      "words": [
+        {
+          "w": "Por",
+          "startSec": 27.04,
+          "endSec": 27.12,
+          "startFrame": 1622,
+          "endFrame": 1627
+        },
+        {
+          "w": "eso",
+          "startSec": 27.2,
+          "endSec": 27.36,
+          "startFrame": 1632,
+          "endFrame": 1642
+        },
+        {
+          "w": "sumamos",
+          "startSec": 27.44,
+          "endSec": 27.76,
+          "startFrame": 1646,
+          "endFrame": 1666
+        },
+        {
+          "w": "uno:",
+          "startSec": 27.84,
+          "endSec": 28.4,
+          "startFrame": 1670,
+          "endFrame": 1704
+        },
+        {
+          "w": "nextInt",
+          "startSec": 28.48,
+          "endSec": 29.12,
+          "startFrame": 1709,
+          "endFrame": 1747
+        },
+        {
+          "w": "de",
+          "startSec": 29.2,
+          "endSec": 29.28,
+          "startFrame": 1752,
+          "endFrame": 1757
+        },
+        {
+          "w": "diez",
+          "startSec": 29.36,
+          "endSec": 29.6,
+          "startFrame": 1762,
+          "endFrame": 1776
+        },
+        {
+          "w": "más",
+          "startSec": 29.84,
+          "endSec": 30.08,
+          "startFrame": 1790,
+          "endFrame": 1805
+        },
+        {
+          "w": "uno.",
+          "startSec": 30.16,
+          "endSec": 30.72,
+          "startFrame": 1810,
+          "endFrame": 1843
+        },
+        {
+          "w": "Así",
+          "startSec": 30.8,
+          "endSec": 30.92,
+          "startFrame": 1848,
+          "endFrame": 1855
+        },
+        {
+          "w": "obtenés",
+          "startSec": 30.96,
+          "endSec": 31.28,
+          "startFrame": 1858,
+          "endFrame": 1877
+        },
+        {
+          "w": "del",
+          "startSec": 31.36,
+          "endSec": 31.44,
+          "startFrame": 1882,
+          "endFrame": 1886
+        },
+        {
+          "w": "uno",
+          "startSec": 31.52,
+          "endSec": 31.6,
+          "startFrame": 1891,
+          "endFrame": 1896
+        },
+        {
+          "w": "al",
+          "startSec": 31.68,
+          "endSec": 31.76,
+          "startFrame": 1901,
+          "endFrame": 1906
+        },
+        {
+          "w": "diez,",
+          "startSec": 31.84,
+          "endSec": 32.24,
+          "startFrame": 1910,
+          "endFrame": 1934
+        },
+        {
+          "w": "ambos",
+          "startSec": 32.36,
+          "endSec": 32.56,
+          "startFrame": 1942,
+          "endFrame": 1954
+        },
+        {
+          "w": "incluidos.",
+          "startSec": 32.64,
+          "endSec": 33.68,
+          "startFrame": 1958,
+          "endFrame": 2021
+        },
+        {
+          "w": "Y",
+          "startSec": 33.707,
+          "endSec": 33.733,
+          "startFrame": 2022,
+          "endFrame": 2024
+        },
+        {
+          "w": "si",
+          "startSec": 33.76,
+          "endSec": 33.84,
+          "startFrame": 2026,
+          "endFrame": 2030
+        },
+        {
+          "w": "tu",
+          "startSec": 33.92,
+          "endSec": 34,
+          "startFrame": 2035,
+          "endFrame": 2040
+        },
+        {
+          "w": "app",
+          "startSec": 34.08,
+          "endSec": 34.16,
+          "startFrame": 2045,
+          "endFrame": 2050
+        },
+        {
+          "w": "tiene",
+          "startSec": 34.2,
+          "endSec": 34.4,
+          "startFrame": 2052,
+          "endFrame": 2064
+        },
+        {
+          "w": "múltiples",
+          "startSec": 34.48,
+          "endSec": 34.88,
+          "startFrame": 2069,
+          "endFrame": 2093
+        },
+        {
+          "w": "hilos,",
+          "startSec": 35,
+          "endSec": 35.36,
+          "startFrame": 2100,
+          "endFrame": 2122
+        },
+        {
+          "w": "usá",
+          "startSec": 35.44,
+          "endSec": 35.6,
+          "startFrame": 2126,
+          "endFrame": 2136
+        },
+        {
+          "w": "ThreadLocalRandom;",
+          "startSec": 35.84,
+          "endSec": 37.28,
+          "startFrame": 2150,
+          "endFrame": 2237
+        },
+        {
+          "w": "para",
+          "startSec": 37.36,
+          "endSec": 37.44,
+          "startFrame": 2242,
+          "endFrame": 2246
+        },
+        {
+          "w": "tokens",
+          "startSec": 37.6,
+          "endSec": 37.76,
+          "startFrame": 2256,
+          "endFrame": 2266
+        },
+        {
+          "w": "de",
+          "startSec": 37.8,
+          "endSec": 37.84,
+          "startFrame": 2268,
+          "endFrame": 2270
+        },
+        {
+          "w": "seguridad,",
+          "startSec": 37.92,
+          "endSec": 38.64,
+          "startFrame": 2275,
+          "endFrame": 2318
+        },
+        {
+          "w": "SecureRandom.",
+          "startSec": 38.88,
+          "endSec": 40,
+          "startFrame": 2333,
+          "endFrame": 2400
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 40.04,
+      "endSec": 44.72,
+      "startFrame": 2402,
+      "endFrame": 2683,
+      "text": "Al ejecutarlo en consola salen valores reales: siete, tres, diez.",
+      "words": [
+        {
+          "w": "Al",
+          "startSec": 40.04,
+          "endSec": 40.08,
+          "startFrame": 2402,
+          "endFrame": 2405
+        },
+        {
+          "w": "ejecutarlo",
+          "startSec": 40.12,
+          "endSec": 40.56,
+          "startFrame": 2407,
+          "endFrame": 2434
+        },
+        {
+          "w": "en",
+          "startSec": 40.6,
+          "endSec": 40.64,
+          "startFrame": 2436,
+          "endFrame": 2438
+        },
+        {
+          "w": "consola",
+          "startSec": 40.72,
+          "endSec": 41.12,
+          "startFrame": 2443,
+          "endFrame": 2467
+        },
+        {
+          "w": "salen",
+          "startSec": 41.2,
+          "endSec": 41.44,
+          "startFrame": 2472,
+          "endFrame": 2486
+        },
+        {
+          "w": "valores",
+          "startSec": 41.52,
+          "endSec": 41.76,
+          "startFrame": 2491,
+          "endFrame": 2506
+        },
+        {
+          "w": "reales:",
+          "startSec": 41.84,
+          "endSec": 42.64,
+          "startFrame": 2510,
+          "endFrame": 2558
+        },
+        {
+          "w": "siete,",
+          "startSec": 42.747,
+          "endSec": 43.28,
+          "startFrame": 2565,
+          "endFrame": 2597
+        },
+        {
+          "w": "tres,",
+          "startSec": 43.48,
+          "endSec": 43.92,
+          "startFrame": 2609,
+          "endFrame": 2635
+        },
+        {
+          "w": "diez.",
+          "startSec": 44,
+          "endSec": 44.72,
+          "startFrame": 2640,
+          "endFrame": 2683
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 44.84,
+      "endSec": 48,
+      "startFrame": 2690,
+      "endFrame": 2880,
+      "text": "Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Guardalo",
+          "startSec": 44.84,
+          "endSec": 45.12,
+          "startFrame": 2690,
+          "endFrame": 2707
+        },
+        {
+          "w": "para",
+          "startSec": 45.2,
+          "endSec": 45.28,
+          "startFrame": 2712,
+          "endFrame": 2717
+        },
+        {
+          "w": "cuando",
+          "startSec": 45.32,
+          "endSec": 45.44,
+          "startFrame": 2719,
+          "endFrame": 2726
+        },
+        {
+          "w": "te",
+          "startSec": 45.52,
+          "endSec": 45.6,
+          "startFrame": 2731,
+          "endFrame": 2736
+        },
+        {
+          "w": "toque",
+          "startSec": 45.68,
+          "endSec": 45.84,
+          "startFrame": 2741,
+          "endFrame": 2750
+        },
+        {
+          "w": "codear",
+          "startSec": 45.96,
+          "endSec": 46.32,
+          "startFrame": 2758,
+          "endFrame": 2779
+        },
+        {
+          "w": "y",
+          "startSec": 46.4,
+          "endSec": 46.44,
+          "startFrame": 2784,
+          "endFrame": 2786
+        },
+        {
+          "w": "seguime",
+          "startSec": 46.48,
+          "endSec": 46.96,
+          "startFrame": 2789,
+          "endFrame": 2818
+        },
+        {
+          "w": "para",
+          "startSec": 47.04,
+          "endSec": 47.12,
+          "startFrame": 2822,
+          "endFrame": 2827
+        },
+        {
+          "w": "más",
+          "startSec": 47.2,
+          "endSec": 47.36,
+          "startFrame": 2832,
+          "endFrame": 2842
+        },
+        {
+          "w": "código.",
+          "startSec": 47.4,
+          "endSec": 48,
+          "startFrame": 2844,
+          "endFrame": 2880
+        }
+      ]
+    }
+  ]
+}

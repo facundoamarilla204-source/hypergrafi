@@ -1,0 +1,878 @@
+{
+  "totalDurationSec": 40.32,
+  "totalFrames": 2419,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 4.8,
+      "startFrame": 0,
+      "endFrame": 288,
+      "text": "¿Para qué sirve un condicional if en Java y cómo escribirlo sin ensuciar tu código?",
+      "words": [
+        {
+          "w": "¿Para",
+          "startSec": 0,
+          "endSec": 0.2,
+          "startFrame": 0,
+          "endFrame": 12
+        },
+        {
+          "w": "qué",
+          "startSec": 0.24,
+          "endSec": 0.4,
+          "startFrame": 14,
+          "endFrame": 24
+        },
+        {
+          "w": "sirve",
+          "startSec": 0.44,
+          "endSec": 0.72,
+          "startFrame": 26,
+          "endFrame": 43
+        },
+        {
+          "w": "un",
+          "startSec": 0.76,
+          "endSec": 0.8,
+          "startFrame": 46,
+          "endFrame": 48
+        },
+        {
+          "w": "condicional",
+          "startSec": 0.92,
+          "endSec": 1.36,
+          "startFrame": 55,
+          "endFrame": 82
+        },
+        {
+          "w": "if",
+          "startSec": 1.52,
+          "endSec": 1.76,
+          "startFrame": 91,
+          "endFrame": 106
+        },
+        {
+          "w": "en",
+          "startSec": 1.84,
+          "endSec": 1.92,
+          "startFrame": 110,
+          "endFrame": 115
+        },
+        {
+          "w": "Java",
+          "startSec": 2,
+          "endSec": 2.32,
+          "startFrame": 120,
+          "endFrame": 139
+        },
+        {
+          "w": "y",
+          "startSec": 2.48,
+          "endSec": 2.56,
+          "startFrame": 149,
+          "endFrame": 154
+        },
+        {
+          "w": "cómo",
+          "startSec": 2.72,
+          "endSec": 2.88,
+          "startFrame": 163,
+          "endFrame": 173
+        },
+        {
+          "w": "escribirlo",
+          "startSec": 2.96,
+          "endSec": 3.52,
+          "startFrame": 178,
+          "endFrame": 211
+        },
+        {
+          "w": "sin",
+          "startSec": 3.6,
+          "endSec": 3.76,
+          "startFrame": 216,
+          "endFrame": 226
+        },
+        {
+          "w": "ensuciar",
+          "startSec": 3.84,
+          "endSec": 4.24,
+          "startFrame": 230,
+          "endFrame": 254
+        },
+        {
+          "w": "tu",
+          "startSec": 4.28,
+          "endSec": 4.32,
+          "startFrame": 257,
+          "endFrame": 259
+        },
+        {
+          "w": "código?",
+          "startSec": 4.4,
+          "endSec": 4.8,
+          "startFrame": 264,
+          "endFrame": 288
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.52,
+      "endSec": 13.28,
+      "startFrame": 331,
+      "endFrame": 797,
+      "text": "Un if evalúa una condición booleana, es decir, si algo es verdadero o falso, para que tu programa pueda tomar decisiones en tiempo real.",
+      "words": [
+        {
+          "w": "Un",
+          "startSec": 5.52,
+          "endSec": 5.68,
+          "startFrame": 331,
+          "endFrame": 341
+        },
+        {
+          "w": "if",
+          "startSec": 5.76,
+          "endSec": 6.08,
+          "startFrame": 346,
+          "endFrame": 365
+        },
+        {
+          "w": "evalúa",
+          "startSec": 6.16,
+          "endSec": 6.56,
+          "startFrame": 370,
+          "endFrame": 394
+        },
+        {
+          "w": "una",
+          "startSec": 6.64,
+          "endSec": 6.72,
+          "startFrame": 398,
+          "endFrame": 403
+        },
+        {
+          "w": "condición",
+          "startSec": 6.8,
+          "endSec": 7.2,
+          "startFrame": 408,
+          "endFrame": 432
+        },
+        {
+          "w": "booleana,",
+          "startSec": 7.44,
+          "endSec": 7.92,
+          "startFrame": 446,
+          "endFrame": 475
+        },
+        {
+          "w": "es",
+          "startSec": 7.96,
+          "endSec": 8,
+          "startFrame": 478,
+          "endFrame": 480
+        },
+        {
+          "w": "decir,",
+          "startSec": 8.08,
+          "endSec": 8.48,
+          "startFrame": 485,
+          "endFrame": 509
+        },
+        {
+          "w": "si",
+          "startSec": 8.56,
+          "endSec": 8.64,
+          "startFrame": 514,
+          "endFrame": 518
+        },
+        {
+          "w": "algo",
+          "startSec": 8.72,
+          "endSec": 8.88,
+          "startFrame": 523,
+          "endFrame": 533
+        },
+        {
+          "w": "es",
+          "startSec": 8.92,
+          "endSec": 8.96,
+          "startFrame": 535,
+          "endFrame": 538
+        },
+        {
+          "w": "verdadero",
+          "startSec": 9.04,
+          "endSec": 9.52,
+          "startFrame": 542,
+          "endFrame": 571
+        },
+        {
+          "w": "o",
+          "startSec": 9.68,
+          "endSec": 9.76,
+          "startFrame": 581,
+          "endFrame": 586
+        },
+        {
+          "w": "falso,",
+          "startSec": 9.84,
+          "endSec": 10.48,
+          "startFrame": 590,
+          "endFrame": 629
+        },
+        {
+          "w": "para",
+          "startSec": 10.56,
+          "endSec": 10.64,
+          "startFrame": 634,
+          "endFrame": 638
+        },
+        {
+          "w": "que",
+          "startSec": 10.72,
+          "endSec": 10.76,
+          "startFrame": 643,
+          "endFrame": 646
+        },
+        {
+          "w": "tu",
+          "startSec": 10.8,
+          "endSec": 10.88,
+          "startFrame": 648,
+          "endFrame": 653
+        },
+        {
+          "w": "programa",
+          "startSec": 10.96,
+          "endSec": 11.36,
+          "startFrame": 658,
+          "endFrame": 682
+        },
+        {
+          "w": "pueda",
+          "startSec": 11.44,
+          "endSec": 11.6,
+          "startFrame": 686,
+          "endFrame": 696
+        },
+        {
+          "w": "tomar",
+          "startSec": 11.68,
+          "endSec": 11.92,
+          "startFrame": 701,
+          "endFrame": 715
+        },
+        {
+          "w": "decisiones",
+          "startSec": 12.16,
+          "endSec": 12.48,
+          "startFrame": 730,
+          "endFrame": 749
+        },
+        {
+          "w": "en",
+          "startSec": 12.56,
+          "endSec": 12.64,
+          "startFrame": 754,
+          "endFrame": 758
+        },
+        {
+          "w": "tiempo",
+          "startSec": 12.68,
+          "endSec": 12.88,
+          "startFrame": 761,
+          "endFrame": 773
+        },
+        {
+          "w": "real.",
+          "startSec": 12.96,
+          "endSec": 13.28,
+          "startFrame": 778,
+          "endFrame": 797
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 13.92,
+      "endSec": 19.52,
+      "startFrame": 835,
+      "endFrame": 1171,
+      "text": "El problema empieza cuando metés un if adentro de otro y armás una escalera difícil de leer y mantener.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 13.92,
+          "endSec": 14,
+          "startFrame": 835,
+          "endFrame": 840
+        },
+        {
+          "w": "problema",
+          "startSec": 14.08,
+          "endSec": 14.4,
+          "startFrame": 845,
+          "endFrame": 864
+        },
+        {
+          "w": "empieza",
+          "startSec": 14.48,
+          "endSec": 14.8,
+          "startFrame": 869,
+          "endFrame": 888
+        },
+        {
+          "w": "cuando",
+          "startSec": 14.88,
+          "endSec": 15.04,
+          "startFrame": 893,
+          "endFrame": 902
+        },
+        {
+          "w": "metés",
+          "startSec": 15.12,
+          "endSec": 15.36,
+          "startFrame": 907,
+          "endFrame": 922
+        },
+        {
+          "w": "un",
+          "startSec": 15.44,
+          "endSec": 15.52,
+          "startFrame": 926,
+          "endFrame": 931
+        },
+        {
+          "w": "if",
+          "startSec": 15.68,
+          "endSec": 15.92,
+          "startFrame": 941,
+          "endFrame": 955
+        },
+        {
+          "w": "adentro",
+          "startSec": 16,
+          "endSec": 16.4,
+          "startFrame": 960,
+          "endFrame": 984
+        },
+        {
+          "w": "de",
+          "startSec": 16.44,
+          "endSec": 16.48,
+          "startFrame": 986,
+          "endFrame": 989
+        },
+        {
+          "w": "otro",
+          "startSec": 16.56,
+          "endSec": 16.88,
+          "startFrame": 994,
+          "endFrame": 1013
+        },
+        {
+          "w": "y",
+          "startSec": 17.04,
+          "endSec": 17.12,
+          "startFrame": 1022,
+          "endFrame": 1027
+        },
+        {
+          "w": "armás",
+          "startSec": 17.2,
+          "endSec": 17.36,
+          "startFrame": 1032,
+          "endFrame": 1042
+        },
+        {
+          "w": "una",
+          "startSec": 17.44,
+          "endSec": 17.52,
+          "startFrame": 1046,
+          "endFrame": 1051
+        },
+        {
+          "w": "escalera",
+          "startSec": 17.64,
+          "endSec": 17.92,
+          "startFrame": 1058,
+          "endFrame": 1075
+        },
+        {
+          "w": "difícil",
+          "startSec": 18.04,
+          "endSec": 18.48,
+          "startFrame": 1082,
+          "endFrame": 1109
+        },
+        {
+          "w": "de",
+          "startSec": 18.52,
+          "endSec": 18.56,
+          "startFrame": 1111,
+          "endFrame": 1114
+        },
+        {
+          "w": "leer",
+          "startSec": 18.64,
+          "endSec": 18.88,
+          "startFrame": 1118,
+          "endFrame": 1133
+        },
+        {
+          "w": "y",
+          "startSec": 18.92,
+          "endSec": 18.96,
+          "startFrame": 1135,
+          "endFrame": 1138
+        },
+        {
+          "w": "mantener.",
+          "startSec": 19.08,
+          "endSec": 19.52,
+          "startFrame": 1145,
+          "endFrame": 1171
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 20.16,
+      "endSec": 27.92,
+      "startFrame": 1210,
+      "endFrame": 1675,
+      "text": "En producción aplicamos retorno temprano con cláusulas de guarda: primero descartás los casos inválidos y salís de inmediato con return.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 20.16,
+          "endSec": 20.24,
+          "startFrame": 1210,
+          "endFrame": 1214
+        },
+        {
+          "w": "producción",
+          "startSec": 20.36,
+          "endSec": 20.8,
+          "startFrame": 1222,
+          "endFrame": 1248
+        },
+        {
+          "w": "aplicamos",
+          "startSec": 20.88,
+          "endSec": 21.28,
+          "startFrame": 1253,
+          "endFrame": 1277
+        },
+        {
+          "w": "retorno",
+          "startSec": 21.48,
+          "endSec": 21.68,
+          "startFrame": 1289,
+          "endFrame": 1301
+        },
+        {
+          "w": "temprano",
+          "startSec": 21.76,
+          "endSec": 22.16,
+          "startFrame": 1306,
+          "endFrame": 1330
+        },
+        {
+          "w": "con",
+          "startSec": 22.24,
+          "endSec": 22.32,
+          "startFrame": 1334,
+          "endFrame": 1339
+        },
+        {
+          "w": "cláusulas",
+          "startSec": 22.4,
+          "endSec": 22.8,
+          "startFrame": 1344,
+          "endFrame": 1368
+        },
+        {
+          "w": "de",
+          "startSec": 22.84,
+          "endSec": 22.88,
+          "startFrame": 1370,
+          "endFrame": 1373
+        },
+        {
+          "w": "guarda:",
+          "startSec": 22.96,
+          "endSec": 23.68,
+          "startFrame": 1378,
+          "endFrame": 1421
+        },
+        {
+          "w": "primero",
+          "startSec": 23.76,
+          "endSec": 24.08,
+          "startFrame": 1426,
+          "endFrame": 1445
+        },
+        {
+          "w": "descartás",
+          "startSec": 24.24,
+          "endSec": 24.64,
+          "startFrame": 1454,
+          "endFrame": 1478
+        },
+        {
+          "w": "los",
+          "startSec": 24.72,
+          "endSec": 24.8,
+          "startFrame": 1483,
+          "endFrame": 1488
+        },
+        {
+          "w": "casos",
+          "startSec": 24.88,
+          "endSec": 25.12,
+          "startFrame": 1493,
+          "endFrame": 1507
+        },
+        {
+          "w": "inválidos",
+          "startSec": 25.24,
+          "endSec": 25.76,
+          "startFrame": 1514,
+          "endFrame": 1546
+        },
+        {
+          "w": "y",
+          "startSec": 25.8,
+          "endSec": 25.84,
+          "startFrame": 1548,
+          "endFrame": 1550
+        },
+        {
+          "w": "salís",
+          "startSec": 25.92,
+          "endSec": 26.16,
+          "startFrame": 1555,
+          "endFrame": 1570
+        },
+        {
+          "w": "de",
+          "startSec": 26.2,
+          "endSec": 26.24,
+          "startFrame": 1572,
+          "endFrame": 1574
+        },
+        {
+          "w": "inmediato",
+          "startSec": 26.32,
+          "endSec": 26.8,
+          "startFrame": 1579,
+          "endFrame": 1608
+        },
+        {
+          "w": "con",
+          "startSec": 26.88,
+          "endSec": 26.96,
+          "startFrame": 1613,
+          "endFrame": 1618
+        },
+        {
+          "w": "return.",
+          "startSec": 27.04,
+          "endSec": 27.92,
+          "startFrame": 1622,
+          "endFrame": 1675
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 28,
+      "endSec": 37.12,
+      "startFrame": 1680,
+      "endFrame": 2227,
+      "text": "Así el flujo principal queda plano, claro y directo. Y si la regla es obligatoria en tu negocio, en vez de devolver vacío, lanzá una excepción clara.",
+      "words": [
+        {
+          "w": "Así",
+          "startSec": 28,
+          "endSec": 28.32,
+          "startFrame": 1680,
+          "endFrame": 1699
+        },
+        {
+          "w": "el",
+          "startSec": 28.4,
+          "endSec": 28.48,
+          "startFrame": 1704,
+          "endFrame": 1709
+        },
+        {
+          "w": "flujo",
+          "startSec": 28.56,
+          "endSec": 28.72,
+          "startFrame": 1714,
+          "endFrame": 1723
+        },
+        {
+          "w": "principal",
+          "startSec": 28.8,
+          "endSec": 29.2,
+          "startFrame": 1728,
+          "endFrame": 1752
+        },
+        {
+          "w": "queda",
+          "startSec": 29.36,
+          "endSec": 29.52,
+          "startFrame": 1762,
+          "endFrame": 1771
+        },
+        {
+          "w": "plano,",
+          "startSec": 29.56,
+          "endSec": 30.08,
+          "startFrame": 1774,
+          "endFrame": 1805
+        },
+        {
+          "w": "claro",
+          "startSec": 30.2,
+          "endSec": 30.56,
+          "startFrame": 1812,
+          "endFrame": 1834
+        },
+        {
+          "w": "y",
+          "startSec": 30.6,
+          "endSec": 30.64,
+          "startFrame": 1836,
+          "endFrame": 1838
+        },
+        {
+          "w": "directo.",
+          "startSec": 30.84,
+          "endSec": 31.6,
+          "startFrame": 1850,
+          "endFrame": 1896
+        },
+        {
+          "w": "Y",
+          "startSec": 31.64,
+          "endSec": 31.68,
+          "startFrame": 1898,
+          "endFrame": 1901
+        },
+        {
+          "w": "si",
+          "startSec": 31.72,
+          "endSec": 31.76,
+          "startFrame": 1903,
+          "endFrame": 1906
+        },
+        {
+          "w": "la",
+          "startSec": 31.84,
+          "endSec": 31.92,
+          "startFrame": 1910,
+          "endFrame": 1915
+        },
+        {
+          "w": "regla",
+          "startSec": 32,
+          "endSec": 32.16,
+          "startFrame": 1920,
+          "endFrame": 1930
+        },
+        {
+          "w": "es",
+          "startSec": 32.24,
+          "endSec": 32.32,
+          "startFrame": 1934,
+          "endFrame": 1939
+        },
+        {
+          "w": "obligatoria",
+          "startSec": 32.36,
+          "endSec": 32.88,
+          "startFrame": 1942,
+          "endFrame": 1973
+        },
+        {
+          "w": "en",
+          "startSec": 32.92,
+          "endSec": 32.96,
+          "startFrame": 1975,
+          "endFrame": 1978
+        },
+        {
+          "w": "tu",
+          "startSec": 33,
+          "endSec": 33.04,
+          "startFrame": 1980,
+          "endFrame": 1982
+        },
+        {
+          "w": "negocio,",
+          "startSec": 33.12,
+          "endSec": 33.76,
+          "startFrame": 1987,
+          "endFrame": 2026
+        },
+        {
+          "w": "en",
+          "startSec": 33.8,
+          "endSec": 33.84,
+          "startFrame": 2028,
+          "endFrame": 2030
+        },
+        {
+          "w": "vez",
+          "startSec": 33.92,
+          "endSec": 34,
+          "startFrame": 2035,
+          "endFrame": 2040
+        },
+        {
+          "w": "de",
+          "startSec": 34.04,
+          "endSec": 34.08,
+          "startFrame": 2042,
+          "endFrame": 2045
+        },
+        {
+          "w": "devolver",
+          "startSec": 34.16,
+          "endSec": 34.48,
+          "startFrame": 2050,
+          "endFrame": 2069
+        },
+        {
+          "w": "vacío,",
+          "startSec": 34.6,
+          "endSec": 35.12,
+          "startFrame": 2076,
+          "endFrame": 2107
+        },
+        {
+          "w": "lanzá",
+          "startSec": 35.24,
+          "endSec": 35.44,
+          "startFrame": 2114,
+          "endFrame": 2126
+        },
+        {
+          "w": "una",
+          "startSec": 35.48,
+          "endSec": 35.52,
+          "startFrame": 2129,
+          "endFrame": 2131
+        },
+        {
+          "w": "excepción",
+          "startSec": 35.6,
+          "endSec": 36,
+          "startFrame": 2136,
+          "endFrame": 2160
+        },
+        {
+          "w": "clara.",
+          "startSec": 36.08,
+          "endSec": 37.12,
+          "startFrame": 2165,
+          "endFrame": 2227
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 37.2,
+      "endSec": 40.32,
+      "startFrame": 2232,
+      "endFrame": 2419,
+      "text": "Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Guardalo",
+          "startSec": 37.2,
+          "endSec": 37.52,
+          "startFrame": 2232,
+          "endFrame": 2251
+        },
+        {
+          "w": "para",
+          "startSec": 37.6,
+          "endSec": 37.68,
+          "startFrame": 2256,
+          "endFrame": 2261
+        },
+        {
+          "w": "cuando",
+          "startSec": 37.72,
+          "endSec": 37.84,
+          "startFrame": 2263,
+          "endFrame": 2270
+        },
+        {
+          "w": "te",
+          "startSec": 37.92,
+          "endSec": 38,
+          "startFrame": 2275,
+          "endFrame": 2280
+        },
+        {
+          "w": "toque",
+          "startSec": 38.08,
+          "endSec": 38.24,
+          "startFrame": 2285,
+          "endFrame": 2294
+        },
+        {
+          "w": "codear",
+          "startSec": 38.36,
+          "endSec": 38.8,
+          "startFrame": 2302,
+          "endFrame": 2328
+        },
+        {
+          "w": "y",
+          "startSec": 38.84,
+          "endSec": 38.88,
+          "startFrame": 2330,
+          "endFrame": 2333
+        },
+        {
+          "w": "seguime",
+          "startSec": 38.96,
+          "endSec": 39.36,
+          "startFrame": 2338,
+          "endFrame": 2362
+        },
+        {
+          "w": "para",
+          "startSec": 39.44,
+          "endSec": 39.52,
+          "startFrame": 2366,
+          "endFrame": 2371
+        },
+        {
+          "w": "más",
+          "startSec": 39.56,
+          "endSec": 39.68,
+          "startFrame": 2374,
+          "endFrame": 2381
+        },
+        {
+          "w": "código.",
+          "startSec": 39.76,
+          "endSec": 40.32,
+          "startFrame": 2386,
+          "endFrame": 2419
+        }
+      ]
+    }
+  ]
+}

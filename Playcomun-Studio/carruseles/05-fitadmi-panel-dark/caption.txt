@@ -1,0 +1,15 @@
+Mostrá cómo funciona FitAdmi por dentro en un gimnasio real: dashboard, clientes, membresías, asistencia, caja, app para socios, planes de entrenamiento, clases y reportes desde un solo panel.
+
+En este carrusel de 11 placas repasamos cada módulo de la plataforma con capturas reales y sin humo:
+- Dashboard general con indicadores y alertas de membresías.
+- Base de socios con buscador, filtros e importación desde Excel.
+- Planes, cuotas y control de vencimientos.
+- Seguimiento de asistencias y movimiento de caja.
+- App móvil para que el socio consulte su credencial, rutina y estado.
+- Planes de entrenamiento, clases con entrenadores y reportes por período.
+
+Si querés probar FitAdmi en tu gimnasio o centro de entrenamiento, entrá a fitadmi.com.ar o escribinos por mensaje privado contándonos cómo trabajás hoy.
+
+Desarrollado por PlayComun · playcomun.com
+
+#FitAdmi #GestionDeGimnasios #SoftwareDeportivo #PanelDeControl #Membresias #ControlDeAsistencia #Playcomun

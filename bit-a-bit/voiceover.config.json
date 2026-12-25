@@ -1,0 +1,8 @@
+{
+  "tts": {
+    "provider": "elevenlabs-cli",
+    "voiceId": "htFfPSZGJwjBv1CL0aMD",
+    "model": "eleven_v4_turbo",
+    "outputDir": "public/audio"
+  }
+}

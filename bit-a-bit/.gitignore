@@ -1,0 +1,7 @@
+node_modules/
+out/
+renders/
+.remotion/
+*.mp4
+*.png
+*.jpg

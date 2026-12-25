@@ -1,0 +1,899 @@
+{
+  "totalDurationSec": 44.88,
+  "totalFrames": 2693,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 5.04,
+      "startFrame": 0,
+      "endFrame": 302,
+      "text": "¿Para qué sirve un bucle for en Java y cuándo conviene usar índice o recorrido directo?",
+      "words": [
+        {
+          "w": "¿Para",
+          "startSec": 0,
+          "endSec": 0.16,
+          "startFrame": 0,
+          "endFrame": 10
+        },
+        {
+          "w": "qué",
+          "startSec": 0.24,
+          "endSec": 0.32,
+          "startFrame": 14,
+          "endFrame": 19
+        },
+        {
+          "w": "sirve",
+          "startSec": 0.36,
+          "endSec": 0.64,
+          "startFrame": 22,
+          "endFrame": 38
+        },
+        {
+          "w": "un",
+          "startSec": 0.68,
+          "endSec": 0.72,
+          "startFrame": 41,
+          "endFrame": 43
+        },
+        {
+          "w": "bucle",
+          "startSec": 0.8,
+          "endSec": 1.04,
+          "startFrame": 48,
+          "endFrame": 62
+        },
+        {
+          "w": "for",
+          "startSec": 1.12,
+          "endSec": 1.36,
+          "startFrame": 67,
+          "endFrame": 82
+        },
+        {
+          "w": "en",
+          "startSec": 1.44,
+          "endSec": 1.52,
+          "startFrame": 86,
+          "endFrame": 91
+        },
+        {
+          "w": "Java",
+          "startSec": 1.72,
+          "endSec": 1.92,
+          "startFrame": 103,
+          "endFrame": 115
+        },
+        {
+          "w": "y",
+          "startSec": 2.08,
+          "endSec": 2.16,
+          "startFrame": 125,
+          "endFrame": 130
+        },
+        {
+          "w": "cuándo",
+          "startSec": 2.32,
+          "endSec": 2.56,
+          "startFrame": 139,
+          "endFrame": 154
+        },
+        {
+          "w": "conviene",
+          "startSec": 2.64,
+          "endSec": 2.88,
+          "startFrame": 158,
+          "endFrame": 173
+        },
+        {
+          "w": "usar",
+          "startSec": 2.96,
+          "endSec": 3.2,
+          "startFrame": 178,
+          "endFrame": 192
+        },
+        {
+          "w": "índice",
+          "startSec": 3.36,
+          "endSec": 3.84,
+          "startFrame": 202,
+          "endFrame": 230
+        },
+        {
+          "w": "o",
+          "startSec": 3.92,
+          "endSec": 4,
+          "startFrame": 235,
+          "endFrame": 240
+        },
+        {
+          "w": "recorrido",
+          "startSec": 4.08,
+          "endSec": 4.48,
+          "startFrame": 245,
+          "endFrame": 269
+        },
+        {
+          "w": "directo?",
+          "startSec": 4.56,
+          "endSec": 5.04,
+          "startFrame": 274,
+          "endFrame": 302
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.76,
+      "endSec": 15.6,
+      "startFrame": 346,
+      "endFrame": 936,
+      "text": "Un for te permite repetir una tarea sin copiar y pegar código, y su versión clásica tiene tres partes: inicio del contador, condición para seguir y paso en cada vuelta.",
+      "words": [
+        {
+          "w": "Un",
+          "startSec": 5.76,
+          "endSec": 5.84,
+          "startFrame": 346,
+          "endFrame": 350
+        },
+        {
+          "w": "for",
+          "startSec": 5.92,
+          "endSec": 6.24,
+          "startFrame": 355,
+          "endFrame": 374
+        },
+        {
+          "w": "te",
+          "startSec": 6.32,
+          "endSec": 6.4,
+          "startFrame": 379,
+          "endFrame": 384
+        },
+        {
+          "w": "permite",
+          "startSec": 6.48,
+          "endSec": 6.8,
+          "startFrame": 389,
+          "endFrame": 408
+        },
+        {
+          "w": "repetir",
+          "startSec": 6.88,
+          "endSec": 7.2,
+          "startFrame": 413,
+          "endFrame": 432
+        },
+        {
+          "w": "una",
+          "startSec": 7.28,
+          "endSec": 7.36,
+          "startFrame": 437,
+          "endFrame": 442
+        },
+        {
+          "w": "tarea",
+          "startSec": 7.44,
+          "endSec": 7.68,
+          "startFrame": 446,
+          "endFrame": 461
+        },
+        {
+          "w": "sin",
+          "startSec": 7.84,
+          "endSec": 8,
+          "startFrame": 470,
+          "endFrame": 480
+        },
+        {
+          "w": "copiar",
+          "startSec": 8.08,
+          "endSec": 8.32,
+          "startFrame": 485,
+          "endFrame": 499
+        },
+        {
+          "w": "y",
+          "startSec": 8.4,
+          "endSec": 8.44,
+          "startFrame": 504,
+          "endFrame": 506
+        },
+        {
+          "w": "pegar",
+          "startSec": 8.48,
+          "endSec": 8.64,
+          "startFrame": 509,
+          "endFrame": 518
+        },
+        {
+          "w": "código,",
+          "startSec": 8.8,
+          "endSec": 9.36,
+          "startFrame": 528,
+          "endFrame": 562
+        },
+        {
+          "w": "y",
+          "startSec": 9.4,
+          "endSec": 9.44,
+          "startFrame": 564,
+          "endFrame": 566
+        },
+        {
+          "w": "su",
+          "startSec": 9.48,
+          "endSec": 9.52,
+          "startFrame": 569,
+          "endFrame": 571
+        },
+        {
+          "w": "versión",
+          "startSec": 9.6,
+          "endSec": 9.84,
+          "startFrame": 576,
+          "endFrame": 590
+        },
+        {
+          "w": "clásica",
+          "startSec": 9.92,
+          "endSec": 10.32,
+          "startFrame": 595,
+          "endFrame": 619
+        },
+        {
+          "w": "tiene",
+          "startSec": 10.4,
+          "endSec": 10.56,
+          "startFrame": 624,
+          "endFrame": 634
+        },
+        {
+          "w": "tres",
+          "startSec": 10.72,
+          "endSec": 10.88,
+          "startFrame": 643,
+          "endFrame": 653
+        },
+        {
+          "w": "partes:",
+          "startSec": 10.96,
+          "endSec": 11.76,
+          "startFrame": 658,
+          "endFrame": 706
+        },
+        {
+          "w": "inicio",
+          "startSec": 11.84,
+          "endSec": 12.16,
+          "startFrame": 710,
+          "endFrame": 730
+        },
+        {
+          "w": "del",
+          "startSec": 12.2,
+          "endSec": 12.24,
+          "startFrame": 732,
+          "endFrame": 734
+        },
+        {
+          "w": "contador,",
+          "startSec": 12.32,
+          "endSec": 13.04,
+          "startFrame": 739,
+          "endFrame": 782
+        },
+        {
+          "w": "condición",
+          "startSec": 13.16,
+          "endSec": 13.52,
+          "startFrame": 790,
+          "endFrame": 811
+        },
+        {
+          "w": "para",
+          "startSec": 13.6,
+          "endSec": 13.76,
+          "startFrame": 816,
+          "endFrame": 826
+        },
+        {
+          "w": "seguir",
+          "startSec": 13.84,
+          "endSec": 14.08,
+          "startFrame": 830,
+          "endFrame": 845
+        },
+        {
+          "w": "y",
+          "startSec": 14.32,
+          "endSec": 14.4,
+          "startFrame": 859,
+          "endFrame": 864
+        },
+        {
+          "w": "paso",
+          "startSec": 14.56,
+          "endSec": 14.8,
+          "startFrame": 874,
+          "endFrame": 888
+        },
+        {
+          "w": "en",
+          "startSec": 14.84,
+          "endSec": 14.88,
+          "startFrame": 890,
+          "endFrame": 893
+        },
+        {
+          "w": "cada",
+          "startSec": 14.96,
+          "endSec": 15.12,
+          "startFrame": 898,
+          "endFrame": 907
+        },
+        {
+          "w": "vuelta.",
+          "startSec": 15.2,
+          "endSec": 15.6,
+          "startFrame": 912,
+          "endFrame": 936
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 16.08,
+      "endSec": 27.28,
+      "startFrame": 965,
+      "endFrame": 1637,
+      "text": "Pero en código real, si solo necesitás leer cada elemento de una lista, simplificá con el recorrido directo: for var tarea dos puntos tareas. Es más limpio y evita errores de rango.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 16.08,
+          "endSec": 16.16,
+          "startFrame": 965,
+          "endFrame": 970
+        },
+        {
+          "w": "en",
+          "startSec": 16.2,
+          "endSec": 16.24,
+          "startFrame": 972,
+          "endFrame": 974
+        },
+        {
+          "w": "código",
+          "startSec": 16.32,
+          "endSec": 16.56,
+          "startFrame": 979,
+          "endFrame": 994
+        },
+        {
+          "w": "real,",
+          "startSec": 16.64,
+          "endSec": 17.12,
+          "startFrame": 998,
+          "endFrame": 1027
+        },
+        {
+          "w": "si",
+          "startSec": 17.2,
+          "endSec": 17.28,
+          "startFrame": 1032,
+          "endFrame": 1037
+        },
+        {
+          "w": "solo",
+          "startSec": 17.36,
+          "endSec": 17.52,
+          "startFrame": 1042,
+          "endFrame": 1051
+        },
+        {
+          "w": "necesitás",
+          "startSec": 17.6,
+          "endSec": 18.08,
+          "startFrame": 1056,
+          "endFrame": 1085
+        },
+        {
+          "w": "leer",
+          "startSec": 18.16,
+          "endSec": 18.32,
+          "startFrame": 1090,
+          "endFrame": 1099
+        },
+        {
+          "w": "cada",
+          "startSec": 18.48,
+          "endSec": 18.64,
+          "startFrame": 1109,
+          "endFrame": 1118
+        },
+        {
+          "w": "elemento",
+          "startSec": 18.72,
+          "endSec": 19.12,
+          "startFrame": 1123,
+          "endFrame": 1147
+        },
+        {
+          "w": "de",
+          "startSec": 19.16,
+          "endSec": 19.2,
+          "startFrame": 1150,
+          "endFrame": 1152
+        },
+        {
+          "w": "una",
+          "startSec": 19.28,
+          "endSec": 19.36,
+          "startFrame": 1157,
+          "endFrame": 1162
+        },
+        {
+          "w": "lista,",
+          "startSec": 19.52,
+          "endSec": 20,
+          "startFrame": 1171,
+          "endFrame": 1200
+        },
+        {
+          "w": "simplificá",
+          "startSec": 20.08,
+          "endSec": 20.6,
+          "startFrame": 1205,
+          "endFrame": 1236
+        },
+        {
+          "w": "con",
+          "startSec": 20.64,
+          "endSec": 20.72,
+          "startFrame": 1238,
+          "endFrame": 1243
+        },
+        {
+          "w": "el",
+          "startSec": 20.8,
+          "endSec": 20.84,
+          "startFrame": 1248,
+          "endFrame": 1250
+        },
+        {
+          "w": "recorrido",
+          "startSec": 20.88,
+          "endSec": 21.28,
+          "startFrame": 1253,
+          "endFrame": 1277
+        },
+        {
+          "w": "directo:",
+          "startSec": 21.36,
+          "endSec": 22.16,
+          "startFrame": 1282,
+          "endFrame": 1330
+        },
+        {
+          "w": "for",
+          "startSec": 22.24,
+          "endSec": 22.48,
+          "startFrame": 1334,
+          "endFrame": 1349
+        },
+        {
+          "w": "var",
+          "startSec": 22.64,
+          "endSec": 22.88,
+          "startFrame": 1358,
+          "endFrame": 1373
+        },
+        {
+          "w": "tarea",
+          "startSec": 22.96,
+          "endSec": 23.36,
+          "startFrame": 1378,
+          "endFrame": 1402
+        },
+        {
+          "w": "dos",
+          "startSec": 23.6,
+          "endSec": 23.68,
+          "startFrame": 1416,
+          "endFrame": 1421
+        },
+        {
+          "w": "puntos",
+          "startSec": 23.84,
+          "endSec": 24.16,
+          "startFrame": 1430,
+          "endFrame": 1450
+        },
+        {
+          "w": "tareas.",
+          "startSec": 24.32,
+          "endSec": 25,
+          "startFrame": 1459,
+          "endFrame": 1500
+        },
+        {
+          "w": "Es",
+          "startSec": 25.2,
+          "endSec": 25.28,
+          "startFrame": 1512,
+          "endFrame": 1517
+        },
+        {
+          "w": "más",
+          "startSec": 25.36,
+          "endSec": 25.44,
+          "startFrame": 1522,
+          "endFrame": 1526
+        },
+        {
+          "w": "limpio",
+          "startSec": 25.52,
+          "endSec": 25.92,
+          "startFrame": 1531,
+          "endFrame": 1555
+        },
+        {
+          "w": "y",
+          "startSec": 26,
+          "endSec": 26.08,
+          "startFrame": 1560,
+          "endFrame": 1565
+        },
+        {
+          "w": "evita",
+          "startSec": 26.16,
+          "endSec": 26.4,
+          "startFrame": 1570,
+          "endFrame": 1584
+        },
+        {
+          "w": "errores",
+          "startSec": 26.52,
+          "endSec": 26.72,
+          "startFrame": 1591,
+          "endFrame": 1603
+        },
+        {
+          "w": "de",
+          "startSec": 26.8,
+          "endSec": 26.84,
+          "startFrame": 1608,
+          "endFrame": 1610
+        },
+        {
+          "w": "rango.",
+          "startSec": 26.88,
+          "endSec": 27.28,
+          "startFrame": 1613,
+          "endFrame": 1637
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 27.92,
+      "endSec": 35.48,
+      "startFrame": 1675,
+      "endFrame": 2129,
+      "text": "¿Cuándo sí necesitás el índice numérico? Cuando modificás una posición puntual, comparás elementos vecinos o recorrés hacia atrás.",
+      "words": [
+        {
+          "w": "¿Cuándo",
+          "startSec": 27.92,
+          "endSec": 28.16,
+          "startFrame": 1675,
+          "endFrame": 1690
+        },
+        {
+          "w": "sí",
+          "startSec": 28.32,
+          "endSec": 28.48,
+          "startFrame": 1699,
+          "endFrame": 1709
+        },
+        {
+          "w": "necesitás",
+          "startSec": 28.52,
+          "endSec": 29.04,
+          "startFrame": 1711,
+          "endFrame": 1742
+        },
+        {
+          "w": "el",
+          "startSec": 29.12,
+          "endSec": 29.2,
+          "startFrame": 1747,
+          "endFrame": 1752
+        },
+        {
+          "w": "índice",
+          "startSec": 29.253,
+          "endSec": 29.44,
+          "startFrame": 1755,
+          "endFrame": 1766
+        },
+        {
+          "w": "numérico?",
+          "startSec": 29.52,
+          "endSec": 30.08,
+          "startFrame": 1771,
+          "endFrame": 1805
+        },
+        {
+          "w": "Cuando",
+          "startSec": 30.56,
+          "endSec": 30.72,
+          "startFrame": 1834,
+          "endFrame": 1843
+        },
+        {
+          "w": "modificás",
+          "startSec": 30.8,
+          "endSec": 31.28,
+          "startFrame": 1848,
+          "endFrame": 1877
+        },
+        {
+          "w": "una",
+          "startSec": 31.32,
+          "endSec": 31.36,
+          "startFrame": 1879,
+          "endFrame": 1882
+        },
+        {
+          "w": "posición",
+          "startSec": 31.44,
+          "endSec": 31.84,
+          "startFrame": 1886,
+          "endFrame": 1910
+        },
+        {
+          "w": "puntual,",
+          "startSec": 31.92,
+          "endSec": 32.56,
+          "startFrame": 1915,
+          "endFrame": 1954
+        },
+        {
+          "w": "comparás",
+          "startSec": 32.64,
+          "endSec": 32.96,
+          "startFrame": 1958,
+          "endFrame": 1978
+        },
+        {
+          "w": "elementos",
+          "startSec": 33.12,
+          "endSec": 33.36,
+          "startFrame": 1987,
+          "endFrame": 2002
+        },
+        {
+          "w": "vecinos",
+          "startSec": 33.44,
+          "endSec": 33.92,
+          "startFrame": 2006,
+          "endFrame": 2035
+        },
+        {
+          "w": "o",
+          "startSec": 34.08,
+          "endSec": 34.16,
+          "startFrame": 2045,
+          "endFrame": 2050
+        },
+        {
+          "w": "recorrés",
+          "startSec": 34.28,
+          "endSec": 34.64,
+          "startFrame": 2057,
+          "endFrame": 2078
+        },
+        {
+          "w": "hacia",
+          "startSec": 34.693,
+          "endSec": 34.8,
+          "startFrame": 2082,
+          "endFrame": 2088
+        },
+        {
+          "w": "atrás.",
+          "startSec": 34.88,
+          "endSec": 35.48,
+          "startFrame": 2093,
+          "endFrame": 2129
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 35.76,
+      "endSec": 41.36,
+      "startFrame": 2146,
+      "endFrame": 2482,
+      "text": "Regla simple: recorrido directo por defecto; índice solo cuando la posición importa.",
+      "words": [
+        {
+          "w": "Regla",
+          "startSec": 35.76,
+          "endSec": 36,
+          "startFrame": 2146,
+          "endFrame": 2160
+        },
+        {
+          "w": "simple:",
+          "startSec": 36.08,
+          "endSec": 36.8,
+          "startFrame": 2165,
+          "endFrame": 2208
+        },
+        {
+          "w": "recorrido",
+          "startSec": 36.88,
+          "endSec": 37.36,
+          "startFrame": 2213,
+          "endFrame": 2242
+        },
+        {
+          "w": "directo",
+          "startSec": 37.52,
+          "endSec": 37.76,
+          "startFrame": 2251,
+          "endFrame": 2266
+        },
+        {
+          "w": "por",
+          "startSec": 37.84,
+          "endSec": 37.92,
+          "startFrame": 2270,
+          "endFrame": 2275
+        },
+        {
+          "w": "defecto;",
+          "startSec": 38,
+          "endSec": 38.8,
+          "startFrame": 2280,
+          "endFrame": 2328
+        },
+        {
+          "w": "índice",
+          "startSec": 38.84,
+          "endSec": 39.28,
+          "startFrame": 2330,
+          "endFrame": 2357
+        },
+        {
+          "w": "solo",
+          "startSec": 39.52,
+          "endSec": 39.76,
+          "startFrame": 2371,
+          "endFrame": 2386
+        },
+        {
+          "w": "cuando",
+          "startSec": 39.84,
+          "endSec": 40,
+          "startFrame": 2390,
+          "endFrame": 2400
+        },
+        {
+          "w": "la",
+          "startSec": 40.04,
+          "endSec": 40.08,
+          "startFrame": 2402,
+          "endFrame": 2405
+        },
+        {
+          "w": "posición",
+          "startSec": 40.16,
+          "endSec": 40.56,
+          "startFrame": 2410,
+          "endFrame": 2434
+        },
+        {
+          "w": "importa.",
+          "startSec": 40.76,
+          "endSec": 41.36,
+          "startFrame": 2446,
+          "endFrame": 2482
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 41.68,
+      "endSec": 44.88,
+      "startFrame": 2501,
+      "endFrame": 2693,
+      "text": "Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Guardalo",
+          "startSec": 41.68,
+          "endSec": 42,
+          "startFrame": 2501,
+          "endFrame": 2520
+        },
+        {
+          "w": "para",
+          "startSec": 42.08,
+          "endSec": 42.16,
+          "startFrame": 2525,
+          "endFrame": 2530
+        },
+        {
+          "w": "cuando",
+          "startSec": 42.2,
+          "endSec": 42.4,
+          "startFrame": 2532,
+          "endFrame": 2544
+        },
+        {
+          "w": "te",
+          "startSec": 42.44,
+          "endSec": 42.48,
+          "startFrame": 2546,
+          "endFrame": 2549
+        },
+        {
+          "w": "toque",
+          "startSec": 42.56,
+          "endSec": 42.72,
+          "startFrame": 2554,
+          "endFrame": 2563
+        },
+        {
+          "w": "codear",
+          "startSec": 42.8,
+          "endSec": 43.12,
+          "startFrame": 2568,
+          "endFrame": 2587
+        },
+        {
+          "w": "y",
+          "startSec": 43.28,
+          "endSec": 43.36,
+          "startFrame": 2597,
+          "endFrame": 2602
+        },
+        {
+          "w": "seguime",
+          "startSec": 43.44,
+          "endSec": 43.84,
+          "startFrame": 2606,
+          "endFrame": 2630
+        },
+        {
+          "w": "para",
+          "startSec": 43.92,
+          "endSec": 44,
+          "startFrame": 2635,
+          "endFrame": 2640
+        },
+        {
+          "w": "más",
+          "startSec": 44.08,
+          "endSec": 44.16,
+          "startFrame": 2645,
+          "endFrame": 2650
+        },
+        {
+          "w": "código.",
+          "startSec": 44.24,
+          "endSec": 44.88,
+          "startFrame": 2654,
+          "endFrame": 2693
+        }
+      ]
+    }
+  ]
+}

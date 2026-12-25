@@ -1,0 +1,37 @@
+{
+  "name": "bit-a-bit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de producción de tutoriales verticales de programación (1080x1920, 60fps) en Remotion — estética IDE oscuro minimalista",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "generate:voice": "node scripts/generate-voice.mjs",
+    "generate:sfx": "node scripts/generate-sfx.mjs",
+    "render:video1": "remotion render src/index.ts video1 renders/video1.mp4",
+    "render:video2": "remotion render src/index.ts video2 renders/video2.mp4",
+    "render:video3": "remotion render src/index.ts video3 renders/video3.mp4",
+    "render:video4": "remotion render src/index.ts video4 renders/video4.mp4",
+    "render:video5": "remotion render src/index.ts video5 renders/video5.mp4",
+    "render:video6": "remotion render src/index.ts video6 renders/video6.mp4",
+    "still:video1-thumb": "remotion still src/index.ts video1 renders/video1-thumb.png --frame=0",
+    "still:video2-thumb": "remotion still src/index.ts video2 renders/video2-thumb.png --frame=0",
+    "still:video3-thumb": "remotion still src/index.ts video3 renders/video3-thumb.png --frame=0",
+    "still:video4-thumb": "remotion still src/index.ts video4 renders/video4-thumb.png --frame=0",
+    "still:video5-thumb": "remotion still src/index.ts video5 renders/video5-thumb.png --frame=0",
+    "still:video6-thumb": "remotion still src/index.ts video6 renders/video6-thumb.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

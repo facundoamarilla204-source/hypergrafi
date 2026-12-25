@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrusel 05: FitAdmi por dentro (Dark · 11 slides) | Playcomun Studio</title>
+  <link rel="stylesheet" href="../shared/brand-system.css" />
+  <style>
+    /* ==========================================================================
+       Carrusel 05: FitAdmi por dentro (Dark Edition · 11 slides · 1080 x 1350)
+       Dirección de Arte Editorial SaaS (Playcomun)
+       - Base mate #0B0A12, superficie #141220, divisores #26213B
+       - Acento deliberado #7C3AED + #C4B5FD, tinta pura #FFFFFF (cero grises)
+       - Interfaces reales protagonistas, grandes y legibles desde celular
+       - Todos los elementos estrictamente dentro del rectángulo (42 px)
+       ========================================================================== */
+
+    :root {
+      --d-bg: #0B0A12;
+      --d-surface: #141220;
+      --d-surface-elev: #1B172B;
+      --d-hairline: #26213B;
+      --d-frame-edge: #352E54;
+      --d-ink: #FFFFFF;
+      --d-accent: #7C3AED;
+      --d-accent-soft: #C4B5FD;
+    }
+
+    html,
+    body {
+      background-color: #050408;
+      color: var(--d-ink);
+    }
+
+    .slide {
+      background-color: var(--d-bg);
+      color: var(--d-ink);
+      padding: 56px 68px 46px;
+      justify-content: space-between;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+    }
+
+    .slide--surface {
+      background-color: var(--d-surface);
+    }
+
+    /* Marco arquitectónico de 1px (42px laterales, 40px/36px vertical) */
+    .slide::before,
+    .slide::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .slide::before {
+      top: 0;
+      bottom: 0;
+      left: 42px;
+      right: 42px;
+      border-left: 1px solid var(--d-hairline);
+      border-right: 1px solid var(--d-hairline);
+    }
+
+    .slide::after {
+      left: 0;
+      right: 0;
+      top: 40px;
+      bottom: 36px;
+      border-top: 1px solid var(--d-hairline);
+      border-bottom: 1px solid var(--d-hairline);
+    }
+
+    .slide > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* --- Header y Footer --- */
+    .slide__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 4px;
+    }
+
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .slide__index {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: 0.06em;
+      color: var(--d-ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .slide__index strong {
+      color: var(--d-accent-soft);
+      font-weight: 800;
+    }
+
+    .slide__content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+      padding: 12px 0;
+    }
+
+    .slide__footer {
+      padding-top: 18px;
+      border-top: 1px solid var(--d-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+      color: var(--d-ink);
+    }
+
+    .footer-domain {
+      color: var(--d-ink);
+      font-weight: 600;
+    }
+
+    .footer-domain span {
+      color: var(--d-accent-soft);
+    }
+
+    .progress-dots {
+      gap: 7px;
+    }
+
+    .progress-dot {
+      background-color: var(--d-frame-edge);
+    }
+
+    .progress-dot--active {
+      background-color: var(--d-accent-soft);
+    }
+
+    /* --- Tipografía editorial --- */
+    .module-label {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--d-accent-soft);
+    }
+
+    .cover-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 62px;
+      line-height: 1.04;
+      letter-spacing: -0.036em;
+      color: var(--d-ink);
+    }
+
+    .slide-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 44px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: var(--d-ink);
+    }
+
+    .slide-title--sm {
+      font-size: 40px;
+      line-height: 1.1;
+    }
+
+    .slide-lead {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 23px;
+      line-height: 1.42;
+      color: var(--d-ink);
+    }
+
+    .slide-body {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1.44;
+      color: var(--d-ink);
+    }
+
+    .accent {
+      color: var(--d-accent-soft);
+    }
+
+    /* --- Contenedor de ancho máximo dentro del rectángulo (976 px = 10 px adentro de 42 px) --- */
+    .frame-max {
+      width: calc(100% + 32px);
+      margin-left: -16px;
+    }
+
+    .ui-frame {
+      background-color: #0D0D10;
+      border: 1px solid var(--d-frame-edge);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.56);
+    }
+
+    .ui-bar {
+      height: 24px;
+      background-color: #161422;
+      border-bottom: 1px solid var(--d-hairline);
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .ui-dots {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ui-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--d-frame-edge);
+    }
+
+    .ui-url {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 11px;
+      color: var(--d-ink);
+      letter-spacing: 0.02em;
+    }
+
+    .full-shot {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .phone-frame {
+      background-color: #0D0D10;
+      border: 4px solid var(--d-frame-edge);
+      border-radius: 34px;
+      overflow: hidden;
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.65);
+      position: relative;
+    }
+
+    .phone-notch {
+      position: absolute;
+      top: 9px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 74px;
+      height: 13px;
+      background-color: #0B0A12;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .phone-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* --- Bloques explicativos breves (máximo 2 columnas planas) --- */
+    .duo-notes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--d-hairline);
+    }
+
+    .duo-notes__col:last-child {
+      padding-left: 32px;
+      border-left: 1px solid var(--d-hairline);
+    }
+
+    .duo-notes__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 21px;
+      color: var(--d-accent-soft);
+      margin-bottom: 6px;
+    }
+
+    .duo-notes__desc {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 19px;
+      line-height: 1.42;
+      color: var(--d-ink);
+    }
+
+    .brief-line {
+      padding-top: 18px;
+      border-top: 1px solid var(--d-hairline);
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 21px;
+      line-height: 1.44;
+      color: var(--d-ink);
+    }
+
+    .brief-line strong {
+      font-family: var(--font-display);
+      font-weight: 800;
+      color: var(--d-accent-soft);
+    }
+
+    /* --- SLIDE 01: Portada (mockups +12–15% más grandes, dentro de 976px) --- */
+    .cover-stage {
+      position: relative;
+      background-color: var(--d-surface);
+      border: 1px solid var(--d-hairline);
+      border-radius: 20px;
+      padding: 20px 20px 28px;
+      min-height: 642px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .cover-desktop {
+      width: 816px;
+      z-index: 1;
+    }
+
+    .cover-mobile {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      width: 280px;
+      z-index: 2;
+    }
+
+    .cover-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--d-hairline);
+    }
+
+    .cover-meta-item {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--d-ink);
+    }
+
+    .cover-meta-item--accent {
+      color: var(--d-accent-soft);
+    }
+
+    /* --- SLIDE 04 y 08: Captura principal + ampliación de detalle real --- */
+    .ui-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .detail-crop {
+      background-color: #0D0D10;
+      border: 1px solid var(--d-frame-edge);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+    }
+
+    .detail-crop__bar {
+      padding: 7px 14px;
+      background-color: #161422;
+      border-bottom: 1px solid var(--d-hairline);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--d-accent-soft);
+    }
+
+    /* --- SLIDE 07: App para socios (celular ocupa ~50% central, textos más grandes) --- */
+    .app-hero-split {
+      display: grid;
+      grid-template-columns: 440px 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .app-phone {
+      width: 440px;
+    }
+
+    .app-editorial {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .app-focal {
+      background-color: var(--d-accent);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    .app-focal__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1.18;
+      color: var(--d-ink);
+    }
+
+    .app-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .app-list__row {
+      display: grid;
+      grid-template-columns: 40px 1fr;
+      gap: 14px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--d-hairline);
+      align-items: baseline;
+    }
+
+    .app-list__row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .app-list__num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--d-accent-soft);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .app-list__title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1.16;
+      color: var(--d-ink);
+      margin-bottom: 6px;
+    }
+
+    .app-list__desc {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1.4;
+      color: var(--d-ink);
+    }
+
+    /* --- SLIDE 09: Clases y entrenadores (escenario mate limpio) --- */
+    .clases-stage {
+      background-color: var(--d-surface);
+      border: 1px solid var(--d-hairline);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    /* --- SLIDE 11: Cierre / CTA hacia FitAdmi + franja real discreta --- */
+    .closing-hero {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .closing-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 62px;
+      line-height: 1.04;
+      letter-spacing: -0.036em;
+      color: var(--d-ink);
+    }
+
+    .closing-cta-panel {
+      background-color: var(--d-surface);
+      border: 1.5px solid var(--d-frame-edge);
+      border-radius: 20px;
+      padding: 40px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .closing-cta-panel__lead {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 34px;
+      line-height: 1.16;
+      color: var(--d-ink);
+    }
+
+    .closing-cta-panel__sub {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 1.46;
+      color: var(--d-ink);
+    }
+
+    .closing-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--d-hairline);
+    }
+
+    .closing-btn {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--d-accent);
+      color: var(--d-ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 26px;
+      padding: 20px 38px;
+      border-radius: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .closing-dm {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 21px;
+      line-height: 1.38;
+      color: var(--d-ink);
+      text-align: right;
+    }
+
+    .closing-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 8px;
+    }
+
+    .closing-thumb {
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--d-hairline);
+      background-color: #0D0D10;
+      height: 152px;
+    }
+
+    .closing-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: left top;
+      opacity: 0.92;
+    }
+
+    .closing-author {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 17px;
+      color: var(--d-accent-soft);
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+  <main class="carousel-canvas">
+
+    <!-- ==================== SLIDE 01 / 11: PORTADA ==================== -->
+    <section class="slide" data-slide="01">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>01</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 20px;">
+        <div class="stack-sm" style="gap: 12px;">
+          <h1 class="cover-title">
+            Ordená tu gimnasio con <span class="accent">FitAdmi</span>
+          </h1>
+          <p class="slide-lead">
+            Un recorrido real por el panel web y la app móvil para gestionar clientes, cuotas, asistencias, caja, clases y reportes desde un solo lugar.
+          </p>
+        </div>
+
+        <div class="cover-stage frame-max">
+          <div class="ui-frame cover-desktop">
+            <div class="ui-bar">
+              <div class="ui-dots">
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+              </div>
+              <span class="ui-url">fitadmi.com.ar</span>
+            </div>
+            <img class="full-shot" src="./assets/01-portada-desktop.png" alt="Portada escritorio de FitAdmi" />
+          </div>
+
+          <div class="phone-frame cover-mobile">
+            <div class="phone-notch"></div>
+            <img src="./assets/01-portada-mobile.png" alt="Portada mobile de FitAdmi" />
+          </div>
+        </div>
+
+        <div class="cover-meta-row">
+          <span class="cover-meta-item cover-meta-item--accent">Panel web + App móvil</span>
+          <span class="cover-meta-item">Gestión diaria centralizada</span>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 02 / 11: DASHBOARD ==================== -->
+    <section class="slide" data-slide="02">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>02</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 24px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Dashboard</span>
+          <h2 class="slide-title">Vista general y control centralizado</h2>
+        </div>
+
+        <div class="ui-frame frame-max">
+          <div class="ui-bar">
+            <div class="ui-dots">
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+            </div>
+            <span class="ui-url">fitadmi.com.ar / panel</span>
+          </div>
+          <img class="full-shot" src="./assets/crops/02-dashboard.png" alt="Indicadores y resumen central del Dashboard de FitAdmi" />
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Indicadores y alertas al instante</h3>
+            <p class="duo-notes__desc">Ves clientes, membresías activas, vencidas y actividad reciente apenas abrís el panel.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Resumen operativo del gimnasio</h3>
+            <p class="duo-notes__desc">Entrenadores registrados, planes activos y accesos directos a cada módulo en un solo lugar.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 03 / 11: CLIENTES ==================== -->
+    <section class="slide" data-slide="03">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>03</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 24px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Clientes</span>
+          <h2 class="slide-title">Listado completo de socios en una vista</h2>
+        </div>
+
+        <div class="ui-frame frame-max">
+          <div class="ui-bar">
+            <div class="ui-dots">
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+            </div>
+            <span class="ui-url">fitadmi.com.ar / clientes</span>
+          </div>
+          <img class="full-shot" src="./assets/crops/03-clientes.png" alt="Tabla ampliada de clientes en FitAdmi" />
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Buscador y filtros claros</h3>
+            <p class="duo-notes__desc">Encontrás socios por nombre, DNI, plan o estado de membresía y exportás en PDF o Excel.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Alta manual o desde Excel</h3>
+            <p class="duo-notes__desc">Sumás clientes nuevos al instante o importás tu base actual sin cargar uno por uno.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 04 / 11: MEMBRESÍAS Y PLANES ==================== -->
+    <section class="slide" data-slide="04">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>04</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 20px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Membresías y planes</span>
+          <h2 class="slide-title">Planes, cuotas y vencimientos</h2>
+        </div>
+
+        <div class="ui-stack frame-max">
+          <div class="ui-frame">
+            <div class="ui-bar">
+              <div class="ui-dots">
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+              </div>
+              <span class="ui-url">fitadmi.com.ar / membresias</span>
+            </div>
+            <img class="full-shot" src="./assets/crops/04-membresias.png" alt="Planes de membresía en FitAdmi" />
+          </div>
+
+          <div class="detail-crop">
+            <div class="detail-crop__bar">Detalle ampliado de tarjetas</div>
+            <img class="full-shot" src="./assets/crops/04-membresias-cards-zoom.png" alt="Detalle ampliado de tarifas y duraciones de planes en FitAdmi" />
+          </div>
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Planes configurables</h3>
+            <p class="duo-notes__desc">Creás pases diarios, mensuales o anuales con importe y duración desde una sola vista.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Control de vencimientos</h3>
+            <p class="duo-notes__desc">Cada socio queda asociado a su plan para seguir estados y renovaciones sin planillas.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 05 / 11: ASISTENCIA ==================== -->
+    <section class="slide" data-slide="05">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>05</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 24px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Asistencia</span>
+          <h2 class="slide-title">Registro y seguimiento de ingresos</h2>
+        </div>
+
+        <div class="ui-frame frame-max">
+          <div class="ui-bar">
+            <div class="ui-dots">
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+            </div>
+            <span class="ui-url">fitadmi.com.ar / asistencia</span>
+          </div>
+          <img class="full-shot" src="./assets/crops/05-asistencia.png" alt="Zona funcional de registro de asistencias en FitAdmi" />
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Búsqueda y check-in en pantalla</h3>
+            <p class="duo-notes__desc">Buscás al socio por nombre, correo o teléfono y accedés al check-in por QR o DNI.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Historial por período</h3>
+            <p class="duo-notes__desc">Consultás los ingresos registrados hoy, ayer, esta semana o por fecha personalizada.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 06 / 11: CAJA ==================== -->
+    <section class="slide" data-slide="06">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>06</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 24px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Caja</span>
+          <h2 class="slide-title">Movimientos e importes en claro</h2>
+        </div>
+
+        <div class="ui-frame frame-max">
+          <div class="ui-bar">
+            <div class="ui-dots">
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+            </div>
+            <span class="ui-url">fitadmi.com.ar / caja</span>
+          </div>
+          <img class="full-shot" src="./assets/crops/06-caja.png" alt="Tabla ampliada de movimientos y totales de caja en FitAdmi" />
+        </div>
+
+        <p class="brief-line">
+          <strong>Administración económica centralizada:</strong> cada inscripción, renovación o venta queda registrada con fecha, concepto, medio de pago e importe.
+        </p>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 07 / 11: APP PARA SOCIOS ==================== -->
+    <section class="slide slide--surface" data-slide="07">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>07</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 20px;">
+        <div class="stack-sm" style="gap: 6px;">
+          <span class="module-label">App para socios</span>
+          <h2 class="slide-title slide-title--sm">
+            Tu gimnasio en el <span class="accent">celular de cada socio</span>
+          </h2>
+        </div>
+
+        <div class="app-hero-split frame-max">
+          <div class="phone-frame app-phone">
+            <div class="phone-notch"></div>
+            <img src="./assets/07-app-socios-mobile.png" alt="App móvil real para socios de FitAdmi" />
+          </div>
+
+          <div class="app-editorial">
+            <div class="app-focal">
+              <h3 class="app-focal__title">Menos consultas en recepción, más claridad para el alumno</h3>
+            </div>
+
+            <div class="app-list">
+              <div class="app-list__row">
+                <span class="app-list__num">01</span>
+                <div>
+                  <h4 class="app-list__title">Membresía y vencimiento</h4>
+                  <p class="app-list__desc">Plan activo, fecha exacta de vencimiento y días restantes siempre visibles.</p>
+                </div>
+              </div>
+
+              <div class="app-list__row">
+                <span class="app-list__num">02</span>
+                <div>
+                  <h4 class="app-list__title">Credencial digital y cuota</h4>
+                  <p class="app-list__desc">Estado de cuota al día y credencial lista desde el teléfono.</p>
+                </div>
+              </div>
+
+              <div class="app-list__row">
+                <span class="app-list__num">03</span>
+                <div>
+                  <h4 class="app-list__title">Clases, asistencias y rutina</h4>
+                  <p class="app-list__desc">Accesos directos para reservar clases, ver asistencias y seguir su rutina.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 08 / 11: PLANES DE ENTRENAMIENTO Y EJERCICIOS ==================== -->
+    <section class="slide" data-slide="08">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>08</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 18px;">
+        <div class="stack-sm" style="gap: 6px;">
+          <span class="module-label">Entrenamiento</span>
+          <h2 class="slide-title slide-title--sm">Planes de entrenamiento y ejercicios</h2>
+        </div>
+
+        <div class="ui-stack frame-max">
+          <div class="ui-frame">
+            <div class="ui-bar">
+              <div class="ui-dots">
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+              </div>
+              <span class="ui-url">fitadmi.com.ar / planes-entrenamiento</span>
+            </div>
+            <img class="full-shot" src="./assets/crops/08-planes.png" alt="Listado de planes de entrenamiento en FitAdmi" />
+          </div>
+
+          <div class="detail-crop">
+            <div class="detail-crop__bar">Detalle ampliado de rutinas y niveles</div>
+            <img class="full-shot" src="./assets/crops/08-planes-cards-zoom.png" alt="Detalle ampliado de planes de fuerza e hipertrofia en FitAdmi" />
+          </div>
+        </div>
+
+        <p class="brief-line">
+          Creás y editás planes por objetivo, nivel y duración en semanas, combinados con la biblioteca de ejercicios del gimnasio.
+        </p>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 09 / 11: CLASES Y ENTRENADORES ==================== -->
+    <section class="slide" data-slide="09">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>09</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 26px;">
+        <div class="stack-sm" style="gap: 10px;">
+          <span class="module-label">Clases y entrenadores</span>
+          <h2 class="slide-title">Agenda semanal, cupos y responsables</h2>
+          <p class="slide-body">
+            Administrás las clases recurrentes del gimnasio con día, horario, duración, cupo máximo y entrenador asignado.
+          </p>
+        </div>
+
+        <div class="clases-stage frame-max">
+          <div class="ui-frame">
+            <div class="ui-bar">
+              <div class="ui-dots">
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+                <span class="ui-dot"></span>
+              </div>
+              <span class="ui-url">fitadmi.com.ar / clases</span>
+            </div>
+            <img class="full-shot" src="./assets/crops/09-clases.png" alt="Módulo de clases recurrentes y entrenadores en FitAdmi" />
+          </div>
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Horarios y cupos ordenados</h3>
+            <p class="duo-notes__desc">Configurás cada actividad con su frecuencia, duración y cantidad de lugares disponibles.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Entrenador asignado</h3>
+            <p class="duo-notes__desc">Vinculás cada clase con el responsable correspondiente desde la misma pantalla.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 10 / 11: REPORTES ==================== -->
+    <section class="slide" data-slide="10">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>10</strong> / 11</span>
+      </header>
+
+      <div class="slide__content" style="gap: 22px;">
+        <div class="stack-sm" style="gap: 8px;">
+          <span class="module-label">Reportes</span>
+          <h2 class="slide-title">Facturación, planes y clientes en claro</h2>
+        </div>
+
+        <div class="ui-frame frame-max">
+          <div class="ui-bar">
+            <div class="ui-dots">
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+              <span class="ui-dot"></span>
+            </div>
+            <span class="ui-url">fitadmi.com.ar / reportes</span>
+          </div>
+          <img class="full-shot" src="./assets/crops/10-reportes.png" alt="Gráficos e indicadores de reportes en FitAdmi" />
+        </div>
+
+        <div class="duo-notes">
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Ingresos por período</h3>
+            <p class="duo-notes__desc">Filtrás por hoy, semana, mes, año o acumulado con gráfico de evolución y ticket promedio.</p>
+          </div>
+          <div class="duo-notes__col">
+            <h3 class="duo-notes__title">Estado de membresías</h3>
+            <p class="duo-notes__desc">Activos, vencidos, nuevos registros, renovaciones y exportación directa del reporte.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+          <span class="progress-dot"></span>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== SLIDE 11 / 11: CIERRE Y CTA HACIA FITADMI ==================== -->
+    <section class="slide" data-slide="11">
+      <header class="slide__header">
+        <img class="brand-logo" src="./assets/logo-white.png" alt="PlayComun" />
+        <span class="slide__index"><strong>11</strong> / 11</span>
+      </header>
+
+      <div class="slide__content">
+        <div class="closing-hero">
+          <span class="module-label">Probalo en tu gimnasio</span>
+          <h2 class="closing-title">
+            Llevá el orden de <span class="accent">FitAdmi</span> a tu operación diaria
+          </h2>
+          <p class="slide-lead">
+            Si administrás un gimnasio, box o centro de entrenamiento, podés centralizar socios, membresías, asistencias, caja, clases y app móvil en un solo sistema.
+          </p>
+
+          <div class="closing-cta-panel frame-max">
+            <h3 class="closing-cta-panel__lead">
+              ¿Querés ver FitAdmi funcionando en tu gimnasio?
+            </h3>
+            <p class="closing-cta-panel__sub">
+              Entrá a conocer la plataforma o escribinos por mensaje privado contándonos qué tipo de gimnasio tenés y cómo trabajás hoy.
+            </p>
+            <div class="closing-actions">
+              <span class="closing-btn">fitadmi.com.ar</span>
+              <span class="closing-dm">Escribinos por mensaje privado<br />para ver una demo</span>
+            </div>
+            <span class="closing-author">Desarrollado por PlayComun · playcomun.com</span>
+          </div>
+
+          <div class="closing-strip frame-max">
+            <div class="closing-thumb">
+              <img src="./assets/crops/02-dashboard.png" alt="Vista previa Dashboard FitAdmi" />
+            </div>
+            <div class="closing-thumb">
+              <img src="./assets/crops/03-clientes.png" alt="Vista previa Clientes FitAdmi" />
+            </div>
+            <div class="closing-thumb">
+              <img src="./assets/crops/10-reportes.png" alt="Vista previa Reportes FitAdmi" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="slide__footer">
+        <span class="footer-domain">playcomun<span>.com</span></span>
+        <div class="progress-dots">
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot"></span>
+          <span class="progress-dot progress-dot--active"></span>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+</body>
+</html>
