@@ -1,0 +1,1304 @@
+{
+  "totalDurationSec": 66.08,
+  "totalFrames": 3965,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 10.32,
+      "startFrame": 0,
+      "endFrame": 619,
+      "text": "Nochebuena de mil novecientos catorce. Dos soldados enemigos están frente a frente, desarmados, en medio de la nieve... y en vez de pelear, se dan la mano.",
+      "words": [
+        {
+          "w": "Nochebuena",
+          "startSec": 0,
+          "endSec": 0.507,
+          "startFrame": 0,
+          "endFrame": 30
+        },
+        {
+          "w": "de",
+          "startSec": 0.56,
+          "endSec": 0.68,
+          "startFrame": 34,
+          "endFrame": 41
+        },
+        {
+          "w": "mil",
+          "startSec": 0.72,
+          "endSec": 0.907,
+          "startFrame": 43,
+          "endFrame": 54
+        },
+        {
+          "w": "novecientos",
+          "startSec": 0.96,
+          "endSec": 1.6,
+          "startFrame": 58,
+          "endFrame": 96
+        },
+        {
+          "w": "catorce.",
+          "startSec": 1.68,
+          "endSec": 2.88,
+          "startFrame": 101,
+          "endFrame": 173
+        },
+        {
+          "w": "Dos",
+          "startSec": 2.96,
+          "endSec": 3.04,
+          "startFrame": 178,
+          "endFrame": 182
+        },
+        {
+          "w": "soldados",
+          "startSec": 3.16,
+          "endSec": 3.44,
+          "startFrame": 190,
+          "endFrame": 206
+        },
+        {
+          "w": "enemigos",
+          "startSec": 3.52,
+          "endSec": 4.08,
+          "startFrame": 211,
+          "endFrame": 245
+        },
+        {
+          "w": "están",
+          "startSec": 4.16,
+          "endSec": 4.4,
+          "startFrame": 250,
+          "endFrame": 264
+        },
+        {
+          "w": "frente",
+          "startSec": 4.48,
+          "endSec": 4.8,
+          "startFrame": 269,
+          "endFrame": 288
+        },
+        {
+          "w": "a",
+          "startSec": 4.827,
+          "endSec": 4.853,
+          "startFrame": 290,
+          "endFrame": 291
+        },
+        {
+          "w": "frente,",
+          "startSec": 4.88,
+          "endSec": 5.6,
+          "startFrame": 293,
+          "endFrame": 336
+        },
+        {
+          "w": "desarmados,",
+          "startSec": 5.68,
+          "endSec": 6.56,
+          "startFrame": 341,
+          "endFrame": 394
+        },
+        {
+          "w": "en",
+          "startSec": 6.64,
+          "endSec": 6.72,
+          "startFrame": 398,
+          "endFrame": 403
+        },
+        {
+          "w": "medio",
+          "startSec": 6.8,
+          "endSec": 6.96,
+          "startFrame": 408,
+          "endFrame": 418
+        },
+        {
+          "w": "de",
+          "startSec": 7,
+          "endSec": 7.04,
+          "startFrame": 420,
+          "endFrame": 422
+        },
+        {
+          "w": "la",
+          "startSec": 7.12,
+          "endSec": 7.16,
+          "startFrame": 427,
+          "endFrame": 430
+        },
+        {
+          "w": "nieve...",
+          "startSec": 7.2,
+          "endSec": 8.16,
+          "startFrame": 432,
+          "endFrame": 490
+        },
+        {
+          "w": "y",
+          "startSec": 8.24,
+          "endSec": 8.28,
+          "startFrame": 494,
+          "endFrame": 497
+        },
+        {
+          "w": "en",
+          "startSec": 8.32,
+          "endSec": 8.4,
+          "startFrame": 499,
+          "endFrame": 504
+        },
+        {
+          "w": "vez",
+          "startSec": 8.48,
+          "endSec": 8.56,
+          "startFrame": 509,
+          "endFrame": 514
+        },
+        {
+          "w": "de",
+          "startSec": 8.6,
+          "endSec": 8.64,
+          "startFrame": 516,
+          "endFrame": 518
+        },
+        {
+          "w": "pelear,",
+          "startSec": 8.72,
+          "endSec": 9.52,
+          "startFrame": 523,
+          "endFrame": 571
+        },
+        {
+          "w": "se",
+          "startSec": 9.6,
+          "endSec": 9.68,
+          "startFrame": 576,
+          "endFrame": 581
+        },
+        {
+          "w": "dan",
+          "startSec": 9.76,
+          "endSec": 9.84,
+          "startFrame": 586,
+          "endFrame": 590
+        },
+        {
+          "w": "la",
+          "startSec": 9.92,
+          "endSec": 10,
+          "startFrame": 595,
+          "endFrame": 600
+        },
+        {
+          "w": "mano.",
+          "startSec": 10.08,
+          "endSec": 10.32,
+          "startFrame": 605,
+          "endFrame": 619
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 11.12,
+      "endSec": 18.6,
+      "startFrame": 667,
+      "endFrame": 1116,
+      "text": "Al ver eso, cientos de soldados salieron de ambas trincheras. Por primera vez en meses, no había bandos ni disparos.",
+      "words": [
+        {
+          "w": "Al",
+          "startSec": 11.12,
+          "endSec": 11.2,
+          "startFrame": 667,
+          "endFrame": 672
+        },
+        {
+          "w": "ver",
+          "startSec": 11.28,
+          "endSec": 11.36,
+          "startFrame": 677,
+          "endFrame": 682
+        },
+        {
+          "w": "eso,",
+          "startSec": 11.48,
+          "endSec": 11.84,
+          "startFrame": 689,
+          "endFrame": 710
+        },
+        {
+          "w": "cientos",
+          "startSec": 11.92,
+          "endSec": 12.32,
+          "startFrame": 715,
+          "endFrame": 739
+        },
+        {
+          "w": "de",
+          "startSec": 12.4,
+          "endSec": 12.44,
+          "startFrame": 744,
+          "endFrame": 746
+        },
+        {
+          "w": "soldados",
+          "startSec": 12.48,
+          "endSec": 12.88,
+          "startFrame": 749,
+          "endFrame": 773
+        },
+        {
+          "w": "salieron",
+          "startSec": 12.96,
+          "endSec": 13.28,
+          "startFrame": 778,
+          "endFrame": 797
+        },
+        {
+          "w": "de",
+          "startSec": 13.32,
+          "endSec": 13.36,
+          "startFrame": 799,
+          "endFrame": 802
+        },
+        {
+          "w": "ambas",
+          "startSec": 13.44,
+          "endSec": 13.68,
+          "startFrame": 806,
+          "endFrame": 821
+        },
+        {
+          "w": "trincheras.",
+          "startSec": 13.76,
+          "endSec": 14.4,
+          "startFrame": 826,
+          "endFrame": 864
+        },
+        {
+          "w": "Por",
+          "startSec": 14.88,
+          "endSec": 15.04,
+          "startFrame": 893,
+          "endFrame": 902
+        },
+        {
+          "w": "primera",
+          "startSec": 15.12,
+          "endSec": 15.52,
+          "startFrame": 907,
+          "endFrame": 931
+        },
+        {
+          "w": "vez",
+          "startSec": 15.6,
+          "endSec": 15.68,
+          "startFrame": 936,
+          "endFrame": 941
+        },
+        {
+          "w": "en",
+          "startSec": 15.76,
+          "endSec": 15.84,
+          "startFrame": 946,
+          "endFrame": 950
+        },
+        {
+          "w": "meses,",
+          "startSec": 15.92,
+          "endSec": 16.48,
+          "startFrame": 955,
+          "endFrame": 989
+        },
+        {
+          "w": "no",
+          "startSec": 16.52,
+          "endSec": 16.56,
+          "startFrame": 991,
+          "endFrame": 994
+        },
+        {
+          "w": "había",
+          "startSec": 16.64,
+          "endSec": 16.8,
+          "startFrame": 998,
+          "endFrame": 1008
+        },
+        {
+          "w": "bandos",
+          "startSec": 16.88,
+          "endSec": 17.36,
+          "startFrame": 1013,
+          "endFrame": 1042
+        },
+        {
+          "w": "ni",
+          "startSec": 17.52,
+          "endSec": 17.6,
+          "startFrame": 1051,
+          "endFrame": 1056
+        },
+        {
+          "w": "disparos.",
+          "startSec": 17.72,
+          "endSec": 18.6,
+          "startFrame": 1063,
+          "endFrame": 1116
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 18.96,
+      "endSec": 26.32,
+      "startFrame": 1138,
+      "endFrame": 1579,
+      "text": "Empezaron a intercambiar lo poco que tenían: chocolate, cigarrillos, bufandas... y hasta se mostraban fotos de sus familias.",
+      "words": [
+        {
+          "w": "Empezaron",
+          "startSec": 18.96,
+          "endSec": 19.36,
+          "startFrame": 1138,
+          "endFrame": 1162
+        },
+        {
+          "w": "a",
+          "startSec": 19.4,
+          "endSec": 19.44,
+          "startFrame": 1164,
+          "endFrame": 1166
+        },
+        {
+          "w": "intercambiar",
+          "startSec": 19.56,
+          "endSec": 20,
+          "startFrame": 1174,
+          "endFrame": 1200
+        },
+        {
+          "w": "lo",
+          "startSec": 20.08,
+          "endSec": 20.16,
+          "startFrame": 1205,
+          "endFrame": 1210
+        },
+        {
+          "w": "poco",
+          "startSec": 20.24,
+          "endSec": 20.48,
+          "startFrame": 1214,
+          "endFrame": 1229
+        },
+        {
+          "w": "que",
+          "startSec": 20.52,
+          "endSec": 20.56,
+          "startFrame": 1231,
+          "endFrame": 1234
+        },
+        {
+          "w": "tenían:",
+          "startSec": 20.64,
+          "endSec": 21.36,
+          "startFrame": 1238,
+          "endFrame": 1282
+        },
+        {
+          "w": "chocolate,",
+          "startSec": 21.4,
+          "endSec": 22.24,
+          "startFrame": 1284,
+          "endFrame": 1334
+        },
+        {
+          "w": "cigarrillos,",
+          "startSec": 22.28,
+          "endSec": 23.12,
+          "startFrame": 1337,
+          "endFrame": 1387
+        },
+        {
+          "w": "bufandas...",
+          "startSec": 23.24,
+          "endSec": 24.32,
+          "startFrame": 1394,
+          "endFrame": 1459
+        },
+        {
+          "w": "y",
+          "startSec": 24.36,
+          "endSec": 24.4,
+          "startFrame": 1462,
+          "endFrame": 1464
+        },
+        {
+          "w": "hasta",
+          "startSec": 24.453,
+          "endSec": 24.56,
+          "startFrame": 1467,
+          "endFrame": 1474
+        },
+        {
+          "w": "se",
+          "startSec": 24.64,
+          "endSec": 24.72,
+          "startFrame": 1478,
+          "endFrame": 1483
+        },
+        {
+          "w": "mostraban",
+          "startSec": 24.76,
+          "endSec": 25.12,
+          "startFrame": 1486,
+          "endFrame": 1507
+        },
+        {
+          "w": "fotos",
+          "startSec": 25.2,
+          "endSec": 25.44,
+          "startFrame": 1512,
+          "endFrame": 1526
+        },
+        {
+          "w": "de",
+          "startSec": 25.48,
+          "endSec": 25.52,
+          "startFrame": 1529,
+          "endFrame": 1531
+        },
+        {
+          "w": "sus",
+          "startSec": 25.6,
+          "endSec": 25.68,
+          "startFrame": 1536,
+          "endFrame": 1541
+        },
+        {
+          "w": "familias.",
+          "startSec": 25.76,
+          "endSec": 26.32,
+          "startFrame": 1546,
+          "endFrame": 1579
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.96,
+      "endSec": 34.72,
+      "startFrame": 1618,
+      "endFrame": 2083,
+      "text": "Y entonces, a alguien se le ocurrió sacar una pelota de cuero. En segundos, armaron arcos con cascos y se pusieron a jugar al fútbol.",
+      "words": [
+        {
+          "w": "Y",
+          "startSec": 26.96,
+          "endSec": 27.04,
+          "startFrame": 1618,
+          "endFrame": 1622
+        },
+        {
+          "w": "entonces,",
+          "startSec": 27.16,
+          "endSec": 27.84,
+          "startFrame": 1630,
+          "endFrame": 1670
+        },
+        {
+          "w": "a",
+          "startSec": 27.88,
+          "endSec": 27.92,
+          "startFrame": 1673,
+          "endFrame": 1675
+        },
+        {
+          "w": "alguien",
+          "startSec": 28,
+          "endSec": 28.24,
+          "startFrame": 1680,
+          "endFrame": 1694
+        },
+        {
+          "w": "se",
+          "startSec": 28.28,
+          "endSec": 28.32,
+          "startFrame": 1697,
+          "endFrame": 1699
+        },
+        {
+          "w": "le",
+          "startSec": 28.4,
+          "endSec": 28.44,
+          "startFrame": 1704,
+          "endFrame": 1706
+        },
+        {
+          "w": "ocurrió",
+          "startSec": 28.48,
+          "endSec": 28.72,
+          "startFrame": 1709,
+          "endFrame": 1723
+        },
+        {
+          "w": "sacar",
+          "startSec": 28.8,
+          "endSec": 29.04,
+          "startFrame": 1728,
+          "endFrame": 1742
+        },
+        {
+          "w": "una",
+          "startSec": 29.12,
+          "endSec": 29.2,
+          "startFrame": 1747,
+          "endFrame": 1752
+        },
+        {
+          "w": "pelota",
+          "startSec": 29.28,
+          "endSec": 29.6,
+          "startFrame": 1757,
+          "endFrame": 1776
+        },
+        {
+          "w": "de",
+          "startSec": 29.64,
+          "endSec": 29.68,
+          "startFrame": 1778,
+          "endFrame": 1781
+        },
+        {
+          "w": "cuero.",
+          "startSec": 29.76,
+          "endSec": 30.08,
+          "startFrame": 1786,
+          "endFrame": 1805
+        },
+        {
+          "w": "En",
+          "startSec": 30.64,
+          "endSec": 30.8,
+          "startFrame": 1838,
+          "endFrame": 1848
+        },
+        {
+          "w": "segundos,",
+          "startSec": 30.88,
+          "endSec": 31.52,
+          "startFrame": 1853,
+          "endFrame": 1891
+        },
+        {
+          "w": "armaron",
+          "startSec": 31.6,
+          "endSec": 32,
+          "startFrame": 1896,
+          "endFrame": 1920
+        },
+        {
+          "w": "arcos",
+          "startSec": 32.12,
+          "endSec": 32.32,
+          "startFrame": 1927,
+          "endFrame": 1939
+        },
+        {
+          "w": "con",
+          "startSec": 32.4,
+          "endSec": 32.56,
+          "startFrame": 1944,
+          "endFrame": 1954
+        },
+        {
+          "w": "cascos",
+          "startSec": 32.64,
+          "endSec": 33.04,
+          "startFrame": 1958,
+          "endFrame": 1982
+        },
+        {
+          "w": "y",
+          "startSec": 33.12,
+          "endSec": 33.2,
+          "startFrame": 1987,
+          "endFrame": 1992
+        },
+        {
+          "w": "se",
+          "startSec": 33.28,
+          "endSec": 33.36,
+          "startFrame": 1997,
+          "endFrame": 2002
+        },
+        {
+          "w": "pusieron",
+          "startSec": 33.44,
+          "endSec": 33.68,
+          "startFrame": 2006,
+          "endFrame": 2021
+        },
+        {
+          "w": "a",
+          "startSec": 33.76,
+          "endSec": 33.8,
+          "startFrame": 2026,
+          "endFrame": 2028
+        },
+        {
+          "w": "jugar",
+          "startSec": 33.84,
+          "endSec": 34.08,
+          "startFrame": 2030,
+          "endFrame": 2045
+        },
+        {
+          "w": "al",
+          "startSec": 34.12,
+          "endSec": 34.16,
+          "startFrame": 2047,
+          "endFrame": 2050
+        },
+        {
+          "w": "fútbol.",
+          "startSec": 34.24,
+          "endSec": 34.72,
+          "startFrame": 2054,
+          "endFrame": 2083
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 35.2,
+      "endSec": 42.96,
+      "startFrame": 2112,
+      "endFrame": 2578,
+      "text": "En pleno campo de batalla, los goles se gritaban juntos y las risas se escuchaban a kilómetros. La guerra había quedado en pausa.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 35.2,
+          "endSec": 35.44,
+          "startFrame": 2112,
+          "endFrame": 2126
+        },
+        {
+          "w": "pleno",
+          "startSec": 35.52,
+          "endSec": 35.76,
+          "startFrame": 2131,
+          "endFrame": 2146
+        },
+        {
+          "w": "campo",
+          "startSec": 35.84,
+          "endSec": 36.08,
+          "startFrame": 2150,
+          "endFrame": 2165
+        },
+        {
+          "w": "de",
+          "startSec": 36.12,
+          "endSec": 36.16,
+          "startFrame": 2167,
+          "endFrame": 2170
+        },
+        {
+          "w": "batalla,",
+          "startSec": 36.24,
+          "endSec": 36.8,
+          "startFrame": 2174,
+          "endFrame": 2208
+        },
+        {
+          "w": "los",
+          "startSec": 36.88,
+          "endSec": 36.96,
+          "startFrame": 2213,
+          "endFrame": 2218
+        },
+        {
+          "w": "goles",
+          "startSec": 37.04,
+          "endSec": 37.2,
+          "startFrame": 2222,
+          "endFrame": 2232
+        },
+        {
+          "w": "se",
+          "startSec": 37.28,
+          "endSec": 37.36,
+          "startFrame": 2237,
+          "endFrame": 2242
+        },
+        {
+          "w": "gritaban",
+          "startSec": 37.4,
+          "endSec": 37.76,
+          "startFrame": 2244,
+          "endFrame": 2266
+        },
+        {
+          "w": "juntos",
+          "startSec": 37.84,
+          "endSec": 38.32,
+          "startFrame": 2270,
+          "endFrame": 2299
+        },
+        {
+          "w": "y",
+          "startSec": 38.4,
+          "endSec": 38.48,
+          "startFrame": 2304,
+          "endFrame": 2309
+        },
+        {
+          "w": "las",
+          "startSec": 38.56,
+          "endSec": 38.64,
+          "startFrame": 2314,
+          "endFrame": 2318
+        },
+        {
+          "w": "risas",
+          "startSec": 38.72,
+          "endSec": 38.96,
+          "startFrame": 2323,
+          "endFrame": 2338
+        },
+        {
+          "w": "se",
+          "startSec": 39,
+          "endSec": 39.04,
+          "startFrame": 2340,
+          "endFrame": 2342
+        },
+        {
+          "w": "escuchaban",
+          "startSec": 39.12,
+          "endSec": 39.52,
+          "startFrame": 2347,
+          "endFrame": 2371
+        },
+        {
+          "w": "a",
+          "startSec": 39.56,
+          "endSec": 39.6,
+          "startFrame": 2374,
+          "endFrame": 2376
+        },
+        {
+          "w": "kilómetros.",
+          "startSec": 39.68,
+          "endSec": 40.48,
+          "startFrame": 2381,
+          "endFrame": 2429
+        },
+        {
+          "w": "La",
+          "startSec": 41.04,
+          "endSec": 41.12,
+          "startFrame": 2462,
+          "endFrame": 2467
+        },
+        {
+          "w": "guerra",
+          "startSec": 41.2,
+          "endSec": 41.68,
+          "startFrame": 2472,
+          "endFrame": 2501
+        },
+        {
+          "w": "había",
+          "startSec": 41.76,
+          "endSec": 42,
+          "startFrame": 2506,
+          "endFrame": 2520
+        },
+        {
+          "w": "quedado",
+          "startSec": 42.08,
+          "endSec": 42.32,
+          "startFrame": 2525,
+          "endFrame": 2539
+        },
+        {
+          "w": "en",
+          "startSec": 42.4,
+          "endSec": 42.48,
+          "startFrame": 2544,
+          "endFrame": 2549
+        },
+        {
+          "w": "pausa.",
+          "startSec": 42.56,
+          "endSec": 42.96,
+          "startFrame": 2554,
+          "endFrame": 2578
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 43.76,
+      "endSec": 50.44,
+      "startFrame": 2626,
+      "endFrame": 3026,
+      "text": "Al día siguiente, cuando llegaron las órdenes de los superiores, los soldados tuvieron que volver a sus trincheras con el corazón partido.",
+      "words": [
+        {
+          "w": "Al",
+          "startSec": 43.76,
+          "endSec": 43.84,
+          "startFrame": 2626,
+          "endFrame": 2630
+        },
+        {
+          "w": "día",
+          "startSec": 43.92,
+          "endSec": 44,
+          "startFrame": 2635,
+          "endFrame": 2640
+        },
+        {
+          "w": "siguiente,",
+          "startSec": 44.08,
+          "endSec": 44.64,
+          "startFrame": 2645,
+          "endFrame": 2678
+        },
+        {
+          "w": "cuando",
+          "startSec": 44.68,
+          "endSec": 44.8,
+          "startFrame": 2681,
+          "endFrame": 2688
+        },
+        {
+          "w": "llegaron",
+          "startSec": 44.88,
+          "endSec": 45.2,
+          "startFrame": 2693,
+          "endFrame": 2712
+        },
+        {
+          "w": "las",
+          "startSec": 45.28,
+          "endSec": 45.36,
+          "startFrame": 2717,
+          "endFrame": 2722
+        },
+        {
+          "w": "órdenes",
+          "startSec": 45.44,
+          "endSec": 45.72,
+          "startFrame": 2726,
+          "endFrame": 2743
+        },
+        {
+          "w": "de",
+          "startSec": 45.76,
+          "endSec": 45.8,
+          "startFrame": 2746,
+          "endFrame": 2748
+        },
+        {
+          "w": "los",
+          "startSec": 45.84,
+          "endSec": 45.92,
+          "startFrame": 2750,
+          "endFrame": 2755
+        },
+        {
+          "w": "superiores,",
+          "startSec": 46.04,
+          "endSec": 46.88,
+          "startFrame": 2762,
+          "endFrame": 2813
+        },
+        {
+          "w": "los",
+          "startSec": 46.96,
+          "endSec": 47.04,
+          "startFrame": 2818,
+          "endFrame": 2822
+        },
+        {
+          "w": "soldados",
+          "startSec": 47.12,
+          "endSec": 47.44,
+          "startFrame": 2827,
+          "endFrame": 2846
+        },
+        {
+          "w": "tuvieron",
+          "startSec": 47.467,
+          "endSec": 47.76,
+          "startFrame": 2848,
+          "endFrame": 2866
+        },
+        {
+          "w": "que",
+          "startSec": 47.8,
+          "endSec": 47.84,
+          "startFrame": 2868,
+          "endFrame": 2870
+        },
+        {
+          "w": "volver",
+          "startSec": 47.92,
+          "endSec": 48.16,
+          "startFrame": 2875,
+          "endFrame": 2890
+        },
+        {
+          "w": "a",
+          "startSec": 48.187,
+          "endSec": 48.213,
+          "startFrame": 2891,
+          "endFrame": 2893
+        },
+        {
+          "w": "sus",
+          "startSec": 48.24,
+          "endSec": 48.4,
+          "startFrame": 2894,
+          "endFrame": 2904
+        },
+        {
+          "w": "trincheras",
+          "startSec": 48.44,
+          "endSec": 48.88,
+          "startFrame": 2906,
+          "endFrame": 2933
+        },
+        {
+          "w": "con",
+          "startSec": 48.96,
+          "endSec": 49.04,
+          "startFrame": 2938,
+          "endFrame": 2942
+        },
+        {
+          "w": "el",
+          "startSec": 49.08,
+          "endSec": 49.12,
+          "startFrame": 2945,
+          "endFrame": 2947
+        },
+        {
+          "w": "corazón",
+          "startSec": 49.2,
+          "endSec": 49.52,
+          "startFrame": 2952,
+          "endFrame": 2971
+        },
+        {
+          "w": "partido.",
+          "startSec": 49.6,
+          "endSec": 50.44,
+          "startFrame": 2976,
+          "endFrame": 3026
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 50.72,
+      "endSec": 60.72,
+      "startFrame": 3043,
+      "endFrame": 3643,
+      "text": "Algunos incluso se negaron a volver a disparar contra el mismo sector. La Tregua de Navidad demostró que, incluso en el peor momento, la humanidad siempre puede ganar.",
+      "words": [
+        {
+          "w": "Algunos",
+          "startSec": 50.72,
+          "endSec": 51.04,
+          "startFrame": 3043,
+          "endFrame": 3062
+        },
+        {
+          "w": "incluso",
+          "startSec": 51.12,
+          "endSec": 51.4,
+          "startFrame": 3067,
+          "endFrame": 3084
+        },
+        {
+          "w": "se",
+          "startSec": 51.44,
+          "endSec": 51.52,
+          "startFrame": 3086,
+          "endFrame": 3091
+        },
+        {
+          "w": "negaron",
+          "startSec": 51.6,
+          "endSec": 52,
+          "startFrame": 3096,
+          "endFrame": 3120
+        },
+        {
+          "w": "a",
+          "startSec": 52.04,
+          "endSec": 52.08,
+          "startFrame": 3122,
+          "endFrame": 3125
+        },
+        {
+          "w": "volver",
+          "startSec": 52.12,
+          "endSec": 52.32,
+          "startFrame": 3127,
+          "endFrame": 3139
+        },
+        {
+          "w": "a",
+          "startSec": 52.4,
+          "endSec": 52.453,
+          "startFrame": 3144,
+          "endFrame": 3147
+        },
+        {
+          "w": "disparar",
+          "startSec": 52.507,
+          "endSec": 52.8,
+          "startFrame": 3150,
+          "endFrame": 3168
+        },
+        {
+          "w": "contra",
+          "startSec": 52.88,
+          "endSec": 53.04,
+          "startFrame": 3173,
+          "endFrame": 3182
+        },
+        {
+          "w": "el",
+          "startSec": 53.12,
+          "endSec": 53.2,
+          "startFrame": 3187,
+          "endFrame": 3192
+        },
+        {
+          "w": "mismo",
+          "startSec": 53.28,
+          "endSec": 53.44,
+          "startFrame": 3197,
+          "endFrame": 3206
+        },
+        {
+          "w": "sector.",
+          "startSec": 53.64,
+          "endSec": 53.92,
+          "startFrame": 3218,
+          "endFrame": 3235
+        },
+        {
+          "w": "La",
+          "startSec": 54.72,
+          "endSec": 54.8,
+          "startFrame": 3283,
+          "endFrame": 3288
+        },
+        {
+          "w": "Tregua",
+          "startSec": 54.88,
+          "endSec": 55.12,
+          "startFrame": 3293,
+          "endFrame": 3307
+        },
+        {
+          "w": "de",
+          "startSec": 55.16,
+          "endSec": 55.2,
+          "startFrame": 3310,
+          "endFrame": 3312
+        },
+        {
+          "w": "Navidad",
+          "startSec": 55.28,
+          "endSec": 55.76,
+          "startFrame": 3317,
+          "endFrame": 3346
+        },
+        {
+          "w": "demostró",
+          "startSec": 55.88,
+          "endSec": 56.24,
+          "startFrame": 3353,
+          "endFrame": 3374
+        },
+        {
+          "w": "que,",
+          "startSec": 56.32,
+          "endSec": 56.72,
+          "startFrame": 3379,
+          "endFrame": 3403
+        },
+        {
+          "w": "incluso",
+          "startSec": 56.84,
+          "endSec": 57.24,
+          "startFrame": 3410,
+          "endFrame": 3434
+        },
+        {
+          "w": "en",
+          "startSec": 57.28,
+          "endSec": 57.36,
+          "startFrame": 3437,
+          "endFrame": 3442
+        },
+        {
+          "w": "el",
+          "startSec": 57.44,
+          "endSec": 57.52,
+          "startFrame": 3446,
+          "endFrame": 3451
+        },
+        {
+          "w": "peor",
+          "startSec": 57.6,
+          "endSec": 57.84,
+          "startFrame": 3456,
+          "endFrame": 3470
+        },
+        {
+          "w": "momento,",
+          "startSec": 57.92,
+          "endSec": 58.72,
+          "startFrame": 3475,
+          "endFrame": 3523
+        },
+        {
+          "w": "la",
+          "startSec": 58.76,
+          "endSec": 58.8,
+          "startFrame": 3526,
+          "endFrame": 3528
+        },
+        {
+          "w": "humanidad",
+          "startSec": 58.88,
+          "endSec": 59.44,
+          "startFrame": 3533,
+          "endFrame": 3566
+        },
+        {
+          "w": "siempre",
+          "startSec": 59.6,
+          "endSec": 60,
+          "startFrame": 3576,
+          "endFrame": 3600
+        },
+        {
+          "w": "puede",
+          "startSec": 60.08,
+          "endSec": 60.24,
+          "startFrame": 3605,
+          "endFrame": 3614
+        },
+        {
+          "w": "ganar.",
+          "startSec": 60.32,
+          "endSec": 60.72,
+          "startFrame": 3619,
+          "endFrame": 3643
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 61.6,
+      "endSec": 66.08,
+      "startFrame": 3696,
+      "endFrame": 3965,
+      "text": "¿Conocías esta historia real? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿Conocías",
+          "startSec": 61.6,
+          "endSec": 62,
+          "startFrame": 3696,
+          "endFrame": 3720
+        },
+        {
+          "w": "esta",
+          "startSec": 62.08,
+          "endSec": 62.24,
+          "startFrame": 3725,
+          "endFrame": 3734
+        },
+        {
+          "w": "historia",
+          "startSec": 62.36,
+          "endSec": 62.56,
+          "startFrame": 3742,
+          "endFrame": 3754
+        },
+        {
+          "w": "real?",
+          "startSec": 62.64,
+          "endSec": 63.52,
+          "startFrame": 3758,
+          "endFrame": 3811
+        },
+        {
+          "w": "Seguime",
+          "startSec": 63.6,
+          "endSec": 63.92,
+          "startFrame": 3816,
+          "endFrame": 3835
+        },
+        {
+          "w": "para",
+          "startSec": 64,
+          "endSec": 64.08,
+          "startFrame": 3840,
+          "endFrame": 3845
+        },
+        {
+          "w": "más",
+          "startSec": 64.16,
+          "endSec": 64.32,
+          "startFrame": 3850,
+          "endFrame": 3859
+        },
+        {
+          "w": "datos",
+          "startSec": 64.52,
+          "endSec": 64.72,
+          "startFrame": 3871,
+          "endFrame": 3883
+        },
+        {
+          "w": "e",
+          "startSec": 64.8,
+          "endSec": 64.88,
+          "startFrame": 3888,
+          "endFrame": 3893
+        },
+        {
+          "w": "historias",
+          "startSec": 65,
+          "endSec": 65.28,
+          "startFrame": 3900,
+          "endFrame": 3917
+        },
+        {
+          "w": "cortas.",
+          "startSec": 65.36,
+          "endSec": 66.08,
+          "startFrame": 3922,
+          "endFrame": 3965
+        }
+      ]
+    }
+  ]
+}

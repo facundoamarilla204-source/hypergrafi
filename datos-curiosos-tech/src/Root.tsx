@@ -70,10 +70,80 @@ import { TildeAzulWhatsappVideo } from "./videos/31-tilde-azul-whatsapp/TildeAzu
 import { TILDE_AZUL_CONFIG } from "./videos/31-tilde-azul-whatsapp/script";
 import { MateLavadoAguaHervidaVideo } from "./videos/32-mate-lavado-agua-hervida/MateLavadoAguaHervidaVideo";
 import { MATE_LAVADO_CONFIG } from "./videos/32-mate-lavado-agua-hervida/script";
+import { PiernaDormidaHormigueoVideo } from "./videos/33-pierna-dormida-hormigueo/PiernaDormidaHormigueoVideo";
+import { PIERNA_DORMIDA_CONFIG } from "./videos/33-pierna-dormida-hormigueo/script";
+import { MosquitosPicanAAlgunosVideo } from "./videos/34-mosquitos-pican-a-algunos/MosquitosPicanAAlgunosVideo";
+import { MOSQUITOS_CONFIG } from "./videos/34-mosquitos-pican-a-algunos/script";
+import { PuntadaCostadoCorrerVideo } from "./videos/35-puntada-costado-correr/PuntadaCostadoCorrerVideo";
+import { PUNTADA_CONFIG } from "./videos/35-puntada-costado-correr/script";
+import { ColoresFuegosArtificialesVideo } from "./videos/36-colores-fuegos-artificiales/ColoresFuegosArtificialesVideo";
+import { FUEGOS_CONFIG } from "./videos/36-colores-fuegos-artificiales/script";
+import { PorQueNavidadEsRojaVideo } from "./videos/37-por-que-navidad-es-roja/PorQueNavidadEsRojaVideo";
+import { NAVIDAD_ROJA_CONFIG } from "./videos/37-por-que-navidad-es-roja/script";
+import { TreguaNavidadP1Video } from "./videos/38-tregua-navidad-1914-p1/TreguaNavidadP1Video";
+import { TREGUA_P1_CONFIG } from "./videos/38-tregua-navidad-1914-p1/script";
+import { TreguaNavidadP2Video } from "./videos/39-tregua-navidad-1914-p2/TreguaNavidadP2Video";
+import { TREGUA_P2_CONFIG } from "./videos/39-tregua-navidad-1914-p2/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech39TreguaNavidadP2"
+        component={TreguaNavidadP2Video}
+        durationInFrames={TREGUA_P2_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech38TreguaNavidadP1"
+        component={TreguaNavidadP1Video}
+        durationInFrames={TREGUA_P1_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech37PorQueNavidadEsRoja"
+        component={PorQueNavidadEsRojaVideo}
+        durationInFrames={NAVIDAD_ROJA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech36ColoresFuegosArtificiales"
+        component={ColoresFuegosArtificialesVideo}
+        durationInFrames={FUEGOS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech35PuntadaCostadoCorrer"
+        component={PuntadaCostadoCorrerVideo}
+        durationInFrames={PUNTADA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech34MosquitosPicanAAlgunos"
+        component={MosquitosPicanAAlgunosVideo}
+        durationInFrames={MOSQUITOS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech33PiernaDormidaHormigueo"
+        component={PiernaDormidaHormigueoVideo}
+        durationInFrames={PIERNA_DORMIDA_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech32MateLavadoAguaHervida"
         component={MateLavadoAguaHervidaVideo}

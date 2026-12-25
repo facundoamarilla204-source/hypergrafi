@@ -1,0 +1,1220 @@
+{
+  "totalDurationSec": 63.44,
+  "totalFrames": 3806,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.92,
+      "startFrame": 0,
+      "endFrame": 595,
+      "text": "Diciembre de mil novecientos catorce. Primera Guerra Mundial. Dos ejércitos enemigos se disparan desde trincheras congeladas a pocos metros de distancia.",
+      "words": [
+        {
+          "w": "Diciembre",
+          "startSec": 0,
+          "endSec": 0.512,
+          "startFrame": 0,
+          "endFrame": 31
+        },
+        {
+          "w": "de",
+          "startSec": 0.56,
+          "endSec": 0.62,
+          "startFrame": 34,
+          "endFrame": 37
+        },
+        {
+          "w": "mil",
+          "startSec": 0.64,
+          "endSec": 0.907,
+          "startFrame": 38,
+          "endFrame": 54
+        },
+        {
+          "w": "novecientos",
+          "startSec": 0.96,
+          "endSec": 1.56,
+          "startFrame": 58,
+          "endFrame": 94
+        },
+        {
+          "w": "catorce.",
+          "startSec": 1.6,
+          "endSec": 2.08,
+          "startFrame": 96,
+          "endFrame": 125
+        },
+        {
+          "w": "Primera",
+          "startSec": 2.56,
+          "endSec": 2.96,
+          "startFrame": 154,
+          "endFrame": 178
+        },
+        {
+          "w": "Guerra",
+          "startSec": 3.04,
+          "endSec": 3.28,
+          "startFrame": 182,
+          "endFrame": 197
+        },
+        {
+          "w": "Mundial.",
+          "startSec": 3.32,
+          "endSec": 4.4,
+          "startFrame": 199,
+          "endFrame": 264
+        },
+        {
+          "w": "Dos",
+          "startSec": 4.48,
+          "endSec": 4.56,
+          "startFrame": 269,
+          "endFrame": 274
+        },
+        {
+          "w": "ejércitos",
+          "startSec": 4.64,
+          "endSec": 5.12,
+          "startFrame": 278,
+          "endFrame": 307
+        },
+        {
+          "w": "enemigos",
+          "startSec": 5.2,
+          "endSec": 5.68,
+          "startFrame": 312,
+          "endFrame": 341
+        },
+        {
+          "w": "se",
+          "startSec": 5.72,
+          "endSec": 5.76,
+          "startFrame": 343,
+          "endFrame": 346
+        },
+        {
+          "w": "disparan",
+          "startSec": 5.84,
+          "endSec": 6.24,
+          "startFrame": 350,
+          "endFrame": 374
+        },
+        {
+          "w": "desde",
+          "startSec": 6.32,
+          "endSec": 6.48,
+          "startFrame": 379,
+          "endFrame": 389
+        },
+        {
+          "w": "trincheras",
+          "startSec": 6.56,
+          "endSec": 7.04,
+          "startFrame": 394,
+          "endFrame": 422
+        },
+        {
+          "w": "congeladas",
+          "startSec": 7.16,
+          "endSec": 7.76,
+          "startFrame": 430,
+          "endFrame": 466
+        },
+        {
+          "w": "a",
+          "startSec": 7.88,
+          "endSec": 8,
+          "startFrame": 473,
+          "endFrame": 480
+        },
+        {
+          "w": "pocos",
+          "startSec": 8.107,
+          "endSec": 8.32,
+          "startFrame": 486,
+          "endFrame": 499
+        },
+        {
+          "w": "metros",
+          "startSec": 8.4,
+          "endSec": 8.64,
+          "startFrame": 504,
+          "endFrame": 518
+        },
+        {
+          "w": "de",
+          "startSec": 8.72,
+          "endSec": 8.76,
+          "startFrame": 523,
+          "endFrame": 526
+        },
+        {
+          "w": "distancia.",
+          "startSec": 8.8,
+          "endSec": 9.92,
+          "startFrame": 528,
+          "endFrame": 595
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.973,
+      "endSec": 18.68,
+      "startFrame": 598,
+      "endFrame": 1121,
+      "text": "Pero esa noche del veinticuatro de diciembre, algo imposible empezó a pasar. Primero se apagaron los disparos y llegó un silencio total.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 9.973,
+          "endSec": 10.08,
+          "startFrame": 598,
+          "endFrame": 605
+        },
+        {
+          "w": "esa",
+          "startSec": 10.2,
+          "endSec": 10.32,
+          "startFrame": 612,
+          "endFrame": 619
+        },
+        {
+          "w": "noche",
+          "startSec": 10.4,
+          "endSec": 10.56,
+          "startFrame": 624,
+          "endFrame": 634
+        },
+        {
+          "w": "del",
+          "startSec": 10.64,
+          "endSec": 10.72,
+          "startFrame": 638,
+          "endFrame": 643
+        },
+        {
+          "w": "veinticuatro",
+          "startSec": 10.8,
+          "endSec": 11.28,
+          "startFrame": 648,
+          "endFrame": 677
+        },
+        {
+          "w": "de",
+          "startSec": 11.36,
+          "endSec": 11.44,
+          "startFrame": 682,
+          "endFrame": 686
+        },
+        {
+          "w": "diciembre,",
+          "startSec": 11.48,
+          "endSec": 12.4,
+          "startFrame": 689,
+          "endFrame": 744
+        },
+        {
+          "w": "algo",
+          "startSec": 12.52,
+          "endSec": 12.64,
+          "startFrame": 751,
+          "endFrame": 758
+        },
+        {
+          "w": "imposible",
+          "startSec": 12.72,
+          "endSec": 13.36,
+          "startFrame": 763,
+          "endFrame": 802
+        },
+        {
+          "w": "empezó",
+          "startSec": 13.44,
+          "endSec": 13.707,
+          "startFrame": 806,
+          "endFrame": 822
+        },
+        {
+          "w": "a",
+          "startSec": 13.733,
+          "endSec": 13.76,
+          "startFrame": 824,
+          "endFrame": 826
+        },
+        {
+          "w": "pasar.",
+          "startSec": 13.84,
+          "endSec": 14.52,
+          "startFrame": 830,
+          "endFrame": 871
+        },
+        {
+          "w": "Primero",
+          "startSec": 14.88,
+          "endSec": 15.2,
+          "startFrame": 893,
+          "endFrame": 912
+        },
+        {
+          "w": "se",
+          "startSec": 15.28,
+          "endSec": 15.36,
+          "startFrame": 917,
+          "endFrame": 922
+        },
+        {
+          "w": "apagaron",
+          "startSec": 15.4,
+          "endSec": 15.76,
+          "startFrame": 924,
+          "endFrame": 946
+        },
+        {
+          "w": "los",
+          "startSec": 15.8,
+          "endSec": 15.84,
+          "startFrame": 948,
+          "endFrame": 950
+        },
+        {
+          "w": "disparos",
+          "startSec": 15.96,
+          "endSec": 16.48,
+          "startFrame": 958,
+          "endFrame": 989
+        },
+        {
+          "w": "y",
+          "startSec": 16.72,
+          "endSec": 16.8,
+          "startFrame": 1003,
+          "endFrame": 1008
+        },
+        {
+          "w": "llegó",
+          "startSec": 16.84,
+          "endSec": 17.093,
+          "startFrame": 1010,
+          "endFrame": 1026
+        },
+        {
+          "w": "un",
+          "startSec": 17.147,
+          "endSec": 17.2,
+          "startFrame": 1029,
+          "endFrame": 1032
+        },
+        {
+          "w": "silencio",
+          "startSec": 17.32,
+          "endSec": 17.76,
+          "startFrame": 1039,
+          "endFrame": 1066
+        },
+        {
+          "w": "total.",
+          "startSec": 17.84,
+          "endSec": 18.68,
+          "startFrame": 1070,
+          "endFrame": 1121
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 19.04,
+      "endSec": 26,
+      "startFrame": 1142,
+      "endFrame": 1560,
+      "text": "De repente, desde la trinchera alemana, empezaron a aparecer pequeñas luces: eran arbolitos improvisados con velas.",
+      "words": [
+        {
+          "w": "De",
+          "startSec": 19.04,
+          "endSec": 19.12,
+          "startFrame": 1142,
+          "endFrame": 1147
+        },
+        {
+          "w": "repente,",
+          "startSec": 19.2,
+          "endSec": 19.92,
+          "startFrame": 1152,
+          "endFrame": 1195
+        },
+        {
+          "w": "desde",
+          "startSec": 20,
+          "endSec": 20.12,
+          "startFrame": 1200,
+          "endFrame": 1207
+        },
+        {
+          "w": "la",
+          "startSec": 20.16,
+          "endSec": 20.24,
+          "startFrame": 1210,
+          "endFrame": 1214
+        },
+        {
+          "w": "trinchera",
+          "startSec": 20.28,
+          "endSec": 20.64,
+          "startFrame": 1217,
+          "endFrame": 1238
+        },
+        {
+          "w": "alemana,",
+          "startSec": 20.72,
+          "endSec": 21.2,
+          "startFrame": 1243,
+          "endFrame": 1272
+        },
+        {
+          "w": "empezaron",
+          "startSec": 21.28,
+          "endSec": 21.68,
+          "startFrame": 1277,
+          "endFrame": 1301
+        },
+        {
+          "w": "a",
+          "startSec": 21.707,
+          "endSec": 21.733,
+          "startFrame": 1302,
+          "endFrame": 1304
+        },
+        {
+          "w": "aparecer",
+          "startSec": 21.76,
+          "endSec": 22.16,
+          "startFrame": 1306,
+          "endFrame": 1330
+        },
+        {
+          "w": "pequeñas",
+          "startSec": 22.24,
+          "endSec": 22.8,
+          "startFrame": 1334,
+          "endFrame": 1368
+        },
+        {
+          "w": "luces:",
+          "startSec": 22.88,
+          "endSec": 23.76,
+          "startFrame": 1373,
+          "endFrame": 1426
+        },
+        {
+          "w": "eran",
+          "startSec": 23.8,
+          "endSec": 24,
+          "startFrame": 1428,
+          "endFrame": 1440
+        },
+        {
+          "w": "arbolitos",
+          "startSec": 24.04,
+          "endSec": 24.48,
+          "startFrame": 1442,
+          "endFrame": 1469
+        },
+        {
+          "w": "improvisados",
+          "startSec": 24.56,
+          "endSec": 25.12,
+          "startFrame": 1474,
+          "endFrame": 1507
+        },
+        {
+          "w": "con",
+          "startSec": 25.2,
+          "endSec": 25.28,
+          "startFrame": 1512,
+          "endFrame": 1517
+        },
+        {
+          "w": "velas.",
+          "startSec": 25.36,
+          "endSec": 26,
+          "startFrame": 1522,
+          "endFrame": 1560
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.24,
+      "endSec": 32.56,
+      "startFrame": 1574,
+      "endFrame": 1954,
+      "text": "Y entonces se escuchó algo que nadie esperaba: soldados cantando 'Noche de Paz' en alemán.",
+      "words": [
+        {
+          "w": "Y",
+          "startSec": 26.24,
+          "endSec": 26.32,
+          "startFrame": 1574,
+          "endFrame": 1579
+        },
+        {
+          "w": "entonces",
+          "startSec": 26.44,
+          "endSec": 26.96,
+          "startFrame": 1586,
+          "endFrame": 1618
+        },
+        {
+          "w": "se",
+          "startSec": 27.12,
+          "endSec": 27.2,
+          "startFrame": 1627,
+          "endFrame": 1632
+        },
+        {
+          "w": "escuchó",
+          "startSec": 27.28,
+          "endSec": 27.6,
+          "startFrame": 1637,
+          "endFrame": 1656
+        },
+        {
+          "w": "algo",
+          "startSec": 27.72,
+          "endSec": 27.84,
+          "startFrame": 1663,
+          "endFrame": 1670
+        },
+        {
+          "w": "que",
+          "startSec": 27.92,
+          "endSec": 28.08,
+          "startFrame": 1675,
+          "endFrame": 1685
+        },
+        {
+          "w": "nadie",
+          "startSec": 28.16,
+          "endSec": 28.48,
+          "startFrame": 1690,
+          "endFrame": 1709
+        },
+        {
+          "w": "esperaba:",
+          "startSec": 28.56,
+          "endSec": 29.52,
+          "startFrame": 1714,
+          "endFrame": 1771
+        },
+        {
+          "w": "soldados",
+          "startSec": 29.6,
+          "endSec": 30.16,
+          "startFrame": 1776,
+          "endFrame": 1810
+        },
+        {
+          "w": "cantando",
+          "startSec": 30.24,
+          "endSec": 30.72,
+          "startFrame": 1814,
+          "endFrame": 1843
+        },
+        {
+          "w": "'Noche",
+          "startSec": 30.96,
+          "endSec": 31.28,
+          "startFrame": 1858,
+          "endFrame": 1877
+        },
+        {
+          "w": "de",
+          "startSec": 31.36,
+          "endSec": 31.44,
+          "startFrame": 1882,
+          "endFrame": 1886
+        },
+        {
+          "w": "Paz'",
+          "startSec": 31.52,
+          "endSec": 31.84,
+          "startFrame": 1891,
+          "endFrame": 1910
+        },
+        {
+          "w": "en",
+          "startSec": 31.92,
+          "endSec": 32,
+          "startFrame": 1915,
+          "endFrame": 1920
+        },
+        {
+          "w": "alemán.",
+          "startSec": 32.08,
+          "endSec": 32.56,
+          "startFrame": 1925,
+          "endFrame": 1954
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 33.12,
+      "endSec": 39.88,
+      "startFrame": 1987,
+      "endFrame": 2393,
+      "text": "En lugar de disparar, del otro lado los soldados británicos se pusieron a responderles cantando la misma canción en inglés.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 33.12,
+          "endSec": 33.2,
+          "startFrame": 1987,
+          "endFrame": 1992
+        },
+        {
+          "w": "lugar",
+          "startSec": 33.24,
+          "endSec": 33.44,
+          "startFrame": 1994,
+          "endFrame": 2006
+        },
+        {
+          "w": "de",
+          "startSec": 33.48,
+          "endSec": 33.52,
+          "startFrame": 2009,
+          "endFrame": 2011
+        },
+        {
+          "w": "disparar,",
+          "startSec": 33.64,
+          "endSec": 34.32,
+          "startFrame": 2018,
+          "endFrame": 2059
+        },
+        {
+          "w": "del",
+          "startSec": 34.4,
+          "endSec": 34.48,
+          "startFrame": 2064,
+          "endFrame": 2069
+        },
+        {
+          "w": "otro",
+          "startSec": 34.56,
+          "endSec": 34.72,
+          "startFrame": 2074,
+          "endFrame": 2083
+        },
+        {
+          "w": "lado",
+          "startSec": 34.76,
+          "endSec": 34.96,
+          "startFrame": 2086,
+          "endFrame": 2098
+        },
+        {
+          "w": "los",
+          "startSec": 35.04,
+          "endSec": 35.12,
+          "startFrame": 2102,
+          "endFrame": 2107
+        },
+        {
+          "w": "soldados",
+          "startSec": 35.2,
+          "endSec": 35.52,
+          "startFrame": 2112,
+          "endFrame": 2131
+        },
+        {
+          "w": "británicos",
+          "startSec": 35.64,
+          "endSec": 36.08,
+          "startFrame": 2138,
+          "endFrame": 2165
+        },
+        {
+          "w": "se",
+          "startSec": 36.16,
+          "endSec": 36.24,
+          "startFrame": 2170,
+          "endFrame": 2174
+        },
+        {
+          "w": "pusieron",
+          "startSec": 36.32,
+          "endSec": 36.56,
+          "startFrame": 2179,
+          "endFrame": 2194
+        },
+        {
+          "w": "a",
+          "startSec": 36.64,
+          "endSec": 36.68,
+          "startFrame": 2198,
+          "endFrame": 2201
+        },
+        {
+          "w": "responderles",
+          "startSec": 36.72,
+          "endSec": 37.36,
+          "startFrame": 2203,
+          "endFrame": 2242
+        },
+        {
+          "w": "cantando",
+          "startSec": 37.44,
+          "endSec": 37.92,
+          "startFrame": 2246,
+          "endFrame": 2275
+        },
+        {
+          "w": "la",
+          "startSec": 38,
+          "endSec": 38.08,
+          "startFrame": 2280,
+          "endFrame": 2285
+        },
+        {
+          "w": "misma",
+          "startSec": 38.24,
+          "endSec": 38.48,
+          "startFrame": 2294,
+          "endFrame": 2309
+        },
+        {
+          "w": "canción",
+          "startSec": 38.56,
+          "endSec": 38.96,
+          "startFrame": 2314,
+          "endFrame": 2338
+        },
+        {
+          "w": "en",
+          "startSec": 39.04,
+          "endSec": 39.12,
+          "startFrame": 2342,
+          "endFrame": 2347
+        },
+        {
+          "w": "inglés.",
+          "startSec": 39.2,
+          "endSec": 39.88,
+          "startFrame": 2352,
+          "endFrame": 2393
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 40.16,
+      "endSec": 46.88,
+      "startFrame": 2410,
+      "endFrame": 2813,
+      "text": "Uno de ellos tuvo el coraje de dejar su arma en el piso, asomar la cabeza y empezar a caminar solo hacia el medio.",
+      "words": [
+        {
+          "w": "Uno",
+          "startSec": 40.16,
+          "endSec": 40.32,
+          "startFrame": 2410,
+          "endFrame": 2419
+        },
+        {
+          "w": "de",
+          "startSec": 40.36,
+          "endSec": 40.4,
+          "startFrame": 2422,
+          "endFrame": 2424
+        },
+        {
+          "w": "ellos",
+          "startSec": 40.48,
+          "endSec": 40.8,
+          "startFrame": 2429,
+          "endFrame": 2448
+        },
+        {
+          "w": "tuvo",
+          "startSec": 40.84,
+          "endSec": 40.96,
+          "startFrame": 2450,
+          "endFrame": 2458
+        },
+        {
+          "w": "el",
+          "startSec": 41.04,
+          "endSec": 41.12,
+          "startFrame": 2462,
+          "endFrame": 2467
+        },
+        {
+          "w": "coraje",
+          "startSec": 41.2,
+          "endSec": 41.44,
+          "startFrame": 2472,
+          "endFrame": 2486
+        },
+        {
+          "w": "de",
+          "startSec": 41.52,
+          "endSec": 41.6,
+          "startFrame": 2491,
+          "endFrame": 2496
+        },
+        {
+          "w": "dejar",
+          "startSec": 41.68,
+          "endSec": 41.92,
+          "startFrame": 2501,
+          "endFrame": 2515
+        },
+        {
+          "w": "su",
+          "startSec": 42,
+          "endSec": 42.08,
+          "startFrame": 2520,
+          "endFrame": 2525
+        },
+        {
+          "w": "arma",
+          "startSec": 42.16,
+          "endSec": 42.32,
+          "startFrame": 2530,
+          "endFrame": 2539
+        },
+        {
+          "w": "en",
+          "startSec": 42.36,
+          "endSec": 42.4,
+          "startFrame": 2542,
+          "endFrame": 2544
+        },
+        {
+          "w": "el",
+          "startSec": 42.44,
+          "endSec": 42.48,
+          "startFrame": 2546,
+          "endFrame": 2549
+        },
+        {
+          "w": "piso,",
+          "startSec": 42.56,
+          "endSec": 43.12,
+          "startFrame": 2554,
+          "endFrame": 2587
+        },
+        {
+          "w": "asomar",
+          "startSec": 43.2,
+          "endSec": 43.52,
+          "startFrame": 2592,
+          "endFrame": 2611
+        },
+        {
+          "w": "la",
+          "startSec": 43.6,
+          "endSec": 43.68,
+          "startFrame": 2616,
+          "endFrame": 2621
+        },
+        {
+          "w": "cabeza",
+          "startSec": 43.72,
+          "endSec": 44.16,
+          "startFrame": 2623,
+          "endFrame": 2650
+        },
+        {
+          "w": "y",
+          "startSec": 44.32,
+          "endSec": 44.36,
+          "startFrame": 2659,
+          "endFrame": 2662
+        },
+        {
+          "w": "empezar",
+          "startSec": 44.4,
+          "endSec": 44.72,
+          "startFrame": 2664,
+          "endFrame": 2683
+        },
+        {
+          "w": "a",
+          "startSec": 44.8,
+          "endSec": 44.84,
+          "startFrame": 2688,
+          "endFrame": 2690
+        },
+        {
+          "w": "caminar",
+          "startSec": 44.88,
+          "endSec": 45.2,
+          "startFrame": 2693,
+          "endFrame": 2712
+        },
+        {
+          "w": "solo",
+          "startSec": 45.44,
+          "endSec": 45.68,
+          "startFrame": 2726,
+          "endFrame": 2741
+        },
+        {
+          "w": "hacia",
+          "startSec": 45.72,
+          "endSec": 45.92,
+          "startFrame": 2743,
+          "endFrame": 2755
+        },
+        {
+          "w": "el",
+          "startSec": 45.96,
+          "endSec": 46,
+          "startFrame": 2758,
+          "endFrame": 2760
+        },
+        {
+          "w": "medio.",
+          "startSec": 46.08,
+          "endSec": 46.88,
+          "startFrame": 2765,
+          "endFrame": 2813
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 46.96,
+      "endSec": 54.8,
+      "startFrame": 2818,
+      "endFrame": 3288,
+      "text": "Del otro lado lo apuntaban en silencio... pero nadie apretó el gatillo. Al contrario, un soldado enemigo también salió desarmado.",
+      "words": [
+        {
+          "w": "Del",
+          "startSec": 46.96,
+          "endSec": 47.04,
+          "startFrame": 2818,
+          "endFrame": 2822
+        },
+        {
+          "w": "otro",
+          "startSec": 47.08,
+          "endSec": 47.28,
+          "startFrame": 2825,
+          "endFrame": 2837
+        },
+        {
+          "w": "lado",
+          "startSec": 47.32,
+          "endSec": 47.52,
+          "startFrame": 2839,
+          "endFrame": 2851
+        },
+        {
+          "w": "lo",
+          "startSec": 47.56,
+          "endSec": 47.6,
+          "startFrame": 2854,
+          "endFrame": 2856
+        },
+        {
+          "w": "apuntaban",
+          "startSec": 47.68,
+          "endSec": 48.08,
+          "startFrame": 2861,
+          "endFrame": 2885
+        },
+        {
+          "w": "en",
+          "startSec": 48.16,
+          "endSec": 48.24,
+          "startFrame": 2890,
+          "endFrame": 2894
+        },
+        {
+          "w": "silencio...",
+          "startSec": 48.32,
+          "endSec": 49.36,
+          "startFrame": 2899,
+          "endFrame": 2962
+        },
+        {
+          "w": "pero",
+          "startSec": 49.44,
+          "endSec": 49.6,
+          "startFrame": 2966,
+          "endFrame": 2976
+        },
+        {
+          "w": "nadie",
+          "startSec": 49.68,
+          "endSec": 50,
+          "startFrame": 2981,
+          "endFrame": 3000
+        },
+        {
+          "w": "apretó",
+          "startSec": 50.08,
+          "endSec": 50.36,
+          "startFrame": 3005,
+          "endFrame": 3022
+        },
+        {
+          "w": "el",
+          "startSec": 50.4,
+          "endSec": 50.44,
+          "startFrame": 3024,
+          "endFrame": 3026
+        },
+        {
+          "w": "gatillo.",
+          "startSec": 50.48,
+          "endSec": 50.96,
+          "startFrame": 3029,
+          "endFrame": 3058
+        },
+        {
+          "w": "Al",
+          "startSec": 51.44,
+          "endSec": 51.52,
+          "startFrame": 3086,
+          "endFrame": 3091
+        },
+        {
+          "w": "contrario,",
+          "startSec": 51.6,
+          "endSec": 52.32,
+          "startFrame": 3096,
+          "endFrame": 3139
+        },
+        {
+          "w": "un",
+          "startSec": 52.4,
+          "endSec": 52.48,
+          "startFrame": 3144,
+          "endFrame": 3149
+        },
+        {
+          "w": "soldado",
+          "startSec": 52.56,
+          "endSec": 52.88,
+          "startFrame": 3154,
+          "endFrame": 3173
+        },
+        {
+          "w": "enemigo",
+          "startSec": 52.92,
+          "endSec": 53.28,
+          "startFrame": 3175,
+          "endFrame": 3197
+        },
+        {
+          "w": "también",
+          "startSec": 53.44,
+          "endSec": 53.84,
+          "startFrame": 3206,
+          "endFrame": 3230
+        },
+        {
+          "w": "salió",
+          "startSec": 53.92,
+          "endSec": 54.16,
+          "startFrame": 3235,
+          "endFrame": 3250
+        },
+        {
+          "w": "desarmado.",
+          "startSec": 54.24,
+          "endSec": 54.8,
+          "startFrame": 3254,
+          "endFrame": 3288
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 55.36,
+      "endSec": 63.44,
+      "startFrame": 3322,
+      "endFrame": 3806,
+      "text": "Dos enemigos cara a cara, en medio de la guerra, en plena Nochebuena. ¿Y qué pasó después? Mirá la Parte dos en el perfil.",
+      "words": [
+        {
+          "w": "Dos",
+          "startSec": 55.36,
+          "endSec": 55.52,
+          "startFrame": 3322,
+          "endFrame": 3331
+        },
+        {
+          "w": "enemigos",
+          "startSec": 55.6,
+          "endSec": 56.16,
+          "startFrame": 3336,
+          "endFrame": 3370
+        },
+        {
+          "w": "cara",
+          "startSec": 56.32,
+          "endSec": 56.56,
+          "startFrame": 3379,
+          "endFrame": 3394
+        },
+        {
+          "w": "a",
+          "startSec": 56.6,
+          "endSec": 56.64,
+          "startFrame": 3396,
+          "endFrame": 3398
+        },
+        {
+          "w": "cara,",
+          "startSec": 56.72,
+          "endSec": 57.28,
+          "startFrame": 3403,
+          "endFrame": 3437
+        },
+        {
+          "w": "en",
+          "startSec": 57.36,
+          "endSec": 57.44,
+          "startFrame": 3442,
+          "endFrame": 3446
+        },
+        {
+          "w": "medio",
+          "startSec": 57.52,
+          "endSec": 57.76,
+          "startFrame": 3451,
+          "endFrame": 3466
+        },
+        {
+          "w": "de",
+          "startSec": 57.84,
+          "endSec": 57.92,
+          "startFrame": 3470,
+          "endFrame": 3475
+        },
+        {
+          "w": "la",
+          "startSec": 57.96,
+          "endSec": 58,
+          "startFrame": 3478,
+          "endFrame": 3480
+        },
+        {
+          "w": "guerra,",
+          "startSec": 58.08,
+          "endSec": 58.64,
+          "startFrame": 3485,
+          "endFrame": 3518
+        },
+        {
+          "w": "en",
+          "startSec": 58.72,
+          "endSec": 58.8,
+          "startFrame": 3523,
+          "endFrame": 3528
+        },
+        {
+          "w": "plena",
+          "startSec": 58.96,
+          "endSec": 59.2,
+          "startFrame": 3538,
+          "endFrame": 3552
+        },
+        {
+          "w": "Nochebuena.",
+          "startSec": 59.28,
+          "endSec": 60.4,
+          "startFrame": 3557,
+          "endFrame": 3624
+        },
+        {
+          "w": "¿Y",
+          "startSec": 60.427,
+          "endSec": 60.48,
+          "startFrame": 3626,
+          "endFrame": 3629
+        },
+        {
+          "w": "qué",
+          "startSec": 60.56,
+          "endSec": 60.64,
+          "startFrame": 3634,
+          "endFrame": 3638
+        },
+        {
+          "w": "pasó",
+          "startSec": 60.72,
+          "endSec": 60.88,
+          "startFrame": 3643,
+          "endFrame": 3653
+        },
+        {
+          "w": "después?",
+          "startSec": 60.96,
+          "endSec": 61.76,
+          "startFrame": 3658,
+          "endFrame": 3706
+        },
+        {
+          "w": "Mirá",
+          "startSec": 61.84,
+          "endSec": 61.96,
+          "startFrame": 3710,
+          "endFrame": 3718
+        },
+        {
+          "w": "la",
+          "startSec": 62,
+          "endSec": 62.08,
+          "startFrame": 3720,
+          "endFrame": 3725
+        },
+        {
+          "w": "Parte",
+          "startSec": 62.16,
+          "endSec": 62.36,
+          "startFrame": 3730,
+          "endFrame": 3742
+        },
+        {
+          "w": "dos",
+          "startSec": 62.4,
+          "endSec": 62.56,
+          "startFrame": 3744,
+          "endFrame": 3754
+        },
+        {
+          "w": "en",
+          "startSec": 62.64,
+          "endSec": 62.72,
+          "startFrame": 3758,
+          "endFrame": 3763
+        },
+        {
+          "w": "el",
+          "startSec": 62.747,
+          "endSec": 62.773,
+          "startFrame": 3765,
+          "endFrame": 3766
+        },
+        {
+          "w": "perfil.",
+          "startSec": 62.8,
+          "endSec": 63.44,
+          "startFrame": 3768,
+          "endFrame": 3806
+        }
+      ]
+    }
+  ]
+}

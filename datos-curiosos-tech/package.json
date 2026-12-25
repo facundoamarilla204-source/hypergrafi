@@ -8,6 +8,7 @@
     "build": "remotion bundle src/index.ts",
     "typecheck": "tsc --noEmit",
     "generate:voice": "node scripts/generate-voice.mjs",
+    "cartoon:init": "node scripts/cartoon-bridge.mjs",
     "generate:sfx": "node scripts/generate-sfx.mjs",
     "generate:sfx:microondas": "node scripts/generate-microondas-sfx.mjs",
     "generate:sfx:bug": "node scripts/generate-bug-sfx.mjs",
@@ -55,6 +56,9 @@
     "render:aviones": "remotion render src/index.ts Tech30AvionesCurvaMapa out/tech-30-aviones-curva-mapa.mp4",
     "render:tilde": "remotion render src/index.ts Tech31TildeAzulWhatsapp out/tech-31-tilde-azul-whatsapp.mp4",
     "render:mate": "remotion render src/index.ts Tech32MateLavadoAguaHervida out/tech-32-mate-lavado-agua-hervida.mp4",
+    "render:pierna": "remotion render src/index.ts Tech33PiernaDormidaHormigueo out/tech-33-pierna-dormida-hormigueo.mp4",
+    "render:mosquitos": "remotion render src/index.ts Tech34MosquitosPicanAAlgunos out/tech-34-mosquitos-pican-a-algunos.mp4",
+    "render:puntada": "remotion render src/index.ts Tech35PuntadaCostadoCorrer out/tech-35-puntada-costado-correr.mp4",
     "still:s1": "remotion still src/index.ts TechCuriosidadesShort out/frame-s1.png --frame=180",
     "still:s2": "remotion still src/index.ts TechCuriosidadesShort out/frame-s2.png --frame=540",
     "still:s3": "remotion still src/index.ts TechCuriosidadesShort out/frame-s3.png --frame=900"

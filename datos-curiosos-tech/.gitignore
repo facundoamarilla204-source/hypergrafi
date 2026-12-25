@@ -4,3 +4,6 @@ out/
 *.mp4
 *.png
 *.jpg
+cartoon/*/escena/motor/
+cartoon/*/escena/snapshots/
+cartoon/*/renders/

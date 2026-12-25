@@ -1,0 +1,1147 @@
+{
+  "totalDurationSec": 55.2,
+  "totalFrames": 3312,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 7.84,
+      "startFrame": 0,
+      "endFrame": 470,
+      "text": "Casi todo el mundo jura que Papá Noel se viste de rojo porque lo inventó Coca-Cola. Pero esa historia no es del todo cierta.",
+      "words": [
+        {
+          "w": "Casi",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "todo",
+          "startSec": 0.32,
+          "endSec": 0.52,
+          "startFrame": 19,
+          "endFrame": 31
+        },
+        {
+          "w": "el",
+          "startSec": 0.56,
+          "endSec": 0.72,
+          "startFrame": 34,
+          "endFrame": 43
+        },
+        {
+          "w": "mundo",
+          "startSec": 0.76,
+          "endSec": 0.96,
+          "startFrame": 46,
+          "endFrame": 58
+        },
+        {
+          "w": "jura",
+          "startSec": 1.04,
+          "endSec": 1.36,
+          "startFrame": 62,
+          "endFrame": 82
+        },
+        {
+          "w": "que",
+          "startSec": 1.44,
+          "endSec": 1.52,
+          "startFrame": 86,
+          "endFrame": 91
+        },
+        {
+          "w": "Papá",
+          "startSec": 1.6,
+          "endSec": 1.8,
+          "startFrame": 96,
+          "endFrame": 108
+        },
+        {
+          "w": "Noel",
+          "startSec": 1.84,
+          "endSec": 2.08,
+          "startFrame": 110,
+          "endFrame": 125
+        },
+        {
+          "w": "se",
+          "startSec": 2.16,
+          "endSec": 2.24,
+          "startFrame": 130,
+          "endFrame": 134
+        },
+        {
+          "w": "viste",
+          "startSec": 2.32,
+          "endSec": 2.48,
+          "startFrame": 139,
+          "endFrame": 149
+        },
+        {
+          "w": "de",
+          "startSec": 2.56,
+          "endSec": 2.64,
+          "startFrame": 154,
+          "endFrame": 158
+        },
+        {
+          "w": "rojo",
+          "startSec": 2.72,
+          "endSec": 2.96,
+          "startFrame": 163,
+          "endFrame": 178
+        },
+        {
+          "w": "porque",
+          "startSec": 3.04,
+          "endSec": 3.28,
+          "startFrame": 182,
+          "endFrame": 197
+        },
+        {
+          "w": "lo",
+          "startSec": 3.32,
+          "endSec": 3.36,
+          "startFrame": 199,
+          "endFrame": 202
+        },
+        {
+          "w": "inventó",
+          "startSec": 3.44,
+          "endSec": 3.76,
+          "startFrame": 206,
+          "endFrame": 226
+        },
+        {
+          "w": "Coca-Cola.",
+          "startSec": 3.84,
+          "endSec": 4.88,
+          "startFrame": 230,
+          "endFrame": 293
+        },
+        {
+          "w": "Pero",
+          "startSec": 4.92,
+          "endSec": 5.28,
+          "startFrame": 295,
+          "endFrame": 317
+        },
+        {
+          "w": "esa",
+          "startSec": 5.44,
+          "endSec": 5.68,
+          "startFrame": 326,
+          "endFrame": 341
+        },
+        {
+          "w": "historia",
+          "startSec": 5.84,
+          "endSec": 6.24,
+          "startFrame": 350,
+          "endFrame": 374
+        },
+        {
+          "w": "no",
+          "startSec": 6.36,
+          "endSec": 6.48,
+          "startFrame": 382,
+          "endFrame": 389
+        },
+        {
+          "w": "es",
+          "startSec": 6.56,
+          "endSec": 6.64,
+          "startFrame": 394,
+          "endFrame": 398
+        },
+        {
+          "w": "del",
+          "startSec": 6.72,
+          "endSec": 6.8,
+          "startFrame": 403,
+          "endFrame": 408
+        },
+        {
+          "w": "todo",
+          "startSec": 6.88,
+          "endSec": 7.04,
+          "startFrame": 413,
+          "endFrame": 422
+        },
+        {
+          "w": "cierta.",
+          "startSec": 7.12,
+          "endSec": 7.84,
+          "startFrame": 427,
+          "endFrame": 470
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 8.16,
+      "endSec": 16.56,
+      "startFrame": 490,
+      "endFrame": 994,
+      "text": "En el siglo diecinueve, las ilustraciones de Papá Noel eran un caos: lo dibujaban con traje verde, azul, marrón y hasta violeta.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 8.16,
+          "endSec": 8.24,
+          "startFrame": 490,
+          "endFrame": 494
+        },
+        {
+          "w": "el",
+          "startSec": 8.28,
+          "endSec": 8.32,
+          "startFrame": 497,
+          "endFrame": 499
+        },
+        {
+          "w": "siglo",
+          "startSec": 8.4,
+          "endSec": 8.56,
+          "startFrame": 504,
+          "endFrame": 514
+        },
+        {
+          "w": "diecinueve,",
+          "startSec": 8.64,
+          "endSec": 9.36,
+          "startFrame": 518,
+          "endFrame": 562
+        },
+        {
+          "w": "las",
+          "startSec": 9.44,
+          "endSec": 9.52,
+          "startFrame": 566,
+          "endFrame": 571
+        },
+        {
+          "w": "ilustraciones",
+          "startSec": 9.6,
+          "endSec": 10.16,
+          "startFrame": 576,
+          "endFrame": 610
+        },
+        {
+          "w": "de",
+          "startSec": 10.2,
+          "endSec": 10.24,
+          "startFrame": 612,
+          "endFrame": 614
+        },
+        {
+          "w": "Papá",
+          "startSec": 10.32,
+          "endSec": 10.52,
+          "startFrame": 619,
+          "endFrame": 631
+        },
+        {
+          "w": "Noel",
+          "startSec": 10.56,
+          "endSec": 10.96,
+          "startFrame": 634,
+          "endFrame": 658
+        },
+        {
+          "w": "eran",
+          "startSec": 11.04,
+          "endSec": 11.28,
+          "startFrame": 662,
+          "endFrame": 677
+        },
+        {
+          "w": "un",
+          "startSec": 11.4,
+          "endSec": 11.52,
+          "startFrame": 684,
+          "endFrame": 691
+        },
+        {
+          "w": "caos:",
+          "startSec": 11.6,
+          "endSec": 12.4,
+          "startFrame": 696,
+          "endFrame": 744
+        },
+        {
+          "w": "lo",
+          "startSec": 12.44,
+          "endSec": 12.48,
+          "startFrame": 746,
+          "endFrame": 749
+        },
+        {
+          "w": "dibujaban",
+          "startSec": 12.56,
+          "endSec": 13.04,
+          "startFrame": 754,
+          "endFrame": 782
+        },
+        {
+          "w": "con",
+          "startSec": 13.08,
+          "endSec": 13.12,
+          "startFrame": 785,
+          "endFrame": 787
+        },
+        {
+          "w": "traje",
+          "startSec": 13.2,
+          "endSec": 13.52,
+          "startFrame": 792,
+          "endFrame": 811
+        },
+        {
+          "w": "verde,",
+          "startSec": 13.6,
+          "endSec": 14.24,
+          "startFrame": 816,
+          "endFrame": 854
+        },
+        {
+          "w": "azul,",
+          "startSec": 14.36,
+          "endSec": 14.96,
+          "startFrame": 862,
+          "endFrame": 898
+        },
+        {
+          "w": "marrón",
+          "startSec": 15,
+          "endSec": 15.44,
+          "startFrame": 900,
+          "endFrame": 926
+        },
+        {
+          "w": "y",
+          "startSec": 15.6,
+          "endSec": 15.68,
+          "startFrame": 936,
+          "endFrame": 941
+        },
+        {
+          "w": "hasta",
+          "startSec": 15.72,
+          "endSec": 15.92,
+          "startFrame": 943,
+          "endFrame": 955
+        },
+        {
+          "w": "violeta.",
+          "startSec": 16,
+          "endSec": 16.56,
+          "startFrame": 960,
+          "endFrame": 994
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.04,
+      "endSec": 22.56,
+      "startFrame": 1022,
+      "endFrame": 1354,
+      "text": "Incluso mucho antes de la famosa publicidad, ya había portadas de revistas donde salía vestido de rojo.",
+      "words": [
+        {
+          "w": "Incluso",
+          "startSec": 17.04,
+          "endSec": 17.44,
+          "startFrame": 1022,
+          "endFrame": 1046
+        },
+        {
+          "w": "mucho",
+          "startSec": 17.6,
+          "endSec": 17.92,
+          "startFrame": 1056,
+          "endFrame": 1075
+        },
+        {
+          "w": "antes",
+          "startSec": 18,
+          "endSec": 18.24,
+          "startFrame": 1080,
+          "endFrame": 1094
+        },
+        {
+          "w": "de",
+          "startSec": 18.28,
+          "endSec": 18.32,
+          "startFrame": 1097,
+          "endFrame": 1099
+        },
+        {
+          "w": "la",
+          "startSec": 18.36,
+          "endSec": 18.4,
+          "startFrame": 1102,
+          "endFrame": 1104
+        },
+        {
+          "w": "famosa",
+          "startSec": 18.48,
+          "endSec": 18.76,
+          "startFrame": 1109,
+          "endFrame": 1126
+        },
+        {
+          "w": "publicidad,",
+          "startSec": 18.8,
+          "endSec": 19.6,
+          "startFrame": 1128,
+          "endFrame": 1176
+        },
+        {
+          "w": "ya",
+          "startSec": 19.68,
+          "endSec": 19.76,
+          "startFrame": 1181,
+          "endFrame": 1186
+        },
+        {
+          "w": "había",
+          "startSec": 19.84,
+          "endSec": 20,
+          "startFrame": 1190,
+          "endFrame": 1200
+        },
+        {
+          "w": "portadas",
+          "startSec": 20.08,
+          "endSec": 20.48,
+          "startFrame": 1205,
+          "endFrame": 1229
+        },
+        {
+          "w": "de",
+          "startSec": 20.56,
+          "endSec": 20.6,
+          "startFrame": 1234,
+          "endFrame": 1236
+        },
+        {
+          "w": "revistas",
+          "startSec": 20.64,
+          "endSec": 21.12,
+          "startFrame": 1238,
+          "endFrame": 1267
+        },
+        {
+          "w": "donde",
+          "startSec": 21.2,
+          "endSec": 21.36,
+          "startFrame": 1272,
+          "endFrame": 1282
+        },
+        {
+          "w": "salía",
+          "startSec": 21.44,
+          "endSec": 21.68,
+          "startFrame": 1286,
+          "endFrame": 1301
+        },
+        {
+          "w": "vestido",
+          "startSec": 21.8,
+          "endSec": 22.08,
+          "startFrame": 1308,
+          "endFrame": 1325
+        },
+        {
+          "w": "de",
+          "startSec": 22.12,
+          "endSec": 22.16,
+          "startFrame": 1327,
+          "endFrame": 1330
+        },
+        {
+          "w": "rojo.",
+          "startSec": 22.24,
+          "endSec": 22.56,
+          "startFrame": 1334,
+          "endFrame": 1354
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 23.12,
+      "endSec": 32.16,
+      "startFrame": 1387,
+      "endFrame": 1930,
+      "text": "¿Entonces qué hizo Coca-Cola en mil novecientos treinta y uno? No inventó el color, pero contrató a un ilustrador para hacer la versión más famosa del mundo.",
+      "words": [
+        {
+          "w": "¿Entonces",
+          "startSec": 23.12,
+          "endSec": 23.68,
+          "startFrame": 1387,
+          "endFrame": 1421
+        },
+        {
+          "w": "qué",
+          "startSec": 23.92,
+          "endSec": 24.08,
+          "startFrame": 1435,
+          "endFrame": 1445
+        },
+        {
+          "w": "hizo",
+          "startSec": 24.12,
+          "endSec": 24.32,
+          "startFrame": 1447,
+          "endFrame": 1459
+        },
+        {
+          "w": "Coca-Cola",
+          "startSec": 24.4,
+          "endSec": 24.88,
+          "startFrame": 1464,
+          "endFrame": 1493
+        },
+        {
+          "w": "en",
+          "startSec": 24.92,
+          "endSec": 24.96,
+          "startFrame": 1495,
+          "endFrame": 1498
+        },
+        {
+          "w": "mil",
+          "startSec": 25.04,
+          "endSec": 25.12,
+          "startFrame": 1502,
+          "endFrame": 1507
+        },
+        {
+          "w": "novecientos",
+          "startSec": 25.16,
+          "endSec": 25.6,
+          "startFrame": 1510,
+          "endFrame": 1536
+        },
+        {
+          "w": "treinta",
+          "startSec": 25.68,
+          "endSec": 25.92,
+          "startFrame": 1541,
+          "endFrame": 1555
+        },
+        {
+          "w": "y",
+          "startSec": 26,
+          "endSec": 26.04,
+          "startFrame": 1560,
+          "endFrame": 1562
+        },
+        {
+          "w": "uno?",
+          "startSec": 26.08,
+          "endSec": 26.88,
+          "startFrame": 1565,
+          "endFrame": 1613
+        },
+        {
+          "w": "No",
+          "startSec": 26.96,
+          "endSec": 27.04,
+          "startFrame": 1618,
+          "endFrame": 1622
+        },
+        {
+          "w": "inventó",
+          "startSec": 27.12,
+          "endSec": 27.4,
+          "startFrame": 1627,
+          "endFrame": 1644
+        },
+        {
+          "w": "el",
+          "startSec": 27.44,
+          "endSec": 27.52,
+          "startFrame": 1646,
+          "endFrame": 1651
+        },
+        {
+          "w": "color,",
+          "startSec": 27.68,
+          "endSec": 28.16,
+          "startFrame": 1661,
+          "endFrame": 1690
+        },
+        {
+          "w": "pero",
+          "startSec": 28.24,
+          "endSec": 28.36,
+          "startFrame": 1694,
+          "endFrame": 1702
+        },
+        {
+          "w": "contrató",
+          "startSec": 28.4,
+          "endSec": 28.88,
+          "startFrame": 1704,
+          "endFrame": 1733
+        },
+        {
+          "w": "a",
+          "startSec": 28.92,
+          "endSec": 28.96,
+          "startFrame": 1735,
+          "endFrame": 1738
+        },
+        {
+          "w": "un",
+          "startSec": 29,
+          "endSec": 29.04,
+          "startFrame": 1740,
+          "endFrame": 1742
+        },
+        {
+          "w": "ilustrador",
+          "startSec": 29.12,
+          "endSec": 29.68,
+          "startFrame": 1747,
+          "endFrame": 1781
+        },
+        {
+          "w": "para",
+          "startSec": 29.76,
+          "endSec": 29.92,
+          "startFrame": 1786,
+          "endFrame": 1795
+        },
+        {
+          "w": "hacer",
+          "startSec": 30,
+          "endSec": 30.16,
+          "startFrame": 1800,
+          "endFrame": 1810
+        },
+        {
+          "w": "la",
+          "startSec": 30.2,
+          "endSec": 30.24,
+          "startFrame": 1812,
+          "endFrame": 1814
+        },
+        {
+          "w": "versión",
+          "startSec": 30.32,
+          "endSec": 30.64,
+          "startFrame": 1819,
+          "endFrame": 1838
+        },
+        {
+          "w": "más",
+          "startSec": 30.88,
+          "endSec": 31.12,
+          "startFrame": 1853,
+          "endFrame": 1867
+        },
+        {
+          "w": "famosa",
+          "startSec": 31.2,
+          "endSec": 31.6,
+          "startFrame": 1872,
+          "endFrame": 1896
+        },
+        {
+          "w": "del",
+          "startSec": 31.68,
+          "endSec": 31.76,
+          "startFrame": 1901,
+          "endFrame": 1906
+        },
+        {
+          "w": "mundo.",
+          "startSec": 31.84,
+          "endSec": 32.16,
+          "startFrame": 1910,
+          "endFrame": 1930
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 32.56,
+      "endSec": 42.64,
+      "startFrame": 1954,
+      "endFrame": 2558,
+      "text": "Crearon a un abuelo alegre, barbudo, con traje rojo brillante y cinturón negro, y lo pusieron en millones de carteles, diarios y revistas por todo el planeta.",
+      "words": [
+        {
+          "w": "Crearon",
+          "startSec": 32.56,
+          "endSec": 32.96,
+          "startFrame": 1954,
+          "endFrame": 1978
+        },
+        {
+          "w": "a",
+          "startSec": 33.04,
+          "endSec": 33.08,
+          "startFrame": 1982,
+          "endFrame": 1985
+        },
+        {
+          "w": "un",
+          "startSec": 33.12,
+          "endSec": 33.2,
+          "startFrame": 1987,
+          "endFrame": 1992
+        },
+        {
+          "w": "abuelo",
+          "startSec": 33.28,
+          "endSec": 33.52,
+          "startFrame": 1997,
+          "endFrame": 2011
+        },
+        {
+          "w": "alegre,",
+          "startSec": 33.68,
+          "endSec": 34.24,
+          "startFrame": 2021,
+          "endFrame": 2054
+        },
+        {
+          "w": "barbudo,",
+          "startSec": 34.36,
+          "endSec": 34.96,
+          "startFrame": 2062,
+          "endFrame": 2098
+        },
+        {
+          "w": "con",
+          "startSec": 35.04,
+          "endSec": 35.12,
+          "startFrame": 2102,
+          "endFrame": 2107
+        },
+        {
+          "w": "traje",
+          "startSec": 35.2,
+          "endSec": 35.44,
+          "startFrame": 2112,
+          "endFrame": 2126
+        },
+        {
+          "w": "rojo",
+          "startSec": 35.6,
+          "endSec": 35.84,
+          "startFrame": 2136,
+          "endFrame": 2150
+        },
+        {
+          "w": "brillante",
+          "startSec": 35.92,
+          "endSec": 36.4,
+          "startFrame": 2155,
+          "endFrame": 2184
+        },
+        {
+          "w": "y",
+          "startSec": 36.48,
+          "endSec": 36.52,
+          "startFrame": 2189,
+          "endFrame": 2191
+        },
+        {
+          "w": "cinturón",
+          "startSec": 36.56,
+          "endSec": 37.04,
+          "startFrame": 2194,
+          "endFrame": 2222
+        },
+        {
+          "w": "negro,",
+          "startSec": 37.16,
+          "endSec": 37.68,
+          "startFrame": 2230,
+          "endFrame": 2261
+        },
+        {
+          "w": "y",
+          "startSec": 37.72,
+          "endSec": 37.76,
+          "startFrame": 2263,
+          "endFrame": 2266
+        },
+        {
+          "w": "lo",
+          "startSec": 37.8,
+          "endSec": 37.84,
+          "startFrame": 2268,
+          "endFrame": 2270
+        },
+        {
+          "w": "pusieron",
+          "startSec": 37.92,
+          "endSec": 38.24,
+          "startFrame": 2275,
+          "endFrame": 2294
+        },
+        {
+          "w": "en",
+          "startSec": 38.32,
+          "endSec": 38.48,
+          "startFrame": 2299,
+          "endFrame": 2309
+        },
+        {
+          "w": "millones",
+          "startSec": 38.64,
+          "endSec": 39.04,
+          "startFrame": 2318,
+          "endFrame": 2342
+        },
+        {
+          "w": "de",
+          "startSec": 39.12,
+          "endSec": 39.2,
+          "startFrame": 2347,
+          "endFrame": 2352
+        },
+        {
+          "w": "carteles,",
+          "startSec": 39.36,
+          "endSec": 40.08,
+          "startFrame": 2362,
+          "endFrame": 2405
+        },
+        {
+          "w": "diarios",
+          "startSec": 40.16,
+          "endSec": 40.56,
+          "startFrame": 2410,
+          "endFrame": 2434
+        },
+        {
+          "w": "y",
+          "startSec": 40.6,
+          "endSec": 40.64,
+          "startFrame": 2436,
+          "endFrame": 2438
+        },
+        {
+          "w": "revistas",
+          "startSec": 40.72,
+          "endSec": 41.12,
+          "startFrame": 2443,
+          "endFrame": 2467
+        },
+        {
+          "w": "por",
+          "startSec": 41.28,
+          "endSec": 41.44,
+          "startFrame": 2477,
+          "endFrame": 2486
+        },
+        {
+          "w": "todo",
+          "startSec": 41.6,
+          "endSec": 41.84,
+          "startFrame": 2496,
+          "endFrame": 2510
+        },
+        {
+          "w": "el",
+          "startSec": 41.88,
+          "endSec": 41.92,
+          "startFrame": 2513,
+          "endFrame": 2515
+        },
+        {
+          "w": "planeta.",
+          "startSec": 42,
+          "endSec": 42.64,
+          "startFrame": 2520,
+          "endFrame": 2558
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 42.88,
+      "endSec": 50.56,
+      "startFrame": 2573,
+      "endFrame": 3034,
+      "text": "Fue tan exitoso que todas las demás versiones se olvidaron y el rojo quedó grabado para siempre como el color oficial de la Navidad.",
+      "words": [
+        {
+          "w": "Fue",
+          "startSec": 42.88,
+          "endSec": 43.04,
+          "startFrame": 2573,
+          "endFrame": 2582
+        },
+        {
+          "w": "tan",
+          "startSec": 43.2,
+          "endSec": 43.36,
+          "startFrame": 2592,
+          "endFrame": 2602
+        },
+        {
+          "w": "exitoso",
+          "startSec": 43.52,
+          "endSec": 44,
+          "startFrame": 2611,
+          "endFrame": 2640
+        },
+        {
+          "w": "que",
+          "startSec": 44.16,
+          "endSec": 44.24,
+          "startFrame": 2650,
+          "endFrame": 2654
+        },
+        {
+          "w": "todas",
+          "startSec": 44.48,
+          "endSec": 44.72,
+          "startFrame": 2669,
+          "endFrame": 2683
+        },
+        {
+          "w": "las",
+          "startSec": 44.8,
+          "endSec": 44.88,
+          "startFrame": 2688,
+          "endFrame": 2693
+        },
+        {
+          "w": "demás",
+          "startSec": 44.96,
+          "endSec": 45.12,
+          "startFrame": 2698,
+          "endFrame": 2707
+        },
+        {
+          "w": "versiones",
+          "startSec": 45.2,
+          "endSec": 45.6,
+          "startFrame": 2712,
+          "endFrame": 2736
+        },
+        {
+          "w": "se",
+          "startSec": 45.64,
+          "endSec": 45.68,
+          "startFrame": 2738,
+          "endFrame": 2741
+        },
+        {
+          "w": "olvidaron",
+          "startSec": 45.72,
+          "endSec": 46.24,
+          "startFrame": 2743,
+          "endFrame": 2774
+        },
+        {
+          "w": "y",
+          "startSec": 46.48,
+          "endSec": 46.52,
+          "startFrame": 2789,
+          "endFrame": 2791
+        },
+        {
+          "w": "el",
+          "startSec": 46.56,
+          "endSec": 46.64,
+          "startFrame": 2794,
+          "endFrame": 2798
+        },
+        {
+          "w": "rojo",
+          "startSec": 46.72,
+          "endSec": 47.04,
+          "startFrame": 2803,
+          "endFrame": 2822
+        },
+        {
+          "w": "quedó",
+          "startSec": 47.12,
+          "endSec": 47.32,
+          "startFrame": 2827,
+          "endFrame": 2839
+        },
+        {
+          "w": "grabado",
+          "startSec": 47.36,
+          "endSec": 47.68,
+          "startFrame": 2842,
+          "endFrame": 2861
+        },
+        {
+          "w": "para",
+          "startSec": 47.76,
+          "endSec": 47.92,
+          "startFrame": 2866,
+          "endFrame": 2875
+        },
+        {
+          "w": "siempre",
+          "startSec": 48.08,
+          "endSec": 48.48,
+          "startFrame": 2885,
+          "endFrame": 2909
+        },
+        {
+          "w": "como",
+          "startSec": 48.56,
+          "endSec": 48.64,
+          "startFrame": 2914,
+          "endFrame": 2918
+        },
+        {
+          "w": "el",
+          "startSec": 48.68,
+          "endSec": 48.72,
+          "startFrame": 2921,
+          "endFrame": 2923
+        },
+        {
+          "w": "color",
+          "startSec": 48.8,
+          "endSec": 49.04,
+          "startFrame": 2928,
+          "endFrame": 2942
+        },
+        {
+          "w": "oficial",
+          "startSec": 49.12,
+          "endSec": 49.52,
+          "startFrame": 2947,
+          "endFrame": 2971
+        },
+        {
+          "w": "de",
+          "startSec": 49.56,
+          "endSec": 49.6,
+          "startFrame": 2974,
+          "endFrame": 2976
+        },
+        {
+          "w": "la",
+          "startSec": 49.68,
+          "endSec": 49.72,
+          "startFrame": 2981,
+          "endFrame": 2983
+        },
+        {
+          "w": "Navidad.",
+          "startSec": 49.76,
+          "endSec": 50.56,
+          "startFrame": 2986,
+          "endFrame": 3034
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 50.88,
+      "endSec": 55.2,
+      "startFrame": 3053,
+      "endFrame": 3312,
+      "text": "¿Vos también pensabas que lo había inventado Coca-Cola? Seguime para más datos.",
+      "words": [
+        {
+          "w": "¿Vos",
+          "startSec": 50.88,
+          "endSec": 51.04,
+          "startFrame": 3053,
+          "endFrame": 3062
+        },
+        {
+          "w": "también",
+          "startSec": 51.12,
+          "endSec": 51.36,
+          "startFrame": 3067,
+          "endFrame": 3082
+        },
+        {
+          "w": "pensabas",
+          "startSec": 51.4,
+          "endSec": 51.76,
+          "startFrame": 3084,
+          "endFrame": 3106
+        },
+        {
+          "w": "que",
+          "startSec": 51.84,
+          "endSec": 51.92,
+          "startFrame": 3110,
+          "endFrame": 3115
+        },
+        {
+          "w": "lo",
+          "startSec": 51.96,
+          "endSec": 52,
+          "startFrame": 3118,
+          "endFrame": 3120
+        },
+        {
+          "w": "había",
+          "startSec": 52.04,
+          "endSec": 52.16,
+          "startFrame": 3122,
+          "endFrame": 3130
+        },
+        {
+          "w": "inventado",
+          "startSec": 52.2,
+          "endSec": 52.56,
+          "startFrame": 3132,
+          "endFrame": 3154
+        },
+        {
+          "w": "Coca-Cola?",
+          "startSec": 52.64,
+          "endSec": 53.6,
+          "startFrame": 3158,
+          "endFrame": 3216
+        },
+        {
+          "w": "Seguime",
+          "startSec": 53.68,
+          "endSec": 54.08,
+          "startFrame": 3221,
+          "endFrame": 3245
+        },
+        {
+          "w": "para",
+          "startSec": 54.2,
+          "endSec": 54.32,
+          "startFrame": 3252,
+          "endFrame": 3259
+        },
+        {
+          "w": "más",
+          "startSec": 54.36,
+          "endSec": 54.48,
+          "startFrame": 3262,
+          "endFrame": 3269
+        },
+        {
+          "w": "datos.",
+          "startSec": 54.72,
+          "endSec": 55.2,
+          "startFrame": 3283,
+          "endFrame": 3312
+        }
+      ]
+    }
+  ]
+}

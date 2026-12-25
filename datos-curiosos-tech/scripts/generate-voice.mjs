@@ -63,7 +63,21 @@ function parseArgs(argv) {
   return args;
 }
 
-function resolveElevenLabsBin() {
+function resolveElevenLabsCommand() {
+  if (process.platform === "win32" && process.env.APPDATA) {
+    const cliJs = path.join(
+      process.env.APPDATA,
+      "npm",
+      "node_modules",
+      "@elevenlabs",
+      "cli",
+      "bin",
+      "cli.js"
+    );
+    if (fs.existsSync(cliJs)) {
+      return { cmd: process.execPath, prefixArgs: [cliJs] };
+    }
+  }
   const candidates = [
     path.join(os.homedir(), ".npm-global", "bin", "elevenlabs"),
     "/usr/local/bin/elevenlabs",
@@ -71,10 +85,10 @@ function resolveElevenLabsBin() {
   ];
   for (const bin of candidates) {
     if (fs.existsSync(bin)) {
-      return bin;
+      return { cmd: bin, prefixArgs: [] };
     }
   }
-  return "elevenlabs";
+  return { cmd: "elevenlabs", prefixArgs: [] };
 }
 
 function computeTimestamps(alignment, fps) {
@@ -156,11 +170,12 @@ function main() {
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
 
   const speed = args.speed ? Number(args.speed) : DEFAULTS.speed;
-  const bin = resolveElevenLabsBin();
+  const { cmd, prefixArgs } = resolveElevenLabsCommand();
 
   const rawJson = execFileSync(
-    bin,
+    cmd,
     [
+      ...prefixArgs,
       "text-to-speech",
       "convert_with_timestamps",
       "--voice-id",

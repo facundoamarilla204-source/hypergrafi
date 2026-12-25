@@ -23,3 +23,27 @@ Siempre que se cree o actualice un video dentro de `datos-curiosos-tech`, se deb
    - Mantener `voiceover.enabled: true` y `voiceover.src: "audio/<slug>-voice.mp3"`.
    - Ajustar `totalFrames`, `SCENES` y `SUBTITLES` a los timestamps reales del MP3, dejando un respiro final limpio en `BrandOutroCTA`.
 4. No modificar ni romper videos anteriores al trabajar en uno nuevo.
+5. **No ejecutar renders finales automáticos (`remotion render`) ni renderizar antes de tener la voz en off lista:** dejar la composición compilada, sincronizada y verificada con `tsc --noEmit` para que el usuario haga el render manualmente desde Remotion Studio.
+
+---
+
+## Modalidad alternativa: estilo `anim-cartoon` (opcional por video)
+
+Además del flujo principal en Remotion (`src/videos/...`), este proyecto permite crear algunos videos de datos curiosos usando la skill **`/anim-cartoon`** (personajes planos 2D en mundos 3D con tinta negra, voz, subtítulos y música). **Ninguno de los dos flujos reemplaza al otro.**
+
+- **Cuándo usar Remotion (`src/videos/`):** datos técnicos con UI, diagramas, código, ondas, hardware o estética *Dark Tech Glow & Vector Motion*.
+- **Cuándo usar `anim-cartoon` (`cartoon/`):** historias, anécdotas históricas de tecnología, situaciones con personajes, humor o metáforas visuales dibujadas.
+
+### Estructura y flujo para un video `anim-cartoon`
+
+1. **Carpeta del video:** `cartoon/<NN>-<slug>/` (por ejemplo `cartoon/37-primer-mouse-madera/`).
+2. **Voz del canal (ElevenLabs) o Cartesia:**
+   - Para mantener la voz oficial del canal (`htFfPSZGJwjBv1CL0aMD`), generar el MP3 y timestamps con `generate:voice` y luego inicializar/sincronizar la escena con el puente del proyecto:
+     ```bash
+     npm run generate:voice -- --slug <slug> --file cartoon/<NN>-<slug>/guion.txt --timestamps-out cartoon/<NN>-<slug>/timestamps.json
+     npm run cartoon:init -- --slug <NN>-<slug> --audio public/audio/<slug>-voice.mp3 --timestamps cartoon/<NN>-<slug>/timestamps.json
+     ```
+   - Alternativamente, se puede usar `voz.py` de `anim-cartoon` si se prefiere Cartesia.
+3. **Escena, validación y sonido:** seguir los pasos de la skill `/anim-cartoon` (`platos/*.js`, `historia.js`, `corto.mjs check`, `corto.mjs foto --franja`, `sonido.py` y `mezcla.py`).
+4. **Entrega final:** copiar o guardar el máster final en `out/<NN>-<slug>-cartoon.mp4` para mantener todos los videos terminados del canal en `out/`.
+5. **No tocar** `src/videos/`, `package.json` ni los renders previos de Remotion al producir un video en `cartoon/`.
