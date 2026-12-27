@@ -1,0 +1,1105 @@
+{
+  "totalDurationSec": 48.32,
+  "totalFrames": 2899,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 5,
+      "startFrame": 0,
+      "endFrame": 300,
+      "text": "¿Qué pasaría si los árboles de una ciudad dejaran de emitir señales químicas entre sí?",
+      "words": [
+        {
+          "w": "¿Qué",
+          "startSec": 0,
+          "endSec": 0.08,
+          "startFrame": 0,
+          "endFrame": 5
+        },
+        {
+          "w": "pasaría",
+          "startSec": 0.16,
+          "endSec": 0.64,
+          "startFrame": 10,
+          "endFrame": 38
+        },
+        {
+          "w": "si",
+          "startSec": 0.72,
+          "endSec": 0.8,
+          "startFrame": 43,
+          "endFrame": 48
+        },
+        {
+          "w": "los",
+          "startSec": 0.92,
+          "endSec": 1.04,
+          "startFrame": 55,
+          "endFrame": 62
+        },
+        {
+          "w": "árboles",
+          "startSec": 1.12,
+          "endSec": 1.44,
+          "startFrame": 67,
+          "endFrame": 86
+        },
+        {
+          "w": "de",
+          "startSec": 1.48,
+          "endSec": 1.52,
+          "startFrame": 89,
+          "endFrame": 91
+        },
+        {
+          "w": "una",
+          "startSec": 1.6,
+          "endSec": 1.68,
+          "startFrame": 96,
+          "endFrame": 101
+        },
+        {
+          "w": "ciudad",
+          "startSec": 1.76,
+          "endSec": 2.24,
+          "startFrame": 106,
+          "endFrame": 134
+        },
+        {
+          "w": "dejaran",
+          "startSec": 2.32,
+          "endSec": 2.72,
+          "startFrame": 139,
+          "endFrame": 163
+        },
+        {
+          "w": "de",
+          "startSec": 2.8,
+          "endSec": 2.907,
+          "startFrame": 168,
+          "endFrame": 174
+        },
+        {
+          "w": "emitir",
+          "startSec": 3.013,
+          "endSec": 3.2,
+          "startFrame": 181,
+          "endFrame": 192
+        },
+        {
+          "w": "señales",
+          "startSec": 3.28,
+          "endSec": 3.6,
+          "startFrame": 197,
+          "endFrame": 216
+        },
+        {
+          "w": "químicas",
+          "startSec": 3.68,
+          "endSec": 4.08,
+          "startFrame": 221,
+          "endFrame": 245
+        },
+        {
+          "w": "entre",
+          "startSec": 4.2,
+          "endSec": 4.32,
+          "startFrame": 252,
+          "endFrame": 259
+        },
+        {
+          "w": "sí?",
+          "startSec": 4.4,
+          "endSec": 5,
+          "startFrame": 264,
+          "endFrame": 300
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.44,
+      "endSec": 14.56,
+      "startFrame": 326,
+      "endFrame": 874,
+      "text": "Muchos creen que los árboles están mudos, pero cuando una plaga ataca o falta agua, liberan compuestos químicos al aire y por las raíces para avisar a los vecinos.",
+      "words": [
+        {
+          "w": "Muchos",
+          "startSec": 5.44,
+          "endSec": 5.68,
+          "startFrame": 326,
+          "endFrame": 341
+        },
+        {
+          "w": "creen",
+          "startSec": 5.76,
+          "endSec": 5.92,
+          "startFrame": 346,
+          "endFrame": 355
+        },
+        {
+          "w": "que",
+          "startSec": 5.96,
+          "endSec": 6,
+          "startFrame": 358,
+          "endFrame": 360
+        },
+        {
+          "w": "los",
+          "startSec": 6.08,
+          "endSec": 6.16,
+          "startFrame": 365,
+          "endFrame": 370
+        },
+        {
+          "w": "árboles",
+          "startSec": 6.24,
+          "endSec": 6.56,
+          "startFrame": 374,
+          "endFrame": 394
+        },
+        {
+          "w": "están",
+          "startSec": 6.64,
+          "endSec": 6.88,
+          "startFrame": 398,
+          "endFrame": 413
+        },
+        {
+          "w": "mudos,",
+          "startSec": 6.92,
+          "endSec": 7.6,
+          "startFrame": 415,
+          "endFrame": 456
+        },
+        {
+          "w": "pero",
+          "startSec": 7.68,
+          "endSec": 7.84,
+          "startFrame": 461,
+          "endFrame": 470
+        },
+        {
+          "w": "cuando",
+          "startSec": 7.88,
+          "endSec": 8.08,
+          "startFrame": 473,
+          "endFrame": 485
+        },
+        {
+          "w": "una",
+          "startSec": 8.16,
+          "endSec": 8.32,
+          "startFrame": 490,
+          "endFrame": 499
+        },
+        {
+          "w": "plaga",
+          "startSec": 8.4,
+          "endSec": 8.64,
+          "startFrame": 504,
+          "endFrame": 518
+        },
+        {
+          "w": "ataca",
+          "startSec": 8.72,
+          "endSec": 9.2,
+          "startFrame": 523,
+          "endFrame": 552
+        },
+        {
+          "w": "o",
+          "startSec": 9.36,
+          "endSec": 9.44,
+          "startFrame": 562,
+          "endFrame": 566
+        },
+        {
+          "w": "falta",
+          "startSec": 9.52,
+          "endSec": 9.76,
+          "startFrame": 571,
+          "endFrame": 586
+        },
+        {
+          "w": "agua,",
+          "startSec": 9.84,
+          "endSec": 10.48,
+          "startFrame": 590,
+          "endFrame": 629
+        },
+        {
+          "w": "liberan",
+          "startSec": 10.56,
+          "endSec": 10.8,
+          "startFrame": 634,
+          "endFrame": 648
+        },
+        {
+          "w": "compuestos",
+          "startSec": 10.92,
+          "endSec": 11.28,
+          "startFrame": 655,
+          "endFrame": 677
+        },
+        {
+          "w": "químicos",
+          "startSec": 11.36,
+          "endSec": 11.76,
+          "startFrame": 682,
+          "endFrame": 706
+        },
+        {
+          "w": "al",
+          "startSec": 11.84,
+          "endSec": 11.92,
+          "startFrame": 710,
+          "endFrame": 715
+        },
+        {
+          "w": "aire",
+          "startSec": 12.08,
+          "endSec": 12.24,
+          "startFrame": 725,
+          "endFrame": 734
+        },
+        {
+          "w": "y",
+          "startSec": 12.32,
+          "endSec": 12.36,
+          "startFrame": 739,
+          "endFrame": 742
+        },
+        {
+          "w": "por",
+          "startSec": 12.4,
+          "endSec": 12.56,
+          "startFrame": 744,
+          "endFrame": 754
+        },
+        {
+          "w": "las",
+          "startSec": 12.64,
+          "endSec": 12.72,
+          "startFrame": 758,
+          "endFrame": 763
+        },
+        {
+          "w": "raíces",
+          "startSec": 12.8,
+          "endSec": 13.2,
+          "startFrame": 768,
+          "endFrame": 792
+        },
+        {
+          "w": "para",
+          "startSec": 13.28,
+          "endSec": 13.44,
+          "startFrame": 797,
+          "endFrame": 806
+        },
+        {
+          "w": "avisar",
+          "startSec": 13.56,
+          "endSec": 13.76,
+          "startFrame": 814,
+          "endFrame": 826
+        },
+        {
+          "w": "a",
+          "startSec": 13.8,
+          "endSec": 13.84,
+          "startFrame": 828,
+          "endFrame": 830
+        },
+        {
+          "w": "los",
+          "startSec": 13.92,
+          "endSec": 14,
+          "startFrame": 835,
+          "endFrame": 840
+        },
+        {
+          "w": "vecinos.",
+          "startSec": 14.08,
+          "endSec": 14.56,
+          "startFrame": 845,
+          "endFrame": 874
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 15.2,
+      "endSec": 22.72,
+      "startFrame": 912,
+      "endFrame": 1363,
+      "text": "Si ese aviso se cortara hoy, el primer árbol atacado resistiría solo… y los de al lado no levantarían defensas a tiempo.",
+      "words": [
+        {
+          "w": "Si",
+          "startSec": 15.2,
+          "endSec": 15.28,
+          "startFrame": 912,
+          "endFrame": 917
+        },
+        {
+          "w": "ese",
+          "startSec": 15.36,
+          "endSec": 15.44,
+          "startFrame": 922,
+          "endFrame": 926
+        },
+        {
+          "w": "aviso",
+          "startSec": 15.52,
+          "endSec": 15.76,
+          "startFrame": 931,
+          "endFrame": 946
+        },
+        {
+          "w": "se",
+          "startSec": 15.84,
+          "endSec": 15.92,
+          "startFrame": 950,
+          "endFrame": 955
+        },
+        {
+          "w": "cortara",
+          "startSec": 16,
+          "endSec": 16.32,
+          "startFrame": 960,
+          "endFrame": 979
+        },
+        {
+          "w": "hoy,",
+          "startSec": 16.4,
+          "endSec": 16.88,
+          "startFrame": 984,
+          "endFrame": 1013
+        },
+        {
+          "w": "el",
+          "startSec": 16.96,
+          "endSec": 17.04,
+          "startFrame": 1018,
+          "endFrame": 1022
+        },
+        {
+          "w": "primer",
+          "startSec": 17.12,
+          "endSec": 17.36,
+          "startFrame": 1027,
+          "endFrame": 1042
+        },
+        {
+          "w": "árbol",
+          "startSec": 17.44,
+          "endSec": 17.68,
+          "startFrame": 1046,
+          "endFrame": 1061
+        },
+        {
+          "w": "atacado",
+          "startSec": 17.8,
+          "endSec": 18.16,
+          "startFrame": 1068,
+          "endFrame": 1090
+        },
+        {
+          "w": "resistiría",
+          "startSec": 18.24,
+          "endSec": 18.8,
+          "startFrame": 1094,
+          "endFrame": 1128
+        },
+        {
+          "w": "solo…",
+          "startSec": 18.88,
+          "endSec": 19.6,
+          "startFrame": 1133,
+          "endFrame": 1176
+        },
+        {
+          "w": "y",
+          "startSec": 19.68,
+          "endSec": 19.72,
+          "startFrame": 1181,
+          "endFrame": 1183
+        },
+        {
+          "w": "los",
+          "startSec": 19.76,
+          "endSec": 19.84,
+          "startFrame": 1186,
+          "endFrame": 1190
+        },
+        {
+          "w": "de",
+          "startSec": 19.92,
+          "endSec": 19.96,
+          "startFrame": 1195,
+          "endFrame": 1198
+        },
+        {
+          "w": "al",
+          "startSec": 20,
+          "endSec": 20.04,
+          "startFrame": 1200,
+          "endFrame": 1202
+        },
+        {
+          "w": "lado",
+          "startSec": 20.08,
+          "endSec": 20.32,
+          "startFrame": 1205,
+          "endFrame": 1219
+        },
+        {
+          "w": "no",
+          "startSec": 20.56,
+          "endSec": 20.72,
+          "startFrame": 1234,
+          "endFrame": 1243
+        },
+        {
+          "w": "levantarían",
+          "startSec": 20.88,
+          "endSec": 21.28,
+          "startFrame": 1253,
+          "endFrame": 1277
+        },
+        {
+          "w": "defensas",
+          "startSec": 21.36,
+          "endSec": 21.68,
+          "startFrame": 1282,
+          "endFrame": 1301
+        },
+        {
+          "w": "a",
+          "startSec": 21.72,
+          "endSec": 21.76,
+          "startFrame": 1303,
+          "endFrame": 1306
+        },
+        {
+          "w": "tiempo.",
+          "startSec": 21.84,
+          "endSec": 22.72,
+          "startFrame": 1310,
+          "endFrame": 1363
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 22.8,
+      "endSec": 28.96,
+      "startFrame": 1368,
+      "endFrame": 1738,
+      "text": "En semanas, una sola plaga avanzaría en cadena por plazas y veredas antes de que nadie lo note.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 22.8,
+          "endSec": 22.88,
+          "startFrame": 1368,
+          "endFrame": 1373
+        },
+        {
+          "w": "semanas,",
+          "startSec": 22.96,
+          "endSec": 23.68,
+          "startFrame": 1378,
+          "endFrame": 1421
+        },
+        {
+          "w": "una",
+          "startSec": 23.8,
+          "endSec": 23.92,
+          "startFrame": 1428,
+          "endFrame": 1435
+        },
+        {
+          "w": "sola",
+          "startSec": 24,
+          "endSec": 24.16,
+          "startFrame": 1440,
+          "endFrame": 1450
+        },
+        {
+          "w": "plaga",
+          "startSec": 24.32,
+          "endSec": 24.56,
+          "startFrame": 1459,
+          "endFrame": 1474
+        },
+        {
+          "w": "avanzaría",
+          "startSec": 24.64,
+          "endSec": 25.12,
+          "startFrame": 1478,
+          "endFrame": 1507
+        },
+        {
+          "w": "en",
+          "startSec": 25.16,
+          "endSec": 25.2,
+          "startFrame": 1510,
+          "endFrame": 1512
+        },
+        {
+          "w": "cadena",
+          "startSec": 25.28,
+          "endSec": 25.6,
+          "startFrame": 1517,
+          "endFrame": 1536
+        },
+        {
+          "w": "por",
+          "startSec": 25.68,
+          "endSec": 25.76,
+          "startFrame": 1541,
+          "endFrame": 1546
+        },
+        {
+          "w": "plazas",
+          "startSec": 25.92,
+          "endSec": 26.32,
+          "startFrame": 1555,
+          "endFrame": 1579
+        },
+        {
+          "w": "y",
+          "startSec": 26.4,
+          "endSec": 26.44,
+          "startFrame": 1584,
+          "endFrame": 1586
+        },
+        {
+          "w": "veredas",
+          "startSec": 26.48,
+          "endSec": 26.96,
+          "startFrame": 1589,
+          "endFrame": 1618
+        },
+        {
+          "w": "antes",
+          "startSec": 27.12,
+          "endSec": 27.28,
+          "startFrame": 1627,
+          "endFrame": 1637
+        },
+        {
+          "w": "de",
+          "startSec": 27.32,
+          "endSec": 27.36,
+          "startFrame": 1639,
+          "endFrame": 1642
+        },
+        {
+          "w": "que",
+          "startSec": 27.44,
+          "endSec": 27.52,
+          "startFrame": 1646,
+          "endFrame": 1651
+        },
+        {
+          "w": "nadie",
+          "startSec": 27.68,
+          "endSec": 27.92,
+          "startFrame": 1661,
+          "endFrame": 1675
+        },
+        {
+          "w": "lo",
+          "startSec": 28,
+          "endSec": 28.08,
+          "startFrame": 1680,
+          "endFrame": 1685
+        },
+        {
+          "w": "note.",
+          "startSec": 28.16,
+          "endSec": 28.96,
+          "startFrame": 1690,
+          "endFrame": 1738
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 29.04,
+      "endSec": 36.8,
+      "startFrame": 1742,
+      "endFrame": 2208,
+      "text": "Además, sin esa red de alerta, el estrés por sequía y calor pegaría más duro y se perdería sombra en los veranos más pesados.",
+      "words": [
+        {
+          "w": "Además,",
+          "startSec": 29.04,
+          "endSec": 29.68,
+          "startFrame": 1742,
+          "endFrame": 1781
+        },
+        {
+          "w": "sin",
+          "startSec": 29.8,
+          "endSec": 29.92,
+          "startFrame": 1788,
+          "endFrame": 1795
+        },
+        {
+          "w": "esa",
+          "startSec": 30,
+          "endSec": 30.08,
+          "startFrame": 1800,
+          "endFrame": 1805
+        },
+        {
+          "w": "red",
+          "startSec": 30.16,
+          "endSec": 30.32,
+          "startFrame": 1810,
+          "endFrame": 1819
+        },
+        {
+          "w": "de",
+          "startSec": 30.36,
+          "endSec": 30.4,
+          "startFrame": 1822,
+          "endFrame": 1824
+        },
+        {
+          "w": "alerta,",
+          "startSec": 30.56,
+          "endSec": 31.12,
+          "startFrame": 1834,
+          "endFrame": 1867
+        },
+        {
+          "w": "el",
+          "startSec": 31.2,
+          "endSec": 31.28,
+          "startFrame": 1872,
+          "endFrame": 1877
+        },
+        {
+          "w": "estrés",
+          "startSec": 31.4,
+          "endSec": 31.68,
+          "startFrame": 1884,
+          "endFrame": 1901
+        },
+        {
+          "w": "por",
+          "startSec": 31.72,
+          "endSec": 31.76,
+          "startFrame": 1903,
+          "endFrame": 1906
+        },
+        {
+          "w": "sequía",
+          "startSec": 31.84,
+          "endSec": 32.24,
+          "startFrame": 1910,
+          "endFrame": 1934
+        },
+        {
+          "w": "y",
+          "startSec": 32.28,
+          "endSec": 32.32,
+          "startFrame": 1937,
+          "endFrame": 1939
+        },
+        {
+          "w": "calor",
+          "startSec": 32.4,
+          "endSec": 32.64,
+          "startFrame": 1944,
+          "endFrame": 1958
+        },
+        {
+          "w": "pegaría",
+          "startSec": 32.72,
+          "endSec": 33.12,
+          "startFrame": 1963,
+          "endFrame": 1987
+        },
+        {
+          "w": "más",
+          "startSec": 33.2,
+          "endSec": 33.36,
+          "startFrame": 1992,
+          "endFrame": 2002
+        },
+        {
+          "w": "duro",
+          "startSec": 33.44,
+          "endSec": 33.76,
+          "startFrame": 2006,
+          "endFrame": 2026
+        },
+        {
+          "w": "y",
+          "startSec": 33.84,
+          "endSec": 33.92,
+          "startFrame": 2030,
+          "endFrame": 2035
+        },
+        {
+          "w": "se",
+          "startSec": 34,
+          "endSec": 34.08,
+          "startFrame": 2040,
+          "endFrame": 2045
+        },
+        {
+          "w": "perdería",
+          "startSec": 34.16,
+          "endSec": 34.48,
+          "startFrame": 2050,
+          "endFrame": 2069
+        },
+        {
+          "w": "sombra",
+          "startSec": 34.56,
+          "endSec": 34.84,
+          "startFrame": 2074,
+          "endFrame": 2090
+        },
+        {
+          "w": "en",
+          "startSec": 34.88,
+          "endSec": 34.96,
+          "startFrame": 2093,
+          "endFrame": 2098
+        },
+        {
+          "w": "los",
+          "startSec": 35,
+          "endSec": 35.04,
+          "startFrame": 2100,
+          "endFrame": 2102
+        },
+        {
+          "w": "veranos",
+          "startSec": 35.12,
+          "endSec": 35.44,
+          "startFrame": 2107,
+          "endFrame": 2126
+        },
+        {
+          "w": "más",
+          "startSec": 35.52,
+          "endSec": 35.68,
+          "startFrame": 2131,
+          "endFrame": 2141
+        },
+        {
+          "w": "pesados.",
+          "startSec": 35.76,
+          "endSec": 36.8,
+          "startFrame": 2146,
+          "endFrame": 2208
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 36.84,
+      "endSec": 42.88,
+      "startFrame": 2210,
+      "endFrame": 2573,
+      "text": "La ciudad no se cae de un día para el otro, pero el aire se vuelve más seco y el mantenimiento se dispara.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 36.84,
+          "endSec": 36.88,
+          "startFrame": 2210,
+          "endFrame": 2213
+        },
+        {
+          "w": "ciudad",
+          "startSec": 36.96,
+          "endSec": 37.28,
+          "startFrame": 2218,
+          "endFrame": 2237
+        },
+        {
+          "w": "no",
+          "startSec": 37.36,
+          "endSec": 37.44,
+          "startFrame": 2242,
+          "endFrame": 2246
+        },
+        {
+          "w": "se",
+          "startSec": 37.52,
+          "endSec": 37.6,
+          "startFrame": 2251,
+          "endFrame": 2256
+        },
+        {
+          "w": "cae",
+          "startSec": 37.68,
+          "endSec": 37.76,
+          "startFrame": 2261,
+          "endFrame": 2266
+        },
+        {
+          "w": "de",
+          "startSec": 37.8,
+          "endSec": 37.84,
+          "startFrame": 2268,
+          "endFrame": 2270
+        },
+        {
+          "w": "un",
+          "startSec": 37.92,
+          "endSec": 37.96,
+          "startFrame": 2275,
+          "endFrame": 2278
+        },
+        {
+          "w": "día",
+          "startSec": 38,
+          "endSec": 38.16,
+          "startFrame": 2280,
+          "endFrame": 2290
+        },
+        {
+          "w": "para",
+          "startSec": 38.24,
+          "endSec": 38.32,
+          "startFrame": 2294,
+          "endFrame": 2299
+        },
+        {
+          "w": "el",
+          "startSec": 38.36,
+          "endSec": 38.4,
+          "startFrame": 2302,
+          "endFrame": 2304
+        },
+        {
+          "w": "otro,",
+          "startSec": 38.48,
+          "endSec": 38.96,
+          "startFrame": 2309,
+          "endFrame": 2338
+        },
+        {
+          "w": "pero",
+          "startSec": 39.04,
+          "endSec": 39.16,
+          "startFrame": 2342,
+          "endFrame": 2350
+        },
+        {
+          "w": "el",
+          "startSec": 39.2,
+          "endSec": 39.28,
+          "startFrame": 2352,
+          "endFrame": 2357
+        },
+        {
+          "w": "aire",
+          "startSec": 39.4,
+          "endSec": 39.52,
+          "startFrame": 2364,
+          "endFrame": 2371
+        },
+        {
+          "w": "se",
+          "startSec": 39.6,
+          "endSec": 39.68,
+          "startFrame": 2376,
+          "endFrame": 2381
+        },
+        {
+          "w": "vuelve",
+          "startSec": 39.72,
+          "endSec": 40,
+          "startFrame": 2383,
+          "endFrame": 2400
+        },
+        {
+          "w": "más",
+          "startSec": 40.08,
+          "endSec": 40.24,
+          "startFrame": 2405,
+          "endFrame": 2414
+        },
+        {
+          "w": "seco",
+          "startSec": 40.36,
+          "endSec": 40.72,
+          "startFrame": 2422,
+          "endFrame": 2443
+        },
+        {
+          "w": "y",
+          "startSec": 40.76,
+          "endSec": 40.8,
+          "startFrame": 2446,
+          "endFrame": 2448
+        },
+        {
+          "w": "el",
+          "startSec": 40.84,
+          "endSec": 40.88,
+          "startFrame": 2450,
+          "endFrame": 2453
+        },
+        {
+          "w": "mantenimiento",
+          "startSec": 40.96,
+          "endSec": 41.6,
+          "startFrame": 2458,
+          "endFrame": 2496
+        },
+        {
+          "w": "se",
+          "startSec": 41.68,
+          "endSec": 41.76,
+          "startFrame": 2501,
+          "endFrame": 2506
+        },
+        {
+          "w": "dispara.",
+          "startSec": 41.88,
+          "endSec": 42.88,
+          "startFrame": 2513,
+          "endFrame": 2573
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 42.907,
+      "endSec": 48.32,
+      "startFrame": 2574,
+      "endFrame": 2899,
+      "text": "¿Te imaginabas que los árboles se avisaban entre ellos? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿Te",
+          "startSec": 42.907,
+          "endSec": 42.96,
+          "startFrame": 2574,
+          "endFrame": 2578
+        },
+        {
+          "w": "imaginabas",
+          "startSec": 43.16,
+          "endSec": 43.52,
+          "startFrame": 2590,
+          "endFrame": 2611
+        },
+        {
+          "w": "que",
+          "startSec": 43.56,
+          "endSec": 43.6,
+          "startFrame": 2614,
+          "endFrame": 2616
+        },
+        {
+          "w": "los",
+          "startSec": 43.68,
+          "endSec": 43.76,
+          "startFrame": 2621,
+          "endFrame": 2626
+        },
+        {
+          "w": "árboles",
+          "startSec": 43.84,
+          "endSec": 44.08,
+          "startFrame": 2630,
+          "endFrame": 2645
+        },
+        {
+          "w": "se",
+          "startSec": 44.12,
+          "endSec": 44.16,
+          "startFrame": 2647,
+          "endFrame": 2650
+        },
+        {
+          "w": "avisaban",
+          "startSec": 44.24,
+          "endSec": 44.64,
+          "startFrame": 2654,
+          "endFrame": 2678
+        },
+        {
+          "w": "entre",
+          "startSec": 44.76,
+          "endSec": 44.88,
+          "startFrame": 2686,
+          "endFrame": 2693
+        },
+        {
+          "w": "ellos?",
+          "startSec": 44.96,
+          "endSec": 45.84,
+          "startFrame": 2698,
+          "endFrame": 2750
+        },
+        {
+          "w": "Seguime",
+          "startSec": 45.92,
+          "endSec": 46.24,
+          "startFrame": 2755,
+          "endFrame": 2774
+        },
+        {
+          "w": "para",
+          "startSec": 46.32,
+          "endSec": 46.4,
+          "startFrame": 2779,
+          "endFrame": 2784
+        },
+        {
+          "w": "más",
+          "startSec": 46.48,
+          "endSec": 46.64,
+          "startFrame": 2789,
+          "endFrame": 2798
+        },
+        {
+          "w": "datos",
+          "startSec": 46.84,
+          "endSec": 47.04,
+          "startFrame": 2810,
+          "endFrame": 2822
+        },
+        {
+          "w": "e",
+          "startSec": 47.12,
+          "endSec": 47.16,
+          "startFrame": 2827,
+          "endFrame": 2830
+        },
+        {
+          "w": "historias",
+          "startSec": 47.2,
+          "endSec": 47.6,
+          "startFrame": 2832,
+          "endFrame": 2856
+        },
+        {
+          "w": "cortas.",
+          "startSec": 47.68,
+          "endSec": 48.32,
+          "startFrame": 2861,
+          "endFrame": 2899
+        }
+      ]
+    }
+  ]
+}

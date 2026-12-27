@@ -1,0 +1,9 @@
+[
+  { "texto": "arboles", "inicio": 0.2, "fin": 0.9 },
+  { "texto": "raices", "inicio": 7.2, "fin": 7.9 },
+  { "texto": "defensas", "inicio": 14.2, "fin": 14.9 },
+  { "texto": "plaga", "inicio": 21.2, "fin": 21.9 },
+  { "texto": "sequia", "inicio": 28.2, "fin": 28.9 },
+  { "texto": "mantenimiento", "inicio": 35.2, "fin": 35.9 },
+  { "texto": "seguime", "inicio": 42.2, "fin": 48.6 }
+]

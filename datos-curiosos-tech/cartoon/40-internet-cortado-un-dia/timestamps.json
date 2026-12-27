@@ -1,0 +1,1388 @@
+{
+  "totalDurationSec": 64.64,
+  "totalFrames": 3878,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.28,
+      "startFrame": 0,
+      "endFrame": 557,
+      "text": "Imaginá que ahora mismo, en todo el planeta, se corta internet por veinticuatro horas. Al principio todos pensarían lo mismo: \"se rompió el WiFi\".",
+      "words": [
+        {
+          "w": "Imaginá",
+          "startSec": 0,
+          "endSec": 0.32,
+          "startFrame": 0,
+          "endFrame": 19
+        },
+        {
+          "w": "que",
+          "startSec": 0.4,
+          "endSec": 0.56,
+          "startFrame": 24,
+          "endFrame": 34
+        },
+        {
+          "w": "ahora",
+          "startSec": 0.6,
+          "endSec": 0.8,
+          "startFrame": 36,
+          "endFrame": 48
+        },
+        {
+          "w": "mismo,",
+          "startSec": 0.88,
+          "endSec": 1.36,
+          "startFrame": 53,
+          "endFrame": 82
+        },
+        {
+          "w": "en",
+          "startSec": 1.52,
+          "endSec": 1.68,
+          "startFrame": 91,
+          "endFrame": 101
+        },
+        {
+          "w": "todo",
+          "startSec": 1.76,
+          "endSec": 1.92,
+          "startFrame": 106,
+          "endFrame": 115
+        },
+        {
+          "w": "el",
+          "startSec": 1.96,
+          "endSec": 2,
+          "startFrame": 118,
+          "endFrame": 120
+        },
+        {
+          "w": "planeta,",
+          "startSec": 2.08,
+          "endSec": 2.64,
+          "startFrame": 125,
+          "endFrame": 158
+        },
+        {
+          "w": "se",
+          "startSec": 2.72,
+          "endSec": 2.8,
+          "startFrame": 163,
+          "endFrame": 168
+        },
+        {
+          "w": "corta",
+          "startSec": 2.88,
+          "endSec": 3.12,
+          "startFrame": 173,
+          "endFrame": 187
+        },
+        {
+          "w": "internet",
+          "startSec": 3.36,
+          "endSec": 3.6,
+          "startFrame": 202,
+          "endFrame": 216
+        },
+        {
+          "w": "por",
+          "startSec": 3.68,
+          "endSec": 3.76,
+          "startFrame": 221,
+          "endFrame": 226
+        },
+        {
+          "w": "veinticuatro",
+          "startSec": 3.84,
+          "endSec": 4.48,
+          "startFrame": 230,
+          "endFrame": 269
+        },
+        {
+          "w": "horas.",
+          "startSec": 4.56,
+          "endSec": 5.28,
+          "startFrame": 274,
+          "endFrame": 317
+        },
+        {
+          "w": "Al",
+          "startSec": 5.6,
+          "endSec": 5.68,
+          "startFrame": 336,
+          "endFrame": 341
+        },
+        {
+          "w": "principio",
+          "startSec": 5.72,
+          "endSec": 6.24,
+          "startFrame": 343,
+          "endFrame": 374
+        },
+        {
+          "w": "todos",
+          "startSec": 6.36,
+          "endSec": 6.48,
+          "startFrame": 382,
+          "endFrame": 389
+        },
+        {
+          "w": "pensarían",
+          "startSec": 6.52,
+          "endSec": 6.88,
+          "startFrame": 391,
+          "endFrame": 413
+        },
+        {
+          "w": "lo",
+          "startSec": 6.96,
+          "endSec": 7.04,
+          "startFrame": 418,
+          "endFrame": 422
+        },
+        {
+          "w": "mismo:",
+          "startSec": 7.147,
+          "endSec": 7.76,
+          "startFrame": 429,
+          "endFrame": 466
+        },
+        {
+          "w": "\"se",
+          "startSec": 7.813,
+          "endSec": 7.92,
+          "startFrame": 469,
+          "endFrame": 475
+        },
+        {
+          "w": "rompió",
+          "startSec": 8,
+          "endSec": 8.187,
+          "startFrame": 480,
+          "endFrame": 491
+        },
+        {
+          "w": "el",
+          "startSec": 8.213,
+          "endSec": 8.24,
+          "startFrame": 493,
+          "endFrame": 494
+        },
+        {
+          "w": "WiFi\".",
+          "startSec": 8.32,
+          "endSec": 9.28,
+          "startFrame": 499,
+          "endFrame": 557
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.32,
+      "endSec": 16.96,
+      "startFrame": 559,
+      "endFrame": 1018,
+      "text": "A los cinco minutos empezaría el pánico real: WhatsApp, Instagram, TikTok y YouTube quedan completamente muertos.",
+      "words": [
+        {
+          "w": "A",
+          "startSec": 9.32,
+          "endSec": 9.36,
+          "startFrame": 559,
+          "endFrame": 562
+        },
+        {
+          "w": "los",
+          "startSec": 9.44,
+          "endSec": 9.52,
+          "startFrame": 566,
+          "endFrame": 571
+        },
+        {
+          "w": "cinco",
+          "startSec": 9.6,
+          "endSec": 9.76,
+          "startFrame": 576,
+          "endFrame": 586
+        },
+        {
+          "w": "minutos",
+          "startSec": 9.84,
+          "endSec": 10.32,
+          "startFrame": 590,
+          "endFrame": 619
+        },
+        {
+          "w": "empezaría",
+          "startSec": 10.4,
+          "endSec": 10.88,
+          "startFrame": 624,
+          "endFrame": 653
+        },
+        {
+          "w": "el",
+          "startSec": 11,
+          "endSec": 11.12,
+          "startFrame": 660,
+          "endFrame": 667
+        },
+        {
+          "w": "pánico",
+          "startSec": 11.173,
+          "endSec": 11.44,
+          "startFrame": 670,
+          "endFrame": 686
+        },
+        {
+          "w": "real:",
+          "startSec": 11.52,
+          "endSec": 12.24,
+          "startFrame": 691,
+          "endFrame": 734
+        },
+        {
+          "w": "WhatsApp,",
+          "startSec": 12.52,
+          "endSec": 13.04,
+          "startFrame": 751,
+          "endFrame": 782
+        },
+        {
+          "w": "Instagram,",
+          "startSec": 13.12,
+          "endSec": 13.76,
+          "startFrame": 787,
+          "endFrame": 826
+        },
+        {
+          "w": "TikTok",
+          "startSec": 13.84,
+          "endSec": 14.32,
+          "startFrame": 830,
+          "endFrame": 859
+        },
+        {
+          "w": "y",
+          "startSec": 14.36,
+          "endSec": 14.4,
+          "startFrame": 862,
+          "endFrame": 864
+        },
+        {
+          "w": "YouTube",
+          "startSec": 14.48,
+          "endSec": 14.88,
+          "startFrame": 869,
+          "endFrame": 893
+        },
+        {
+          "w": "quedan",
+          "startSec": 14.96,
+          "endSec": 15.28,
+          "startFrame": 898,
+          "endFrame": 917
+        },
+        {
+          "w": "completamente",
+          "startSec": 15.44,
+          "endSec": 16.16,
+          "startFrame": 926,
+          "endFrame": 970
+        },
+        {
+          "w": "muertos.",
+          "startSec": 16.24,
+          "endSec": 16.96,
+          "startFrame": 974,
+          "endFrame": 1018
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.2,
+      "endSec": 25.88,
+      "startFrame": 1032,
+      "endFrame": 1553,
+      "text": "Pero lo grave no son las redes. A la hora, no podés pagar en el súper: ni tarjetas, ni Mercado Pago, ni cajeros automáticos funcionan.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 17.2,
+          "endSec": 17.36,
+          "startFrame": 1032,
+          "endFrame": 1042
+        },
+        {
+          "w": "lo",
+          "startSec": 17.4,
+          "endSec": 17.44,
+          "startFrame": 1044,
+          "endFrame": 1046
+        },
+        {
+          "w": "grave",
+          "startSec": 17.52,
+          "endSec": 17.84,
+          "startFrame": 1051,
+          "endFrame": 1070
+        },
+        {
+          "w": "no",
+          "startSec": 18,
+          "endSec": 18.16,
+          "startFrame": 1080,
+          "endFrame": 1090
+        },
+        {
+          "w": "son",
+          "startSec": 18.24,
+          "endSec": 18.32,
+          "startFrame": 1094,
+          "endFrame": 1099
+        },
+        {
+          "w": "las",
+          "startSec": 18.4,
+          "endSec": 18.48,
+          "startFrame": 1104,
+          "endFrame": 1109
+        },
+        {
+          "w": "redes.",
+          "startSec": 18.56,
+          "endSec": 19.2,
+          "startFrame": 1114,
+          "endFrame": 1152
+        },
+        {
+          "w": "A",
+          "startSec": 19.44,
+          "endSec": 19.52,
+          "startFrame": 1166,
+          "endFrame": 1171
+        },
+        {
+          "w": "la",
+          "startSec": 19.6,
+          "endSec": 19.68,
+          "startFrame": 1176,
+          "endFrame": 1181
+        },
+        {
+          "w": "hora,",
+          "startSec": 19.8,
+          "endSec": 20.16,
+          "startFrame": 1188,
+          "endFrame": 1210
+        },
+        {
+          "w": "no",
+          "startSec": 20.24,
+          "endSec": 20.32,
+          "startFrame": 1214,
+          "endFrame": 1219
+        },
+        {
+          "w": "podés",
+          "startSec": 20.4,
+          "endSec": 20.72,
+          "startFrame": 1224,
+          "endFrame": 1243
+        },
+        {
+          "w": "pagar",
+          "startSec": 20.76,
+          "endSec": 20.96,
+          "startFrame": 1246,
+          "endFrame": 1258
+        },
+        {
+          "w": "en",
+          "startSec": 21,
+          "endSec": 21.04,
+          "startFrame": 1260,
+          "endFrame": 1262
+        },
+        {
+          "w": "el",
+          "startSec": 21.08,
+          "endSec": 21.12,
+          "startFrame": 1265,
+          "endFrame": 1267
+        },
+        {
+          "w": "súper:",
+          "startSec": 21.2,
+          "endSec": 21.84,
+          "startFrame": 1272,
+          "endFrame": 1310
+        },
+        {
+          "w": "ni",
+          "startSec": 21.88,
+          "endSec": 21.92,
+          "startFrame": 1313,
+          "endFrame": 1315
+        },
+        {
+          "w": "tarjetas,",
+          "startSec": 22,
+          "endSec": 22.68,
+          "startFrame": 1320,
+          "endFrame": 1361
+        },
+        {
+          "w": "ni",
+          "startSec": 22.72,
+          "endSec": 22.8,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "w": "Mercado",
+          "startSec": 22.92,
+          "endSec": 23.2,
+          "startFrame": 1375,
+          "endFrame": 1392
+        },
+        {
+          "w": "Pago,",
+          "startSec": 23.28,
+          "endSec": 23.68,
+          "startFrame": 1397,
+          "endFrame": 1421
+        },
+        {
+          "w": "ni",
+          "startSec": 23.76,
+          "endSec": 23.84,
+          "startFrame": 1426,
+          "endFrame": 1430
+        },
+        {
+          "w": "cajeros",
+          "startSec": 23.92,
+          "endSec": 24.24,
+          "startFrame": 1435,
+          "endFrame": 1454
+        },
+        {
+          "w": "automáticos",
+          "startSec": 24.32,
+          "endSec": 24.88,
+          "startFrame": 1459,
+          "endFrame": 1493
+        },
+        {
+          "w": "funcionan.",
+          "startSec": 24.96,
+          "endSec": 25.88,
+          "startFrame": 1498,
+          "endFrame": 1553
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.16,
+      "endSec": 34.96,
+      "startFrame": 1570,
+      "endFrame": 2098,
+      "text": "A las tres horas, el caos llega a las calles: el GPS deja de andar, se frenan los envíos, y miles de vuelos tienen que quedarse en tierra o volver.",
+      "words": [
+        {
+          "w": "A",
+          "startSec": 26.16,
+          "endSec": 26.24,
+          "startFrame": 1570,
+          "endFrame": 1574
+        },
+        {
+          "w": "las",
+          "startSec": 26.32,
+          "endSec": 26.4,
+          "startFrame": 1579,
+          "endFrame": 1584
+        },
+        {
+          "w": "tres",
+          "startSec": 26.48,
+          "endSec": 26.64,
+          "startFrame": 1589,
+          "endFrame": 1598
+        },
+        {
+          "w": "horas,",
+          "startSec": 26.72,
+          "endSec": 27.12,
+          "startFrame": 1603,
+          "endFrame": 1627
+        },
+        {
+          "w": "el",
+          "startSec": 27.2,
+          "endSec": 27.28,
+          "startFrame": 1632,
+          "endFrame": 1637
+        },
+        {
+          "w": "caos",
+          "startSec": 27.36,
+          "endSec": 27.6,
+          "startFrame": 1642,
+          "endFrame": 1656
+        },
+        {
+          "w": "llega",
+          "startSec": 27.68,
+          "endSec": 27.867,
+          "startFrame": 1661,
+          "endFrame": 1672
+        },
+        {
+          "w": "a",
+          "startSec": 27.893,
+          "endSec": 27.92,
+          "startFrame": 1674,
+          "endFrame": 1675
+        },
+        {
+          "w": "las",
+          "startSec": 28,
+          "endSec": 28.08,
+          "startFrame": 1680,
+          "endFrame": 1685
+        },
+        {
+          "w": "calles:",
+          "startSec": 28.16,
+          "endSec": 28.88,
+          "startFrame": 1690,
+          "endFrame": 1733
+        },
+        {
+          "w": "el",
+          "startSec": 28.96,
+          "endSec": 29.04,
+          "startFrame": 1738,
+          "endFrame": 1742
+        },
+        {
+          "w": "GPS",
+          "startSec": 29.12,
+          "endSec": 29.6,
+          "startFrame": 1747,
+          "endFrame": 1776
+        },
+        {
+          "w": "deja",
+          "startSec": 29.68,
+          "endSec": 29.84,
+          "startFrame": 1781,
+          "endFrame": 1790
+        },
+        {
+          "w": "de",
+          "startSec": 29.92,
+          "endSec": 29.96,
+          "startFrame": 1795,
+          "endFrame": 1798
+        },
+        {
+          "w": "andar,",
+          "startSec": 30,
+          "endSec": 30.56,
+          "startFrame": 1800,
+          "endFrame": 1834
+        },
+        {
+          "w": "se",
+          "startSec": 30.6,
+          "endSec": 30.64,
+          "startFrame": 1836,
+          "endFrame": 1838
+        },
+        {
+          "w": "frenan",
+          "startSec": 30.72,
+          "endSec": 30.96,
+          "startFrame": 1843,
+          "endFrame": 1858
+        },
+        {
+          "w": "los",
+          "startSec": 31.04,
+          "endSec": 31.12,
+          "startFrame": 1862,
+          "endFrame": 1867
+        },
+        {
+          "w": "envíos,",
+          "startSec": 31.24,
+          "endSec": 31.84,
+          "startFrame": 1874,
+          "endFrame": 1910
+        },
+        {
+          "w": "y",
+          "startSec": 31.88,
+          "endSec": 31.92,
+          "startFrame": 1913,
+          "endFrame": 1915
+        },
+        {
+          "w": "miles",
+          "startSec": 32.08,
+          "endSec": 32.32,
+          "startFrame": 1925,
+          "endFrame": 1939
+        },
+        {
+          "w": "de",
+          "startSec": 32.4,
+          "endSec": 32.48,
+          "startFrame": 1944,
+          "endFrame": 1949
+        },
+        {
+          "w": "vuelos",
+          "startSec": 32.52,
+          "endSec": 32.8,
+          "startFrame": 1951,
+          "endFrame": 1968
+        },
+        {
+          "w": "tienen",
+          "startSec": 32.88,
+          "endSec": 33.04,
+          "startFrame": 1973,
+          "endFrame": 1982
+        },
+        {
+          "w": "que",
+          "startSec": 33.12,
+          "endSec": 33.2,
+          "startFrame": 1987,
+          "endFrame": 1992
+        },
+        {
+          "w": "quedarse",
+          "startSec": 33.253,
+          "endSec": 33.52,
+          "startFrame": 1995,
+          "endFrame": 2011
+        },
+        {
+          "w": "en",
+          "startSec": 33.6,
+          "endSec": 33.68,
+          "startFrame": 2016,
+          "endFrame": 2021
+        },
+        {
+          "w": "tierra",
+          "startSec": 33.76,
+          "endSec": 34.08,
+          "startFrame": 2026,
+          "endFrame": 2045
+        },
+        {
+          "w": "o",
+          "startSec": 34.16,
+          "endSec": 34.24,
+          "startFrame": 2050,
+          "endFrame": 2054
+        },
+        {
+          "w": "volver.",
+          "startSec": 34.28,
+          "endSec": 34.96,
+          "startFrame": 2057,
+          "endFrame": 2098
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 35.2,
+      "endSec": 43.28,
+      "startFrame": 2112,
+      "endFrame": 2597,
+      "text": "Los bancos y las bolsas pierden miles de millones de dólares por segundo, y muchas empresas no pueden ni abrir sus puertas ni ver sus datos.",
+      "words": [
+        {
+          "w": "Los",
+          "startSec": 35.2,
+          "endSec": 35.36,
+          "startFrame": 2112,
+          "endFrame": 2122
+        },
+        {
+          "w": "bancos",
+          "startSec": 35.44,
+          "endSec": 35.76,
+          "startFrame": 2126,
+          "endFrame": 2146
+        },
+        {
+          "w": "y",
+          "startSec": 35.8,
+          "endSec": 35.84,
+          "startFrame": 2148,
+          "endFrame": 2150
+        },
+        {
+          "w": "las",
+          "startSec": 35.92,
+          "endSec": 36,
+          "startFrame": 2155,
+          "endFrame": 2160
+        },
+        {
+          "w": "bolsas",
+          "startSec": 36.04,
+          "endSec": 36.4,
+          "startFrame": 2162,
+          "endFrame": 2184
+        },
+        {
+          "w": "pierden",
+          "startSec": 36.48,
+          "endSec": 36.88,
+          "startFrame": 2189,
+          "endFrame": 2213
+        },
+        {
+          "w": "miles",
+          "startSec": 36.96,
+          "endSec": 37.28,
+          "startFrame": 2218,
+          "endFrame": 2237
+        },
+        {
+          "w": "de",
+          "startSec": 37.32,
+          "endSec": 37.36,
+          "startFrame": 2239,
+          "endFrame": 2242
+        },
+        {
+          "w": "millones",
+          "startSec": 37.44,
+          "endSec": 37.76,
+          "startFrame": 2246,
+          "endFrame": 2266
+        },
+        {
+          "w": "de",
+          "startSec": 37.84,
+          "endSec": 37.92,
+          "startFrame": 2270,
+          "endFrame": 2275
+        },
+        {
+          "w": "dólares",
+          "startSec": 37.96,
+          "endSec": 38.24,
+          "startFrame": 2278,
+          "endFrame": 2294
+        },
+        {
+          "w": "por",
+          "startSec": 38.32,
+          "endSec": 38.4,
+          "startFrame": 2299,
+          "endFrame": 2304
+        },
+        {
+          "w": "segundo,",
+          "startSec": 38.48,
+          "endSec": 39.2,
+          "startFrame": 2309,
+          "endFrame": 2352
+        },
+        {
+          "w": "y",
+          "startSec": 39.24,
+          "endSec": 39.28,
+          "startFrame": 2354,
+          "endFrame": 2357
+        },
+        {
+          "w": "muchas",
+          "startSec": 39.36,
+          "endSec": 39.6,
+          "startFrame": 2362,
+          "endFrame": 2376
+        },
+        {
+          "w": "empresas",
+          "startSec": 39.72,
+          "endSec": 40.16,
+          "startFrame": 2383,
+          "endFrame": 2410
+        },
+        {
+          "w": "no",
+          "startSec": 40.24,
+          "endSec": 40.32,
+          "startFrame": 2414,
+          "endFrame": 2419
+        },
+        {
+          "w": "pueden",
+          "startSec": 40.4,
+          "endSec": 40.64,
+          "startFrame": 2424,
+          "endFrame": 2438
+        },
+        {
+          "w": "ni",
+          "startSec": 40.68,
+          "endSec": 40.72,
+          "startFrame": 2441,
+          "endFrame": 2443
+        },
+        {
+          "w": "abrir",
+          "startSec": 40.8,
+          "endSec": 41.04,
+          "startFrame": 2448,
+          "endFrame": 2462
+        },
+        {
+          "w": "sus",
+          "startSec": 41.16,
+          "endSec": 41.28,
+          "startFrame": 2470,
+          "endFrame": 2477
+        },
+        {
+          "w": "puertas",
+          "startSec": 41.32,
+          "endSec": 41.76,
+          "startFrame": 2479,
+          "endFrame": 2506
+        },
+        {
+          "w": "ni",
+          "startSec": 41.84,
+          "endSec": 41.92,
+          "startFrame": 2510,
+          "endFrame": 2515
+        },
+        {
+          "w": "ver",
+          "startSec": 42,
+          "endSec": 42.08,
+          "startFrame": 2520,
+          "endFrame": 2525
+        },
+        {
+          "w": "sus",
+          "startSec": 42.16,
+          "endSec": 42.32,
+          "startFrame": 2530,
+          "endFrame": 2539
+        },
+        {
+          "w": "datos.",
+          "startSec": 42.52,
+          "endSec": 43.28,
+          "startFrame": 2551,
+          "endFrame": 2597
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 43.307,
+      "endSec": 51.36,
+      "startFrame": 2598,
+      "endFrame": 3082,
+      "text": "A la noche, por primera vez en años, la gente no tiene otra que apagar la pantalla, salir a la vereda y volver a hablar cara a cara.",
+      "words": [
+        {
+          "w": "A",
+          "startSec": 43.307,
+          "endSec": 43.333,
+          "startFrame": 2598,
+          "endFrame": 2600
+        },
+        {
+          "w": "la",
+          "startSec": 43.36,
+          "endSec": 43.44,
+          "startFrame": 2602,
+          "endFrame": 2606
+        },
+        {
+          "w": "noche,",
+          "startSec": 43.52,
+          "endSec": 44.08,
+          "startFrame": 2611,
+          "endFrame": 2645
+        },
+        {
+          "w": "por",
+          "startSec": 44.2,
+          "endSec": 44.32,
+          "startFrame": 2652,
+          "endFrame": 2659
+        },
+        {
+          "w": "primera",
+          "startSec": 44.44,
+          "endSec": 44.72,
+          "startFrame": 2666,
+          "endFrame": 2683
+        },
+        {
+          "w": "vez",
+          "startSec": 44.8,
+          "endSec": 44.88,
+          "startFrame": 2688,
+          "endFrame": 2693
+        },
+        {
+          "w": "en",
+          "startSec": 44.96,
+          "endSec": 45.04,
+          "startFrame": 2698,
+          "endFrame": 2702
+        },
+        {
+          "w": "años,",
+          "startSec": 45.12,
+          "endSec": 45.68,
+          "startFrame": 2707,
+          "endFrame": 2741
+        },
+        {
+          "w": "la",
+          "startSec": 45.72,
+          "endSec": 45.76,
+          "startFrame": 2743,
+          "endFrame": 2746
+        },
+        {
+          "w": "gente",
+          "startSec": 45.84,
+          "endSec": 46.08,
+          "startFrame": 2750,
+          "endFrame": 2765
+        },
+        {
+          "w": "no",
+          "startSec": 46.16,
+          "endSec": 46.24,
+          "startFrame": 2770,
+          "endFrame": 2774
+        },
+        {
+          "w": "tiene",
+          "startSec": 46.28,
+          "endSec": 46.48,
+          "startFrame": 2777,
+          "endFrame": 2789
+        },
+        {
+          "w": "otra",
+          "startSec": 46.56,
+          "endSec": 46.72,
+          "startFrame": 2794,
+          "endFrame": 2803
+        },
+        {
+          "w": "que",
+          "startSec": 46.8,
+          "endSec": 46.84,
+          "startFrame": 2808,
+          "endFrame": 2810
+        },
+        {
+          "w": "apagar",
+          "startSec": 46.88,
+          "endSec": 47.2,
+          "startFrame": 2813,
+          "endFrame": 2832
+        },
+        {
+          "w": "la",
+          "startSec": 47.28,
+          "endSec": 47.36,
+          "startFrame": 2837,
+          "endFrame": 2842
+        },
+        {
+          "w": "pantalla,",
+          "startSec": 47.44,
+          "endSec": 48.16,
+          "startFrame": 2846,
+          "endFrame": 2890
+        },
+        {
+          "w": "salir",
+          "startSec": 48.28,
+          "endSec": 48.48,
+          "startFrame": 2897,
+          "endFrame": 2909
+        },
+        {
+          "w": "a",
+          "startSec": 48.52,
+          "endSec": 48.56,
+          "startFrame": 2911,
+          "endFrame": 2914
+        },
+        {
+          "w": "la",
+          "startSec": 48.6,
+          "endSec": 48.64,
+          "startFrame": 2916,
+          "endFrame": 2918
+        },
+        {
+          "w": "vereda",
+          "startSec": 48.72,
+          "endSec": 49.2,
+          "startFrame": 2923,
+          "endFrame": 2952
+        },
+        {
+          "w": "y",
+          "startSec": 49.24,
+          "endSec": 49.28,
+          "startFrame": 2954,
+          "endFrame": 2957
+        },
+        {
+          "w": "volver",
+          "startSec": 49.36,
+          "endSec": 49.68,
+          "startFrame": 2962,
+          "endFrame": 2981
+        },
+        {
+          "w": "a",
+          "startSec": 49.72,
+          "endSec": 49.76,
+          "startFrame": 2983,
+          "endFrame": 2986
+        },
+        {
+          "w": "hablar",
+          "startSec": 49.8,
+          "endSec": 50.08,
+          "startFrame": 2988,
+          "endFrame": 3005
+        },
+        {
+          "w": "cara",
+          "startSec": 50.24,
+          "endSec": 50.48,
+          "startFrame": 3014,
+          "endFrame": 3029
+        },
+        {
+          "w": "a",
+          "startSec": 50.56,
+          "endSec": 50.64,
+          "startFrame": 3034,
+          "endFrame": 3038
+        },
+        {
+          "w": "cara.",
+          "startSec": 50.68,
+          "endSec": 51.36,
+          "startFrame": 3041,
+          "endFrame": 3082
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 51.4,
+      "endSec": 60,
+      "startFrame": 3084,
+      "endFrame": 3600,
+      "text": "Y cuando vuelve al día siguiente, el planeta entero respira aliviado... aunque nos deja claro que hoy sin internet, el mundo se frena en seco.",
+      "words": [
+        {
+          "w": "Y",
+          "startSec": 51.4,
+          "endSec": 51.44,
+          "startFrame": 3084,
+          "endFrame": 3086
+        },
+        {
+          "w": "cuando",
+          "startSec": 51.52,
+          "endSec": 51.68,
+          "startFrame": 3091,
+          "endFrame": 3101
+        },
+        {
+          "w": "vuelve",
+          "startSec": 51.76,
+          "endSec": 52,
+          "startFrame": 3106,
+          "endFrame": 3120
+        },
+        {
+          "w": "al",
+          "startSec": 52.04,
+          "endSec": 52.08,
+          "startFrame": 3122,
+          "endFrame": 3125
+        },
+        {
+          "w": "día",
+          "startSec": 52.16,
+          "endSec": 52.24,
+          "startFrame": 3130,
+          "endFrame": 3134
+        },
+        {
+          "w": "siguiente,",
+          "startSec": 52.32,
+          "endSec": 53.04,
+          "startFrame": 3139,
+          "endFrame": 3182
+        },
+        {
+          "w": "el",
+          "startSec": 53.12,
+          "endSec": 53.2,
+          "startFrame": 3187,
+          "endFrame": 3192
+        },
+        {
+          "w": "planeta",
+          "startSec": 53.28,
+          "endSec": 53.52,
+          "startFrame": 3197,
+          "endFrame": 3211
+        },
+        {
+          "w": "entero",
+          "startSec": 53.72,
+          "endSec": 54,
+          "startFrame": 3223,
+          "endFrame": 3240
+        },
+        {
+          "w": "respira",
+          "startSec": 54.12,
+          "endSec": 54.453,
+          "startFrame": 3247,
+          "endFrame": 3267
+        },
+        {
+          "w": "aliviado...",
+          "startSec": 54.507,
+          "endSec": 55.44,
+          "startFrame": 3270,
+          "endFrame": 3326
+        },
+        {
+          "w": "aunque",
+          "startSec": 55.48,
+          "endSec": 55.68,
+          "startFrame": 3329,
+          "endFrame": 3341
+        },
+        {
+          "w": "nos",
+          "startSec": 55.76,
+          "endSec": 55.84,
+          "startFrame": 3346,
+          "endFrame": 3350
+        },
+        {
+          "w": "deja",
+          "startSec": 55.88,
+          "endSec": 56.08,
+          "startFrame": 3353,
+          "endFrame": 3365
+        },
+        {
+          "w": "claro",
+          "startSec": 56.16,
+          "endSec": 56.4,
+          "startFrame": 3370,
+          "endFrame": 3384
+        },
+        {
+          "w": "que",
+          "startSec": 56.48,
+          "endSec": 56.64,
+          "startFrame": 3389,
+          "endFrame": 3398
+        },
+        {
+          "w": "hoy",
+          "startSec": 56.68,
+          "endSec": 56.88,
+          "startFrame": 3401,
+          "endFrame": 3413
+        },
+        {
+          "w": "sin",
+          "startSec": 56.96,
+          "endSec": 57.04,
+          "startFrame": 3418,
+          "endFrame": 3422
+        },
+        {
+          "w": "internet,",
+          "startSec": 57.32,
+          "endSec": 57.84,
+          "startFrame": 3439,
+          "endFrame": 3470
+        },
+        {
+          "w": "el",
+          "startSec": 57.96,
+          "endSec": 58.08,
+          "startFrame": 3478,
+          "endFrame": 3485
+        },
+        {
+          "w": "mundo",
+          "startSec": 58.12,
+          "endSec": 58.4,
+          "startFrame": 3487,
+          "endFrame": 3504
+        },
+        {
+          "w": "se",
+          "startSec": 58.48,
+          "endSec": 58.56,
+          "startFrame": 3509,
+          "endFrame": 3514
+        },
+        {
+          "w": "frena",
+          "startSec": 58.72,
+          "endSec": 58.96,
+          "startFrame": 3523,
+          "endFrame": 3538
+        },
+        {
+          "w": "en",
+          "startSec": 59.04,
+          "endSec": 59.12,
+          "startFrame": 3542,
+          "endFrame": 3547
+        },
+        {
+          "w": "seco.",
+          "startSec": 59.16,
+          "endSec": 60,
+          "startFrame": 3550,
+          "endFrame": 3600
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 60.027,
+      "endSec": 64.64,
+      "startFrame": 3602,
+      "endFrame": 3878,
+      "text": "¿Cuánto tiempo aguantarías sin internet? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿Cuánto",
+          "startSec": 60.027,
+          "endSec": 60.24,
+          "startFrame": 3602,
+          "endFrame": 3614
+        },
+        {
+          "w": "tiempo",
+          "startSec": 60.32,
+          "endSec": 60.48,
+          "startFrame": 3619,
+          "endFrame": 3629
+        },
+        {
+          "w": "aguantarías",
+          "startSec": 60.56,
+          "endSec": 61.12,
+          "startFrame": 3634,
+          "endFrame": 3667
+        },
+        {
+          "w": "sin",
+          "startSec": 61.16,
+          "endSec": 61.2,
+          "startFrame": 3670,
+          "endFrame": 3672
+        },
+        {
+          "w": "internet?",
+          "startSec": 61.28,
+          "endSec": 62.24,
+          "startFrame": 3677,
+          "endFrame": 3734
+        },
+        {
+          "w": "Seguime",
+          "startSec": 62.32,
+          "endSec": 62.64,
+          "startFrame": 3739,
+          "endFrame": 3758
+        },
+        {
+          "w": "para",
+          "startSec": 62.76,
+          "endSec": 62.88,
+          "startFrame": 3766,
+          "endFrame": 3773
+        },
+        {
+          "w": "más",
+          "startSec": 62.92,
+          "endSec": 63.04,
+          "startFrame": 3775,
+          "endFrame": 3782
+        },
+        {
+          "w": "datos",
+          "startSec": 63.24,
+          "endSec": 63.44,
+          "startFrame": 3794,
+          "endFrame": 3806
+        },
+        {
+          "w": "e",
+          "startSec": 63.48,
+          "endSec": 63.52,
+          "startFrame": 3809,
+          "endFrame": 3811
+        },
+        {
+          "w": "historias",
+          "startSec": 63.68,
+          "endSec": 63.92,
+          "startFrame": 3821,
+          "endFrame": 3835
+        },
+        {
+          "w": "cortas.",
+          "startSec": 64,
+          "endSec": 64.64,
+          "startFrame": 3840,
+          "endFrame": 3878
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import {
   getTotalScriptFrames,
   TechCuriosidadesShort,
@@ -84,10 +84,68 @@ import { TreguaNavidadP1Video } from "./videos/38-tregua-navidad-1914-p1/TreguaN
 import { TREGUA_P1_CONFIG } from "./videos/38-tregua-navidad-1914-p1/script";
 import { TreguaNavidadP2Video } from "./videos/39-tregua-navidad-1914-p2/TreguaNavidadP2Video";
 import { TREGUA_P2_CONFIG } from "./videos/39-tregua-navidad-1914-p2/script";
+import { InternetCortadoUnDiaVideo } from "./videos/40-internet-cortado-un-dia/InternetCortadoUnDiaVideo";
+import { INTERNET_CORTADO_CONFIG } from "./videos/40-internet-cortado-un-dia/script";
+import { SonasQueTeCaesSaltoVideo } from "./videos/41-sonas-que-te-caes-salto/SonasQueTeCaesSaltoVideo";
+import { SONAS_CAES_CONFIG } from "./videos/41-sonas-que-te-caes-salto/script";
+import { EspasmosAlDormirVideo } from "./videos/42-espasmos-al-dormir/EspasmosAlDormirVideo";
+import { ESPASMOS_CONFIG } from "./videos/42-espasmos-al-dormir/script";
+import { TodosLosHumanosSaltanVideo } from "./videos/43-todos-los-humanos-saltan/TodosLosHumanosSaltanVideo";
+import { HUMANOS_SALTAN_CONFIG } from "./videos/43-todos-los-humanos-saltan/script";
+import { ArbolesSinSenalesVideo } from "./videos/44-arboles-sin-senales-quimicas/ArbolesSinSenalesVideo";
+import { CoverFrame as Tech44CoverFrame } from "./videos/44-arboles-sin-senales-quimicas/components/CoverFrame";
+import { ARBOLES_SENALES_CONFIG } from "./videos/44-arboles-sin-senales-quimicas/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech44ArbolesSinSenales"
+        component={ArbolesSinSenalesVideo}
+        durationInFrames={ARBOLES_SENALES_CONFIG.totalFrames + ARBOLES_SENALES_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: ARBOLES_SENALES_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech44Cover"
+        component={Tech44CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech43TodosLosHumanosSaltan"
+        component={TodosLosHumanosSaltanVideo}
+        durationInFrames={HUMANOS_SALTAN_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech42EspasmosAlDormir"
+        component={EspasmosAlDormirVideo}
+        durationInFrames={ESPASMOS_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech41SonasQueTeCaesSalto"
+        component={SonasQueTeCaesSaltoVideo}
+        durationInFrames={SONAS_CAES_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech40InternetCortadoUnDia"
+        component={InternetCortadoUnDiaVideo}
+        durationInFrames={INTERNET_CORTADO_CONFIG.totalFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech39TreguaNavidadP2"
         component={TreguaNavidadP2Video}

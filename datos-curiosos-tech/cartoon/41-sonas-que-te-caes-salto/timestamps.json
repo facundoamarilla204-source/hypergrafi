@@ -1,0 +1,1297 @@
+{
+  "totalDurationSec": 58.32,
+  "totalFrames": 3499,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.16,
+      "startFrame": 0,
+      "endFrame": 550,
+      "text": "Te estás quedando dormido, todo está en paz... y de golpe sentís que te caés al vacío y pegás un salto en la cama. ¿Por qué nos pasa eso?",
+      "words": [
+        {
+          "w": "Te",
+          "startSec": 0,
+          "endSec": 0.06,
+          "startFrame": 0,
+          "endFrame": 4
+        },
+        {
+          "w": "estás",
+          "startSec": 0.08,
+          "endSec": 0.28,
+          "startFrame": 5,
+          "endFrame": 17
+        },
+        {
+          "w": "quedando",
+          "startSec": 0.32,
+          "endSec": 0.72,
+          "startFrame": 19,
+          "endFrame": 43
+        },
+        {
+          "w": "dormido,",
+          "startSec": 0.76,
+          "endSec": 1.76,
+          "startFrame": 46,
+          "endFrame": 106
+        },
+        {
+          "w": "todo",
+          "startSec": 1.92,
+          "endSec": 2.08,
+          "startFrame": 115,
+          "endFrame": 125
+        },
+        {
+          "w": "está",
+          "startSec": 2.16,
+          "endSec": 2.32,
+          "startFrame": 130,
+          "endFrame": 139
+        },
+        {
+          "w": "en",
+          "startSec": 2.4,
+          "endSec": 2.48,
+          "startFrame": 144,
+          "endFrame": 149
+        },
+        {
+          "w": "paz...",
+          "startSec": 2.52,
+          "endSec": 3.44,
+          "startFrame": 151,
+          "endFrame": 206
+        },
+        {
+          "w": "y",
+          "startSec": 3.48,
+          "endSec": 3.52,
+          "startFrame": 209,
+          "endFrame": 211
+        },
+        {
+          "w": "de",
+          "startSec": 3.56,
+          "endSec": 3.6,
+          "startFrame": 214,
+          "endFrame": 216
+        },
+        {
+          "w": "golpe",
+          "startSec": 3.68,
+          "endSec": 4,
+          "startFrame": 221,
+          "endFrame": 240
+        },
+        {
+          "w": "sentís",
+          "startSec": 4.16,
+          "endSec": 4.48,
+          "startFrame": 250,
+          "endFrame": 269
+        },
+        {
+          "w": "que",
+          "startSec": 4.52,
+          "endSec": 4.56,
+          "startFrame": 271,
+          "endFrame": 274
+        },
+        {
+          "w": "te",
+          "startSec": 4.64,
+          "endSec": 4.72,
+          "startFrame": 278,
+          "endFrame": 283
+        },
+        {
+          "w": "caés",
+          "startSec": 4.8,
+          "endSec": 5.04,
+          "startFrame": 288,
+          "endFrame": 302
+        },
+        {
+          "w": "al",
+          "startSec": 5.12,
+          "endSec": 5.2,
+          "startFrame": 307,
+          "endFrame": 312
+        },
+        {
+          "w": "vacío",
+          "startSec": 5.32,
+          "endSec": 5.6,
+          "startFrame": 319,
+          "endFrame": 336
+        },
+        {
+          "w": "y",
+          "startSec": 5.76,
+          "endSec": 5.92,
+          "startFrame": 346,
+          "endFrame": 355
+        },
+        {
+          "w": "pegás",
+          "startSec": 6,
+          "endSec": 6.24,
+          "startFrame": 360,
+          "endFrame": 374
+        },
+        {
+          "w": "un",
+          "startSec": 6.32,
+          "endSec": 6.4,
+          "startFrame": 379,
+          "endFrame": 384
+        },
+        {
+          "w": "salto",
+          "startSec": 6.48,
+          "endSec": 6.64,
+          "startFrame": 389,
+          "endFrame": 398
+        },
+        {
+          "w": "en",
+          "startSec": 6.68,
+          "endSec": 6.72,
+          "startFrame": 401,
+          "endFrame": 403
+        },
+        {
+          "w": "la",
+          "startSec": 6.76,
+          "endSec": 6.8,
+          "startFrame": 406,
+          "endFrame": 408
+        },
+        {
+          "w": "cama.",
+          "startSec": 6.88,
+          "endSec": 7.44,
+          "startFrame": 413,
+          "endFrame": 446
+        },
+        {
+          "w": "¿Por",
+          "startSec": 7.76,
+          "endSec": 7.92,
+          "startFrame": 466,
+          "endFrame": 475
+        },
+        {
+          "w": "qué",
+          "startSec": 7.96,
+          "endSec": 8,
+          "startFrame": 478,
+          "endFrame": 480
+        },
+        {
+          "w": "nos",
+          "startSec": 8.08,
+          "endSec": 8.16,
+          "startFrame": 485,
+          "endFrame": 490
+        },
+        {
+          "w": "pasa",
+          "startSec": 8.24,
+          "endSec": 8.48,
+          "startFrame": 494,
+          "endFrame": 509
+        },
+        {
+          "w": "eso?",
+          "startSec": 8.64,
+          "endSec": 9.16,
+          "startFrame": 518,
+          "endFrame": 550
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.52,
+      "endSec": 17.52,
+      "startFrame": 571,
+      "endFrame": 1051,
+      "text": "Eso se llama \"sacudida hípnica\" o \"tirón hípnico\", y es un pequeño error de comunicación entre tu cerebro y tus músculos.",
+      "words": [
+        {
+          "w": "Eso",
+          "startSec": 9.52,
+          "endSec": 9.76,
+          "startFrame": 571,
+          "endFrame": 586
+        },
+        {
+          "w": "se",
+          "startSec": 9.84,
+          "endSec": 9.92,
+          "startFrame": 590,
+          "endFrame": 595
+        },
+        {
+          "w": "llama",
+          "startSec": 10,
+          "endSec": 10.24,
+          "startFrame": 600,
+          "endFrame": 614
+        },
+        {
+          "w": "\"sacudida",
+          "startSec": 10.4,
+          "endSec": 10.96,
+          "startFrame": 624,
+          "endFrame": 658
+        },
+        {
+          "w": "hípnica\"",
+          "startSec": 11.12,
+          "endSec": 11.72,
+          "startFrame": 667,
+          "endFrame": 703
+        },
+        {
+          "w": "o",
+          "startSec": 11.84,
+          "endSec": 11.92,
+          "startFrame": 710,
+          "endFrame": 715
+        },
+        {
+          "w": "\"tirón",
+          "startSec": 12.08,
+          "endSec": 12.4,
+          "startFrame": 725,
+          "endFrame": 744
+        },
+        {
+          "w": "hípnico\",",
+          "startSec": 12.48,
+          "endSec": 13.36,
+          "startFrame": 749,
+          "endFrame": 802
+        },
+        {
+          "w": "y",
+          "startSec": 13.44,
+          "endSec": 13.493,
+          "startFrame": 806,
+          "endFrame": 810
+        },
+        {
+          "w": "es",
+          "startSec": 13.547,
+          "endSec": 13.6,
+          "startFrame": 813,
+          "endFrame": 816
+        },
+        {
+          "w": "un",
+          "startSec": 13.64,
+          "endSec": 13.68,
+          "startFrame": 818,
+          "endFrame": 821
+        },
+        {
+          "w": "pequeño",
+          "startSec": 13.76,
+          "endSec": 14.08,
+          "startFrame": 826,
+          "endFrame": 845
+        },
+        {
+          "w": "error",
+          "startSec": 14.16,
+          "endSec": 14.4,
+          "startFrame": 850,
+          "endFrame": 864
+        },
+        {
+          "w": "de",
+          "startSec": 14.44,
+          "endSec": 14.48,
+          "startFrame": 866,
+          "endFrame": 869
+        },
+        {
+          "w": "comunicación",
+          "startSec": 14.56,
+          "endSec": 15.2,
+          "startFrame": 874,
+          "endFrame": 912
+        },
+        {
+          "w": "entre",
+          "startSec": 15.28,
+          "endSec": 15.52,
+          "startFrame": 917,
+          "endFrame": 931
+        },
+        {
+          "w": "tu",
+          "startSec": 15.6,
+          "endSec": 15.68,
+          "startFrame": 936,
+          "endFrame": 941
+        },
+        {
+          "w": "cerebro",
+          "startSec": 15.76,
+          "endSec": 16.24,
+          "startFrame": 946,
+          "endFrame": 974
+        },
+        {
+          "w": "y",
+          "startSec": 16.32,
+          "endSec": 16.36,
+          "startFrame": 979,
+          "endFrame": 982
+        },
+        {
+          "w": "tus",
+          "startSec": 16.4,
+          "endSec": 16.56,
+          "startFrame": 984,
+          "endFrame": 994
+        },
+        {
+          "w": "músculos.",
+          "startSec": 16.64,
+          "endSec": 17.52,
+          "startFrame": 998,
+          "endFrame": 1051
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.84,
+      "endSec": 24.72,
+      "startFrame": 1070,
+      "endFrame": 1483,
+      "text": "Cuando empezás a dormirte, tu cuerpo se apaga de golpe: baja tu ritmo cardíaco y tus músculos se relajan por completo.",
+      "words": [
+        {
+          "w": "Cuando",
+          "startSec": 17.84,
+          "endSec": 18,
+          "startFrame": 1070,
+          "endFrame": 1080
+        },
+        {
+          "w": "empezás",
+          "startSec": 18.04,
+          "endSec": 18.32,
+          "startFrame": 1082,
+          "endFrame": 1099
+        },
+        {
+          "w": "a",
+          "startSec": 18.4,
+          "endSec": 18.44,
+          "startFrame": 1104,
+          "endFrame": 1106
+        },
+        {
+          "w": "dormirte,",
+          "startSec": 18.48,
+          "endSec": 19.2,
+          "startFrame": 1109,
+          "endFrame": 1152
+        },
+        {
+          "w": "tu",
+          "startSec": 19.24,
+          "endSec": 19.28,
+          "startFrame": 1154,
+          "endFrame": 1157
+        },
+        {
+          "w": "cuerpo",
+          "startSec": 19.36,
+          "endSec": 19.6,
+          "startFrame": 1162,
+          "endFrame": 1176
+        },
+        {
+          "w": "se",
+          "startSec": 19.64,
+          "endSec": 19.68,
+          "startFrame": 1178,
+          "endFrame": 1181
+        },
+        {
+          "w": "apaga",
+          "startSec": 19.76,
+          "endSec": 20,
+          "startFrame": 1186,
+          "endFrame": 1200
+        },
+        {
+          "w": "de",
+          "startSec": 20.08,
+          "endSec": 20.16,
+          "startFrame": 1205,
+          "endFrame": 1210
+        },
+        {
+          "w": "golpe:",
+          "startSec": 20.2,
+          "endSec": 20.96,
+          "startFrame": 1212,
+          "endFrame": 1258
+        },
+        {
+          "w": "baja",
+          "startSec": 21,
+          "endSec": 21.2,
+          "startFrame": 1260,
+          "endFrame": 1272
+        },
+        {
+          "w": "tu",
+          "startSec": 21.28,
+          "endSec": 21.36,
+          "startFrame": 1277,
+          "endFrame": 1282
+        },
+        {
+          "w": "ritmo",
+          "startSec": 21.44,
+          "endSec": 21.6,
+          "startFrame": 1286,
+          "endFrame": 1296
+        },
+        {
+          "w": "cardíaco",
+          "startSec": 21.68,
+          "endSec": 22.24,
+          "startFrame": 1301,
+          "endFrame": 1334
+        },
+        {
+          "w": "y",
+          "startSec": 22.32,
+          "endSec": 22.4,
+          "startFrame": 1339,
+          "endFrame": 1344
+        },
+        {
+          "w": "tus",
+          "startSec": 22.48,
+          "endSec": 22.56,
+          "startFrame": 1349,
+          "endFrame": 1354
+        },
+        {
+          "w": "músculos",
+          "startSec": 22.64,
+          "endSec": 23.04,
+          "startFrame": 1358,
+          "endFrame": 1382
+        },
+        {
+          "w": "se",
+          "startSec": 23.12,
+          "endSec": 23.2,
+          "startFrame": 1387,
+          "endFrame": 1392
+        },
+        {
+          "w": "relajan",
+          "startSec": 23.28,
+          "endSec": 23.68,
+          "startFrame": 1397,
+          "endFrame": 1421
+        },
+        {
+          "w": "por",
+          "startSec": 23.84,
+          "endSec": 23.92,
+          "startFrame": 1430,
+          "endFrame": 1435
+        },
+        {
+          "w": "completo.",
+          "startSec": 24.08,
+          "endSec": 24.72,
+          "startFrame": 1445,
+          "endFrame": 1483
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 25.2,
+      "endSec": 32.24,
+      "startFrame": 1512,
+      "endFrame": 1934,
+      "text": "A veces esa relajación es tan rápida que la parte más antigua de tu cerebro se confunde... y piensa que te estás cayendo de un árbol.",
+      "words": [
+        {
+          "w": "A",
+          "startSec": 25.2,
+          "endSec": 25.28,
+          "startFrame": 1512,
+          "endFrame": 1517
+        },
+        {
+          "w": "veces",
+          "startSec": 25.36,
+          "endSec": 25.68,
+          "startFrame": 1522,
+          "endFrame": 1541
+        },
+        {
+          "w": "esa",
+          "startSec": 25.76,
+          "endSec": 25.92,
+          "startFrame": 1546,
+          "endFrame": 1555
+        },
+        {
+          "w": "relajación",
+          "startSec": 26,
+          "endSec": 26.48,
+          "startFrame": 1560,
+          "endFrame": 1589
+        },
+        {
+          "w": "es",
+          "startSec": 26.56,
+          "endSec": 26.64,
+          "startFrame": 1594,
+          "endFrame": 1598
+        },
+        {
+          "w": "tan",
+          "startSec": 26.72,
+          "endSec": 26.88,
+          "startFrame": 1603,
+          "endFrame": 1613
+        },
+        {
+          "w": "rápida",
+          "startSec": 26.96,
+          "endSec": 27.36,
+          "startFrame": 1618,
+          "endFrame": 1642
+        },
+        {
+          "w": "que",
+          "startSec": 27.52,
+          "endSec": 27.6,
+          "startFrame": 1651,
+          "endFrame": 1656
+        },
+        {
+          "w": "la",
+          "startSec": 27.64,
+          "endSec": 27.68,
+          "startFrame": 1658,
+          "endFrame": 1661
+        },
+        {
+          "w": "parte",
+          "startSec": 27.76,
+          "endSec": 28,
+          "startFrame": 1666,
+          "endFrame": 1680
+        },
+        {
+          "w": "más",
+          "startSec": 28.08,
+          "endSec": 28.24,
+          "startFrame": 1685,
+          "endFrame": 1694
+        },
+        {
+          "w": "antigua",
+          "startSec": 28.36,
+          "endSec": 28.64,
+          "startFrame": 1702,
+          "endFrame": 1718
+        },
+        {
+          "w": "de",
+          "startSec": 28.68,
+          "endSec": 28.72,
+          "startFrame": 1721,
+          "endFrame": 1723
+        },
+        {
+          "w": "tu",
+          "startSec": 28.8,
+          "endSec": 28.88,
+          "startFrame": 1728,
+          "endFrame": 1733
+        },
+        {
+          "w": "cerebro",
+          "startSec": 28.92,
+          "endSec": 29.2,
+          "startFrame": 1735,
+          "endFrame": 1752
+        },
+        {
+          "w": "se",
+          "startSec": 29.28,
+          "endSec": 29.36,
+          "startFrame": 1757,
+          "endFrame": 1762
+        },
+        {
+          "w": "confunde...",
+          "startSec": 29.44,
+          "endSec": 30.4,
+          "startFrame": 1766,
+          "endFrame": 1824
+        },
+        {
+          "w": "y",
+          "startSec": 30.453,
+          "endSec": 30.507,
+          "startFrame": 1827,
+          "endFrame": 1830
+        },
+        {
+          "w": "piensa",
+          "startSec": 30.56,
+          "endSec": 30.8,
+          "startFrame": 1834,
+          "endFrame": 1848
+        },
+        {
+          "w": "que",
+          "startSec": 30.88,
+          "endSec": 30.92,
+          "startFrame": 1853,
+          "endFrame": 1855
+        },
+        {
+          "w": "te",
+          "startSec": 30.96,
+          "endSec": 31.04,
+          "startFrame": 1858,
+          "endFrame": 1862
+        },
+        {
+          "w": "estás",
+          "startSec": 31.08,
+          "endSec": 31.28,
+          "startFrame": 1865,
+          "endFrame": 1877
+        },
+        {
+          "w": "cayendo",
+          "startSec": 31.333,
+          "endSec": 31.6,
+          "startFrame": 1880,
+          "endFrame": 1896
+        },
+        {
+          "w": "de",
+          "startSec": 31.68,
+          "endSec": 31.72,
+          "startFrame": 1901,
+          "endFrame": 1903
+        },
+        {
+          "w": "un",
+          "startSec": 31.76,
+          "endSec": 31.84,
+          "startFrame": 1906,
+          "endFrame": 1910
+        },
+        {
+          "w": "árbol.",
+          "startSec": 31.88,
+          "endSec": 32.24,
+          "startFrame": 1913,
+          "endFrame": 1934
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 32.64,
+      "endSec": 39.12,
+      "startFrame": 1958,
+      "endFrame": 2347,
+      "text": "Así que aprieta el botón de emergencia y manda una descarga eléctrica a todos tus músculos para que te agarres y no te golpees.",
+      "words": [
+        {
+          "w": "Así",
+          "startSec": 32.64,
+          "endSec": 32.84,
+          "startFrame": 1958,
+          "endFrame": 1970
+        },
+        {
+          "w": "que",
+          "startSec": 32.88,
+          "endSec": 33.04,
+          "startFrame": 1973,
+          "endFrame": 1982
+        },
+        {
+          "w": "aprieta",
+          "startSec": 33.12,
+          "endSec": 33.52,
+          "startFrame": 1987,
+          "endFrame": 2011
+        },
+        {
+          "w": "el",
+          "startSec": 33.56,
+          "endSec": 33.6,
+          "startFrame": 2014,
+          "endFrame": 2016
+        },
+        {
+          "w": "botón",
+          "startSec": 33.68,
+          "endSec": 33.84,
+          "startFrame": 2021,
+          "endFrame": 2030
+        },
+        {
+          "w": "de",
+          "startSec": 33.88,
+          "endSec": 33.92,
+          "startFrame": 2033,
+          "endFrame": 2035
+        },
+        {
+          "w": "emergencia",
+          "startSec": 33.96,
+          "endSec": 34.48,
+          "startFrame": 2038,
+          "endFrame": 2069
+        },
+        {
+          "w": "y",
+          "startSec": 34.56,
+          "endSec": 34.64,
+          "startFrame": 2074,
+          "endFrame": 2078
+        },
+        {
+          "w": "manda",
+          "startSec": 34.72,
+          "endSec": 34.88,
+          "startFrame": 2083,
+          "endFrame": 2093
+        },
+        {
+          "w": "una",
+          "startSec": 34.96,
+          "endSec": 35.04,
+          "startFrame": 2098,
+          "endFrame": 2102
+        },
+        {
+          "w": "descarga",
+          "startSec": 35.12,
+          "endSec": 35.52,
+          "startFrame": 2107,
+          "endFrame": 2131
+        },
+        {
+          "w": "eléctrica",
+          "startSec": 35.6,
+          "endSec": 36,
+          "startFrame": 2136,
+          "endFrame": 2160
+        },
+        {
+          "w": "a",
+          "startSec": 36.16,
+          "endSec": 36.24,
+          "startFrame": 2170,
+          "endFrame": 2174
+        },
+        {
+          "w": "todos",
+          "startSec": 36.4,
+          "endSec": 36.64,
+          "startFrame": 2184,
+          "endFrame": 2198
+        },
+        {
+          "w": "tus",
+          "startSec": 36.68,
+          "endSec": 36.8,
+          "startFrame": 2201,
+          "endFrame": 2208
+        },
+        {
+          "w": "músculos",
+          "startSec": 36.88,
+          "endSec": 37.2,
+          "startFrame": 2213,
+          "endFrame": 2232
+        },
+        {
+          "w": "para",
+          "startSec": 37.28,
+          "endSec": 37.36,
+          "startFrame": 2237,
+          "endFrame": 2242
+        },
+        {
+          "w": "que",
+          "startSec": 37.44,
+          "endSec": 37.52,
+          "startFrame": 2246,
+          "endFrame": 2251
+        },
+        {
+          "w": "te",
+          "startSec": 37.56,
+          "endSec": 37.6,
+          "startFrame": 2254,
+          "endFrame": 2256
+        },
+        {
+          "w": "agarres",
+          "startSec": 37.68,
+          "endSec": 38.08,
+          "startFrame": 2261,
+          "endFrame": 2285
+        },
+        {
+          "w": "y",
+          "startSec": 38.16,
+          "endSec": 38.24,
+          "startFrame": 2290,
+          "endFrame": 2294
+        },
+        {
+          "w": "no",
+          "startSec": 38.32,
+          "endSec": 38.4,
+          "startFrame": 2299,
+          "endFrame": 2304
+        },
+        {
+          "w": "te",
+          "startSec": 38.44,
+          "endSec": 38.48,
+          "startFrame": 2306,
+          "endFrame": 2309
+        },
+        {
+          "w": "golpees.",
+          "startSec": 38.56,
+          "endSec": 39.12,
+          "startFrame": 2314,
+          "endFrame": 2347
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 39.6,
+      "endSec": 47.16,
+      "startFrame": 2376,
+      "endFrame": 2830,
+      "text": "Resultado: pegás un sacudón gigante, abrís los ojos asustado y te das cuenta de que en realidad nunca te moviste del colchón.",
+      "words": [
+        {
+          "w": "Resultado:",
+          "startSec": 39.6,
+          "endSec": 40.48,
+          "startFrame": 2376,
+          "endFrame": 2429
+        },
+        {
+          "w": "pegás",
+          "startSec": 40.56,
+          "endSec": 40.8,
+          "startFrame": 2434,
+          "endFrame": 2448
+        },
+        {
+          "w": "un",
+          "startSec": 40.84,
+          "endSec": 40.88,
+          "startFrame": 2450,
+          "endFrame": 2453
+        },
+        {
+          "w": "sacudón",
+          "startSec": 40.96,
+          "endSec": 41.36,
+          "startFrame": 2458,
+          "endFrame": 2482
+        },
+        {
+          "w": "gigante,",
+          "startSec": 41.44,
+          "endSec": 42.32,
+          "startFrame": 2486,
+          "endFrame": 2539
+        },
+        {
+          "w": "abrís",
+          "startSec": 42.4,
+          "endSec": 42.56,
+          "startFrame": 2544,
+          "endFrame": 2554
+        },
+        {
+          "w": "los",
+          "startSec": 42.64,
+          "endSec": 42.72,
+          "startFrame": 2558,
+          "endFrame": 2563
+        },
+        {
+          "w": "ojos",
+          "startSec": 42.8,
+          "endSec": 42.96,
+          "startFrame": 2568,
+          "endFrame": 2578
+        },
+        {
+          "w": "asustado",
+          "startSec": 43.04,
+          "endSec": 43.6,
+          "startFrame": 2582,
+          "endFrame": 2616
+        },
+        {
+          "w": "y",
+          "startSec": 43.76,
+          "endSec": 43.8,
+          "startFrame": 2626,
+          "endFrame": 2628
+        },
+        {
+          "w": "te",
+          "startSec": 43.84,
+          "endSec": 43.92,
+          "startFrame": 2630,
+          "endFrame": 2635
+        },
+        {
+          "w": "das",
+          "startSec": 44,
+          "endSec": 44.08,
+          "startFrame": 2640,
+          "endFrame": 2645
+        },
+        {
+          "w": "cuenta",
+          "startSec": 44.16,
+          "endSec": 44.32,
+          "startFrame": 2650,
+          "endFrame": 2659
+        },
+        {
+          "w": "de",
+          "startSec": 44.4,
+          "endSec": 44.48,
+          "startFrame": 2664,
+          "endFrame": 2669
+        },
+        {
+          "w": "que",
+          "startSec": 44.52,
+          "endSec": 44.56,
+          "startFrame": 2671,
+          "endFrame": 2674
+        },
+        {
+          "w": "en",
+          "startSec": 44.6,
+          "endSec": 44.64,
+          "startFrame": 2676,
+          "endFrame": 2678
+        },
+        {
+          "w": "realidad",
+          "startSec": 44.72,
+          "endSec": 45.12,
+          "startFrame": 2683,
+          "endFrame": 2707
+        },
+        {
+          "w": "nunca",
+          "startSec": 45.44,
+          "endSec": 45.68,
+          "startFrame": 2726,
+          "endFrame": 2741
+        },
+        {
+          "w": "te",
+          "startSec": 45.76,
+          "endSec": 45.84,
+          "startFrame": 2746,
+          "endFrame": 2750
+        },
+        {
+          "w": "moviste",
+          "startSec": 45.92,
+          "endSec": 46.24,
+          "startFrame": 2755,
+          "endFrame": 2774
+        },
+        {
+          "w": "del",
+          "startSec": 46.28,
+          "endSec": 46.32,
+          "startFrame": 2777,
+          "endFrame": 2779
+        },
+        {
+          "w": "colchón.",
+          "startSec": 46.4,
+          "endSec": 47.16,
+          "startFrame": 2784,
+          "endFrame": 2830
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 47.52,
+      "endSec": 54.2,
+      "startFrame": 2851,
+      "endFrame": 3252,
+      "text": "Es completamente normal y pasa mucho más cuando estás estresado, muy cansado o tomaste cafeína antes de dormir.",
+      "words": [
+        {
+          "w": "Es",
+          "startSec": 47.52,
+          "endSec": 47.68,
+          "startFrame": 2851,
+          "endFrame": 2861
+        },
+        {
+          "w": "completamente",
+          "startSec": 47.8,
+          "endSec": 48.4,
+          "startFrame": 2868,
+          "endFrame": 2904
+        },
+        {
+          "w": "normal",
+          "startSec": 48.6,
+          "endSec": 48.8,
+          "startFrame": 2916,
+          "endFrame": 2928
+        },
+        {
+          "w": "y",
+          "startSec": 49.04,
+          "endSec": 49.12,
+          "startFrame": 2942,
+          "endFrame": 2947
+        },
+        {
+          "w": "pasa",
+          "startSec": 49.227,
+          "endSec": 49.44,
+          "startFrame": 2954,
+          "endFrame": 2966
+        },
+        {
+          "w": "mucho",
+          "startSec": 49.48,
+          "endSec": 49.68,
+          "startFrame": 2969,
+          "endFrame": 2981
+        },
+        {
+          "w": "más",
+          "startSec": 49.76,
+          "endSec": 49.92,
+          "startFrame": 2986,
+          "endFrame": 2995
+        },
+        {
+          "w": "cuando",
+          "startSec": 49.96,
+          "endSec": 50.16,
+          "startFrame": 2998,
+          "endFrame": 3010
+        },
+        {
+          "w": "estás",
+          "startSec": 50.2,
+          "endSec": 50.4,
+          "startFrame": 3012,
+          "endFrame": 3024
+        },
+        {
+          "w": "estresado,",
+          "startSec": 50.48,
+          "endSec": 51.2,
+          "startFrame": 3029,
+          "endFrame": 3072
+        },
+        {
+          "w": "muy",
+          "startSec": 51.28,
+          "endSec": 51.44,
+          "startFrame": 3077,
+          "endFrame": 3086
+        },
+        {
+          "w": "cansado",
+          "startSec": 51.52,
+          "endSec": 52,
+          "startFrame": 3091,
+          "endFrame": 3120
+        },
+        {
+          "w": "o",
+          "startSec": 52.16,
+          "endSec": 52.24,
+          "startFrame": 3130,
+          "endFrame": 3134
+        },
+        {
+          "w": "tomaste",
+          "startSec": 52.32,
+          "endSec": 52.64,
+          "startFrame": 3139,
+          "endFrame": 3158
+        },
+        {
+          "w": "cafeína",
+          "startSec": 52.72,
+          "endSec": 53.12,
+          "startFrame": 3163,
+          "endFrame": 3187
+        },
+        {
+          "w": "antes",
+          "startSec": 53.24,
+          "endSec": 53.36,
+          "startFrame": 3194,
+          "endFrame": 3202
+        },
+        {
+          "w": "de",
+          "startSec": 53.44,
+          "endSec": 53.52,
+          "startFrame": 3206,
+          "endFrame": 3211
+        },
+        {
+          "w": "dormir.",
+          "startSec": 53.56,
+          "endSec": 54.2,
+          "startFrame": 3214,
+          "endFrame": 3252
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 54.48,
+      "endSec": 58.32,
+      "startFrame": 3269,
+      "endFrame": 3499,
+      "text": "¿A vos te pasa seguido? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿A",
+          "startSec": 54.48,
+          "endSec": 54.56,
+          "startFrame": 3269,
+          "endFrame": 3274
+        },
+        {
+          "w": "vos",
+          "startSec": 54.6,
+          "endSec": 54.64,
+          "startFrame": 3276,
+          "endFrame": 3278
+        },
+        {
+          "w": "te",
+          "startSec": 54.72,
+          "endSec": 54.76,
+          "startFrame": 3283,
+          "endFrame": 3286
+        },
+        {
+          "w": "pasa",
+          "startSec": 54.8,
+          "endSec": 54.96,
+          "startFrame": 3288,
+          "endFrame": 3298
+        },
+        {
+          "w": "seguido?",
+          "startSec": 55.04,
+          "endSec": 55.92,
+          "startFrame": 3302,
+          "endFrame": 3355
+        },
+        {
+          "w": "Seguime",
+          "startSec": 56,
+          "endSec": 56.32,
+          "startFrame": 3360,
+          "endFrame": 3379
+        },
+        {
+          "w": "para",
+          "startSec": 56.4,
+          "endSec": 56.48,
+          "startFrame": 3384,
+          "endFrame": 3389
+        },
+        {
+          "w": "más",
+          "startSec": 56.56,
+          "endSec": 56.72,
+          "startFrame": 3394,
+          "endFrame": 3403
+        },
+        {
+          "w": "datos",
+          "startSec": 56.92,
+          "endSec": 57.12,
+          "startFrame": 3415,
+          "endFrame": 3427
+        },
+        {
+          "w": "e",
+          "startSec": 57.16,
+          "endSec": 57.2,
+          "startFrame": 3430,
+          "endFrame": 3432
+        },
+        {
+          "w": "historias",
+          "startSec": 57.32,
+          "endSec": 57.6,
+          "startFrame": 3439,
+          "endFrame": 3456
+        },
+        {
+          "w": "cortas.",
+          "startSec": 57.68,
+          "endSec": 58.32,
+          "startFrame": 3461,
+          "endFrame": 3499
+        }
+      ]
+    }
+  ]
+}

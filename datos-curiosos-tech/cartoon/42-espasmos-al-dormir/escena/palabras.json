@@ -1,0 +1,10 @@
+[
+  { "texto": "espasmos", "inicio": 0.2, "fin": 0.9 },
+  { "texto": "mioclonias", "inicio": 7.2, "fin": 7.9 },
+  { "texto": "apagar", "inicio": 14.2, "fin": 14.9 },
+  { "texto": "descarga", "inicio": 21.2, "fin": 21.9 },
+  { "texto": "movete", "inicio": 28.2, "fin": 28.9 },
+  { "texto": "cafeina", "inicio": 35.2, "fin": 35.9 },
+  { "texto": "normal", "inicio": 42.2, "fin": 42.9 },
+  { "texto": "seguime", "inicio": 49.2, "fin": 55.6 }
+]

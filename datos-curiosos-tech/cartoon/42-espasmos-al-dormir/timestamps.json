@@ -1,0 +1,1402 @@
+{
+  "totalDurationSec": 70.4,
+  "totalFrames": 4224,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.36,
+      "startFrame": 0,
+      "endFrame": 562,
+      "text": "¿Alguna vez viste a alguien durmiendo que de repente mueve un brazo, una pierna o todo el cuerpo de golpe? ¿Por qué ocurren esos espasmos mientras dormimos?",
+      "words": [
+        {
+          "w": "¿Alguna",
+          "startSec": 0,
+          "endSec": 0.32,
+          "startFrame": 0,
+          "endFrame": 19
+        },
+        {
+          "w": "vez",
+          "startSec": 0.4,
+          "endSec": 0.48,
+          "startFrame": 24,
+          "endFrame": 29
+        },
+        {
+          "w": "viste",
+          "startSec": 0.52,
+          "endSec": 0.8,
+          "startFrame": 31,
+          "endFrame": 48
+        },
+        {
+          "w": "a",
+          "startSec": 0.827,
+          "endSec": 0.853,
+          "startFrame": 50,
+          "endFrame": 51
+        },
+        {
+          "w": "alguien",
+          "startSec": 0.88,
+          "endSec": 1.12,
+          "startFrame": 53,
+          "endFrame": 67
+        },
+        {
+          "w": "durmiendo",
+          "startSec": 1.2,
+          "endSec": 1.68,
+          "startFrame": 72,
+          "endFrame": 101
+        },
+        {
+          "w": "que",
+          "startSec": 1.76,
+          "endSec": 1.92,
+          "startFrame": 106,
+          "endFrame": 115
+        },
+        {
+          "w": "de",
+          "startSec": 2.08,
+          "endSec": 2.16,
+          "startFrame": 125,
+          "endFrame": 130
+        },
+        {
+          "w": "repente",
+          "startSec": 2.24,
+          "endSec": 2.56,
+          "startFrame": 134,
+          "endFrame": 154
+        },
+        {
+          "w": "mueve",
+          "startSec": 2.64,
+          "endSec": 2.8,
+          "startFrame": 158,
+          "endFrame": 168
+        },
+        {
+          "w": "un",
+          "startSec": 2.88,
+          "endSec": 2.96,
+          "startFrame": 173,
+          "endFrame": 178
+        },
+        {
+          "w": "brazo,",
+          "startSec": 3,
+          "endSec": 3.6,
+          "startFrame": 180,
+          "endFrame": 216
+        },
+        {
+          "w": "una",
+          "startSec": 3.68,
+          "endSec": 3.76,
+          "startFrame": 221,
+          "endFrame": 226
+        },
+        {
+          "w": "pierna",
+          "startSec": 3.92,
+          "endSec": 4.32,
+          "startFrame": 235,
+          "endFrame": 259
+        },
+        {
+          "w": "o",
+          "startSec": 4.48,
+          "endSec": 4.56,
+          "startFrame": 269,
+          "endFrame": 274
+        },
+        {
+          "w": "todo",
+          "startSec": 4.72,
+          "endSec": 4.96,
+          "startFrame": 283,
+          "endFrame": 298
+        },
+        {
+          "w": "el",
+          "startSec": 5.04,
+          "endSec": 5.12,
+          "startFrame": 302,
+          "endFrame": 307
+        },
+        {
+          "w": "cuerpo",
+          "startSec": 5.173,
+          "endSec": 5.36,
+          "startFrame": 310,
+          "endFrame": 322
+        },
+        {
+          "w": "de",
+          "startSec": 5.44,
+          "endSec": 5.48,
+          "startFrame": 326,
+          "endFrame": 329
+        },
+        {
+          "w": "golpe?",
+          "startSec": 5.52,
+          "endSec": 5.92,
+          "startFrame": 331,
+          "endFrame": 355
+        },
+        {
+          "w": "¿Por",
+          "startSec": 6.56,
+          "endSec": 6.64,
+          "startFrame": 394,
+          "endFrame": 398
+        },
+        {
+          "w": "qué",
+          "startSec": 6.72,
+          "endSec": 6.8,
+          "startFrame": 403,
+          "endFrame": 408
+        },
+        {
+          "w": "ocurren",
+          "startSec": 6.88,
+          "endSec": 7.24,
+          "startFrame": 413,
+          "endFrame": 434
+        },
+        {
+          "w": "esos",
+          "startSec": 7.28,
+          "endSec": 7.44,
+          "startFrame": 437,
+          "endFrame": 446
+        },
+        {
+          "w": "espasmos",
+          "startSec": 7.52,
+          "endSec": 8.08,
+          "startFrame": 451,
+          "endFrame": 485
+        },
+        {
+          "w": "mientras",
+          "startSec": 8.12,
+          "endSec": 8.4,
+          "startFrame": 487,
+          "endFrame": 504
+        },
+        {
+          "w": "dormimos?",
+          "startSec": 8.44,
+          "endSec": 9.36,
+          "startFrame": 506,
+          "endFrame": 562
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.76,
+      "endSec": 18,
+      "startFrame": 586,
+      "endFrame": 1080,
+      "text": "Esas sacudidas involuntarias se llaman mioclonías del sueño, y pasan cuando tu cerebro todavía está acomodando sus sistemas al descansar.",
+      "words": [
+        {
+          "w": "Esas",
+          "startSec": 9.76,
+          "endSec": 10,
+          "startFrame": 586,
+          "endFrame": 600
+        },
+        {
+          "w": "sacudidas",
+          "startSec": 10.053,
+          "endSec": 10.56,
+          "startFrame": 603,
+          "endFrame": 634
+        },
+        {
+          "w": "involuntarias",
+          "startSec": 10.64,
+          "endSec": 11.36,
+          "startFrame": 638,
+          "endFrame": 682
+        },
+        {
+          "w": "se",
+          "startSec": 11.52,
+          "endSec": 11.6,
+          "startFrame": 691,
+          "endFrame": 696
+        },
+        {
+          "w": "llaman",
+          "startSec": 11.64,
+          "endSec": 11.92,
+          "startFrame": 698,
+          "endFrame": 715
+        },
+        {
+          "w": "mioclonías",
+          "startSec": 12,
+          "endSec": 12.72,
+          "startFrame": 720,
+          "endFrame": 763
+        },
+        {
+          "w": "del",
+          "startSec": 12.8,
+          "endSec": 12.88,
+          "startFrame": 768,
+          "endFrame": 773
+        },
+        {
+          "w": "sueño,",
+          "startSec": 12.96,
+          "endSec": 13.68,
+          "startFrame": 778,
+          "endFrame": 821
+        },
+        {
+          "w": "y",
+          "startSec": 13.76,
+          "endSec": 13.8,
+          "startFrame": 826,
+          "endFrame": 828
+        },
+        {
+          "w": "pasan",
+          "startSec": 13.84,
+          "endSec": 14.16,
+          "startFrame": 830,
+          "endFrame": 850
+        },
+        {
+          "w": "cuando",
+          "startSec": 14.24,
+          "endSec": 14.4,
+          "startFrame": 854,
+          "endFrame": 864
+        },
+        {
+          "w": "tu",
+          "startSec": 14.48,
+          "endSec": 14.56,
+          "startFrame": 869,
+          "endFrame": 874
+        },
+        {
+          "w": "cerebro",
+          "startSec": 14.64,
+          "endSec": 14.96,
+          "startFrame": 878,
+          "endFrame": 898
+        },
+        {
+          "w": "todavía",
+          "startSec": 15.12,
+          "endSec": 15.52,
+          "startFrame": 907,
+          "endFrame": 931
+        },
+        {
+          "w": "está",
+          "startSec": 15.6,
+          "endSec": 15.8,
+          "startFrame": 936,
+          "endFrame": 948
+        },
+        {
+          "w": "acomodando",
+          "startSec": 15.84,
+          "endSec": 16.32,
+          "startFrame": 950,
+          "endFrame": 979
+        },
+        {
+          "w": "sus",
+          "startSec": 16.4,
+          "endSec": 16.48,
+          "startFrame": 984,
+          "endFrame": 989
+        },
+        {
+          "w": "sistemas",
+          "startSec": 16.56,
+          "endSec": 16.96,
+          "startFrame": 994,
+          "endFrame": 1018
+        },
+        {
+          "w": "al",
+          "startSec": 17.04,
+          "endSec": 17.12,
+          "startFrame": 1022,
+          "endFrame": 1027
+        },
+        {
+          "w": "descansar.",
+          "startSec": 17.2,
+          "endSec": 18,
+          "startFrame": 1032,
+          "endFrame": 1080
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 18.32,
+      "endSec": 27.28,
+      "startFrame": 1099,
+      "endFrame": 1637,
+      "text": "Durante la transición entre estar despierto y dormir profundo, el cerebro envía señales para \"apagar\" los músculos y evitar que te muevas mientras soñás.",
+      "words": [
+        {
+          "w": "Durante",
+          "startSec": 18.32,
+          "endSec": 18.56,
+          "startFrame": 1099,
+          "endFrame": 1114
+        },
+        {
+          "w": "la",
+          "startSec": 18.64,
+          "endSec": 18.72,
+          "startFrame": 1118,
+          "endFrame": 1123
+        },
+        {
+          "w": "transición",
+          "startSec": 18.84,
+          "endSec": 19.28,
+          "startFrame": 1130,
+          "endFrame": 1157
+        },
+        {
+          "w": "entre",
+          "startSec": 19.4,
+          "endSec": 19.52,
+          "startFrame": 1164,
+          "endFrame": 1171
+        },
+        {
+          "w": "estar",
+          "startSec": 19.64,
+          "endSec": 19.76,
+          "startFrame": 1178,
+          "endFrame": 1186
+        },
+        {
+          "w": "despierto",
+          "startSec": 19.84,
+          "endSec": 20.4,
+          "startFrame": 1190,
+          "endFrame": 1224
+        },
+        {
+          "w": "y",
+          "startSec": 20.56,
+          "endSec": 20.6,
+          "startFrame": 1234,
+          "endFrame": 1236
+        },
+        {
+          "w": "dormir",
+          "startSec": 20.64,
+          "endSec": 20.96,
+          "startFrame": 1238,
+          "endFrame": 1258
+        },
+        {
+          "w": "profundo,",
+          "startSec": 21.04,
+          "endSec": 21.92,
+          "startFrame": 1262,
+          "endFrame": 1315
+        },
+        {
+          "w": "el",
+          "startSec": 21.96,
+          "endSec": 22,
+          "startFrame": 1318,
+          "endFrame": 1320
+        },
+        {
+          "w": "cerebro",
+          "startSec": 22.08,
+          "endSec": 22.4,
+          "startFrame": 1325,
+          "endFrame": 1344
+        },
+        {
+          "w": "envía",
+          "startSec": 22.48,
+          "endSec": 22.72,
+          "startFrame": 1349,
+          "endFrame": 1363
+        },
+        {
+          "w": "señales",
+          "startSec": 22.8,
+          "endSec": 23.2,
+          "startFrame": 1368,
+          "endFrame": 1392
+        },
+        {
+          "w": "para",
+          "startSec": 23.28,
+          "endSec": 23.52,
+          "startFrame": 1397,
+          "endFrame": 1411
+        },
+        {
+          "w": "\"apagar\"",
+          "startSec": 23.68,
+          "endSec": 24.4,
+          "startFrame": 1421,
+          "endFrame": 1464
+        },
+        {
+          "w": "los",
+          "startSec": 24.48,
+          "endSec": 24.64,
+          "startFrame": 1469,
+          "endFrame": 1478
+        },
+        {
+          "w": "músculos",
+          "startSec": 24.72,
+          "endSec": 25.2,
+          "startFrame": 1483,
+          "endFrame": 1512
+        },
+        {
+          "w": "y",
+          "startSec": 25.44,
+          "endSec": 25.48,
+          "startFrame": 1526,
+          "endFrame": 1529
+        },
+        {
+          "w": "evitar",
+          "startSec": 25.52,
+          "endSec": 25.84,
+          "startFrame": 1531,
+          "endFrame": 1550
+        },
+        {
+          "w": "que",
+          "startSec": 25.92,
+          "endSec": 25.96,
+          "startFrame": 1555,
+          "endFrame": 1558
+        },
+        {
+          "w": "te",
+          "startSec": 26,
+          "endSec": 26.08,
+          "startFrame": 1560,
+          "endFrame": 1565
+        },
+        {
+          "w": "muevas",
+          "startSec": 26.16,
+          "endSec": 26.48,
+          "startFrame": 1570,
+          "endFrame": 1589
+        },
+        {
+          "w": "mientras",
+          "startSec": 26.587,
+          "endSec": 26.8,
+          "startFrame": 1595,
+          "endFrame": 1608
+        },
+        {
+          "w": "soñás.",
+          "startSec": 26.88,
+          "endSec": 27.28,
+          "startFrame": 1613,
+          "endFrame": 1637
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 27.76,
+      "endSec": 37.52,
+      "startFrame": 1666,
+      "endFrame": 2251,
+      "text": "Pero a veces, ese sistema no se sincroniza perfecto: una pequeña descarga nerviosa se escapa por accidente y hace que un músculo se sacuda en una fracción de segundo.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 27.76,
+          "endSec": 27.92,
+          "startFrame": 1666,
+          "endFrame": 1675
+        },
+        {
+          "w": "a",
+          "startSec": 27.96,
+          "endSec": 28,
+          "startFrame": 1678,
+          "endFrame": 1680
+        },
+        {
+          "w": "veces,",
+          "startSec": 28.04,
+          "endSec": 28.56,
+          "startFrame": 1682,
+          "endFrame": 1714
+        },
+        {
+          "w": "ese",
+          "startSec": 28.68,
+          "endSec": 28.8,
+          "startFrame": 1721,
+          "endFrame": 1728
+        },
+        {
+          "w": "sistema",
+          "startSec": 28.84,
+          "endSec": 29.2,
+          "startFrame": 1730,
+          "endFrame": 1752
+        },
+        {
+          "w": "no",
+          "startSec": 29.36,
+          "endSec": 29.44,
+          "startFrame": 1762,
+          "endFrame": 1766
+        },
+        {
+          "w": "se",
+          "startSec": 29.52,
+          "endSec": 29.6,
+          "startFrame": 1771,
+          "endFrame": 1776
+        },
+        {
+          "w": "sincroniza",
+          "startSec": 29.64,
+          "endSec": 30.16,
+          "startFrame": 1778,
+          "endFrame": 1810
+        },
+        {
+          "w": "perfecto:",
+          "startSec": 30.24,
+          "endSec": 31.12,
+          "startFrame": 1814,
+          "endFrame": 1867
+        },
+        {
+          "w": "una",
+          "startSec": 31.2,
+          "endSec": 31.36,
+          "startFrame": 1872,
+          "endFrame": 1882
+        },
+        {
+          "w": "pequeña",
+          "startSec": 31.44,
+          "endSec": 31.92,
+          "startFrame": 1886,
+          "endFrame": 1915
+        },
+        {
+          "w": "descarga",
+          "startSec": 32,
+          "endSec": 32.32,
+          "startFrame": 1920,
+          "endFrame": 1939
+        },
+        {
+          "w": "nerviosa",
+          "startSec": 32.4,
+          "endSec": 32.8,
+          "startFrame": 1944,
+          "endFrame": 1968
+        },
+        {
+          "w": "se",
+          "startSec": 32.88,
+          "endSec": 32.96,
+          "startFrame": 1973,
+          "endFrame": 1978
+        },
+        {
+          "w": "escapa",
+          "startSec": 33.04,
+          "endSec": 33.36,
+          "startFrame": 1982,
+          "endFrame": 2002
+        },
+        {
+          "w": "por",
+          "startSec": 33.44,
+          "endSec": 33.52,
+          "startFrame": 2006,
+          "endFrame": 2011
+        },
+        {
+          "w": "accidente",
+          "startSec": 33.6,
+          "endSec": 34.08,
+          "startFrame": 2016,
+          "endFrame": 2045
+        },
+        {
+          "w": "y",
+          "startSec": 34.32,
+          "endSec": 34.4,
+          "startFrame": 2059,
+          "endFrame": 2064
+        },
+        {
+          "w": "hace",
+          "startSec": 34.44,
+          "endSec": 34.64,
+          "startFrame": 2066,
+          "endFrame": 2078
+        },
+        {
+          "w": "que",
+          "startSec": 34.72,
+          "endSec": 34.8,
+          "startFrame": 2083,
+          "endFrame": 2088
+        },
+        {
+          "w": "un",
+          "startSec": 34.88,
+          "endSec": 34.96,
+          "startFrame": 2093,
+          "endFrame": 2098
+        },
+        {
+          "w": "músculo",
+          "startSec": 35.04,
+          "endSec": 35.44,
+          "startFrame": 2102,
+          "endFrame": 2126
+        },
+        {
+          "w": "se",
+          "startSec": 35.48,
+          "endSec": 35.52,
+          "startFrame": 2129,
+          "endFrame": 2131
+        },
+        {
+          "w": "sacuda",
+          "startSec": 35.6,
+          "endSec": 36,
+          "startFrame": 2136,
+          "endFrame": 2160
+        },
+        {
+          "w": "en",
+          "startSec": 36.08,
+          "endSec": 36.16,
+          "startFrame": 2165,
+          "endFrame": 2170
+        },
+        {
+          "w": "una",
+          "startSec": 36.24,
+          "endSec": 36.32,
+          "startFrame": 2174,
+          "endFrame": 2179
+        },
+        {
+          "w": "fracción",
+          "startSec": 36.4,
+          "endSec": 36.88,
+          "startFrame": 2184,
+          "endFrame": 2213
+        },
+        {
+          "w": "de",
+          "startSec": 36.92,
+          "endSec": 36.96,
+          "startFrame": 2215,
+          "endFrame": 2218
+        },
+        {
+          "w": "segundo.",
+          "startSec": 37.04,
+          "endSec": 37.52,
+          "startFrame": 2222,
+          "endFrame": 2251
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 37.92,
+      "endSec": 46.56,
+      "startFrame": 2275,
+      "endFrame": 2794,
+      "text": "Es como un pequeño cortocircuito inofensivo: el cerebro dice \"listo, a dormir\", pero un cable manda una última orden de \"¡movete!\".",
+      "words": [
+        {
+          "w": "Es",
+          "startSec": 37.92,
+          "endSec": 38,
+          "startFrame": 2275,
+          "endFrame": 2280
+        },
+        {
+          "w": "como",
+          "startSec": 38.08,
+          "endSec": 38.24,
+          "startFrame": 2285,
+          "endFrame": 2294
+        },
+        {
+          "w": "un",
+          "startSec": 38.32,
+          "endSec": 38.4,
+          "startFrame": 2299,
+          "endFrame": 2304
+        },
+        {
+          "w": "pequeño",
+          "startSec": 38.48,
+          "endSec": 38.8,
+          "startFrame": 2309,
+          "endFrame": 2328
+        },
+        {
+          "w": "cortocircuito",
+          "startSec": 38.88,
+          "endSec": 39.52,
+          "startFrame": 2333,
+          "endFrame": 2371
+        },
+        {
+          "w": "inofensivo:",
+          "startSec": 39.6,
+          "endSec": 40.56,
+          "startFrame": 2376,
+          "endFrame": 2434
+        },
+        {
+          "w": "el",
+          "startSec": 40.6,
+          "endSec": 40.64,
+          "startFrame": 2436,
+          "endFrame": 2438
+        },
+        {
+          "w": "cerebro",
+          "startSec": 40.72,
+          "endSec": 41.04,
+          "startFrame": 2443,
+          "endFrame": 2462
+        },
+        {
+          "w": "dice",
+          "startSec": 41.12,
+          "endSec": 41.36,
+          "startFrame": 2467,
+          "endFrame": 2482
+        },
+        {
+          "w": "\"listo,",
+          "startSec": 41.68,
+          "endSec": 42.16,
+          "startFrame": 2501,
+          "endFrame": 2530
+        },
+        {
+          "w": "a",
+          "startSec": 42.2,
+          "endSec": 42.24,
+          "startFrame": 2532,
+          "endFrame": 2534
+        },
+        {
+          "w": "dormir\",",
+          "startSec": 42.28,
+          "endSec": 43.04,
+          "startFrame": 2537,
+          "endFrame": 2582
+        },
+        {
+          "w": "pero",
+          "startSec": 43.12,
+          "endSec": 43.24,
+          "startFrame": 2587,
+          "endFrame": 2594
+        },
+        {
+          "w": "un",
+          "startSec": 43.28,
+          "endSec": 43.36,
+          "startFrame": 2597,
+          "endFrame": 2602
+        },
+        {
+          "w": "cable",
+          "startSec": 43.44,
+          "endSec": 43.76,
+          "startFrame": 2606,
+          "endFrame": 2626
+        },
+        {
+          "w": "manda",
+          "startSec": 43.88,
+          "endSec": 44,
+          "startFrame": 2633,
+          "endFrame": 2640
+        },
+        {
+          "w": "una",
+          "startSec": 44.08,
+          "endSec": 44.24,
+          "startFrame": 2645,
+          "endFrame": 2654
+        },
+        {
+          "w": "última",
+          "startSec": 44.32,
+          "endSec": 44.64,
+          "startFrame": 2659,
+          "endFrame": 2678
+        },
+        {
+          "w": "orden",
+          "startSec": 44.72,
+          "endSec": 44.96,
+          "startFrame": 2683,
+          "endFrame": 2698
+        },
+        {
+          "w": "de",
+          "startSec": 45.04,
+          "endSec": 45.12,
+          "startFrame": 2702,
+          "endFrame": 2707
+        },
+        {
+          "w": "\"¡movete!\".",
+          "startSec": 45.36,
+          "endSec": 46.56,
+          "startFrame": 2722,
+          "endFrame": 2794
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 46.68,
+      "endSec": 55.16,
+      "startFrame": 2801,
+      "endFrame": 3310,
+      "text": "Son súper comunes en casi todo el mundo y suelen aparecer más seguido cuando venís con mucho estrés, dormiste mal o tomaste cafeína tarde.",
+      "words": [
+        {
+          "w": "Son",
+          "startSec": 46.68,
+          "endSec": 46.8,
+          "startFrame": 2801,
+          "endFrame": 2808
+        },
+        {
+          "w": "súper",
+          "startSec": 47.04,
+          "endSec": 47.28,
+          "startFrame": 2822,
+          "endFrame": 2837
+        },
+        {
+          "w": "comunes",
+          "startSec": 47.36,
+          "endSec": 47.76,
+          "startFrame": 2842,
+          "endFrame": 2866
+        },
+        {
+          "w": "en",
+          "startSec": 47.88,
+          "endSec": 48,
+          "startFrame": 2873,
+          "endFrame": 2880
+        },
+        {
+          "w": "casi",
+          "startSec": 48.04,
+          "endSec": 48.32,
+          "startFrame": 2882,
+          "endFrame": 2899
+        },
+        {
+          "w": "todo",
+          "startSec": 48.48,
+          "endSec": 48.72,
+          "startFrame": 2909,
+          "endFrame": 2923
+        },
+        {
+          "w": "el",
+          "startSec": 48.76,
+          "endSec": 48.8,
+          "startFrame": 2926,
+          "endFrame": 2928
+        },
+        {
+          "w": "mundo",
+          "startSec": 48.88,
+          "endSec": 49.12,
+          "startFrame": 2933,
+          "endFrame": 2947
+        },
+        {
+          "w": "y",
+          "startSec": 49.44,
+          "endSec": 49.52,
+          "startFrame": 2966,
+          "endFrame": 2971
+        },
+        {
+          "w": "suelen",
+          "startSec": 49.573,
+          "endSec": 49.76,
+          "startFrame": 2974,
+          "endFrame": 2986
+        },
+        {
+          "w": "aparecer",
+          "startSec": 49.84,
+          "endSec": 50.24,
+          "startFrame": 2990,
+          "endFrame": 3014
+        },
+        {
+          "w": "más",
+          "startSec": 50.32,
+          "endSec": 50.48,
+          "startFrame": 3019,
+          "endFrame": 3029
+        },
+        {
+          "w": "seguido",
+          "startSec": 50.56,
+          "endSec": 50.88,
+          "startFrame": 3034,
+          "endFrame": 3053
+        },
+        {
+          "w": "cuando",
+          "startSec": 50.96,
+          "endSec": 51.12,
+          "startFrame": 3058,
+          "endFrame": 3067
+        },
+        {
+          "w": "venís",
+          "startSec": 51.2,
+          "endSec": 51.44,
+          "startFrame": 3072,
+          "endFrame": 3086
+        },
+        {
+          "w": "con",
+          "startSec": 51.52,
+          "endSec": 51.6,
+          "startFrame": 3091,
+          "endFrame": 3096
+        },
+        {
+          "w": "mucho",
+          "startSec": 51.76,
+          "endSec": 51.92,
+          "startFrame": 3106,
+          "endFrame": 3115
+        },
+        {
+          "w": "estrés,",
+          "startSec": 52,
+          "endSec": 52.64,
+          "startFrame": 3120,
+          "endFrame": 3158
+        },
+        {
+          "w": "dormiste",
+          "startSec": 52.68,
+          "endSec": 53.12,
+          "startFrame": 3161,
+          "endFrame": 3187
+        },
+        {
+          "w": "mal",
+          "startSec": 53.24,
+          "endSec": 53.36,
+          "startFrame": 3194,
+          "endFrame": 3202
+        },
+        {
+          "w": "o",
+          "startSec": 53.52,
+          "endSec": 53.6,
+          "startFrame": 3211,
+          "endFrame": 3216
+        },
+        {
+          "w": "tomaste",
+          "startSec": 53.68,
+          "endSec": 54,
+          "startFrame": 3221,
+          "endFrame": 3240
+        },
+        {
+          "w": "cafeína",
+          "startSec": 54.08,
+          "endSec": 54.48,
+          "startFrame": 3245,
+          "endFrame": 3269
+        },
+        {
+          "w": "tarde.",
+          "startSec": 54.56,
+          "endSec": 55.16,
+          "startFrame": 3274,
+          "endFrame": 3310
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 55.44,
+      "endSec": 64.32,
+      "startFrame": 3326,
+      "endFrame": 3859,
+      "text": "La buena noticia es que, si son esporádicos y no te duelen ni te interrumpen siempre el sueño, son completamente normales y no significan nada grave.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 55.44,
+          "endSec": 55.52,
+          "startFrame": 3326,
+          "endFrame": 3331
+        },
+        {
+          "w": "buena",
+          "startSec": 55.56,
+          "endSec": 55.68,
+          "startFrame": 3334,
+          "endFrame": 3341
+        },
+        {
+          "w": "noticia",
+          "startSec": 55.76,
+          "endSec": 56.24,
+          "startFrame": 3346,
+          "endFrame": 3374
+        },
+        {
+          "w": "es",
+          "startSec": 56.32,
+          "endSec": 56.48,
+          "startFrame": 3379,
+          "endFrame": 3389
+        },
+        {
+          "w": "que,",
+          "startSec": 56.56,
+          "endSec": 56.8,
+          "startFrame": 3394,
+          "endFrame": 3408
+        },
+        {
+          "w": "si",
+          "startSec": 56.88,
+          "endSec": 56.96,
+          "startFrame": 3413,
+          "endFrame": 3418
+        },
+        {
+          "w": "son",
+          "startSec": 57.04,
+          "endSec": 57.12,
+          "startFrame": 3422,
+          "endFrame": 3427
+        },
+        {
+          "w": "esporádicos",
+          "startSec": 57.2,
+          "endSec": 57.92,
+          "startFrame": 3432,
+          "endFrame": 3475
+        },
+        {
+          "w": "y",
+          "startSec": 58,
+          "endSec": 58.08,
+          "startFrame": 3480,
+          "endFrame": 3485
+        },
+        {
+          "w": "no",
+          "startSec": 58.16,
+          "endSec": 58.24,
+          "startFrame": 3490,
+          "endFrame": 3494
+        },
+        {
+          "w": "te",
+          "startSec": 58.32,
+          "endSec": 58.4,
+          "startFrame": 3499,
+          "endFrame": 3504
+        },
+        {
+          "w": "duelen",
+          "startSec": 58.48,
+          "endSec": 58.8,
+          "startFrame": 3509,
+          "endFrame": 3528
+        },
+        {
+          "w": "ni",
+          "startSec": 58.88,
+          "endSec": 58.96,
+          "startFrame": 3533,
+          "endFrame": 3538
+        },
+        {
+          "w": "te",
+          "startSec": 59.04,
+          "endSec": 59.08,
+          "startFrame": 3542,
+          "endFrame": 3545
+        },
+        {
+          "w": "interrumpen",
+          "startSec": 59.12,
+          "endSec": 59.68,
+          "startFrame": 3547,
+          "endFrame": 3581
+        },
+        {
+          "w": "siempre",
+          "startSec": 59.76,
+          "endSec": 60.08,
+          "startFrame": 3586,
+          "endFrame": 3605
+        },
+        {
+          "w": "el",
+          "startSec": 60.12,
+          "endSec": 60.16,
+          "startFrame": 3607,
+          "endFrame": 3610
+        },
+        {
+          "w": "sueño,",
+          "startSec": 60.24,
+          "endSec": 60.8,
+          "startFrame": 3614,
+          "endFrame": 3648
+        },
+        {
+          "w": "son",
+          "startSec": 60.92,
+          "endSec": 61.04,
+          "startFrame": 3655,
+          "endFrame": 3662
+        },
+        {
+          "w": "completamente",
+          "startSec": 61.16,
+          "endSec": 61.84,
+          "startFrame": 3670,
+          "endFrame": 3710
+        },
+        {
+          "w": "normales",
+          "startSec": 61.96,
+          "endSec": 62.4,
+          "startFrame": 3718,
+          "endFrame": 3744
+        },
+        {
+          "w": "y",
+          "startSec": 62.48,
+          "endSec": 62.56,
+          "startFrame": 3749,
+          "endFrame": 3754
+        },
+        {
+          "w": "no",
+          "startSec": 62.64,
+          "endSec": 62.72,
+          "startFrame": 3758,
+          "endFrame": 3763
+        },
+        {
+          "w": "significan",
+          "startSec": 62.8,
+          "endSec": 63.36,
+          "startFrame": 3768,
+          "endFrame": 3802
+        },
+        {
+          "w": "nada",
+          "startSec": 63.44,
+          "endSec": 63.6,
+          "startFrame": 3806,
+          "endFrame": 3816
+        },
+        {
+          "w": "grave.",
+          "startSec": 63.68,
+          "endSec": 64.32,
+          "startFrame": 3821,
+          "endFrame": 3859
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 64.64,
+      "endSec": 70.4,
+      "startFrame": 3878,
+      "endFrame": 4224,
+      "text": "¿Te pasó alguna vez o viste a alguien hacerlo durmiendo? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿Te",
+          "startSec": 64.64,
+          "endSec": 64.8,
+          "startFrame": 3878,
+          "endFrame": 3888
+        },
+        {
+          "w": "pasó",
+          "startSec": 64.88,
+          "endSec": 65.04,
+          "startFrame": 3893,
+          "endFrame": 3902
+        },
+        {
+          "w": "alguna",
+          "startSec": 65.08,
+          "endSec": 65.28,
+          "startFrame": 3905,
+          "endFrame": 3917
+        },
+        {
+          "w": "vez",
+          "startSec": 65.36,
+          "endSec": 65.68,
+          "startFrame": 3922,
+          "endFrame": 3941
+        },
+        {
+          "w": "o",
+          "startSec": 65.76,
+          "endSec": 65.84,
+          "startFrame": 3946,
+          "endFrame": 3950
+        },
+        {
+          "w": "viste",
+          "startSec": 65.92,
+          "endSec": 66.24,
+          "startFrame": 3955,
+          "endFrame": 3974
+        },
+        {
+          "w": "a",
+          "startSec": 66.267,
+          "endSec": 66.293,
+          "startFrame": 3976,
+          "endFrame": 3978
+        },
+        {
+          "w": "alguien",
+          "startSec": 66.32,
+          "endSec": 66.56,
+          "startFrame": 3979,
+          "endFrame": 3994
+        },
+        {
+          "w": "hacerlo",
+          "startSec": 66.6,
+          "endSec": 66.92,
+          "startFrame": 3996,
+          "endFrame": 4015
+        },
+        {
+          "w": "durmiendo?",
+          "startSec": 66.96,
+          "endSec": 67.92,
+          "startFrame": 4018,
+          "endFrame": 4075
+        },
+        {
+          "w": "Seguime",
+          "startSec": 68,
+          "endSec": 68.32,
+          "startFrame": 4080,
+          "endFrame": 4099
+        },
+        {
+          "w": "para",
+          "startSec": 68.4,
+          "endSec": 68.48,
+          "startFrame": 4104,
+          "endFrame": 4109
+        },
+        {
+          "w": "más",
+          "startSec": 68.56,
+          "endSec": 68.72,
+          "startFrame": 4114,
+          "endFrame": 4123
+        },
+        {
+          "w": "datos",
+          "startSec": 68.92,
+          "endSec": 69.12,
+          "startFrame": 4135,
+          "endFrame": 4147
+        },
+        {
+          "w": "e",
+          "startSec": 69.2,
+          "endSec": 69.307,
+          "startFrame": 4152,
+          "endFrame": 4158
+        },
+        {
+          "w": "historias",
+          "startSec": 69.413,
+          "endSec": 69.68,
+          "startFrame": 4165,
+          "endFrame": 4181
+        },
+        {
+          "w": "cortas.",
+          "startSec": 69.76,
+          "endSec": 70.4,
+          "startFrame": 4186,
+          "endFrame": 4224
+        }
+      ]
+    }
+  ]
+}
