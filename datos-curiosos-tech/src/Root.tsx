@@ -95,10 +95,154 @@ import { HUMANOS_SALTAN_CONFIG } from "./videos/43-todos-los-humanos-saltan/scri
 import { ArbolesSinSenalesVideo } from "./videos/44-arboles-sin-senales-quimicas/ArbolesSinSenalesVideo";
 import { CoverFrame as Tech44CoverFrame } from "./videos/44-arboles-sin-senales-quimicas/components/CoverFrame";
 import { ARBOLES_SENALES_CONFIG } from "./videos/44-arboles-sin-senales-quimicas/script";
+import { CincoPresidentesOnceDiasVideo } from "./videos/45-cinco-presidentes-once-dias/CincoPresidentesOnceDiasVideo";
+import { CoverFrame as Tech45CoverFrame } from "./videos/45-cinco-presidentes-once-dias/components/CoverFrame";
+import { CINCO_PRESIDENTES_CONFIG } from "./videos/45-cinco-presidentes-once-dias/script";
+import { EichmannSanFernandoVideo } from "./videos/46-eichmann-san-fernando/EichmannSanFernandoVideo";
+import { CoverFrame as Tech46CoverFrame } from "./videos/46-eichmann-san-fernando/components/CoverFrame";
+import { EICHMANN_CONFIG } from "./videos/46-eichmann-san-fernando/script";
+import { SubmarinosMarDelPlataVideo } from "./videos/47-submarinos-mar-del-plata/SubmarinosMarDelPlataVideo";
+import { CoverFrame as Tech47CoverFrame } from "./videos/47-submarinos-mar-del-plata/components/CoverFrame";
+import { SUBMARINOS_CONFIG } from "./videos/47-submarinos-mar-del-plata/script";
+import { FotoCabezasPinamarVideo } from "./videos/48-foto-cabezas-pinamar/FotoCabezasPinamarVideo";
+import { CoverFrame as Tech48CoverFrame } from "./videos/48-foto-cabezas-pinamar/components/CoverFrame";
+import { CABEZAS_CONFIG } from "./videos/48-foto-cabezas-pinamar/script";
+import { MemoriaViejaVsRecienteVideo } from "./videos/47-memoria-vieja-vs-reciente/MemoriaViejaVsRecienteVideo";
+import { CoverFrame as Tech47MemoriaCoverFrame } from "./videos/47-memoria-vieja-vs-reciente/components/CoverFrame";
+import { MEMORIA_VIEJA_CONFIG } from "./videos/47-memoria-vieja-vs-reciente/script";
+import { MitoSieteVidasGatoVideo } from "./videos/48-mito-siete-vidas-gato/MitoSieteVidasGatoVideo";
+import { CoverFrame as Tech48GatoCoverFrame } from "./videos/48-mito-siete-vidas-gato/components/CoverFrame";
+import { GATO_VIDAS_CONFIG } from "./videos/48-mito-siete-vidas-gato/script";
+import { AtentadoAmiaVideo } from "./videos/49-atentado-amia-1994/AtentadoAmiaVideo";
+import { CoverFrame as Tech49CoverFrame } from "./videos/49-atentado-amia-1994/components/CoverFrame";
+import { AMIA_CONFIG } from "./videos/49-atentado-amia-1994/script";
+import { EmbajadaIsraelVideo } from "./videos/50-embajada-israel-1992/EmbajadaIsraelVideo";
+import { CoverFrame as Tech50CoverFrame } from "./videos/50-embajada-israel-1992/components/CoverFrame";
+import { EMBAJADA_CONFIG } from "./videos/50-embajada-israel-1992/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech50EmbajadaIsrael1992"
+        component={EmbajadaIsraelVideo}
+        durationInFrames={EMBAJADA_CONFIG.totalFrames + EMBAJADA_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: EMBAJADA_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech50Cover"
+        component={Tech50CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech49AtentadoAmia1994"
+        component={AtentadoAmiaVideo}
+        durationInFrames={AMIA_CONFIG.totalFrames + AMIA_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: AMIA_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech49Cover"
+        component={Tech49CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech48MitoSieteVidasGato"
+        component={MitoSieteVidasGatoVideo}
+        durationInFrames={GATO_VIDAS_CONFIG.totalFrames + GATO_VIDAS_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: GATO_VIDAS_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech48GatoCover"
+        component={Tech48GatoCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech47MemoriaViejaVsReciente"
+        component={MemoriaViejaVsRecienteVideo}
+        durationInFrames={MEMORIA_VIEJA_CONFIG.totalFrames + MEMORIA_VIEJA_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: MEMORIA_VIEJA_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech47MemoriaCover"
+        component={Tech47MemoriaCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech48FotoCabezasPinamar"
+        component={FotoCabezasPinamarVideo}
+        durationInFrames={CABEZAS_CONFIG.totalFrames + CABEZAS_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: CABEZAS_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech48Cover"
+        component={Tech48CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech47SubmarinosMarDelPlata"
+        component={SubmarinosMarDelPlataVideo}
+        durationInFrames={SUBMARINOS_CONFIG.totalFrames + SUBMARINOS_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: SUBMARINOS_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech47Cover"
+        component={Tech47CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech46EichmannSanFernando"
+        component={EichmannSanFernandoVideo}
+        durationInFrames={EICHMANN_CONFIG.totalFrames + EICHMANN_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: EICHMANN_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech46Cover"
+        component={Tech46CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech45CincoPresidentesOnceDias"
+        component={CincoPresidentesOnceDiasVideo}
+        durationInFrames={CINCO_PRESIDENTES_CONFIG.totalFrames + CINCO_PRESIDENTES_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: CINCO_PRESIDENTES_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech45Cover"
+        component={Tech45CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech44ArbolesSinSenales"
         component={ArbolesSinSenalesVideo}

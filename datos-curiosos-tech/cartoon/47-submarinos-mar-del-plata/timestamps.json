@@ -1,0 +1,1227 @@
+{
+  "totalDurationSec": 62.32,
+  "totalFrames": 3739,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 62.32,
+      "startFrame": 0,
+      "endFrame": 3739,
+      "text": "La Segunda Guerra Mundial en Europa había terminado hacía meses, pero dos submarinos alemanes aparecieron de pronto en las costas argentinas.\nEl diez de julio de mil novecientos cuarenta y cinco, el U quinientos treinta emergió frente a la base naval de Mar del Plata y se rindió ante la Armada.\nLo extraño no era solo la fecha: llegaba sin torpedos, sin el libro de bitácora y con una tripulación que daba respuestas vagas sobre su recorrido.\nApenas cinco semanas después, el diecisiete de agosto, ocurrió otra vez: un segundo submarino alemán, el U novecientos setenta y siete, se entregó en el mismo puerto tras más de dos meses de travesía desde Noruega.\nAmbos buques fueron entregados a Estados Unidos y sus tripulantes interrogados durante semanas.\nAunque nunca se probó que transportaran jerarcas nazis, la falta de registros y el hermetismo alimentaron durante décadas las teorías sobre fugas secretas hacia la Patagonia.\nDos apariciones reales que convirtieron a Mar del Plata en el centro de uno de los mayores misterios de la posguerra.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "Segunda",
+          "startSec": 0.16,
+          "endSec": 0.44,
+          "startFrame": 10,
+          "endFrame": 26
+        },
+        {
+          "w": "Guerra",
+          "startSec": 0.48,
+          "endSec": 0.72,
+          "startFrame": 29,
+          "endFrame": 43
+        },
+        {
+          "w": "Mundial",
+          "startSec": 0.8,
+          "endSec": 1.12,
+          "startFrame": 48,
+          "endFrame": 67
+        },
+        {
+          "w": "en",
+          "startSec": 1.2,
+          "endSec": 1.28,
+          "startFrame": 72,
+          "endFrame": 77
+        },
+        {
+          "w": "Europa",
+          "startSec": 1.36,
+          "endSec": 1.84,
+          "startFrame": 82,
+          "endFrame": 110
+        },
+        {
+          "w": "había",
+          "startSec": 1.92,
+          "endSec": 2.16,
+          "startFrame": 115,
+          "endFrame": 130
+        },
+        {
+          "w": "terminado",
+          "startSec": 2.32,
+          "endSec": 2.56,
+          "startFrame": 139,
+          "endFrame": 154
+        },
+        {
+          "w": "hacía",
+          "startSec": 2.6,
+          "endSec": 2.88,
+          "startFrame": 156,
+          "endFrame": 173
+        },
+        {
+          "w": "meses,",
+          "startSec": 2.96,
+          "endSec": 3.76,
+          "startFrame": 178,
+          "endFrame": 226
+        },
+        {
+          "w": "pero",
+          "startSec": 3.84,
+          "endSec": 4.16,
+          "startFrame": 230,
+          "endFrame": 250
+        },
+        {
+          "w": "dos",
+          "startSec": 4.24,
+          "endSec": 4.32,
+          "startFrame": 254,
+          "endFrame": 259
+        },
+        {
+          "w": "submarinos",
+          "startSec": 4.44,
+          "endSec": 4.88,
+          "startFrame": 266,
+          "endFrame": 293
+        },
+        {
+          "w": "alemanes",
+          "startSec": 5,
+          "endSec": 5.44,
+          "startFrame": 300,
+          "endFrame": 326
+        },
+        {
+          "w": "aparecieron",
+          "startSec": 5.52,
+          "endSec": 6,
+          "startFrame": 331,
+          "endFrame": 360
+        },
+        {
+          "w": "de",
+          "startSec": 6.12,
+          "endSec": 6.24,
+          "startFrame": 367,
+          "endFrame": 374
+        },
+        {
+          "w": "pronto",
+          "startSec": 6.32,
+          "endSec": 6.56,
+          "startFrame": 379,
+          "endFrame": 394
+        },
+        {
+          "w": "en",
+          "startSec": 6.6,
+          "endSec": 6.64,
+          "startFrame": 396,
+          "endFrame": 398
+        },
+        {
+          "w": "las",
+          "startSec": 6.72,
+          "endSec": 6.8,
+          "startFrame": 403,
+          "endFrame": 408
+        },
+        {
+          "w": "costas",
+          "startSec": 6.88,
+          "endSec": 7.2,
+          "startFrame": 413,
+          "endFrame": 432
+        },
+        {
+          "w": "argentinas.",
+          "startSec": 7.4,
+          "endSec": 8.56,
+          "startFrame": 444,
+          "endFrame": 514
+        },
+        {
+          "w": "El",
+          "startSec": 8.64,
+          "endSec": 8.72,
+          "startFrame": 518,
+          "endFrame": 523
+        },
+        {
+          "w": "diez",
+          "startSec": 8.8,
+          "endSec": 8.92,
+          "startFrame": 528,
+          "endFrame": 535
+        },
+        {
+          "w": "de",
+          "startSec": 8.96,
+          "endSec": 9.04,
+          "startFrame": 538,
+          "endFrame": 542
+        },
+        {
+          "w": "julio",
+          "startSec": 9.12,
+          "endSec": 9.36,
+          "startFrame": 547,
+          "endFrame": 562
+        },
+        {
+          "w": "de",
+          "startSec": 9.44,
+          "endSec": 9.52,
+          "startFrame": 566,
+          "endFrame": 571
+        },
+        {
+          "w": "mil",
+          "startSec": 9.6,
+          "endSec": 9.68,
+          "startFrame": 576,
+          "endFrame": 581
+        },
+        {
+          "w": "novecientos",
+          "startSec": 9.72,
+          "endSec": 10.24,
+          "startFrame": 583,
+          "endFrame": 614
+        },
+        {
+          "w": "cuarenta",
+          "startSec": 10.32,
+          "endSec": 10.587,
+          "startFrame": 619,
+          "endFrame": 635
+        },
+        {
+          "w": "y",
+          "startSec": 10.613,
+          "endSec": 10.64,
+          "startFrame": 637,
+          "endFrame": 638
+        },
+        {
+          "w": "cinco,",
+          "startSec": 10.72,
+          "endSec": 11.36,
+          "startFrame": 643,
+          "endFrame": 682
+        },
+        {
+          "w": "el",
+          "startSec": 11.44,
+          "endSec": 11.6,
+          "startFrame": 686,
+          "endFrame": 696
+        },
+        {
+          "w": "U",
+          "startSec": 11.76,
+          "endSec": 11.84,
+          "startFrame": 706,
+          "endFrame": 710
+        },
+        {
+          "w": "quinientos",
+          "startSec": 11.92,
+          "endSec": 12.32,
+          "startFrame": 715,
+          "endFrame": 739
+        },
+        {
+          "w": "treinta",
+          "startSec": 12.48,
+          "endSec": 12.8,
+          "startFrame": 749,
+          "endFrame": 768
+        },
+        {
+          "w": "emergió",
+          "startSec": 12.96,
+          "endSec": 13.36,
+          "startFrame": 778,
+          "endFrame": 802
+        },
+        {
+          "w": "frente",
+          "startSec": 13.44,
+          "endSec": 13.6,
+          "startFrame": 806,
+          "endFrame": 816
+        },
+        {
+          "w": "a",
+          "startSec": 13.627,
+          "endSec": 13.653,
+          "startFrame": 818,
+          "endFrame": 819
+        },
+        {
+          "w": "la",
+          "startSec": 13.68,
+          "endSec": 13.76,
+          "startFrame": 821,
+          "endFrame": 826
+        },
+        {
+          "w": "base",
+          "startSec": 13.88,
+          "endSec": 14,
+          "startFrame": 833,
+          "endFrame": 840
+        },
+        {
+          "w": "naval",
+          "startSec": 14.08,
+          "endSec": 14.24,
+          "startFrame": 845,
+          "endFrame": 854
+        },
+        {
+          "w": "de",
+          "startSec": 14.32,
+          "endSec": 14.36,
+          "startFrame": 859,
+          "endFrame": 862
+        },
+        {
+          "w": "Mar",
+          "startSec": 14.4,
+          "endSec": 14.56,
+          "startFrame": 864,
+          "endFrame": 874
+        },
+        {
+          "w": "del",
+          "startSec": 14.6,
+          "endSec": 14.64,
+          "startFrame": 876,
+          "endFrame": 878
+        },
+        {
+          "w": "Plata",
+          "startSec": 14.8,
+          "endSec": 15.12,
+          "startFrame": 888,
+          "endFrame": 907
+        },
+        {
+          "w": "y",
+          "startSec": 15.28,
+          "endSec": 15.32,
+          "startFrame": 917,
+          "endFrame": 919
+        },
+        {
+          "w": "se",
+          "startSec": 15.36,
+          "endSec": 15.44,
+          "startFrame": 922,
+          "endFrame": 926
+        },
+        {
+          "w": "rindió",
+          "startSec": 15.52,
+          "endSec": 15.92,
+          "startFrame": 931,
+          "endFrame": 955
+        },
+        {
+          "w": "ante",
+          "startSec": 16.04,
+          "endSec": 16.16,
+          "startFrame": 962,
+          "endFrame": 970
+        },
+        {
+          "w": "la",
+          "startSec": 16.2,
+          "endSec": 16.24,
+          "startFrame": 972,
+          "endFrame": 974
+        },
+        {
+          "w": "Armada.",
+          "startSec": 16.32,
+          "endSec": 16.96,
+          "startFrame": 979,
+          "endFrame": 1018
+        },
+        {
+          "w": "Lo",
+          "startSec": 17.28,
+          "endSec": 17.36,
+          "startFrame": 1037,
+          "endFrame": 1042
+        },
+        {
+          "w": "extraño",
+          "startSec": 17.52,
+          "endSec": 18,
+          "startFrame": 1051,
+          "endFrame": 1080
+        },
+        {
+          "w": "no",
+          "startSec": 18.08,
+          "endSec": 18.24,
+          "startFrame": 1085,
+          "endFrame": 1094
+        },
+        {
+          "w": "era",
+          "startSec": 18.32,
+          "endSec": 18.48,
+          "startFrame": 1099,
+          "endFrame": 1109
+        },
+        {
+          "w": "solo",
+          "startSec": 18.52,
+          "endSec": 18.72,
+          "startFrame": 1111,
+          "endFrame": 1123
+        },
+        {
+          "w": "la",
+          "startSec": 18.8,
+          "endSec": 18.88,
+          "startFrame": 1128,
+          "endFrame": 1133
+        },
+        {
+          "w": "fecha:",
+          "startSec": 19.04,
+          "endSec": 19.68,
+          "startFrame": 1142,
+          "endFrame": 1181
+        },
+        {
+          "w": "llegaba",
+          "startSec": 19.733,
+          "endSec": 20,
+          "startFrame": 1184,
+          "endFrame": 1200
+        },
+        {
+          "w": "sin",
+          "startSec": 20.08,
+          "endSec": 20.16,
+          "startFrame": 1205,
+          "endFrame": 1210
+        },
+        {
+          "w": "torpedos,",
+          "startSec": 20.24,
+          "endSec": 21.04,
+          "startFrame": 1214,
+          "endFrame": 1262
+        },
+        {
+          "w": "sin",
+          "startSec": 21.12,
+          "endSec": 21.2,
+          "startFrame": 1267,
+          "endFrame": 1272
+        },
+        {
+          "w": "el",
+          "startSec": 21.28,
+          "endSec": 21.32,
+          "startFrame": 1277,
+          "endFrame": 1279
+        },
+        {
+          "w": "libro",
+          "startSec": 21.36,
+          "endSec": 21.52,
+          "startFrame": 1282,
+          "endFrame": 1291
+        },
+        {
+          "w": "de",
+          "startSec": 21.6,
+          "endSec": 21.64,
+          "startFrame": 1296,
+          "endFrame": 1298
+        },
+        {
+          "w": "bitácora",
+          "startSec": 21.68,
+          "endSec": 22.24,
+          "startFrame": 1301,
+          "endFrame": 1334
+        },
+        {
+          "w": "y",
+          "startSec": 22.56,
+          "endSec": 22.64,
+          "startFrame": 1354,
+          "endFrame": 1358
+        },
+        {
+          "w": "con",
+          "startSec": 22.72,
+          "endSec": 22.8,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "w": "una",
+          "startSec": 22.88,
+          "endSec": 22.96,
+          "startFrame": 1373,
+          "endFrame": 1378
+        },
+        {
+          "w": "tripulación",
+          "startSec": 23.08,
+          "endSec": 23.52,
+          "startFrame": 1385,
+          "endFrame": 1411
+        },
+        {
+          "w": "que",
+          "startSec": 23.6,
+          "endSec": 23.68,
+          "startFrame": 1416,
+          "endFrame": 1421
+        },
+        {
+          "w": "daba",
+          "startSec": 23.733,
+          "endSec": 23.84,
+          "startFrame": 1424,
+          "endFrame": 1430
+        },
+        {
+          "w": "respuestas",
+          "startSec": 23.92,
+          "endSec": 24.48,
+          "startFrame": 1435,
+          "endFrame": 1469
+        },
+        {
+          "w": "vagas",
+          "startSec": 24.64,
+          "endSec": 24.96,
+          "startFrame": 1478,
+          "endFrame": 1498
+        },
+        {
+          "w": "sobre",
+          "startSec": 25,
+          "endSec": 25.2,
+          "startFrame": 1500,
+          "endFrame": 1512
+        },
+        {
+          "w": "su",
+          "startSec": 25.28,
+          "endSec": 25.36,
+          "startFrame": 1517,
+          "endFrame": 1522
+        },
+        {
+          "w": "recorrido.",
+          "startSec": 25.44,
+          "endSec": 26.28,
+          "startFrame": 1526,
+          "endFrame": 1577
+        },
+        {
+          "w": "Apenas",
+          "startSec": 26.64,
+          "endSec": 27.04,
+          "startFrame": 1598,
+          "endFrame": 1622
+        },
+        {
+          "w": "cinco",
+          "startSec": 27.12,
+          "endSec": 27.36,
+          "startFrame": 1627,
+          "endFrame": 1642
+        },
+        {
+          "w": "semanas",
+          "startSec": 27.44,
+          "endSec": 27.76,
+          "startFrame": 1646,
+          "endFrame": 1666
+        },
+        {
+          "w": "después,",
+          "startSec": 27.88,
+          "endSec": 28.4,
+          "startFrame": 1673,
+          "endFrame": 1704
+        },
+        {
+          "w": "el",
+          "startSec": 28.44,
+          "endSec": 28.48,
+          "startFrame": 1706,
+          "endFrame": 1709
+        },
+        {
+          "w": "diecisiete",
+          "startSec": 28.56,
+          "endSec": 29.04,
+          "startFrame": 1714,
+          "endFrame": 1742
+        },
+        {
+          "w": "de",
+          "startSec": 29.08,
+          "endSec": 29.12,
+          "startFrame": 1745,
+          "endFrame": 1747
+        },
+        {
+          "w": "agosto,",
+          "startSec": 29.2,
+          "endSec": 29.76,
+          "startFrame": 1752,
+          "endFrame": 1786
+        },
+        {
+          "w": "ocurrió",
+          "startSec": 29.84,
+          "endSec": 30.4,
+          "startFrame": 1790,
+          "endFrame": 1824
+        },
+        {
+          "w": "otra",
+          "startSec": 30.52,
+          "endSec": 30.72,
+          "startFrame": 1831,
+          "endFrame": 1843
+        },
+        {
+          "w": "vez:",
+          "startSec": 30.8,
+          "endSec": 31.52,
+          "startFrame": 1848,
+          "endFrame": 1891
+        },
+        {
+          "w": "un",
+          "startSec": 31.6,
+          "endSec": 31.68,
+          "startFrame": 1896,
+          "endFrame": 1901
+        },
+        {
+          "w": "segundo",
+          "startSec": 31.76,
+          "endSec": 32.24,
+          "startFrame": 1906,
+          "endFrame": 1934
+        },
+        {
+          "w": "submarino",
+          "startSec": 32.36,
+          "endSec": 32.72,
+          "startFrame": 1942,
+          "endFrame": 1963
+        },
+        {
+          "w": "alemán,",
+          "startSec": 32.84,
+          "endSec": 33.36,
+          "startFrame": 1970,
+          "endFrame": 2002
+        },
+        {
+          "w": "el",
+          "startSec": 33.48,
+          "endSec": 33.6,
+          "startFrame": 2009,
+          "endFrame": 2016
+        },
+        {
+          "w": "U",
+          "startSec": 33.68,
+          "endSec": 33.76,
+          "startFrame": 2021,
+          "endFrame": 2026
+        },
+        {
+          "w": "novecientos",
+          "startSec": 33.8,
+          "endSec": 34.32,
+          "startFrame": 2028,
+          "endFrame": 2059
+        },
+        {
+          "w": "setenta",
+          "startSec": 34.4,
+          "endSec": 34.64,
+          "startFrame": 2064,
+          "endFrame": 2078
+        },
+        {
+          "w": "y",
+          "startSec": 34.68,
+          "endSec": 34.72,
+          "startFrame": 2081,
+          "endFrame": 2083
+        },
+        {
+          "w": "siete,",
+          "startSec": 34.8,
+          "endSec": 35.44,
+          "startFrame": 2088,
+          "endFrame": 2126
+        },
+        {
+          "w": "se",
+          "startSec": 35.48,
+          "endSec": 35.52,
+          "startFrame": 2129,
+          "endFrame": 2131
+        },
+        {
+          "w": "entregó",
+          "startSec": 35.6,
+          "endSec": 35.92,
+          "startFrame": 2136,
+          "endFrame": 2155
+        },
+        {
+          "w": "en",
+          "startSec": 35.96,
+          "endSec": 36,
+          "startFrame": 2158,
+          "endFrame": 2160
+        },
+        {
+          "w": "el",
+          "startSec": 36.08,
+          "endSec": 36.16,
+          "startFrame": 2165,
+          "endFrame": 2170
+        },
+        {
+          "w": "mismo",
+          "startSec": 36.24,
+          "endSec": 36.56,
+          "startFrame": 2174,
+          "endFrame": 2194
+        },
+        {
+          "w": "puerto",
+          "startSec": 36.64,
+          "endSec": 36.96,
+          "startFrame": 2198,
+          "endFrame": 2218
+        },
+        {
+          "w": "tras",
+          "startSec": 37.04,
+          "endSec": 37.28,
+          "startFrame": 2222,
+          "endFrame": 2237
+        },
+        {
+          "w": "más",
+          "startSec": 37.32,
+          "endSec": 37.44,
+          "startFrame": 2239,
+          "endFrame": 2246
+        },
+        {
+          "w": "de",
+          "startSec": 37.52,
+          "endSec": 37.6,
+          "startFrame": 2251,
+          "endFrame": 2256
+        },
+        {
+          "w": "dos",
+          "startSec": 37.76,
+          "endSec": 38,
+          "startFrame": 2266,
+          "endFrame": 2280
+        },
+        {
+          "w": "meses",
+          "startSec": 38.08,
+          "endSec": 38.32,
+          "startFrame": 2285,
+          "endFrame": 2299
+        },
+        {
+          "w": "de",
+          "startSec": 38.4,
+          "endSec": 38.48,
+          "startFrame": 2304,
+          "endFrame": 2309
+        },
+        {
+          "w": "travesía",
+          "startSec": 38.56,
+          "endSec": 39.04,
+          "startFrame": 2314,
+          "endFrame": 2342
+        },
+        {
+          "w": "desde",
+          "startSec": 39.12,
+          "endSec": 39.24,
+          "startFrame": 2347,
+          "endFrame": 2354
+        },
+        {
+          "w": "Noruega.",
+          "startSec": 39.28,
+          "endSec": 39.76,
+          "startFrame": 2357,
+          "endFrame": 2386
+        },
+        {
+          "w": "Ambos",
+          "startSec": 40.4,
+          "endSec": 40.64,
+          "startFrame": 2424,
+          "endFrame": 2438
+        },
+        {
+          "w": "buques",
+          "startSec": 40.72,
+          "endSec": 40.96,
+          "startFrame": 2443,
+          "endFrame": 2458
+        },
+        {
+          "w": "fueron",
+          "startSec": 41.04,
+          "endSec": 41.2,
+          "startFrame": 2462,
+          "endFrame": 2472
+        },
+        {
+          "w": "entregados",
+          "startSec": 41.28,
+          "endSec": 41.76,
+          "startFrame": 2477,
+          "endFrame": 2506
+        },
+        {
+          "w": "a",
+          "startSec": 41.787,
+          "endSec": 41.813,
+          "startFrame": 2507,
+          "endFrame": 2509
+        },
+        {
+          "w": "Estados",
+          "startSec": 41.84,
+          "endSec": 42.16,
+          "startFrame": 2510,
+          "endFrame": 2530
+        },
+        {
+          "w": "Unidos",
+          "startSec": 42.24,
+          "endSec": 42.64,
+          "startFrame": 2534,
+          "endFrame": 2558
+        },
+        {
+          "w": "y",
+          "startSec": 42.72,
+          "endSec": 42.76,
+          "startFrame": 2563,
+          "endFrame": 2566
+        },
+        {
+          "w": "sus",
+          "startSec": 42.8,
+          "endSec": 42.96,
+          "startFrame": 2568,
+          "endFrame": 2578
+        },
+        {
+          "w": "tripulantes",
+          "startSec": 43.04,
+          "endSec": 43.52,
+          "startFrame": 2582,
+          "endFrame": 2611
+        },
+        {
+          "w": "interrogados",
+          "startSec": 43.68,
+          "endSec": 44.24,
+          "startFrame": 2621,
+          "endFrame": 2654
+        },
+        {
+          "w": "durante",
+          "startSec": 44.32,
+          "endSec": 44.56,
+          "startFrame": 2659,
+          "endFrame": 2674
+        },
+        {
+          "w": "semanas.",
+          "startSec": 44.72,
+          "endSec": 45.64,
+          "startFrame": 2683,
+          "endFrame": 2738
+        },
+        {
+          "w": "Aunque",
+          "startSec": 45.92,
+          "endSec": 46.24,
+          "startFrame": 2755,
+          "endFrame": 2774
+        },
+        {
+          "w": "nunca",
+          "startSec": 46.32,
+          "endSec": 46.56,
+          "startFrame": 2779,
+          "endFrame": 2794
+        },
+        {
+          "w": "se",
+          "startSec": 46.64,
+          "endSec": 46.72,
+          "startFrame": 2798,
+          "endFrame": 2803
+        },
+        {
+          "w": "probó",
+          "startSec": 46.84,
+          "endSec": 47,
+          "startFrame": 2810,
+          "endFrame": 2820
+        },
+        {
+          "w": "que",
+          "startSec": 47.04,
+          "endSec": 47.12,
+          "startFrame": 2822,
+          "endFrame": 2827
+        },
+        {
+          "w": "transportaran",
+          "startSec": 47.32,
+          "endSec": 47.76,
+          "startFrame": 2839,
+          "endFrame": 2866
+        },
+        {
+          "w": "jerarcas",
+          "startSec": 47.84,
+          "endSec": 48.16,
+          "startFrame": 2870,
+          "endFrame": 2890
+        },
+        {
+          "w": "nazis,",
+          "startSec": 48.24,
+          "endSec": 48.96,
+          "startFrame": 2894,
+          "endFrame": 2938
+        },
+        {
+          "w": "la",
+          "startSec": 49.04,
+          "endSec": 49.12,
+          "startFrame": 2942,
+          "endFrame": 2947
+        },
+        {
+          "w": "falta",
+          "startSec": 49.2,
+          "endSec": 49.44,
+          "startFrame": 2952,
+          "endFrame": 2966
+        },
+        {
+          "w": "de",
+          "startSec": 49.52,
+          "endSec": 49.56,
+          "startFrame": 2971,
+          "endFrame": 2974
+        },
+        {
+          "w": "registros",
+          "startSec": 49.6,
+          "endSec": 50.16,
+          "startFrame": 2976,
+          "endFrame": 3010
+        },
+        {
+          "w": "y",
+          "startSec": 50.24,
+          "endSec": 50.267,
+          "startFrame": 3014,
+          "endFrame": 3016
+        },
+        {
+          "w": "el",
+          "startSec": 50.293,
+          "endSec": 50.32,
+          "startFrame": 3018,
+          "endFrame": 3019
+        },
+        {
+          "w": "hermetismo",
+          "startSec": 50.4,
+          "endSec": 51.04,
+          "startFrame": 3024,
+          "endFrame": 3062
+        },
+        {
+          "w": "alimentaron",
+          "startSec": 51.12,
+          "endSec": 51.76,
+          "startFrame": 3067,
+          "endFrame": 3106
+        },
+        {
+          "w": "durante",
+          "startSec": 51.8,
+          "endSec": 52.16,
+          "startFrame": 3108,
+          "endFrame": 3130
+        },
+        {
+          "w": "décadas",
+          "startSec": 52.24,
+          "endSec": 52.72,
+          "startFrame": 3134,
+          "endFrame": 3163
+        },
+        {
+          "w": "las",
+          "startSec": 52.8,
+          "endSec": 52.88,
+          "startFrame": 3168,
+          "endFrame": 3173
+        },
+        {
+          "w": "teorías",
+          "startSec": 52.96,
+          "endSec": 53.36,
+          "startFrame": 3178,
+          "endFrame": 3202
+        },
+        {
+          "w": "sobre",
+          "startSec": 53.44,
+          "endSec": 53.6,
+          "startFrame": 3206,
+          "endFrame": 3216
+        },
+        {
+          "w": "fugas",
+          "startSec": 53.68,
+          "endSec": 54,
+          "startFrame": 3221,
+          "endFrame": 3240
+        },
+        {
+          "w": "secretas",
+          "startSec": 54.2,
+          "endSec": 54.48,
+          "startFrame": 3252,
+          "endFrame": 3269
+        },
+        {
+          "w": "hacia",
+          "startSec": 54.56,
+          "endSec": 54.72,
+          "startFrame": 3274,
+          "endFrame": 3283
+        },
+        {
+          "w": "la",
+          "startSec": 54.76,
+          "endSec": 54.8,
+          "startFrame": 3286,
+          "endFrame": 3288
+        },
+        {
+          "w": "Patagonia.",
+          "startSec": 54.88,
+          "endSec": 56,
+          "startFrame": 3293,
+          "endFrame": 3360
+        },
+        {
+          "w": "Dos",
+          "startSec": 56.08,
+          "endSec": 56.24,
+          "startFrame": 3365,
+          "endFrame": 3374
+        },
+        {
+          "w": "apariciones",
+          "startSec": 56.32,
+          "endSec": 56.8,
+          "startFrame": 3379,
+          "endFrame": 3408
+        },
+        {
+          "w": "reales",
+          "startSec": 56.88,
+          "endSec": 57.36,
+          "startFrame": 3413,
+          "endFrame": 3442
+        },
+        {
+          "w": "que",
+          "startSec": 57.44,
+          "endSec": 57.6,
+          "startFrame": 3446,
+          "endFrame": 3456
+        },
+        {
+          "w": "convirtieron",
+          "startSec": 57.68,
+          "endSec": 58.08,
+          "startFrame": 3461,
+          "endFrame": 3485
+        },
+        {
+          "w": "a",
+          "startSec": 58.12,
+          "endSec": 58.16,
+          "startFrame": 3487,
+          "endFrame": 3490
+        },
+        {
+          "w": "Mar",
+          "startSec": 58.24,
+          "endSec": 58.32,
+          "startFrame": 3494,
+          "endFrame": 3499
+        },
+        {
+          "w": "del",
+          "startSec": 58.4,
+          "endSec": 58.48,
+          "startFrame": 3504,
+          "endFrame": 3509
+        },
+        {
+          "w": "Plata",
+          "startSec": 58.56,
+          "endSec": 58.88,
+          "startFrame": 3514,
+          "endFrame": 3533
+        },
+        {
+          "w": "en",
+          "startSec": 58.96,
+          "endSec": 59.04,
+          "startFrame": 3538,
+          "endFrame": 3542
+        },
+        {
+          "w": "el",
+          "startSec": 59.12,
+          "endSec": 59.2,
+          "startFrame": 3547,
+          "endFrame": 3552
+        },
+        {
+          "w": "centro",
+          "startSec": 59.28,
+          "endSec": 59.6,
+          "startFrame": 3557,
+          "endFrame": 3576
+        },
+        {
+          "w": "de",
+          "startSec": 59.68,
+          "endSec": 59.76,
+          "startFrame": 3581,
+          "endFrame": 3586
+        },
+        {
+          "w": "uno",
+          "startSec": 59.84,
+          "endSec": 59.92,
+          "startFrame": 3590,
+          "endFrame": 3595
+        },
+        {
+          "w": "de",
+          "startSec": 60,
+          "endSec": 60.04,
+          "startFrame": 3600,
+          "endFrame": 3602
+        },
+        {
+          "w": "los",
+          "startSec": 60.08,
+          "endSec": 60.24,
+          "startFrame": 3605,
+          "endFrame": 3614
+        },
+        {
+          "w": "mayores",
+          "startSec": 60.32,
+          "endSec": 60.8,
+          "startFrame": 3619,
+          "endFrame": 3648
+        },
+        {
+          "w": "misterios",
+          "startSec": 60.88,
+          "endSec": 61.36,
+          "startFrame": 3653,
+          "endFrame": 3682
+        },
+        {
+          "w": "de",
+          "startSec": 61.4,
+          "endSec": 61.44,
+          "startFrame": 3684,
+          "endFrame": 3686
+        },
+        {
+          "w": "la",
+          "startSec": 61.48,
+          "endSec": 61.52,
+          "startFrame": 3689,
+          "endFrame": 3691
+        },
+        {
+          "w": "posguerra.",
+          "startSec": 61.6,
+          "endSec": 62.32,
+          "startFrame": 3696,
+          "endFrame": 3739
+        }
+      ]
+    }
+  ]
+}

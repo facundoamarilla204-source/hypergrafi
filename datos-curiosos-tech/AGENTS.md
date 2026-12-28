@@ -27,12 +27,20 @@ Siempre que se cree o actualice un video dentro de `datos-curiosos-tech`, se deb
 
 ---
 
-## Modalidad alternativa: estilo `anim-cartoon` (opcional por video)
+## Modalidad alternativa: estilo `anim-cartoon` / `cronicas-arg` (opcional por video)
 
-Además del flujo principal en Remotion (`src/videos/...`), este proyecto permite crear algunos videos de datos curiosos usando la skill **`/anim-cartoon`** (personajes planos 2D en mundos 3D con tinta negra, voz, subtítulos y música). **Ninguno de los dos flujos reemplaza al otro.**
+Además del flujo principal en Remotion (`src/videos/...`), este proyecto permite crear algunos videos de datos curiosos e historia usando la skill **`/anim-cartoon`** o nuestra skill propia **`/cronicas-arg`** (ubicada en `.agents/skills/cronicas-arg/` y empaquetada en `productos/cronicas-arg.zip`). **Ninguno de los dos flujos reemplaza al otro.**
 
 - **Cuándo usar Remotion (`src/videos/`):** datos técnicos con UI, diagramas, código, ondas, hardware o estética *Dark Tech Glow & Vector Motion*.
-- **Cuándo usar `anim-cartoon` (`cartoon/`):** historias, anécdotas históricas de tecnología, situaciones con personajes, humor o metáforas visuales dibujadas.
+- **Cuándo usar `anim-cartoon` / `cronicas-arg` (`cartoon/`):** historias, anécdotas históricas de tecnología, crónicas argentinas, situaciones con personajes o metáforas visuales dibujadas.
+
+### Reglas acordadas para videos de `Crónicas Arg` (`/cronicas-arg`)
+
+1. **Duración:** alrededor de **1 minuto** (sin superar **1:30**).
+2. **Tono y estructura:** serio, atrapante y documental (sin chistes forzados), siguiendo la **estructura narrativa de 7 actos** documentada en `cartoon/IDEAS-CRONICAS-ARG.md`. Aprobar siempre el guion con el usuario antes de generar la voz.
+3. **Portada 1080×1920 para Reels/TikTok:** cada video debe incluir su `CoverFrame.tsx` (`Tech<NN>Cover`) en zona segura y 2 frames embebidos al inicio (`defaultCoverFrames: 2`).
+4. **Cierre:** fade-out sobrio con pregunta final para comentarios (**sin** `BrandOutroCTA` / *"Seguime para más historias"*).
+5. **Previsualización:** registrar en `src/Root.tsx`, verificar con `npx tsc --noEmit` y **no ejecutar `remotion render` automático**.
 
 ### Estructura y flujo para un video `anim-cartoon`
 

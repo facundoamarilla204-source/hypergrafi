@@ -1,0 +1,1164 @@
+{
+  "totalDurationSec": 60.24,
+  "totalFrames": 3614,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 60.24,
+      "startFrame": 0,
+      "endFrame": 3614,
+      "text": "¿Cómo pudo una sola fotografía sacada en una playa argentina desatar uno de los crímenes más resonantes de nuestra historia?\nEn los años noventa existía un empresario tan poderoso e influyente en la Argentina que casi nadie conocía su verdadero rostro.\nControlaba empresas clave de correos y logística, tenía fuertes vínculos políticos y evitaba aparecer ante cualquier cámara.\nPero ¿qué ocurrió el día en que un periodista logró finalmente fotografiarlo caminando por la costa?\nEn el verano de mil novecientos noventa y seis, el fotógrafo José Luis Cabezas retrató a Alfredo Yabrán en una playa de Pinamar, y la imagen llegó a la tapa de la revista Noticias.\nUn año después, en enero de mil novecientos noventa y siete, Cabezas fue secuestrado y asesinado en Pinamar, un crimen que sacudió al país entero y convirtió su nombre en bandera de la libertad de prensa.\nUna sola foto que expuso el poder en las sombras y marcó para siempre al periodismo argentino. ¿Recordás este caso?",
+      "words": [
+        {
+          "w": "¿Cómo",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "pudo",
+          "startSec": 0.32,
+          "endSec": 0.64,
+          "startFrame": 19,
+          "endFrame": 38
+        },
+        {
+          "w": "una",
+          "startSec": 0.76,
+          "endSec": 0.88,
+          "startFrame": 46,
+          "endFrame": 53
+        },
+        {
+          "w": "sola",
+          "startSec": 1.04,
+          "endSec": 1.28,
+          "startFrame": 62,
+          "endFrame": 77
+        },
+        {
+          "w": "fotografía",
+          "startSec": 1.36,
+          "endSec": 2,
+          "startFrame": 82,
+          "endFrame": 120
+        },
+        {
+          "w": "sacada",
+          "startSec": 2.04,
+          "endSec": 2.4,
+          "startFrame": 122,
+          "endFrame": 144
+        },
+        {
+          "w": "en",
+          "startSec": 2.44,
+          "endSec": 2.48,
+          "startFrame": 146,
+          "endFrame": 149
+        },
+        {
+          "w": "una",
+          "startSec": 2.56,
+          "endSec": 2.64,
+          "startFrame": 154,
+          "endFrame": 158
+        },
+        {
+          "w": "playa",
+          "startSec": 2.72,
+          "endSec": 2.92,
+          "startFrame": 163,
+          "endFrame": 175
+        },
+        {
+          "w": "argentina",
+          "startSec": 2.96,
+          "endSec": 3.6,
+          "startFrame": 178,
+          "endFrame": 216
+        },
+        {
+          "w": "desatar",
+          "startSec": 3.84,
+          "endSec": 4.24,
+          "startFrame": 230,
+          "endFrame": 254
+        },
+        {
+          "w": "uno",
+          "startSec": 4.32,
+          "endSec": 4.4,
+          "startFrame": 259,
+          "endFrame": 264
+        },
+        {
+          "w": "de",
+          "startSec": 4.44,
+          "endSec": 4.48,
+          "startFrame": 266,
+          "endFrame": 269
+        },
+        {
+          "w": "los",
+          "startSec": 4.56,
+          "endSec": 4.64,
+          "startFrame": 274,
+          "endFrame": 278
+        },
+        {
+          "w": "crímenes",
+          "startSec": 4.72,
+          "endSec": 5.28,
+          "startFrame": 283,
+          "endFrame": 317
+        },
+        {
+          "w": "más",
+          "startSec": 5.36,
+          "endSec": 5.52,
+          "startFrame": 322,
+          "endFrame": 331
+        },
+        {
+          "w": "resonantes",
+          "startSec": 5.6,
+          "endSec": 6.24,
+          "startFrame": 336,
+          "endFrame": 374
+        },
+        {
+          "w": "de",
+          "startSec": 6.28,
+          "endSec": 6.32,
+          "startFrame": 377,
+          "endFrame": 379
+        },
+        {
+          "w": "nuestra",
+          "startSec": 6.4,
+          "endSec": 6.64,
+          "startFrame": 384,
+          "endFrame": 398
+        },
+        {
+          "w": "historia?",
+          "startSec": 6.8,
+          "endSec": 7.84,
+          "startFrame": 408,
+          "endFrame": 470
+        },
+        {
+          "w": "En",
+          "startSec": 7.92,
+          "endSec": 7.96,
+          "startFrame": 475,
+          "endFrame": 478
+        },
+        {
+          "w": "los",
+          "startSec": 8,
+          "endSec": 8.08,
+          "startFrame": 480,
+          "endFrame": 485
+        },
+        {
+          "w": "años",
+          "startSec": 8.16,
+          "endSec": 8.32,
+          "startFrame": 490,
+          "endFrame": 499
+        },
+        {
+          "w": "noventa",
+          "startSec": 8.4,
+          "endSec": 8.8,
+          "startFrame": 504,
+          "endFrame": 528
+        },
+        {
+          "w": "existía",
+          "startSec": 8.96,
+          "endSec": 9.36,
+          "startFrame": 538,
+          "endFrame": 562
+        },
+        {
+          "w": "un",
+          "startSec": 9.4,
+          "endSec": 9.44,
+          "startFrame": 564,
+          "endFrame": 566
+        },
+        {
+          "w": "empresario",
+          "startSec": 9.52,
+          "endSec": 10,
+          "startFrame": 571,
+          "endFrame": 600
+        },
+        {
+          "w": "tan",
+          "startSec": 10.16,
+          "endSec": 10.4,
+          "startFrame": 610,
+          "endFrame": 624
+        },
+        {
+          "w": "poderoso",
+          "startSec": 10.48,
+          "endSec": 10.96,
+          "startFrame": 629,
+          "endFrame": 658
+        },
+        {
+          "w": "e",
+          "startSec": 11.04,
+          "endSec": 11.12,
+          "startFrame": 662,
+          "endFrame": 667
+        },
+        {
+          "w": "influyente",
+          "startSec": 11.2,
+          "endSec": 11.68,
+          "startFrame": 672,
+          "endFrame": 701
+        },
+        {
+          "w": "en",
+          "startSec": 11.76,
+          "endSec": 11.8,
+          "startFrame": 706,
+          "endFrame": 708
+        },
+        {
+          "w": "la",
+          "startSec": 11.84,
+          "endSec": 12.027,
+          "startFrame": 710,
+          "endFrame": 722
+        },
+        {
+          "w": "Argentina",
+          "startSec": 12.213,
+          "endSec": 12.4,
+          "startFrame": 733,
+          "endFrame": 744
+        },
+        {
+          "w": "que",
+          "startSec": 12.72,
+          "endSec": 12.96,
+          "startFrame": 763,
+          "endFrame": 778
+        },
+        {
+          "w": "casi",
+          "startSec": 13.067,
+          "endSec": 13.28,
+          "startFrame": 784,
+          "endFrame": 797
+        },
+        {
+          "w": "nadie",
+          "startSec": 13.44,
+          "endSec": 13.76,
+          "startFrame": 806,
+          "endFrame": 826
+        },
+        {
+          "w": "conocía",
+          "startSec": 13.84,
+          "endSec": 14.24,
+          "startFrame": 830,
+          "endFrame": 854
+        },
+        {
+          "w": "su",
+          "startSec": 14.32,
+          "endSec": 14.4,
+          "startFrame": 859,
+          "endFrame": 864
+        },
+        {
+          "w": "verdadero",
+          "startSec": 14.48,
+          "endSec": 14.88,
+          "startFrame": 869,
+          "endFrame": 893
+        },
+        {
+          "w": "rostro.",
+          "startSec": 15.04,
+          "endSec": 15.84,
+          "startFrame": 902,
+          "endFrame": 950
+        },
+        {
+          "w": "Controlaba",
+          "startSec": 16,
+          "endSec": 16.32,
+          "startFrame": 960,
+          "endFrame": 979
+        },
+        {
+          "w": "empresas",
+          "startSec": 16.4,
+          "endSec": 16.8,
+          "startFrame": 984,
+          "endFrame": 1008
+        },
+        {
+          "w": "clave",
+          "startSec": 16.96,
+          "endSec": 17.12,
+          "startFrame": 1018,
+          "endFrame": 1027
+        },
+        {
+          "w": "de",
+          "startSec": 17.2,
+          "endSec": 17.28,
+          "startFrame": 1032,
+          "endFrame": 1037
+        },
+        {
+          "w": "correos",
+          "startSec": 17.36,
+          "endSec": 17.76,
+          "startFrame": 1042,
+          "endFrame": 1066
+        },
+        {
+          "w": "y",
+          "startSec": 17.787,
+          "endSec": 17.813,
+          "startFrame": 1067,
+          "endFrame": 1069
+        },
+        {
+          "w": "logística,",
+          "startSec": 17.84,
+          "endSec": 18.72,
+          "startFrame": 1070,
+          "endFrame": 1123
+        },
+        {
+          "w": "tenía",
+          "startSec": 18.8,
+          "endSec": 19.12,
+          "startFrame": 1128,
+          "endFrame": 1147
+        },
+        {
+          "w": "fuertes",
+          "startSec": 19.16,
+          "endSec": 19.52,
+          "startFrame": 1150,
+          "endFrame": 1171
+        },
+        {
+          "w": "vínculos",
+          "startSec": 19.6,
+          "endSec": 19.92,
+          "startFrame": 1176,
+          "endFrame": 1195
+        },
+        {
+          "w": "políticos",
+          "startSec": 20,
+          "endSec": 20.56,
+          "startFrame": 1200,
+          "endFrame": 1234
+        },
+        {
+          "w": "y",
+          "startSec": 20.8,
+          "endSec": 20.88,
+          "startFrame": 1248,
+          "endFrame": 1253
+        },
+        {
+          "w": "evitaba",
+          "startSec": 20.92,
+          "endSec": 21.28,
+          "startFrame": 1255,
+          "endFrame": 1277
+        },
+        {
+          "w": "aparecer",
+          "startSec": 21.36,
+          "endSec": 21.76,
+          "startFrame": 1282,
+          "endFrame": 1306
+        },
+        {
+          "w": "ante",
+          "startSec": 21.88,
+          "endSec": 22,
+          "startFrame": 1313,
+          "endFrame": 1320
+        },
+        {
+          "w": "cualquier",
+          "startSec": 22.08,
+          "endSec": 22.48,
+          "startFrame": 1325,
+          "endFrame": 1349
+        },
+        {
+          "w": "cámara.",
+          "startSec": 22.56,
+          "endSec": 23.44,
+          "startFrame": 1354,
+          "endFrame": 1406
+        },
+        {
+          "w": "Pero",
+          "startSec": 23.52,
+          "endSec": 23.68,
+          "startFrame": 1411,
+          "endFrame": 1421
+        },
+        {
+          "w": "¿qué",
+          "startSec": 24,
+          "endSec": 24.08,
+          "startFrame": 1440,
+          "endFrame": 1445
+        },
+        {
+          "w": "ocurrió",
+          "startSec": 24.16,
+          "endSec": 24.56,
+          "startFrame": 1450,
+          "endFrame": 1474
+        },
+        {
+          "w": "el",
+          "startSec": 24.64,
+          "endSec": 24.72,
+          "startFrame": 1478,
+          "endFrame": 1483
+        },
+        {
+          "w": "día",
+          "startSec": 24.84,
+          "endSec": 24.96,
+          "startFrame": 1490,
+          "endFrame": 1498
+        },
+        {
+          "w": "en",
+          "startSec": 25,
+          "endSec": 25.04,
+          "startFrame": 1500,
+          "endFrame": 1502
+        },
+        {
+          "w": "que",
+          "startSec": 25.12,
+          "endSec": 25.2,
+          "startFrame": 1507,
+          "endFrame": 1512
+        },
+        {
+          "w": "un",
+          "startSec": 25.28,
+          "endSec": 25.36,
+          "startFrame": 1517,
+          "endFrame": 1522
+        },
+        {
+          "w": "periodista",
+          "startSec": 25.48,
+          "endSec": 25.84,
+          "startFrame": 1529,
+          "endFrame": 1550
+        },
+        {
+          "w": "logró",
+          "startSec": 25.92,
+          "endSec": 26.32,
+          "startFrame": 1555,
+          "endFrame": 1579
+        },
+        {
+          "w": "finalmente",
+          "startSec": 26.52,
+          "endSec": 27.04,
+          "startFrame": 1591,
+          "endFrame": 1622
+        },
+        {
+          "w": "fotografiarlo",
+          "startSec": 27.12,
+          "endSec": 27.84,
+          "startFrame": 1627,
+          "endFrame": 1670
+        },
+        {
+          "w": "caminando",
+          "startSec": 27.92,
+          "endSec": 28.32,
+          "startFrame": 1675,
+          "endFrame": 1699
+        },
+        {
+          "w": "por",
+          "startSec": 28.36,
+          "endSec": 28.4,
+          "startFrame": 1702,
+          "endFrame": 1704
+        },
+        {
+          "w": "la",
+          "startSec": 28.48,
+          "endSec": 28.52,
+          "startFrame": 1709,
+          "endFrame": 1711
+        },
+        {
+          "w": "costa?",
+          "startSec": 28.56,
+          "endSec": 29.36,
+          "startFrame": 1714,
+          "endFrame": 1762
+        },
+        {
+          "w": "En",
+          "startSec": 29.84,
+          "endSec": 29.92,
+          "startFrame": 1790,
+          "endFrame": 1795
+        },
+        {
+          "w": "el",
+          "startSec": 30,
+          "endSec": 30.04,
+          "startFrame": 1800,
+          "endFrame": 1802
+        },
+        {
+          "w": "verano",
+          "startSec": 30.08,
+          "endSec": 30.4,
+          "startFrame": 1805,
+          "endFrame": 1824
+        },
+        {
+          "w": "de",
+          "startSec": 30.44,
+          "endSec": 30.48,
+          "startFrame": 1826,
+          "endFrame": 1829
+        },
+        {
+          "w": "mil",
+          "startSec": 30.56,
+          "endSec": 30.64,
+          "startFrame": 1834,
+          "endFrame": 1838
+        },
+        {
+          "w": "novecientos",
+          "startSec": 30.72,
+          "endSec": 31.2,
+          "startFrame": 1843,
+          "endFrame": 1872
+        },
+        {
+          "w": "noventa",
+          "startSec": 31.28,
+          "endSec": 31.52,
+          "startFrame": 1877,
+          "endFrame": 1891
+        },
+        {
+          "w": "y",
+          "startSec": 31.6,
+          "endSec": 31.68,
+          "startFrame": 1896,
+          "endFrame": 1901
+        },
+        {
+          "w": "seis,",
+          "startSec": 31.72,
+          "endSec": 32.24,
+          "startFrame": 1903,
+          "endFrame": 1934
+        },
+        {
+          "w": "el",
+          "startSec": 32.28,
+          "endSec": 32.32,
+          "startFrame": 1937,
+          "endFrame": 1939
+        },
+        {
+          "w": "fotógrafo",
+          "startSec": 32.4,
+          "endSec": 32.88,
+          "startFrame": 1944,
+          "endFrame": 1973
+        },
+        {
+          "w": "José",
+          "startSec": 32.96,
+          "endSec": 33.2,
+          "startFrame": 1978,
+          "endFrame": 1992
+        },
+        {
+          "w": "Luis",
+          "startSec": 33.28,
+          "endSec": 33.44,
+          "startFrame": 1997,
+          "endFrame": 2006
+        },
+        {
+          "w": "Cabezas",
+          "startSec": 33.52,
+          "endSec": 34.08,
+          "startFrame": 2011,
+          "endFrame": 2045
+        },
+        {
+          "w": "retrató",
+          "startSec": 34.16,
+          "endSec": 34.64,
+          "startFrame": 2050,
+          "endFrame": 2078
+        },
+        {
+          "w": "a",
+          "startSec": 34.68,
+          "endSec": 34.72,
+          "startFrame": 2081,
+          "endFrame": 2083
+        },
+        {
+          "w": "Alfredo",
+          "startSec": 34.84,
+          "endSec": 35.2,
+          "startFrame": 2090,
+          "endFrame": 2112
+        },
+        {
+          "w": "Yabrán",
+          "startSec": 35.24,
+          "endSec": 35.68,
+          "startFrame": 2114,
+          "endFrame": 2141
+        },
+        {
+          "w": "en",
+          "startSec": 35.76,
+          "endSec": 35.84,
+          "startFrame": 2146,
+          "endFrame": 2150
+        },
+        {
+          "w": "una",
+          "startSec": 35.92,
+          "endSec": 36,
+          "startFrame": 2155,
+          "endFrame": 2160
+        },
+        {
+          "w": "playa",
+          "startSec": 36.08,
+          "endSec": 36.32,
+          "startFrame": 2165,
+          "endFrame": 2179
+        },
+        {
+          "w": "de",
+          "startSec": 36.36,
+          "endSec": 36.4,
+          "startFrame": 2182,
+          "endFrame": 2184
+        },
+        {
+          "w": "Pinamar,",
+          "startSec": 36.48,
+          "endSec": 37.28,
+          "startFrame": 2189,
+          "endFrame": 2237
+        },
+        {
+          "w": "y",
+          "startSec": 37.32,
+          "endSec": 37.36,
+          "startFrame": 2239,
+          "endFrame": 2242
+        },
+        {
+          "w": "la",
+          "startSec": 37.44,
+          "endSec": 37.48,
+          "startFrame": 2246,
+          "endFrame": 2249
+        },
+        {
+          "w": "imagen",
+          "startSec": 37.52,
+          "endSec": 37.92,
+          "startFrame": 2251,
+          "endFrame": 2275
+        },
+        {
+          "w": "llegó",
+          "startSec": 37.96,
+          "endSec": 38.187,
+          "startFrame": 2278,
+          "endFrame": 2291
+        },
+        {
+          "w": "a",
+          "startSec": 38.213,
+          "endSec": 38.24,
+          "startFrame": 2293,
+          "endFrame": 2294
+        },
+        {
+          "w": "la",
+          "startSec": 38.28,
+          "endSec": 38.32,
+          "startFrame": 2297,
+          "endFrame": 2299
+        },
+        {
+          "w": "tapa",
+          "startSec": 38.4,
+          "endSec": 38.64,
+          "startFrame": 2304,
+          "endFrame": 2318
+        },
+        {
+          "w": "de",
+          "startSec": 38.68,
+          "endSec": 38.72,
+          "startFrame": 2321,
+          "endFrame": 2323
+        },
+        {
+          "w": "la",
+          "startSec": 38.8,
+          "endSec": 38.84,
+          "startFrame": 2328,
+          "endFrame": 2330
+        },
+        {
+          "w": "revista",
+          "startSec": 38.88,
+          "endSec": 39.28,
+          "startFrame": 2333,
+          "endFrame": 2357
+        },
+        {
+          "w": "Noticias.",
+          "startSec": 39.36,
+          "endSec": 40.32,
+          "startFrame": 2362,
+          "endFrame": 2419
+        },
+        {
+          "w": "Un",
+          "startSec": 40.64,
+          "endSec": 40.72,
+          "startFrame": 2438,
+          "endFrame": 2443
+        },
+        {
+          "w": "año",
+          "startSec": 40.76,
+          "endSec": 40.88,
+          "startFrame": 2446,
+          "endFrame": 2453
+        },
+        {
+          "w": "después,",
+          "startSec": 40.96,
+          "endSec": 41.6,
+          "startFrame": 2458,
+          "endFrame": 2496
+        },
+        {
+          "w": "en",
+          "startSec": 41.68,
+          "endSec": 41.76,
+          "startFrame": 2501,
+          "endFrame": 2506
+        },
+        {
+          "w": "enero",
+          "startSec": 41.88,
+          "endSec": 42.08,
+          "startFrame": 2513,
+          "endFrame": 2525
+        },
+        {
+          "w": "de",
+          "startSec": 42.12,
+          "endSec": 42.16,
+          "startFrame": 2527,
+          "endFrame": 2530
+        },
+        {
+          "w": "mil",
+          "startSec": 42.32,
+          "endSec": 42.4,
+          "startFrame": 2539,
+          "endFrame": 2544
+        },
+        {
+          "w": "novecientos",
+          "startSec": 42.44,
+          "endSec": 42.92,
+          "startFrame": 2546,
+          "endFrame": 2575
+        },
+        {
+          "w": "noventa",
+          "startSec": 42.96,
+          "endSec": 43.28,
+          "startFrame": 2578,
+          "endFrame": 2597
+        },
+        {
+          "w": "y",
+          "startSec": 43.32,
+          "endSec": 43.36,
+          "startFrame": 2599,
+          "endFrame": 2602
+        },
+        {
+          "w": "siete,",
+          "startSec": 43.44,
+          "endSec": 44.08,
+          "startFrame": 2606,
+          "endFrame": 2645
+        },
+        {
+          "w": "Cabezas",
+          "startSec": 44.12,
+          "endSec": 44.48,
+          "startFrame": 2647,
+          "endFrame": 2669
+        },
+        {
+          "w": "fue",
+          "startSec": 44.56,
+          "endSec": 44.64,
+          "startFrame": 2674,
+          "endFrame": 2678
+        },
+        {
+          "w": "secuestrado",
+          "startSec": 44.72,
+          "endSec": 45.44,
+          "startFrame": 2683,
+          "endFrame": 2726
+        },
+        {
+          "w": "y",
+          "startSec": 45.52,
+          "endSec": 45.56,
+          "startFrame": 2731,
+          "endFrame": 2734
+        },
+        {
+          "w": "asesinado",
+          "startSec": 45.6,
+          "endSec": 46.24,
+          "startFrame": 2736,
+          "endFrame": 2774
+        },
+        {
+          "w": "en",
+          "startSec": 46.28,
+          "endSec": 46.32,
+          "startFrame": 2777,
+          "endFrame": 2779
+        },
+        {
+          "w": "Pinamar,",
+          "startSec": 46.4,
+          "endSec": 47.28,
+          "startFrame": 2784,
+          "endFrame": 2837
+        },
+        {
+          "w": "un",
+          "startSec": 47.36,
+          "endSec": 47.44,
+          "startFrame": 2842,
+          "endFrame": 2846
+        },
+        {
+          "w": "crimen",
+          "startSec": 47.52,
+          "endSec": 47.76,
+          "startFrame": 2851,
+          "endFrame": 2866
+        },
+        {
+          "w": "que",
+          "startSec": 47.8,
+          "endSec": 47.84,
+          "startFrame": 2868,
+          "endFrame": 2870
+        },
+        {
+          "w": "sacudió",
+          "startSec": 47.92,
+          "endSec": 48.4,
+          "startFrame": 2875,
+          "endFrame": 2904
+        },
+        {
+          "w": "al",
+          "startSec": 48.48,
+          "endSec": 48.56,
+          "startFrame": 2909,
+          "endFrame": 2914
+        },
+        {
+          "w": "país",
+          "startSec": 48.6,
+          "endSec": 48.8,
+          "startFrame": 2916,
+          "endFrame": 2928
+        },
+        {
+          "w": "entero",
+          "startSec": 48.88,
+          "endSec": 49.28,
+          "startFrame": 2933,
+          "endFrame": 2957
+        },
+        {
+          "w": "y",
+          "startSec": 49.52,
+          "endSec": 49.6,
+          "startFrame": 2971,
+          "endFrame": 2976
+        },
+        {
+          "w": "convirtió",
+          "startSec": 49.68,
+          "endSec": 50.08,
+          "startFrame": 2981,
+          "endFrame": 3005
+        },
+        {
+          "w": "su",
+          "startSec": 50.12,
+          "endSec": 50.16,
+          "startFrame": 3007,
+          "endFrame": 3010
+        },
+        {
+          "w": "nombre",
+          "startSec": 50.24,
+          "endSec": 50.48,
+          "startFrame": 3014,
+          "endFrame": 3029
+        },
+        {
+          "w": "en",
+          "startSec": 50.56,
+          "endSec": 50.64,
+          "startFrame": 3034,
+          "endFrame": 3038
+        },
+        {
+          "w": "bandera",
+          "startSec": 50.76,
+          "endSec": 51.04,
+          "startFrame": 3046,
+          "endFrame": 3062
+        },
+        {
+          "w": "de",
+          "startSec": 51.12,
+          "endSec": 51.2,
+          "startFrame": 3067,
+          "endFrame": 3072
+        },
+        {
+          "w": "la",
+          "startSec": 51.24,
+          "endSec": 51.28,
+          "startFrame": 3074,
+          "endFrame": 3077
+        },
+        {
+          "w": "libertad",
+          "startSec": 51.36,
+          "endSec": 51.68,
+          "startFrame": 3082,
+          "endFrame": 3101
+        },
+        {
+          "w": "de",
+          "startSec": 51.76,
+          "endSec": 51.84,
+          "startFrame": 3106,
+          "endFrame": 3110
+        },
+        {
+          "w": "prensa.",
+          "startSec": 51.88,
+          "endSec": 52.56,
+          "startFrame": 3113,
+          "endFrame": 3154
+        },
+        {
+          "w": "Una",
+          "startSec": 52.88,
+          "endSec": 53.12,
+          "startFrame": 3173,
+          "endFrame": 3187
+        },
+        {
+          "w": "sola",
+          "startSec": 53.28,
+          "endSec": 53.52,
+          "startFrame": 3197,
+          "endFrame": 3211
+        },
+        {
+          "w": "foto",
+          "startSec": 53.6,
+          "endSec": 53.92,
+          "startFrame": 3216,
+          "endFrame": 3235
+        },
+        {
+          "w": "que",
+          "startSec": 54.08,
+          "endSec": 54.16,
+          "startFrame": 3245,
+          "endFrame": 3250
+        },
+        {
+          "w": "expuso",
+          "startSec": 54.28,
+          "endSec": 54.56,
+          "startFrame": 3257,
+          "endFrame": 3274
+        },
+        {
+          "w": "el",
+          "startSec": 54.6,
+          "endSec": 54.64,
+          "startFrame": 3276,
+          "endFrame": 3278
+        },
+        {
+          "w": "poder",
+          "startSec": 54.8,
+          "endSec": 55.04,
+          "startFrame": 3288,
+          "endFrame": 3302
+        },
+        {
+          "w": "en",
+          "startSec": 55.08,
+          "endSec": 55.12,
+          "startFrame": 3305,
+          "endFrame": 3307
+        },
+        {
+          "w": "las",
+          "startSec": 55.2,
+          "endSec": 55.28,
+          "startFrame": 3312,
+          "endFrame": 3317
+        },
+        {
+          "w": "sombras",
+          "startSec": 55.36,
+          "endSec": 55.84,
+          "startFrame": 3322,
+          "endFrame": 3350
+        },
+        {
+          "w": "y",
+          "startSec": 56,
+          "endSec": 56.04,
+          "startFrame": 3360,
+          "endFrame": 3362
+        },
+        {
+          "w": "marcó",
+          "startSec": 56.08,
+          "endSec": 56.4,
+          "startFrame": 3365,
+          "endFrame": 3384
+        },
+        {
+          "w": "para",
+          "startSec": 56.52,
+          "endSec": 56.64,
+          "startFrame": 3391,
+          "endFrame": 3398
+        },
+        {
+          "w": "siempre",
+          "startSec": 56.72,
+          "endSec": 57.12,
+          "startFrame": 3403,
+          "endFrame": 3427
+        },
+        {
+          "w": "al",
+          "startSec": 57.2,
+          "endSec": 57.36,
+          "startFrame": 3432,
+          "endFrame": 3442
+        },
+        {
+          "w": "periodismo",
+          "startSec": 57.48,
+          "endSec": 57.84,
+          "startFrame": 3449,
+          "endFrame": 3470
+        },
+        {
+          "w": "argentino.",
+          "startSec": 58,
+          "endSec": 58.4,
+          "startFrame": 3480,
+          "endFrame": 3504
+        },
+        {
+          "w": "¿Recordás",
+          "startSec": 58.96,
+          "endSec": 59.44,
+          "startFrame": 3538,
+          "endFrame": 3566
+        },
+        {
+          "w": "este",
+          "startSec": 59.52,
+          "endSec": 59.6,
+          "startFrame": 3571,
+          "endFrame": 3576
+        },
+        {
+          "w": "caso?",
+          "startSec": 59.68,
+          "endSec": 60.24,
+          "startFrame": 3581,
+          "endFrame": 3614
+        }
+      ]
+    }
+  ]
+}

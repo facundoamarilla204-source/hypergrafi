@@ -1,0 +1,11 @@
+{
+  "name": "cronicas-arg",
+  "displayName": "Crónicas Arg",
+  "description": "Shorts virales de 55-59 s sobre historia, cultura y datos insólitos de Argentina en estilo cartoon 3D con tinta negra, voz, subtítulos y música.",
+  "version": "2026.12.28",
+  "suggestedPrompts": [
+    "Crea un short viral con /cronicas-arg sobre el día que Argentina tuvo cinco presidentes en once días",
+    "Crea un short educativo con /cronicas-arg sobre el argentino que inventó la birome",
+    "Replica un reel o TikTok con /cronicas-arg adaptado a una anécdota histórica de Argentina"
+  ]
+}

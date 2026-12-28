@@ -1,0 +1,1416 @@
+{
+  "totalDurationSec": 88,
+  "totalFrames": 5280,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 88,
+      "startFrame": 0,
+      "endFrame": 5280,
+      "text": "El atentado más brutal de la historia argentina dejó 85 muertos. Pero lo más inquietante no fue solo lo que ocurrió aquella mañana, sino todo lo que pasó después.\nEl 18 de julio de 1994, una explosión destruyó la sede de la AMIA, en el barrio de Once, en Buenos Aires. Murieron 85 personas, más de 300 resultaron heridas y comenzó una investigación judicial clave.\nCon el paso del tiempo, la causa empezó a acumular irregularidades: testimonios cuestionados, pruebas manipuladas y decisiones que pusieron en duda toda la investigación.\nY entonces apareció una pregunta aún más inquietante: ¿alguien intentó desviar la causa desde adentro del propio Estado?\nEn 2004, el primer juicio terminó en escándalo: la Justicia comprobó pruebas fabricadas y pagos a Carlos Telleldín para incriminar falsamente a policías bonaerenses. Todos los acusados fueron absueltos.\nAños después, otro juicio condenó por encubrimiento al exjuez Juan José Galeano y otros responsables. En 2024, la Corte Interamericana responsabilizó al Estado argentino, y en 2025 se habilitó el juicio en ausencia contra diez acusados.\nMás de tres décadas después, 85 víctimas siguen esperando justicia. Porque no solo faltan respuestas sobre quién cometió el atentado, sino sobre quiénes impidieron conocer toda la verdad.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "atentado",
+          "startSec": 0.16,
+          "endSec": 0.507,
+          "startFrame": 10,
+          "endFrame": 30
+        },
+        {
+          "w": "más",
+          "startSec": 0.56,
+          "endSec": 0.92,
+          "startFrame": 34,
+          "endFrame": 55
+        },
+        {
+          "w": "brutal",
+          "startSec": 0.96,
+          "endSec": 1.44,
+          "startFrame": 58,
+          "endFrame": 86
+        },
+        {
+          "w": "de",
+          "startSec": 1.48,
+          "endSec": 1.52,
+          "startFrame": 89,
+          "endFrame": 91
+        },
+        {
+          "w": "la",
+          "startSec": 1.56,
+          "endSec": 1.6,
+          "startFrame": 94,
+          "endFrame": 96
+        },
+        {
+          "w": "historia",
+          "startSec": 1.72,
+          "endSec": 1.92,
+          "startFrame": 103,
+          "endFrame": 115
+        },
+        {
+          "w": "argentina",
+          "startSec": 2,
+          "endSec": 2.56,
+          "startFrame": 120,
+          "endFrame": 154
+        },
+        {
+          "w": "dejó",
+          "startSec": 2.72,
+          "endSec": 3.12,
+          "startFrame": 163,
+          "endFrame": 187
+        },
+        {
+          "w": "85",
+          "startSec": 3.24,
+          "endSec": 3.6,
+          "startFrame": 194,
+          "endFrame": 216
+        },
+        {
+          "w": "muertos.",
+          "startSec": 3.72,
+          "endSec": 5.08,
+          "startFrame": 223,
+          "endFrame": 305
+        },
+        {
+          "w": "Pero",
+          "startSec": 5.36,
+          "endSec": 5.52,
+          "startFrame": 322,
+          "endFrame": 331
+        },
+        {
+          "w": "lo",
+          "startSec": 5.56,
+          "endSec": 5.6,
+          "startFrame": 334,
+          "endFrame": 336
+        },
+        {
+          "w": "más",
+          "startSec": 5.68,
+          "endSec": 5.76,
+          "startFrame": 341,
+          "endFrame": 346
+        },
+        {
+          "w": "inquietante",
+          "startSec": 5.84,
+          "endSec": 6.48,
+          "startFrame": 350,
+          "endFrame": 389
+        },
+        {
+          "w": "no",
+          "startSec": 6.64,
+          "endSec": 6.8,
+          "startFrame": 398,
+          "endFrame": 408
+        },
+        {
+          "w": "fue",
+          "startSec": 6.88,
+          "endSec": 7.04,
+          "startFrame": 413,
+          "endFrame": 422
+        },
+        {
+          "w": "solo",
+          "startSec": 7.12,
+          "endSec": 7.36,
+          "startFrame": 427,
+          "endFrame": 442
+        },
+        {
+          "w": "lo",
+          "startSec": 7.4,
+          "endSec": 7.44,
+          "startFrame": 444,
+          "endFrame": 446
+        },
+        {
+          "w": "que",
+          "startSec": 7.48,
+          "endSec": 7.52,
+          "startFrame": 449,
+          "endFrame": 451
+        },
+        {
+          "w": "ocurrió",
+          "startSec": 7.6,
+          "endSec": 7.92,
+          "startFrame": 456,
+          "endFrame": 475
+        },
+        {
+          "w": "aquella",
+          "startSec": 8,
+          "endSec": 8.24,
+          "startFrame": 480,
+          "endFrame": 494
+        },
+        {
+          "w": "mañana,",
+          "startSec": 8.32,
+          "endSec": 9.12,
+          "startFrame": 499,
+          "endFrame": 547
+        },
+        {
+          "w": "sino",
+          "startSec": 9.16,
+          "endSec": 9.44,
+          "startFrame": 550,
+          "endFrame": 566
+        },
+        {
+          "w": "todo",
+          "startSec": 9.6,
+          "endSec": 9.92,
+          "startFrame": 576,
+          "endFrame": 595
+        },
+        {
+          "w": "lo",
+          "startSec": 9.96,
+          "endSec": 10,
+          "startFrame": 598,
+          "endFrame": 600
+        },
+        {
+          "w": "que",
+          "startSec": 10.08,
+          "endSec": 10.16,
+          "startFrame": 605,
+          "endFrame": 610
+        },
+        {
+          "w": "pasó",
+          "startSec": 10.28,
+          "endSec": 10.48,
+          "startFrame": 617,
+          "endFrame": 629
+        },
+        {
+          "w": "después.",
+          "startSec": 10.6,
+          "endSec": 11.52,
+          "startFrame": 636,
+          "endFrame": 691
+        },
+        {
+          "w": "El",
+          "startSec": 12,
+          "endSec": 12.16,
+          "startFrame": 720,
+          "endFrame": 730
+        },
+        {
+          "w": "18",
+          "startSec": 12.24,
+          "endSec": 12.56,
+          "startFrame": 734,
+          "endFrame": 754
+        },
+        {
+          "w": "de",
+          "startSec": 12.64,
+          "endSec": 12.72,
+          "startFrame": 758,
+          "endFrame": 763
+        },
+        {
+          "w": "julio",
+          "startSec": 12.8,
+          "endSec": 13.04,
+          "startFrame": 768,
+          "endFrame": 782
+        },
+        {
+          "w": "de",
+          "startSec": 13.12,
+          "endSec": 13.2,
+          "startFrame": 787,
+          "endFrame": 792
+        },
+        {
+          "w": "1994,",
+          "startSec": 13.28,
+          "endSec": 15.04,
+          "startFrame": 797,
+          "endFrame": 902
+        },
+        {
+          "w": "una",
+          "startSec": 15.08,
+          "endSec": 15.12,
+          "startFrame": 905,
+          "endFrame": 907
+        },
+        {
+          "w": "explosión",
+          "startSec": 15.2,
+          "endSec": 15.68,
+          "startFrame": 912,
+          "endFrame": 941
+        },
+        {
+          "w": "destruyó",
+          "startSec": 15.76,
+          "endSec": 16.12,
+          "startFrame": 946,
+          "endFrame": 967
+        },
+        {
+          "w": "la",
+          "startSec": 16.16,
+          "endSec": 16.24,
+          "startFrame": 970,
+          "endFrame": 974
+        },
+        {
+          "w": "sede",
+          "startSec": 16.32,
+          "endSec": 16.56,
+          "startFrame": 979,
+          "endFrame": 994
+        },
+        {
+          "w": "de",
+          "startSec": 16.64,
+          "endSec": 16.72,
+          "startFrame": 998,
+          "endFrame": 1003
+        },
+        {
+          "w": "la",
+          "startSec": 16.76,
+          "endSec": 16.8,
+          "startFrame": 1006,
+          "endFrame": 1008
+        },
+        {
+          "w": "AMIA,",
+          "startSec": 16.96,
+          "endSec": 17.52,
+          "startFrame": 1018,
+          "endFrame": 1051
+        },
+        {
+          "w": "en",
+          "startSec": 17.56,
+          "endSec": 17.6,
+          "startFrame": 1054,
+          "endFrame": 1056
+        },
+        {
+          "w": "el",
+          "startSec": 17.68,
+          "endSec": 17.72,
+          "startFrame": 1061,
+          "endFrame": 1063
+        },
+        {
+          "w": "barrio",
+          "startSec": 17.76,
+          "endSec": 18,
+          "startFrame": 1066,
+          "endFrame": 1080
+        },
+        {
+          "w": "de",
+          "startSec": 18.04,
+          "endSec": 18.08,
+          "startFrame": 1082,
+          "endFrame": 1085
+        },
+        {
+          "w": "Once,",
+          "startSec": 18.16,
+          "endSec": 18.56,
+          "startFrame": 1090,
+          "endFrame": 1114
+        },
+        {
+          "w": "en",
+          "startSec": 18.6,
+          "endSec": 18.64,
+          "startFrame": 1116,
+          "endFrame": 1118
+        },
+        {
+          "w": "Buenos",
+          "startSec": 18.72,
+          "endSec": 18.96,
+          "startFrame": 1123,
+          "endFrame": 1138
+        },
+        {
+          "w": "Aires.",
+          "startSec": 19,
+          "endSec": 19.64,
+          "startFrame": 1140,
+          "endFrame": 1178
+        },
+        {
+          "w": "Murieron",
+          "startSec": 19.92,
+          "endSec": 20.4,
+          "startFrame": 1195,
+          "endFrame": 1224
+        },
+        {
+          "w": "85",
+          "startSec": 20.52,
+          "endSec": 20.8,
+          "startFrame": 1231,
+          "endFrame": 1248
+        },
+        {
+          "w": "personas,",
+          "startSec": 20.88,
+          "endSec": 22.24,
+          "startFrame": 1253,
+          "endFrame": 1334
+        },
+        {
+          "w": "más",
+          "startSec": 22.28,
+          "endSec": 22.4,
+          "startFrame": 1337,
+          "endFrame": 1344
+        },
+        {
+          "w": "de",
+          "startSec": 22.48,
+          "endSec": 22.56,
+          "startFrame": 1349,
+          "endFrame": 1354
+        },
+        {
+          "w": "300",
+          "startSec": 22.68,
+          "endSec": 23.12,
+          "startFrame": 1361,
+          "endFrame": 1387
+        },
+        {
+          "w": "resultaron",
+          "startSec": 23.2,
+          "endSec": 23.68,
+          "startFrame": 1392,
+          "endFrame": 1421
+        },
+        {
+          "w": "heridas",
+          "startSec": 23.76,
+          "endSec": 24.16,
+          "startFrame": 1426,
+          "endFrame": 1450
+        },
+        {
+          "w": "y",
+          "startSec": 24.32,
+          "endSec": 24.4,
+          "startFrame": 1459,
+          "endFrame": 1464
+        },
+        {
+          "w": "comenzó",
+          "startSec": 24.48,
+          "endSec": 24.76,
+          "startFrame": 1469,
+          "endFrame": 1486
+        },
+        {
+          "w": "una",
+          "startSec": 24.8,
+          "endSec": 24.88,
+          "startFrame": 1488,
+          "endFrame": 1493
+        },
+        {
+          "w": "investigación",
+          "startSec": 25,
+          "endSec": 25.52,
+          "startFrame": 1500,
+          "endFrame": 1531
+        },
+        {
+          "w": "judicial",
+          "startSec": 25.6,
+          "endSec": 26.08,
+          "startFrame": 1536,
+          "endFrame": 1565
+        },
+        {
+          "w": "clave.",
+          "startSec": 26.32,
+          "endSec": 26.72,
+          "startFrame": 1579,
+          "endFrame": 1603
+        },
+        {
+          "w": "Con",
+          "startSec": 27.36,
+          "endSec": 27.44,
+          "startFrame": 1642,
+          "endFrame": 1646
+        },
+        {
+          "w": "el",
+          "startSec": 27.48,
+          "endSec": 27.52,
+          "startFrame": 1649,
+          "endFrame": 1651
+        },
+        {
+          "w": "paso",
+          "startSec": 27.6,
+          "endSec": 27.76,
+          "startFrame": 1656,
+          "endFrame": 1666
+        },
+        {
+          "w": "del",
+          "startSec": 27.84,
+          "endSec": 27.92,
+          "startFrame": 1670,
+          "endFrame": 1675
+        },
+        {
+          "w": "tiempo,",
+          "startSec": 28,
+          "endSec": 28.56,
+          "startFrame": 1680,
+          "endFrame": 1714
+        },
+        {
+          "w": "la",
+          "startSec": 28.6,
+          "endSec": 28.64,
+          "startFrame": 1716,
+          "endFrame": 1718
+        },
+        {
+          "w": "causa",
+          "startSec": 28.8,
+          "endSec": 29.04,
+          "startFrame": 1728,
+          "endFrame": 1742
+        },
+        {
+          "w": "empezó",
+          "startSec": 29.08,
+          "endSec": 29.307,
+          "startFrame": 1745,
+          "endFrame": 1758
+        },
+        {
+          "w": "a",
+          "startSec": 29.333,
+          "endSec": 29.36,
+          "startFrame": 1760,
+          "endFrame": 1762
+        },
+        {
+          "w": "acumular",
+          "startSec": 29.4,
+          "endSec": 29.84,
+          "startFrame": 1764,
+          "endFrame": 1790
+        },
+        {
+          "w": "irregularidades:",
+          "startSec": 29.88,
+          "endSec": 31.12,
+          "startFrame": 1793,
+          "endFrame": 1867
+        },
+        {
+          "w": "testimonios",
+          "startSec": 31.24,
+          "endSec": 31.68,
+          "startFrame": 1874,
+          "endFrame": 1901
+        },
+        {
+          "w": "cuestionados,",
+          "startSec": 31.72,
+          "endSec": 32.64,
+          "startFrame": 1903,
+          "endFrame": 1958
+        },
+        {
+          "w": "pruebas",
+          "startSec": 32.68,
+          "endSec": 32.96,
+          "startFrame": 1961,
+          "endFrame": 1978
+        },
+        {
+          "w": "manipuladas",
+          "startSec": 33.04,
+          "endSec": 33.68,
+          "startFrame": 1982,
+          "endFrame": 2021
+        },
+        {
+          "w": "y",
+          "startSec": 34,
+          "endSec": 34.04,
+          "startFrame": 2040,
+          "endFrame": 2042
+        },
+        {
+          "w": "decisiones",
+          "startSec": 34.08,
+          "endSec": 34.52,
+          "startFrame": 2045,
+          "endFrame": 2071
+        },
+        {
+          "w": "que",
+          "startSec": 34.56,
+          "endSec": 34.64,
+          "startFrame": 2074,
+          "endFrame": 2078
+        },
+        {
+          "w": "pusieron",
+          "startSec": 34.72,
+          "endSec": 35.04,
+          "startFrame": 2083,
+          "endFrame": 2102
+        },
+        {
+          "w": "en",
+          "startSec": 35.12,
+          "endSec": 35.2,
+          "startFrame": 2107,
+          "endFrame": 2112
+        },
+        {
+          "w": "duda",
+          "startSec": 35.24,
+          "endSec": 35.44,
+          "startFrame": 2114,
+          "endFrame": 2126
+        },
+        {
+          "w": "toda",
+          "startSec": 35.68,
+          "endSec": 35.92,
+          "startFrame": 2141,
+          "endFrame": 2155
+        },
+        {
+          "w": "la",
+          "startSec": 35.96,
+          "endSec": 36,
+          "startFrame": 2158,
+          "endFrame": 2160
+        },
+        {
+          "w": "investigación.",
+          "startSec": 36.16,
+          "endSec": 36.8,
+          "startFrame": 2170,
+          "endFrame": 2208
+        },
+        {
+          "w": "Y",
+          "startSec": 37.44,
+          "endSec": 37.52,
+          "startFrame": 2246,
+          "endFrame": 2251
+        },
+        {
+          "w": "entonces",
+          "startSec": 37.64,
+          "endSec": 38.16,
+          "startFrame": 2258,
+          "endFrame": 2290
+        },
+        {
+          "w": "apareció",
+          "startSec": 38.24,
+          "endSec": 38.64,
+          "startFrame": 2294,
+          "endFrame": 2318
+        },
+        {
+          "w": "una",
+          "startSec": 38.72,
+          "endSec": 38.8,
+          "startFrame": 2323,
+          "endFrame": 2328
+        },
+        {
+          "w": "pregunta",
+          "startSec": 38.88,
+          "endSec": 39.28,
+          "startFrame": 2333,
+          "endFrame": 2357
+        },
+        {
+          "w": "aún",
+          "startSec": 39.44,
+          "endSec": 39.84,
+          "startFrame": 2366,
+          "endFrame": 2390
+        },
+        {
+          "w": "más",
+          "startSec": 39.92,
+          "endSec": 40.08,
+          "startFrame": 2395,
+          "endFrame": 2405
+        },
+        {
+          "w": "inquietante:",
+          "startSec": 40.16,
+          "endSec": 41.36,
+          "startFrame": 2410,
+          "endFrame": 2482
+        },
+        {
+          "w": "¿alguien",
+          "startSec": 41.4,
+          "endSec": 41.68,
+          "startFrame": 2484,
+          "endFrame": 2501
+        },
+        {
+          "w": "intentó",
+          "startSec": 41.76,
+          "endSec": 42.16,
+          "startFrame": 2506,
+          "endFrame": 2530
+        },
+        {
+          "w": "desviar",
+          "startSec": 42.28,
+          "endSec": 42.64,
+          "startFrame": 2537,
+          "endFrame": 2558
+        },
+        {
+          "w": "la",
+          "startSec": 42.68,
+          "endSec": 42.72,
+          "startFrame": 2561,
+          "endFrame": 2563
+        },
+        {
+          "w": "causa",
+          "startSec": 42.88,
+          "endSec": 43.2,
+          "startFrame": 2573,
+          "endFrame": 2592
+        },
+        {
+          "w": "desde",
+          "startSec": 43.32,
+          "endSec": 43.48,
+          "startFrame": 2599,
+          "endFrame": 2609
+        },
+        {
+          "w": "adentro",
+          "startSec": 43.52,
+          "endSec": 43.92,
+          "startFrame": 2611,
+          "endFrame": 2635
+        },
+        {
+          "w": "del",
+          "startSec": 44,
+          "endSec": 44.08,
+          "startFrame": 2640,
+          "endFrame": 2645
+        },
+        {
+          "w": "propio",
+          "startSec": 44.16,
+          "endSec": 44.4,
+          "startFrame": 2650,
+          "endFrame": 2664
+        },
+        {
+          "w": "Estado?",
+          "startSec": 44.6,
+          "endSec": 45.28,
+          "startFrame": 2676,
+          "endFrame": 2717
+        },
+        {
+          "w": "En",
+          "startSec": 45.76,
+          "endSec": 45.84,
+          "startFrame": 2746,
+          "endFrame": 2750
+        },
+        {
+          "w": "2004,",
+          "startSec": 45.92,
+          "endSec": 46.8,
+          "startFrame": 2755,
+          "endFrame": 2808
+        },
+        {
+          "w": "el",
+          "startSec": 46.88,
+          "endSec": 46.96,
+          "startFrame": 2813,
+          "endFrame": 2818
+        },
+        {
+          "w": "primer",
+          "startSec": 47.12,
+          "endSec": 47.28,
+          "startFrame": 2827,
+          "endFrame": 2837
+        },
+        {
+          "w": "juicio",
+          "startSec": 47.36,
+          "endSec": 47.68,
+          "startFrame": 2842,
+          "endFrame": 2861
+        },
+        {
+          "w": "terminó",
+          "startSec": 47.76,
+          "endSec": 48.08,
+          "startFrame": 2866,
+          "endFrame": 2885
+        },
+        {
+          "w": "en",
+          "startSec": 48.12,
+          "endSec": 48.16,
+          "startFrame": 2887,
+          "endFrame": 2890
+        },
+        {
+          "w": "escándalo:",
+          "startSec": 48.24,
+          "endSec": 49.2,
+          "startFrame": 2894,
+          "endFrame": 2952
+        },
+        {
+          "w": "la",
+          "startSec": 49.28,
+          "endSec": 49.36,
+          "startFrame": 2957,
+          "endFrame": 2962
+        },
+        {
+          "w": "Justicia",
+          "startSec": 49.48,
+          "endSec": 49.76,
+          "startFrame": 2969,
+          "endFrame": 2986
+        },
+        {
+          "w": "comprobó",
+          "startSec": 49.84,
+          "endSec": 50.24,
+          "startFrame": 2990,
+          "endFrame": 3014
+        },
+        {
+          "w": "pruebas",
+          "startSec": 50.32,
+          "endSec": 50.56,
+          "startFrame": 3019,
+          "endFrame": 3034
+        },
+        {
+          "w": "fabricadas",
+          "startSec": 50.64,
+          "endSec": 51.28,
+          "startFrame": 3038,
+          "endFrame": 3077
+        },
+        {
+          "w": "y",
+          "startSec": 51.36,
+          "endSec": 51.44,
+          "startFrame": 3082,
+          "endFrame": 3086
+        },
+        {
+          "w": "pagos",
+          "startSec": 51.6,
+          "endSec": 51.84,
+          "startFrame": 3096,
+          "endFrame": 3110
+        },
+        {
+          "w": "a",
+          "startSec": 51.92,
+          "endSec": 52,
+          "startFrame": 3115,
+          "endFrame": 3120
+        },
+        {
+          "w": "Carlos",
+          "startSec": 52.08,
+          "endSec": 52.32,
+          "startFrame": 3125,
+          "endFrame": 3139
+        },
+        {
+          "w": "Telleldín",
+          "startSec": 52.4,
+          "endSec": 52.96,
+          "startFrame": 3144,
+          "endFrame": 3178
+        },
+        {
+          "w": "para",
+          "startSec": 53.04,
+          "endSec": 53.12,
+          "startFrame": 3182,
+          "endFrame": 3187
+        },
+        {
+          "w": "incriminar",
+          "startSec": 53.2,
+          "endSec": 53.6,
+          "startFrame": 3192,
+          "endFrame": 3216
+        },
+        {
+          "w": "falsamente",
+          "startSec": 53.76,
+          "endSec": 54.4,
+          "startFrame": 3226,
+          "endFrame": 3264
+        },
+        {
+          "w": "a",
+          "startSec": 54.44,
+          "endSec": 54.48,
+          "startFrame": 3266,
+          "endFrame": 3269
+        },
+        {
+          "w": "policías",
+          "startSec": 54.587,
+          "endSec": 54.88,
+          "startFrame": 3275,
+          "endFrame": 3293
+        },
+        {
+          "w": "bonaerenses.",
+          "startSec": 54.96,
+          "endSec": 55.96,
+          "startFrame": 3298,
+          "endFrame": 3358
+        },
+        {
+          "w": "Todos",
+          "startSec": 56.24,
+          "endSec": 56.48,
+          "startFrame": 3374,
+          "endFrame": 3389
+        },
+        {
+          "w": "los",
+          "startSec": 56.56,
+          "endSec": 56.64,
+          "startFrame": 3394,
+          "endFrame": 3398
+        },
+        {
+          "w": "acusados",
+          "startSec": 56.72,
+          "endSec": 57.2,
+          "startFrame": 3403,
+          "endFrame": 3432
+        },
+        {
+          "w": "fueron",
+          "startSec": 57.36,
+          "endSec": 57.6,
+          "startFrame": 3442,
+          "endFrame": 3456
+        },
+        {
+          "w": "absueltos.",
+          "startSec": 57.68,
+          "endSec": 58.32,
+          "startFrame": 3461,
+          "endFrame": 3499
+        },
+        {
+          "w": "Años",
+          "startSec": 59.12,
+          "endSec": 59.36,
+          "startFrame": 3547,
+          "endFrame": 3562
+        },
+        {
+          "w": "después,",
+          "startSec": 59.48,
+          "endSec": 60.08,
+          "startFrame": 3569,
+          "endFrame": 3605
+        },
+        {
+          "w": "otro",
+          "startSec": 60.16,
+          "endSec": 60.32,
+          "startFrame": 3610,
+          "endFrame": 3619
+        },
+        {
+          "w": "juicio",
+          "startSec": 60.4,
+          "endSec": 60.72,
+          "startFrame": 3624,
+          "endFrame": 3643
+        },
+        {
+          "w": "condenó",
+          "startSec": 60.8,
+          "endSec": 61.12,
+          "startFrame": 3648,
+          "endFrame": 3667
+        },
+        {
+          "w": "por",
+          "startSec": 61.2,
+          "endSec": 61.28,
+          "startFrame": 3672,
+          "endFrame": 3677
+        },
+        {
+          "w": "encubrimiento",
+          "startSec": 61.36,
+          "endSec": 62,
+          "startFrame": 3682,
+          "endFrame": 3720
+        },
+        {
+          "w": "al",
+          "startSec": 62.16,
+          "endSec": 62.24,
+          "startFrame": 3730,
+          "endFrame": 3734
+        },
+        {
+          "w": "exjuez",
+          "startSec": 62.36,
+          "endSec": 62.72,
+          "startFrame": 3742,
+          "endFrame": 3763
+        },
+        {
+          "w": "Juan",
+          "startSec": 62.8,
+          "endSec": 62.96,
+          "startFrame": 3768,
+          "endFrame": 3778
+        },
+        {
+          "w": "José",
+          "startSec": 63.04,
+          "endSec": 63.28,
+          "startFrame": 3782,
+          "endFrame": 3797
+        },
+        {
+          "w": "Galeano",
+          "startSec": 63.36,
+          "endSec": 63.76,
+          "startFrame": 3802,
+          "endFrame": 3826
+        },
+        {
+          "w": "y",
+          "startSec": 63.92,
+          "endSec": 63.96,
+          "startFrame": 3835,
+          "endFrame": 3838
+        },
+        {
+          "w": "otros",
+          "startSec": 64,
+          "endSec": 64.24,
+          "startFrame": 3840,
+          "endFrame": 3854
+        },
+        {
+          "w": "responsables.",
+          "startSec": 64.32,
+          "endSec": 65.36,
+          "startFrame": 3859,
+          "endFrame": 3922
+        },
+        {
+          "w": "En",
+          "startSec": 65.68,
+          "endSec": 65.72,
+          "startFrame": 3941,
+          "endFrame": 3943
+        },
+        {
+          "w": "2024,",
+          "startSec": 65.76,
+          "endSec": 66.8,
+          "startFrame": 3946,
+          "endFrame": 4008
+        },
+        {
+          "w": "la",
+          "startSec": 66.84,
+          "endSec": 66.88,
+          "startFrame": 4010,
+          "endFrame": 4013
+        },
+        {
+          "w": "Corte",
+          "startSec": 67.04,
+          "endSec": 67.2,
+          "startFrame": 4022,
+          "endFrame": 4032
+        },
+        {
+          "w": "Interamericana",
+          "startSec": 67.28,
+          "endSec": 68,
+          "startFrame": 4037,
+          "endFrame": 4080
+        },
+        {
+          "w": "responsabilizó",
+          "startSec": 68.2,
+          "endSec": 68.8,
+          "startFrame": 4092,
+          "endFrame": 4128
+        },
+        {
+          "w": "al",
+          "startSec": 68.88,
+          "endSec": 68.96,
+          "startFrame": 4133,
+          "endFrame": 4138
+        },
+        {
+          "w": "Estado",
+          "startSec": 69.12,
+          "endSec": 69.28,
+          "startFrame": 4147,
+          "endFrame": 4157
+        },
+        {
+          "w": "argentino,",
+          "startSec": 69.48,
+          "endSec": 70.24,
+          "startFrame": 4169,
+          "endFrame": 4214
+        },
+        {
+          "w": "y",
+          "startSec": 70.28,
+          "endSec": 70.32,
+          "startFrame": 4217,
+          "endFrame": 4219
+        },
+        {
+          "w": "en",
+          "startSec": 70.36,
+          "endSec": 70.4,
+          "startFrame": 4222,
+          "endFrame": 4224
+        },
+        {
+          "w": "2025",
+          "startSec": 70.48,
+          "endSec": 70.68,
+          "startFrame": 4229,
+          "endFrame": 4241
+        },
+        {
+          "w": "se",
+          "startSec": 70.72,
+          "endSec": 71.6,
+          "startFrame": 4243,
+          "endFrame": 4296
+        },
+        {
+          "w": "habilitó",
+          "startSec": 71.64,
+          "endSec": 72,
+          "startFrame": 4298,
+          "endFrame": 4320
+        },
+        {
+          "w": "el",
+          "startSec": 72.04,
+          "endSec": 72.08,
+          "startFrame": 4322,
+          "endFrame": 4325
+        },
+        {
+          "w": "juicio",
+          "startSec": 72.16,
+          "endSec": 72.4,
+          "startFrame": 4330,
+          "endFrame": 4344
+        },
+        {
+          "w": "en",
+          "startSec": 72.44,
+          "endSec": 72.48,
+          "startFrame": 4346,
+          "endFrame": 4349
+        },
+        {
+          "w": "ausencia",
+          "startSec": 72.6,
+          "endSec": 73.04,
+          "startFrame": 4356,
+          "endFrame": 4382
+        },
+        {
+          "w": "contra",
+          "startSec": 73.12,
+          "endSec": 73.36,
+          "startFrame": 4387,
+          "endFrame": 4402
+        },
+        {
+          "w": "diez",
+          "startSec": 73.44,
+          "endSec": 73.68,
+          "startFrame": 4406,
+          "endFrame": 4421
+        },
+        {
+          "w": "acusados.",
+          "startSec": 73.76,
+          "endSec": 74.8,
+          "startFrame": 4426,
+          "endFrame": 4488
+        },
+        {
+          "w": "Más",
+          "startSec": 75.2,
+          "endSec": 75.36,
+          "startFrame": 4512,
+          "endFrame": 4522
+        },
+        {
+          "w": "de",
+          "startSec": 75.4,
+          "endSec": 75.44,
+          "startFrame": 4524,
+          "endFrame": 4526
+        },
+        {
+          "w": "tres",
+          "startSec": 75.6,
+          "endSec": 75.84,
+          "startFrame": 4536,
+          "endFrame": 4550
+        },
+        {
+          "w": "décadas",
+          "startSec": 75.92,
+          "endSec": 76.32,
+          "startFrame": 4555,
+          "endFrame": 4579
+        },
+        {
+          "w": "después,",
+          "startSec": 76.44,
+          "endSec": 77.12,
+          "startFrame": 4586,
+          "endFrame": 4627
+        },
+        {
+          "w": "85",
+          "startSec": 77.2,
+          "endSec": 78,
+          "startFrame": 4632,
+          "endFrame": 4680
+        },
+        {
+          "w": "víctimas",
+          "startSec": 78.16,
+          "endSec": 78.64,
+          "startFrame": 4690,
+          "endFrame": 4718
+        },
+        {
+          "w": "siguen",
+          "startSec": 78.8,
+          "endSec": 79.12,
+          "startFrame": 4728,
+          "endFrame": 4747
+        },
+        {
+          "w": "esperando",
+          "startSec": 79.24,
+          "endSec": 79.52,
+          "startFrame": 4754,
+          "endFrame": 4771
+        },
+        {
+          "w": "justicia.",
+          "startSec": 79.6,
+          "endSec": 80.16,
+          "startFrame": 4776,
+          "endFrame": 4810
+        },
+        {
+          "w": "Porque",
+          "startSec": 80.8,
+          "endSec": 81.04,
+          "startFrame": 4848,
+          "endFrame": 4862
+        },
+        {
+          "w": "no",
+          "startSec": 81.28,
+          "endSec": 81.36,
+          "startFrame": 4877,
+          "endFrame": 4882
+        },
+        {
+          "w": "solo",
+          "startSec": 81.44,
+          "endSec": 81.6,
+          "startFrame": 4886,
+          "endFrame": 4896
+        },
+        {
+          "w": "faltan",
+          "startSec": 81.68,
+          "endSec": 81.92,
+          "startFrame": 4901,
+          "endFrame": 4915
+        },
+        {
+          "w": "respuestas",
+          "startSec": 82,
+          "endSec": 82.48,
+          "startFrame": 4920,
+          "endFrame": 4949
+        },
+        {
+          "w": "sobre",
+          "startSec": 82.56,
+          "endSec": 82.8,
+          "startFrame": 4954,
+          "endFrame": 4968
+        },
+        {
+          "w": "quién",
+          "startSec": 82.96,
+          "endSec": 83.2,
+          "startFrame": 4978,
+          "endFrame": 4992
+        },
+        {
+          "w": "cometió",
+          "startSec": 83.28,
+          "endSec": 83.56,
+          "startFrame": 4997,
+          "endFrame": 5014
+        },
+        {
+          "w": "el",
+          "startSec": 83.6,
+          "endSec": 83.64,
+          "startFrame": 5016,
+          "endFrame": 5018
+        },
+        {
+          "w": "atentado,",
+          "startSec": 83.68,
+          "endSec": 84.56,
+          "startFrame": 5021,
+          "endFrame": 5074
+        },
+        {
+          "w": "sino",
+          "startSec": 84.64,
+          "endSec": 84.8,
+          "startFrame": 5078,
+          "endFrame": 5088
+        },
+        {
+          "w": "sobre",
+          "startSec": 84.88,
+          "endSec": 85.12,
+          "startFrame": 5093,
+          "endFrame": 5107
+        },
+        {
+          "w": "quiénes",
+          "startSec": 85.28,
+          "endSec": 85.68,
+          "startFrame": 5117,
+          "endFrame": 5141
+        },
+        {
+          "w": "impidieron",
+          "startSec": 85.8,
+          "endSec": 86.24,
+          "startFrame": 5148,
+          "endFrame": 5174
+        },
+        {
+          "w": "conocer",
+          "startSec": 86.32,
+          "endSec": 86.72,
+          "startFrame": 5179,
+          "endFrame": 5203
+        },
+        {
+          "w": "toda",
+          "startSec": 86.96,
+          "endSec": 87.2,
+          "startFrame": 5218,
+          "endFrame": 5232
+        },
+        {
+          "w": "la",
+          "startSec": 87.28,
+          "endSec": 87.32,
+          "startFrame": 5237,
+          "endFrame": 5239
+        },
+        {
+          "w": "verdad.",
+          "startSec": 87.36,
+          "endSec": 88,
+          "startFrame": 5242,
+          "endFrame": 5280
+        }
+      ]
+    }
+  ]
+}

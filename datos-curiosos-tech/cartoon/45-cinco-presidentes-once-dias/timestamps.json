@@ -1,0 +1,1213 @@
+{
+  "totalDurationSec": 63.52,
+  "totalFrames": 3811,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 63.52,
+      "startFrame": 0,
+      "endFrame": 3811,
+      "text": "¿Cómo puede un país tener cinco presidentes en once días, sin un solo golpe de Estado?\nOcurrió en Argentina, en diciembre de dos mil uno, en plena crisis económica y política.\nEl veinte de diciembre, Fernando de la Rúa renunció y dejó la Casa Rosada en helicóptero.\nComo su vicepresidente ya había renunciado un año antes, no había sucesor directo.\nAl día siguiente asumió Ramón Puerta, presidente del Senado, solo para convocar al Congreso. Duró cuarenta y ocho horas.\nEl veintitrés de diciembre, la Asamblea eligió a Adolfo Rodríguez Saá. Declaró el default, pero perdió apoyo político y renunció siete días después.\nSin Puerta en el Senado, el treinta de diciembre asumió de urgencia el titular de Diputados, Eduardo Camaño, que gobernó solo dos días.\nRecién el primero de enero el Congreso eligió a Eduardo Duhalde, el quinto mandatario en once días.\nTodo ocurrió por la Ley de Acefalía, que hace saltar el mando por el Congreso cuando faltan presidente y vicepresidente.\nOnce días que pusieron al límite las instituciones argentinas.",
+      "words": [
+        {
+          "w": "¿Cómo",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "puede",
+          "startSec": 0.32,
+          "endSec": 0.48,
+          "startFrame": 19,
+          "endFrame": 29
+        },
+        {
+          "w": "un",
+          "startSec": 0.56,
+          "endSec": 0.64,
+          "startFrame": 34,
+          "endFrame": 38
+        },
+        {
+          "w": "país",
+          "startSec": 0.72,
+          "endSec": 0.96,
+          "startFrame": 43,
+          "endFrame": 58
+        },
+        {
+          "w": "tener",
+          "startSec": 1.16,
+          "endSec": 1.36,
+          "startFrame": 70,
+          "endFrame": 82
+        },
+        {
+          "w": "cinco",
+          "startSec": 1.44,
+          "endSec": 1.68,
+          "startFrame": 86,
+          "endFrame": 101
+        },
+        {
+          "w": "presidentes",
+          "startSec": 1.76,
+          "endSec": 2.32,
+          "startFrame": 106,
+          "endFrame": 139
+        },
+        {
+          "w": "en",
+          "startSec": 2.4,
+          "endSec": 2.56,
+          "startFrame": 144,
+          "endFrame": 154
+        },
+        {
+          "w": "once",
+          "startSec": 2.72,
+          "endSec": 2.88,
+          "startFrame": 163,
+          "endFrame": 173
+        },
+        {
+          "w": "días,",
+          "startSec": 2.96,
+          "endSec": 3.52,
+          "startFrame": 178,
+          "endFrame": 211
+        },
+        {
+          "w": "sin",
+          "startSec": 3.64,
+          "endSec": 3.76,
+          "startFrame": 218,
+          "endFrame": 226
+        },
+        {
+          "w": "un",
+          "startSec": 3.88,
+          "endSec": 4,
+          "startFrame": 233,
+          "endFrame": 240
+        },
+        {
+          "w": "solo",
+          "startSec": 4.04,
+          "endSec": 4.24,
+          "startFrame": 242,
+          "endFrame": 254
+        },
+        {
+          "w": "golpe",
+          "startSec": 4.32,
+          "endSec": 4.56,
+          "startFrame": 259,
+          "endFrame": 274
+        },
+        {
+          "w": "de",
+          "startSec": 4.6,
+          "endSec": 4.64,
+          "startFrame": 276,
+          "endFrame": 278
+        },
+        {
+          "w": "Estado?",
+          "startSec": 4.72,
+          "endSec": 5.52,
+          "startFrame": 283,
+          "endFrame": 331
+        },
+        {
+          "w": "Ocurrió",
+          "startSec": 5.6,
+          "endSec": 5.92,
+          "startFrame": 336,
+          "endFrame": 355
+        },
+        {
+          "w": "en",
+          "startSec": 5.96,
+          "endSec": 6,
+          "startFrame": 358,
+          "endFrame": 360
+        },
+        {
+          "w": "Argentina,",
+          "startSec": 6.32,
+          "endSec": 6.8,
+          "startFrame": 379,
+          "endFrame": 408
+        },
+        {
+          "w": "en",
+          "startSec": 6.88,
+          "endSec": 6.96,
+          "startFrame": 413,
+          "endFrame": 418
+        },
+        {
+          "w": "diciembre",
+          "startSec": 7.04,
+          "endSec": 7.36,
+          "startFrame": 422,
+          "endFrame": 442
+        },
+        {
+          "w": "de",
+          "startSec": 7.44,
+          "endSec": 7.52,
+          "startFrame": 446,
+          "endFrame": 451
+        },
+        {
+          "w": "dos",
+          "startSec": 7.6,
+          "endSec": 7.68,
+          "startFrame": 456,
+          "endFrame": 461
+        },
+        {
+          "w": "mil",
+          "startSec": 7.76,
+          "endSec": 7.84,
+          "startFrame": 466,
+          "endFrame": 470
+        },
+        {
+          "w": "uno,",
+          "startSec": 8,
+          "endSec": 8.32,
+          "startFrame": 480,
+          "endFrame": 499
+        },
+        {
+          "w": "en",
+          "startSec": 8.44,
+          "endSec": 8.56,
+          "startFrame": 506,
+          "endFrame": 514
+        },
+        {
+          "w": "plena",
+          "startSec": 8.64,
+          "endSec": 8.88,
+          "startFrame": 518,
+          "endFrame": 533
+        },
+        {
+          "w": "crisis",
+          "startSec": 8.96,
+          "endSec": 9.28,
+          "startFrame": 538,
+          "endFrame": 557
+        },
+        {
+          "w": "económica",
+          "startSec": 9.36,
+          "endSec": 9.84,
+          "startFrame": 562,
+          "endFrame": 590
+        },
+        {
+          "w": "y",
+          "startSec": 9.893,
+          "endSec": 9.947,
+          "startFrame": 594,
+          "endFrame": 597
+        },
+        {
+          "w": "política.",
+          "startSec": 10,
+          "endSec": 11.04,
+          "startFrame": 600,
+          "endFrame": 662
+        },
+        {
+          "w": "El",
+          "startSec": 11.12,
+          "endSec": 11.2,
+          "startFrame": 667,
+          "endFrame": 672
+        },
+        {
+          "w": "veinte",
+          "startSec": 11.24,
+          "endSec": 11.44,
+          "startFrame": 674,
+          "endFrame": 686
+        },
+        {
+          "w": "de",
+          "startSec": 11.48,
+          "endSec": 11.52,
+          "startFrame": 689,
+          "endFrame": 691
+        },
+        {
+          "w": "diciembre,",
+          "startSec": 11.6,
+          "endSec": 12.24,
+          "startFrame": 696,
+          "endFrame": 734
+        },
+        {
+          "w": "Fernando",
+          "startSec": 12.32,
+          "endSec": 12.64,
+          "startFrame": 739,
+          "endFrame": 758
+        },
+        {
+          "w": "de",
+          "startSec": 12.72,
+          "endSec": 12.76,
+          "startFrame": 763,
+          "endFrame": 766
+        },
+        {
+          "w": "la",
+          "startSec": 12.8,
+          "endSec": 12.88,
+          "startFrame": 768,
+          "endFrame": 773
+        },
+        {
+          "w": "Rúa",
+          "startSec": 12.96,
+          "endSec": 13.2,
+          "startFrame": 778,
+          "endFrame": 792
+        },
+        {
+          "w": "renunció",
+          "startSec": 13.32,
+          "endSec": 13.92,
+          "startFrame": 799,
+          "endFrame": 835
+        },
+        {
+          "w": "y",
+          "startSec": 13.96,
+          "endSec": 14,
+          "startFrame": 838,
+          "endFrame": 840
+        },
+        {
+          "w": "dejó",
+          "startSec": 14.08,
+          "endSec": 14.24,
+          "startFrame": 845,
+          "endFrame": 854
+        },
+        {
+          "w": "la",
+          "startSec": 14.32,
+          "endSec": 14.4,
+          "startFrame": 859,
+          "endFrame": 864
+        },
+        {
+          "w": "Casa",
+          "startSec": 14.48,
+          "endSec": 14.64,
+          "startFrame": 869,
+          "endFrame": 878
+        },
+        {
+          "w": "Rosada",
+          "startSec": 14.72,
+          "endSec": 15.12,
+          "startFrame": 883,
+          "endFrame": 907
+        },
+        {
+          "w": "en",
+          "startSec": 15.16,
+          "endSec": 15.2,
+          "startFrame": 910,
+          "endFrame": 912
+        },
+        {
+          "w": "helicóptero.",
+          "startSec": 15.24,
+          "endSec": 16.48,
+          "startFrame": 914,
+          "endFrame": 989
+        },
+        {
+          "w": "Como",
+          "startSec": 16.56,
+          "endSec": 16.64,
+          "startFrame": 994,
+          "endFrame": 998
+        },
+        {
+          "w": "su",
+          "startSec": 16.68,
+          "endSec": 16.72,
+          "startFrame": 1001,
+          "endFrame": 1003
+        },
+        {
+          "w": "vicepresidente",
+          "startSec": 16.8,
+          "endSec": 17.52,
+          "startFrame": 1008,
+          "endFrame": 1051
+        },
+        {
+          "w": "ya",
+          "startSec": 17.6,
+          "endSec": 17.68,
+          "startFrame": 1056,
+          "endFrame": 1061
+        },
+        {
+          "w": "había",
+          "startSec": 17.76,
+          "endSec": 17.92,
+          "startFrame": 1066,
+          "endFrame": 1075
+        },
+        {
+          "w": "renunciado",
+          "startSec": 18,
+          "endSec": 18.48,
+          "startFrame": 1080,
+          "endFrame": 1109
+        },
+        {
+          "w": "un",
+          "startSec": 18.56,
+          "endSec": 18.64,
+          "startFrame": 1114,
+          "endFrame": 1118
+        },
+        {
+          "w": "año",
+          "startSec": 18.68,
+          "endSec": 18.88,
+          "startFrame": 1121,
+          "endFrame": 1133
+        },
+        {
+          "w": "antes,",
+          "startSec": 19.08,
+          "endSec": 19.44,
+          "startFrame": 1145,
+          "endFrame": 1166
+        },
+        {
+          "w": "no",
+          "startSec": 19.52,
+          "endSec": 19.68,
+          "startFrame": 1171,
+          "endFrame": 1181
+        },
+        {
+          "w": "había",
+          "startSec": 19.76,
+          "endSec": 20,
+          "startFrame": 1186,
+          "endFrame": 1200
+        },
+        {
+          "w": "sucesor",
+          "startSec": 20.08,
+          "endSec": 20.4,
+          "startFrame": 1205,
+          "endFrame": 1224
+        },
+        {
+          "w": "directo.",
+          "startSec": 20.48,
+          "endSec": 21.44,
+          "startFrame": 1229,
+          "endFrame": 1286
+        },
+        {
+          "w": "Al",
+          "startSec": 21.48,
+          "endSec": 21.52,
+          "startFrame": 1289,
+          "endFrame": 1291
+        },
+        {
+          "w": "día",
+          "startSec": 21.6,
+          "endSec": 21.68,
+          "startFrame": 1296,
+          "endFrame": 1301
+        },
+        {
+          "w": "siguiente",
+          "startSec": 21.76,
+          "endSec": 22.24,
+          "startFrame": 1306,
+          "endFrame": 1334
+        },
+        {
+          "w": "asumió",
+          "startSec": 22.32,
+          "endSec": 22.64,
+          "startFrame": 1339,
+          "endFrame": 1358
+        },
+        {
+          "w": "Ramón",
+          "startSec": 22.76,
+          "endSec": 22.96,
+          "startFrame": 1366,
+          "endFrame": 1378
+        },
+        {
+          "w": "Puerta,",
+          "startSec": 23.04,
+          "endSec": 23.6,
+          "startFrame": 1382,
+          "endFrame": 1416
+        },
+        {
+          "w": "presidente",
+          "startSec": 23.68,
+          "endSec": 24.08,
+          "startFrame": 1421,
+          "endFrame": 1445
+        },
+        {
+          "w": "del",
+          "startSec": 24.12,
+          "endSec": 24.16,
+          "startFrame": 1447,
+          "endFrame": 1450
+        },
+        {
+          "w": "Senado,",
+          "startSec": 24.24,
+          "endSec": 24.88,
+          "startFrame": 1454,
+          "endFrame": 1493
+        },
+        {
+          "w": "solo",
+          "startSec": 24.92,
+          "endSec": 25.2,
+          "startFrame": 1495,
+          "endFrame": 1512
+        },
+        {
+          "w": "para",
+          "startSec": 25.28,
+          "endSec": 25.36,
+          "startFrame": 1517,
+          "endFrame": 1522
+        },
+        {
+          "w": "convocar",
+          "startSec": 25.44,
+          "endSec": 25.76,
+          "startFrame": 1526,
+          "endFrame": 1546
+        },
+        {
+          "w": "al",
+          "startSec": 25.84,
+          "endSec": 25.92,
+          "startFrame": 1550,
+          "endFrame": 1555
+        },
+        {
+          "w": "Congreso.",
+          "startSec": 26,
+          "endSec": 26.88,
+          "startFrame": 1560,
+          "endFrame": 1613
+        },
+        {
+          "w": "Duró",
+          "startSec": 26.96,
+          "endSec": 27.2,
+          "startFrame": 1618,
+          "endFrame": 1632
+        },
+        {
+          "w": "cuarenta",
+          "startSec": 27.24,
+          "endSec": 27.64,
+          "startFrame": 1634,
+          "endFrame": 1658
+        },
+        {
+          "w": "y",
+          "startSec": 27.68,
+          "endSec": 27.76,
+          "startFrame": 1661,
+          "endFrame": 1666
+        },
+        {
+          "w": "ocho",
+          "startSec": 27.84,
+          "endSec": 28,
+          "startFrame": 1670,
+          "endFrame": 1680
+        },
+        {
+          "w": "horas.",
+          "startSec": 28.08,
+          "endSec": 28.76,
+          "startFrame": 1685,
+          "endFrame": 1726
+        },
+        {
+          "w": "El",
+          "startSec": 29.04,
+          "endSec": 29.12,
+          "startFrame": 1742,
+          "endFrame": 1747
+        },
+        {
+          "w": "veintitrés",
+          "startSec": 29.16,
+          "endSec": 29.56,
+          "startFrame": 1750,
+          "endFrame": 1774
+        },
+        {
+          "w": "de",
+          "startSec": 29.6,
+          "endSec": 29.68,
+          "startFrame": 1776,
+          "endFrame": 1781
+        },
+        {
+          "w": "diciembre,",
+          "startSec": 29.72,
+          "endSec": 30.32,
+          "startFrame": 1783,
+          "endFrame": 1819
+        },
+        {
+          "w": "la",
+          "startSec": 30.36,
+          "endSec": 30.4,
+          "startFrame": 1822,
+          "endFrame": 1824
+        },
+        {
+          "w": "Asamblea",
+          "startSec": 30.48,
+          "endSec": 30.92,
+          "startFrame": 1829,
+          "endFrame": 1855
+        },
+        {
+          "w": "eligió",
+          "startSec": 30.96,
+          "endSec": 31.44,
+          "startFrame": 1858,
+          "endFrame": 1886
+        },
+        {
+          "w": "a",
+          "startSec": 31.48,
+          "endSec": 31.52,
+          "startFrame": 1889,
+          "endFrame": 1891
+        },
+        {
+          "w": "Adolfo",
+          "startSec": 31.6,
+          "endSec": 32,
+          "startFrame": 1896,
+          "endFrame": 1920
+        },
+        {
+          "w": "Rodríguez",
+          "startSec": 32.08,
+          "endSec": 32.48,
+          "startFrame": 1925,
+          "endFrame": 1949
+        },
+        {
+          "w": "Saá.",
+          "startSec": 32.56,
+          "endSec": 33.04,
+          "startFrame": 1954,
+          "endFrame": 1982
+        },
+        {
+          "w": "Declaró",
+          "startSec": 33.28,
+          "endSec": 33.627,
+          "startFrame": 1997,
+          "endFrame": 2018
+        },
+        {
+          "w": "el",
+          "startSec": 33.653,
+          "endSec": 33.68,
+          "startFrame": 2019,
+          "endFrame": 2021
+        },
+        {
+          "w": "default,",
+          "startSec": 33.76,
+          "endSec": 34.32,
+          "startFrame": 2026,
+          "endFrame": 2059
+        },
+        {
+          "w": "pero",
+          "startSec": 34.36,
+          "endSec": 34.48,
+          "startFrame": 2062,
+          "endFrame": 2069
+        },
+        {
+          "w": "perdió",
+          "startSec": 34.56,
+          "endSec": 34.8,
+          "startFrame": 2074,
+          "endFrame": 2088
+        },
+        {
+          "w": "apoyo",
+          "startSec": 34.88,
+          "endSec": 35.12,
+          "startFrame": 2093,
+          "endFrame": 2107
+        },
+        {
+          "w": "político",
+          "startSec": 35.2,
+          "endSec": 35.68,
+          "startFrame": 2112,
+          "endFrame": 2141
+        },
+        {
+          "w": "y",
+          "startSec": 35.76,
+          "endSec": 35.84,
+          "startFrame": 2146,
+          "endFrame": 2150
+        },
+        {
+          "w": "renunció",
+          "startSec": 35.92,
+          "endSec": 36.4,
+          "startFrame": 2155,
+          "endFrame": 2184
+        },
+        {
+          "w": "siete",
+          "startSec": 36.44,
+          "endSec": 36.72,
+          "startFrame": 2186,
+          "endFrame": 2203
+        },
+        {
+          "w": "días",
+          "startSec": 36.8,
+          "endSec": 37.04,
+          "startFrame": 2208,
+          "endFrame": 2222
+        },
+        {
+          "w": "después.",
+          "startSec": 37.12,
+          "endSec": 37.84,
+          "startFrame": 2227,
+          "endFrame": 2270
+        },
+        {
+          "w": "Sin",
+          "startSec": 38.16,
+          "endSec": 38.32,
+          "startFrame": 2290,
+          "endFrame": 2299
+        },
+        {
+          "w": "Puerta",
+          "startSec": 38.4,
+          "endSec": 38.64,
+          "startFrame": 2304,
+          "endFrame": 2318
+        },
+        {
+          "w": "en",
+          "startSec": 38.68,
+          "endSec": 38.72,
+          "startFrame": 2321,
+          "endFrame": 2323
+        },
+        {
+          "w": "el",
+          "startSec": 38.76,
+          "endSec": 38.8,
+          "startFrame": 2326,
+          "endFrame": 2328
+        },
+        {
+          "w": "Senado,",
+          "startSec": 38.88,
+          "endSec": 39.44,
+          "startFrame": 2333,
+          "endFrame": 2366
+        },
+        {
+          "w": "el",
+          "startSec": 39.48,
+          "endSec": 39.52,
+          "startFrame": 2369,
+          "endFrame": 2371
+        },
+        {
+          "w": "treinta",
+          "startSec": 39.68,
+          "endSec": 39.92,
+          "startFrame": 2381,
+          "endFrame": 2395
+        },
+        {
+          "w": "de",
+          "startSec": 40,
+          "endSec": 40.04,
+          "startFrame": 2400,
+          "endFrame": 2402
+        },
+        {
+          "w": "diciembre",
+          "startSec": 40.08,
+          "endSec": 40.56,
+          "startFrame": 2405,
+          "endFrame": 2434
+        },
+        {
+          "w": "asumió",
+          "startSec": 40.64,
+          "endSec": 40.96,
+          "startFrame": 2438,
+          "endFrame": 2458
+        },
+        {
+          "w": "de",
+          "startSec": 41,
+          "endSec": 41.04,
+          "startFrame": 2460,
+          "endFrame": 2462
+        },
+        {
+          "w": "urgencia",
+          "startSec": 41.12,
+          "endSec": 41.52,
+          "startFrame": 2467,
+          "endFrame": 2491
+        },
+        {
+          "w": "el",
+          "startSec": 41.56,
+          "endSec": 41.6,
+          "startFrame": 2494,
+          "endFrame": 2496
+        },
+        {
+          "w": "titular",
+          "startSec": 41.68,
+          "endSec": 42,
+          "startFrame": 2501,
+          "endFrame": 2520
+        },
+        {
+          "w": "de",
+          "startSec": 42.08,
+          "endSec": 42.12,
+          "startFrame": 2525,
+          "endFrame": 2527
+        },
+        {
+          "w": "Diputados,",
+          "startSec": 42.16,
+          "endSec": 42.88,
+          "startFrame": 2530,
+          "endFrame": 2573
+        },
+        {
+          "w": "Eduardo",
+          "startSec": 42.92,
+          "endSec": 43.28,
+          "startFrame": 2575,
+          "endFrame": 2597
+        },
+        {
+          "w": "Camaño,",
+          "startSec": 43.32,
+          "endSec": 44,
+          "startFrame": 2599,
+          "endFrame": 2640
+        },
+        {
+          "w": "que",
+          "startSec": 44.04,
+          "endSec": 44.08,
+          "startFrame": 2642,
+          "endFrame": 2645
+        },
+        {
+          "w": "gobernó",
+          "startSec": 44.16,
+          "endSec": 44.64,
+          "startFrame": 2650,
+          "endFrame": 2678
+        },
+        {
+          "w": "solo",
+          "startSec": 44.68,
+          "endSec": 44.88,
+          "startFrame": 2681,
+          "endFrame": 2693
+        },
+        {
+          "w": "dos",
+          "startSec": 45.04,
+          "endSec": 45.2,
+          "startFrame": 2702,
+          "endFrame": 2712
+        },
+        {
+          "w": "días.",
+          "startSec": 45.28,
+          "endSec": 46,
+          "startFrame": 2717,
+          "endFrame": 2760
+        },
+        {
+          "w": "Recién",
+          "startSec": 46.32,
+          "endSec": 46.72,
+          "startFrame": 2779,
+          "endFrame": 2803
+        },
+        {
+          "w": "el",
+          "startSec": 46.8,
+          "endSec": 46.88,
+          "startFrame": 2808,
+          "endFrame": 2813
+        },
+        {
+          "w": "primero",
+          "startSec": 47,
+          "endSec": 47.28,
+          "startFrame": 2820,
+          "endFrame": 2837
+        },
+        {
+          "w": "de",
+          "startSec": 47.36,
+          "endSec": 47.4,
+          "startFrame": 2842,
+          "endFrame": 2844
+        },
+        {
+          "w": "enero",
+          "startSec": 47.44,
+          "endSec": 47.76,
+          "startFrame": 2846,
+          "endFrame": 2866
+        },
+        {
+          "w": "el",
+          "startSec": 47.92,
+          "endSec": 48,
+          "startFrame": 2875,
+          "endFrame": 2880
+        },
+        {
+          "w": "Congreso",
+          "startSec": 48.08,
+          "endSec": 48.4,
+          "startFrame": 2885,
+          "endFrame": 2904
+        },
+        {
+          "w": "eligió",
+          "startSec": 48.48,
+          "endSec": 48.88,
+          "startFrame": 2909,
+          "endFrame": 2933
+        },
+        {
+          "w": "a",
+          "startSec": 48.92,
+          "endSec": 48.96,
+          "startFrame": 2935,
+          "endFrame": 2938
+        },
+        {
+          "w": "Eduardo",
+          "startSec": 49,
+          "endSec": 49.36,
+          "startFrame": 2940,
+          "endFrame": 2962
+        },
+        {
+          "w": "Duhalde,",
+          "startSec": 49.44,
+          "endSec": 50,
+          "startFrame": 2966,
+          "endFrame": 3000
+        },
+        {
+          "w": "el",
+          "startSec": 50.08,
+          "endSec": 50.16,
+          "startFrame": 3005,
+          "endFrame": 3010
+        },
+        {
+          "w": "quinto",
+          "startSec": 50.32,
+          "endSec": 50.64,
+          "startFrame": 3019,
+          "endFrame": 3038
+        },
+        {
+          "w": "mandatario",
+          "startSec": 50.72,
+          "endSec": 51.36,
+          "startFrame": 3043,
+          "endFrame": 3082
+        },
+        {
+          "w": "en",
+          "startSec": 51.44,
+          "endSec": 51.68,
+          "startFrame": 3086,
+          "endFrame": 3101
+        },
+        {
+          "w": "once",
+          "startSec": 51.76,
+          "endSec": 52.08,
+          "startFrame": 3106,
+          "endFrame": 3125
+        },
+        {
+          "w": "días.",
+          "startSec": 52.16,
+          "endSec": 52.88,
+          "startFrame": 3130,
+          "endFrame": 3173
+        },
+        {
+          "w": "Todo",
+          "startSec": 53.2,
+          "endSec": 53.36,
+          "startFrame": 3192,
+          "endFrame": 3202
+        },
+        {
+          "w": "ocurrió",
+          "startSec": 53.44,
+          "endSec": 53.84,
+          "startFrame": 3206,
+          "endFrame": 3230
+        },
+        {
+          "w": "por",
+          "startSec": 53.92,
+          "endSec": 54,
+          "startFrame": 3235,
+          "endFrame": 3240
+        },
+        {
+          "w": "la",
+          "startSec": 54.04,
+          "endSec": 54.08,
+          "startFrame": 3242,
+          "endFrame": 3245
+        },
+        {
+          "w": "Ley",
+          "startSec": 54.16,
+          "endSec": 54.24,
+          "startFrame": 3250,
+          "endFrame": 3254
+        },
+        {
+          "w": "de",
+          "startSec": 54.32,
+          "endSec": 54.36,
+          "startFrame": 3259,
+          "endFrame": 3262
+        },
+        {
+          "w": "Acefalía,",
+          "startSec": 54.4,
+          "endSec": 55.2,
+          "startFrame": 3264,
+          "endFrame": 3312
+        },
+        {
+          "w": "que",
+          "startSec": 55.24,
+          "endSec": 55.28,
+          "startFrame": 3314,
+          "endFrame": 3317
+        },
+        {
+          "w": "hace",
+          "startSec": 55.333,
+          "endSec": 55.44,
+          "startFrame": 3320,
+          "endFrame": 3326
+        },
+        {
+          "w": "saltar",
+          "startSec": 55.52,
+          "endSec": 55.84,
+          "startFrame": 3331,
+          "endFrame": 3350
+        },
+        {
+          "w": "el",
+          "startSec": 55.88,
+          "endSec": 55.92,
+          "startFrame": 3353,
+          "endFrame": 3355
+        },
+        {
+          "w": "mando",
+          "startSec": 56,
+          "endSec": 56.24,
+          "startFrame": 3360,
+          "endFrame": 3374
+        },
+        {
+          "w": "por",
+          "startSec": 56.28,
+          "endSec": 56.32,
+          "startFrame": 3377,
+          "endFrame": 3379
+        },
+        {
+          "w": "el",
+          "startSec": 56.4,
+          "endSec": 56.44,
+          "startFrame": 3384,
+          "endFrame": 3386
+        },
+        {
+          "w": "Congreso",
+          "startSec": 56.48,
+          "endSec": 56.96,
+          "startFrame": 3389,
+          "endFrame": 3418
+        },
+        {
+          "w": "cuando",
+          "startSec": 57.04,
+          "endSec": 57.2,
+          "startFrame": 3422,
+          "endFrame": 3432
+        },
+        {
+          "w": "faltan",
+          "startSec": 57.28,
+          "endSec": 57.6,
+          "startFrame": 3437,
+          "endFrame": 3456
+        },
+        {
+          "w": "presidente",
+          "startSec": 57.72,
+          "endSec": 58.16,
+          "startFrame": 3463,
+          "endFrame": 3490
+        },
+        {
+          "w": "y",
+          "startSec": 58.32,
+          "endSec": 58.36,
+          "startFrame": 3499,
+          "endFrame": 3502
+        },
+        {
+          "w": "vicepresidente.",
+          "startSec": 58.4,
+          "endSec": 59.76,
+          "startFrame": 3504,
+          "endFrame": 3586
+        },
+        {
+          "w": "Once",
+          "startSec": 59.84,
+          "endSec": 60.16,
+          "startFrame": 3590,
+          "endFrame": 3610
+        },
+        {
+          "w": "días",
+          "startSec": 60.24,
+          "endSec": 60.56,
+          "startFrame": 3614,
+          "endFrame": 3634
+        },
+        {
+          "w": "que",
+          "startSec": 60.64,
+          "endSec": 60.72,
+          "startFrame": 3638,
+          "endFrame": 3643
+        },
+        {
+          "w": "pusieron",
+          "startSec": 60.8,
+          "endSec": 61.12,
+          "startFrame": 3648,
+          "endFrame": 3667
+        },
+        {
+          "w": "al",
+          "startSec": 61.2,
+          "endSec": 61.28,
+          "startFrame": 3672,
+          "endFrame": 3677
+        },
+        {
+          "w": "límite",
+          "startSec": 61.36,
+          "endSec": 61.68,
+          "startFrame": 3682,
+          "endFrame": 3701
+        },
+        {
+          "w": "las",
+          "startSec": 61.76,
+          "endSec": 61.84,
+          "startFrame": 3706,
+          "endFrame": 3710
+        },
+        {
+          "w": "instituciones",
+          "startSec": 61.92,
+          "endSec": 62.48,
+          "startFrame": 3715,
+          "endFrame": 3749
+        },
+        {
+          "w": "argentinas.",
+          "startSec": 62.56,
+          "endSec": 63.52,
+          "startFrame": 3754,
+          "endFrame": 3811
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  {"i": 0, "texto": "Mar", "ini": 0.2, "fin": 0.7},
+  {"i": 1, "texto": "del", "ini": 0.75, "fin": 1.1},
+  {"i": 2, "texto": "Plata", "ini": 1.15, "fin": 1.8}
+]

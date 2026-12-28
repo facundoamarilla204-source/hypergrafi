@@ -1,0 +1,6 @@
+[
+  {"i": 0, "texto": "Mirá", "ini": 0.2, "fin": 0.7},
+  {"i": 1, "texto": "esta", "ini": 0.75, "fin": 1.2},
+  {"i": 2, "texto": "historia", "ini": 1.25, "fin": 2.0},
+  {"i": 3, "texto": "argentina", "ini": 2.05, "fin": 2.8}
+]

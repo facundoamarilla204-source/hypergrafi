@@ -1,0 +1,1353 @@
+{
+  "totalDurationSec": 66.4,
+  "totalFrames": 3984,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.84,
+      "startFrame": 0,
+      "endFrame": 590,
+      "text": "¿Es verdad que cuando sos grande recordás mejor lo que pasó hace décadas que lo que desayunaste ayer? Tiene bastante de cierto, pero no es magia ni un borrado total.",
+      "words": [
+        {
+          "w": "¿Es",
+          "startSec": 0,
+          "endSec": 0.16,
+          "startFrame": 0,
+          "endFrame": 10
+        },
+        {
+          "w": "verdad",
+          "startSec": 0.24,
+          "endSec": 0.48,
+          "startFrame": 14,
+          "endFrame": 29
+        },
+        {
+          "w": "que",
+          "startSec": 0.56,
+          "endSec": 0.64,
+          "startFrame": 34,
+          "endFrame": 38
+        },
+        {
+          "w": "cuando",
+          "startSec": 0.68,
+          "endSec": 0.88,
+          "startFrame": 41,
+          "endFrame": 53
+        },
+        {
+          "w": "sos",
+          "startSec": 0.96,
+          "endSec": 1.12,
+          "startFrame": 58,
+          "endFrame": 67
+        },
+        {
+          "w": "grande",
+          "startSec": 1.2,
+          "endSec": 1.52,
+          "startFrame": 72,
+          "endFrame": 91
+        },
+        {
+          "w": "recordás",
+          "startSec": 1.68,
+          "endSec": 2.08,
+          "startFrame": 101,
+          "endFrame": 125
+        },
+        {
+          "w": "mejor",
+          "startSec": 2.16,
+          "endSec": 2.4,
+          "startFrame": 130,
+          "endFrame": 144
+        },
+        {
+          "w": "lo",
+          "startSec": 2.48,
+          "endSec": 2.56,
+          "startFrame": 149,
+          "endFrame": 154
+        },
+        {
+          "w": "que",
+          "startSec": 2.6,
+          "endSec": 2.64,
+          "startFrame": 156,
+          "endFrame": 158
+        },
+        {
+          "w": "pasó",
+          "startSec": 2.76,
+          "endSec": 2.907,
+          "startFrame": 166,
+          "endFrame": 174
+        },
+        {
+          "w": "hace",
+          "startSec": 2.933,
+          "endSec": 3.2,
+          "startFrame": 176,
+          "endFrame": 192
+        },
+        {
+          "w": "décadas",
+          "startSec": 3.24,
+          "endSec": 3.76,
+          "startFrame": 194,
+          "endFrame": 226
+        },
+        {
+          "w": "que",
+          "startSec": 3.84,
+          "endSec": 3.92,
+          "startFrame": 230,
+          "endFrame": 235
+        },
+        {
+          "w": "lo",
+          "startSec": 4,
+          "endSec": 4.04,
+          "startFrame": 240,
+          "endFrame": 242
+        },
+        {
+          "w": "que",
+          "startSec": 4.08,
+          "endSec": 4.16,
+          "startFrame": 245,
+          "endFrame": 250
+        },
+        {
+          "w": "desayunaste",
+          "startSec": 4.24,
+          "endSec": 4.72,
+          "startFrame": 254,
+          "endFrame": 283
+        },
+        {
+          "w": "ayer?",
+          "startSec": 4.88,
+          "endSec": 5.36,
+          "startFrame": 293,
+          "endFrame": 322
+        },
+        {
+          "w": "Tiene",
+          "startSec": 5.68,
+          "endSec": 5.84,
+          "startFrame": 341,
+          "endFrame": 350
+        },
+        {
+          "w": "bastante",
+          "startSec": 5.92,
+          "endSec": 6.4,
+          "startFrame": 355,
+          "endFrame": 384
+        },
+        {
+          "w": "de",
+          "startSec": 6.48,
+          "endSec": 6.56,
+          "startFrame": 389,
+          "endFrame": 394
+        },
+        {
+          "w": "cierto,",
+          "startSec": 6.64,
+          "endSec": 7.28,
+          "startFrame": 398,
+          "endFrame": 437
+        },
+        {
+          "w": "pero",
+          "startSec": 7.36,
+          "endSec": 7.6,
+          "startFrame": 442,
+          "endFrame": 456
+        },
+        {
+          "w": "no",
+          "startSec": 7.68,
+          "endSec": 7.76,
+          "startFrame": 461,
+          "endFrame": 466
+        },
+        {
+          "w": "es",
+          "startSec": 7.84,
+          "endSec": 7.92,
+          "startFrame": 470,
+          "endFrame": 475
+        },
+        {
+          "w": "magia",
+          "startSec": 8.08,
+          "endSec": 8.4,
+          "startFrame": 485,
+          "endFrame": 504
+        },
+        {
+          "w": "ni",
+          "startSec": 8.48,
+          "endSec": 8.64,
+          "startFrame": 509,
+          "endFrame": 518
+        },
+        {
+          "w": "un",
+          "startSec": 8.72,
+          "endSec": 8.8,
+          "startFrame": 523,
+          "endFrame": 528
+        },
+        {
+          "w": "borrado",
+          "startSec": 8.88,
+          "endSec": 9.12,
+          "startFrame": 533,
+          "endFrame": 547
+        },
+        {
+          "w": "total.",
+          "startSec": 9.2,
+          "endSec": 9.84,
+          "startFrame": 552,
+          "endFrame": 590
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 10.08,
+      "endSec": 18.64,
+      "startFrame": 605,
+      "endFrame": 1118,
+      "text": "En psicología se llama curva de reminiscencia: entre los diez y los treinta años vivís un montón de 'primeras veces' cargadas de emoción.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 10.08,
+          "endSec": 10.16,
+          "startFrame": 605,
+          "endFrame": 610
+        },
+        {
+          "w": "psicología",
+          "startSec": 10.2,
+          "endSec": 10.8,
+          "startFrame": 612,
+          "endFrame": 648
+        },
+        {
+          "w": "se",
+          "startSec": 10.88,
+          "endSec": 10.96,
+          "startFrame": 653,
+          "endFrame": 658
+        },
+        {
+          "w": "llama",
+          "startSec": 11,
+          "endSec": 11.2,
+          "startFrame": 660,
+          "endFrame": 672
+        },
+        {
+          "w": "curva",
+          "startSec": 11.36,
+          "endSec": 11.68,
+          "startFrame": 682,
+          "endFrame": 701
+        },
+        {
+          "w": "de",
+          "startSec": 11.72,
+          "endSec": 11.76,
+          "startFrame": 703,
+          "endFrame": 706
+        },
+        {
+          "w": "reminiscencia:",
+          "startSec": 11.84,
+          "endSec": 13.04,
+          "startFrame": 710,
+          "endFrame": 782
+        },
+        {
+          "w": "entre",
+          "startSec": 13.12,
+          "endSec": 13.28,
+          "startFrame": 787,
+          "endFrame": 797
+        },
+        {
+          "w": "los",
+          "startSec": 13.36,
+          "endSec": 13.52,
+          "startFrame": 802,
+          "endFrame": 811
+        },
+        {
+          "w": "diez",
+          "startSec": 13.6,
+          "endSec": 13.84,
+          "startFrame": 816,
+          "endFrame": 830
+        },
+        {
+          "w": "y",
+          "startSec": 13.92,
+          "endSec": 14,
+          "startFrame": 835,
+          "endFrame": 840
+        },
+        {
+          "w": "los",
+          "startSec": 14.12,
+          "endSec": 14.24,
+          "startFrame": 847,
+          "endFrame": 854
+        },
+        {
+          "w": "treinta",
+          "startSec": 14.28,
+          "endSec": 14.56,
+          "startFrame": 857,
+          "endFrame": 874
+        },
+        {
+          "w": "años",
+          "startSec": 14.64,
+          "endSec": 14.96,
+          "startFrame": 878,
+          "endFrame": 898
+        },
+        {
+          "w": "vivís",
+          "startSec": 15.12,
+          "endSec": 15.36,
+          "startFrame": 907,
+          "endFrame": 922
+        },
+        {
+          "w": "un",
+          "startSec": 15.44,
+          "endSec": 15.52,
+          "startFrame": 926,
+          "endFrame": 931
+        },
+        {
+          "w": "montón",
+          "startSec": 15.6,
+          "endSec": 16.08,
+          "startFrame": 936,
+          "endFrame": 965
+        },
+        {
+          "w": "de",
+          "startSec": 16.16,
+          "endSec": 16.24,
+          "startFrame": 970,
+          "endFrame": 974
+        },
+        {
+          "w": "'primeras",
+          "startSec": 16.28,
+          "endSec": 16.72,
+          "startFrame": 977,
+          "endFrame": 1003
+        },
+        {
+          "w": "veces'",
+          "startSec": 16.8,
+          "endSec": 17.2,
+          "startFrame": 1008,
+          "endFrame": 1032
+        },
+        {
+          "w": "cargadas",
+          "startSec": 17.28,
+          "endSec": 17.84,
+          "startFrame": 1037,
+          "endFrame": 1070
+        },
+        {
+          "w": "de",
+          "startSec": 17.867,
+          "endSec": 17.893,
+          "startFrame": 1072,
+          "endFrame": 1074
+        },
+        {
+          "w": "emoción.",
+          "startSec": 17.92,
+          "endSec": 18.64,
+          "startFrame": 1075,
+          "endFrame": 1118
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 18.88,
+      "endSec": 27.28,
+      "startFrame": 1133,
+      "endFrame": 1637,
+      "text": "Esos recuerdos quedan grabados con autopistas neuronales recontra reforzadas. Por eso una canción o un primer auto se sienten nítidos.",
+      "words": [
+        {
+          "w": "Esos",
+          "startSec": 18.88,
+          "endSec": 19.04,
+          "startFrame": 1133,
+          "endFrame": 1142
+        },
+        {
+          "w": "recuerdos",
+          "startSec": 19.12,
+          "endSec": 19.6,
+          "startFrame": 1147,
+          "endFrame": 1176
+        },
+        {
+          "w": "quedan",
+          "startSec": 19.627,
+          "endSec": 19.84,
+          "startFrame": 1178,
+          "endFrame": 1190
+        },
+        {
+          "w": "grabados",
+          "startSec": 19.92,
+          "endSec": 20.24,
+          "startFrame": 1195,
+          "endFrame": 1214
+        },
+        {
+          "w": "con",
+          "startSec": 20.32,
+          "endSec": 20.4,
+          "startFrame": 1219,
+          "endFrame": 1224
+        },
+        {
+          "w": "autopistas",
+          "startSec": 20.56,
+          "endSec": 20.96,
+          "startFrame": 1234,
+          "endFrame": 1258
+        },
+        {
+          "w": "neuronales",
+          "startSec": 21,
+          "endSec": 21.6,
+          "startFrame": 1260,
+          "endFrame": 1296
+        },
+        {
+          "w": "recontra",
+          "startSec": 21.68,
+          "endSec": 22.32,
+          "startFrame": 1301,
+          "endFrame": 1339
+        },
+        {
+          "w": "reforzadas.",
+          "startSec": 22.4,
+          "endSec": 23.32,
+          "startFrame": 1344,
+          "endFrame": 1399
+        },
+        {
+          "w": "Por",
+          "startSec": 23.52,
+          "endSec": 23.6,
+          "startFrame": 1411,
+          "endFrame": 1416
+        },
+        {
+          "w": "eso",
+          "startSec": 23.72,
+          "endSec": 23.84,
+          "startFrame": 1423,
+          "endFrame": 1430
+        },
+        {
+          "w": "una",
+          "startSec": 24,
+          "endSec": 24.08,
+          "startFrame": 1440,
+          "endFrame": 1445
+        },
+        {
+          "w": "canción",
+          "startSec": 24.16,
+          "endSec": 24.72,
+          "startFrame": 1450,
+          "endFrame": 1483
+        },
+        {
+          "w": "o",
+          "startSec": 24.8,
+          "endSec": 24.88,
+          "startFrame": 1488,
+          "endFrame": 1493
+        },
+        {
+          "w": "un",
+          "startSec": 24.96,
+          "endSec": 25.04,
+          "startFrame": 1498,
+          "endFrame": 1502
+        },
+        {
+          "w": "primer",
+          "startSec": 25.2,
+          "endSec": 25.36,
+          "startFrame": 1512,
+          "endFrame": 1522
+        },
+        {
+          "w": "auto",
+          "startSec": 25.52,
+          "endSec": 25.68,
+          "startFrame": 1531,
+          "endFrame": 1541
+        },
+        {
+          "w": "se",
+          "startSec": 25.76,
+          "endSec": 25.84,
+          "startFrame": 1546,
+          "endFrame": 1550
+        },
+        {
+          "w": "sienten",
+          "startSec": 25.92,
+          "endSec": 26.32,
+          "startFrame": 1555,
+          "endFrame": 1579
+        },
+        {
+          "w": "nítidos.",
+          "startSec": 26.4,
+          "endSec": 27.28,
+          "startFrame": 1584,
+          "endFrame": 1637
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 27.52,
+      "endSec": 36.4,
+      "startFrame": 1651,
+      "endFrame": 2184,
+      "text": "En cambio, lo de hace diez minutos depende de la memoria reciente: si estás cansado, en piloto automático o mirando el celu, ni siquiera se guarda bien.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 27.52,
+          "endSec": 27.6,
+          "startFrame": 1651,
+          "endFrame": 1656
+        },
+        {
+          "w": "cambio,",
+          "startSec": 27.68,
+          "endSec": 28.16,
+          "startFrame": 1661,
+          "endFrame": 1690
+        },
+        {
+          "w": "lo",
+          "startSec": 28.24,
+          "endSec": 28.32,
+          "startFrame": 1694,
+          "endFrame": 1699
+        },
+        {
+          "w": "de",
+          "startSec": 28.36,
+          "endSec": 28.4,
+          "startFrame": 1702,
+          "endFrame": 1704
+        },
+        {
+          "w": "hace",
+          "startSec": 28.44,
+          "endSec": 28.64,
+          "startFrame": 1706,
+          "endFrame": 1718
+        },
+        {
+          "w": "diez",
+          "startSec": 28.72,
+          "endSec": 28.88,
+          "startFrame": 1723,
+          "endFrame": 1733
+        },
+        {
+          "w": "minutos",
+          "startSec": 28.96,
+          "endSec": 29.44,
+          "startFrame": 1738,
+          "endFrame": 1766
+        },
+        {
+          "w": "depende",
+          "startSec": 29.52,
+          "endSec": 29.88,
+          "startFrame": 1771,
+          "endFrame": 1793
+        },
+        {
+          "w": "de",
+          "startSec": 29.92,
+          "endSec": 29.96,
+          "startFrame": 1795,
+          "endFrame": 1798
+        },
+        {
+          "w": "la",
+          "startSec": 30,
+          "endSec": 30.08,
+          "startFrame": 1800,
+          "endFrame": 1805
+        },
+        {
+          "w": "memoria",
+          "startSec": 30.16,
+          "endSec": 30.4,
+          "startFrame": 1810,
+          "endFrame": 1824
+        },
+        {
+          "w": "reciente:",
+          "startSec": 30.48,
+          "endSec": 31.36,
+          "startFrame": 1829,
+          "endFrame": 1882
+        },
+        {
+          "w": "si",
+          "startSec": 31.44,
+          "endSec": 31.52,
+          "startFrame": 1886,
+          "endFrame": 1891
+        },
+        {
+          "w": "estás",
+          "startSec": 31.56,
+          "endSec": 31.76,
+          "startFrame": 1894,
+          "endFrame": 1906
+        },
+        {
+          "w": "cansado,",
+          "startSec": 31.84,
+          "endSec": 32.48,
+          "startFrame": 1910,
+          "endFrame": 1949
+        },
+        {
+          "w": "en",
+          "startSec": 32.56,
+          "endSec": 32.64,
+          "startFrame": 1954,
+          "endFrame": 1958
+        },
+        {
+          "w": "piloto",
+          "startSec": 32.72,
+          "endSec": 32.96,
+          "startFrame": 1963,
+          "endFrame": 1978
+        },
+        {
+          "w": "automático",
+          "startSec": 33.12,
+          "endSec": 33.68,
+          "startFrame": 1987,
+          "endFrame": 2021
+        },
+        {
+          "w": "o",
+          "startSec": 33.84,
+          "endSec": 33.92,
+          "startFrame": 2030,
+          "endFrame": 2035
+        },
+        {
+          "w": "mirando",
+          "startSec": 34,
+          "endSec": 34.24,
+          "startFrame": 2040,
+          "endFrame": 2054
+        },
+        {
+          "w": "el",
+          "startSec": 34.28,
+          "endSec": 34.32,
+          "startFrame": 2057,
+          "endFrame": 2059
+        },
+        {
+          "w": "celu,",
+          "startSec": 34.4,
+          "endSec": 34.88,
+          "startFrame": 2064,
+          "endFrame": 2093
+        },
+        {
+          "w": "ni",
+          "startSec": 34.96,
+          "endSec": 35.04,
+          "startFrame": 2098,
+          "endFrame": 2102
+        },
+        {
+          "w": "siquiera",
+          "startSec": 35.12,
+          "endSec": 35.44,
+          "startFrame": 2107,
+          "endFrame": 2126
+        },
+        {
+          "w": "se",
+          "startSec": 35.52,
+          "endSec": 35.6,
+          "startFrame": 2131,
+          "endFrame": 2136
+        },
+        {
+          "w": "guarda",
+          "startSec": 35.68,
+          "endSec": 35.88,
+          "startFrame": 2141,
+          "endFrame": 2153
+        },
+        {
+          "w": "bien.",
+          "startSec": 35.92,
+          "endSec": 36.4,
+          "startFrame": 2155,
+          "endFrame": 2184
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 36.64,
+      "endSec": 44.28,
+      "startFrame": 2198,
+      "endFrame": 2657,
+      "text": "Además, cuando hay deterioro cognitivo como el Alzheimer, la memoria nueva falla primero mientras las historias viejas resisten más tiempo.",
+      "words": [
+        {
+          "w": "Además,",
+          "startSec": 36.64,
+          "endSec": 37.2,
+          "startFrame": 2198,
+          "endFrame": 2232
+        },
+        {
+          "w": "cuando",
+          "startSec": 37.24,
+          "endSec": 37.44,
+          "startFrame": 2234,
+          "endFrame": 2246
+        },
+        {
+          "w": "hay",
+          "startSec": 37.48,
+          "endSec": 37.52,
+          "startFrame": 2249,
+          "endFrame": 2251
+        },
+        {
+          "w": "deterioro",
+          "startSec": 37.56,
+          "endSec": 38,
+          "startFrame": 2254,
+          "endFrame": 2280
+        },
+        {
+          "w": "cognitivo",
+          "startSec": 38.04,
+          "endSec": 38.56,
+          "startFrame": 2282,
+          "endFrame": 2314
+        },
+        {
+          "w": "como",
+          "startSec": 38.64,
+          "endSec": 38.8,
+          "startFrame": 2318,
+          "endFrame": 2328
+        },
+        {
+          "w": "el",
+          "startSec": 38.84,
+          "endSec": 38.88,
+          "startFrame": 2330,
+          "endFrame": 2333
+        },
+        {
+          "w": "Alzheimer,",
+          "startSec": 38.96,
+          "endSec": 39.68,
+          "startFrame": 2338,
+          "endFrame": 2381
+        },
+        {
+          "w": "la",
+          "startSec": 39.76,
+          "endSec": 39.84,
+          "startFrame": 2386,
+          "endFrame": 2390
+        },
+        {
+          "w": "memoria",
+          "startSec": 39.92,
+          "endSec": 40.16,
+          "startFrame": 2395,
+          "endFrame": 2410
+        },
+        {
+          "w": "nueva",
+          "startSec": 40.24,
+          "endSec": 40.48,
+          "startFrame": 2414,
+          "endFrame": 2429
+        },
+        {
+          "w": "falla",
+          "startSec": 40.64,
+          "endSec": 40.88,
+          "startFrame": 2438,
+          "endFrame": 2453
+        },
+        {
+          "w": "primero",
+          "startSec": 40.96,
+          "endSec": 41.44,
+          "startFrame": 2458,
+          "endFrame": 2486
+        },
+        {
+          "w": "mientras",
+          "startSec": 41.6,
+          "endSec": 41.84,
+          "startFrame": 2496,
+          "endFrame": 2510
+        },
+        {
+          "w": "las",
+          "startSec": 41.92,
+          "endSec": 42,
+          "startFrame": 2515,
+          "endFrame": 2520
+        },
+        {
+          "w": "historias",
+          "startSec": 42.12,
+          "endSec": 42.4,
+          "startFrame": 2527,
+          "endFrame": 2544
+        },
+        {
+          "w": "viejas",
+          "startSec": 42.48,
+          "endSec": 42.88,
+          "startFrame": 2549,
+          "endFrame": 2573
+        },
+        {
+          "w": "resisten",
+          "startSec": 43,
+          "endSec": 43.36,
+          "startFrame": 2580,
+          "endFrame": 2602
+        },
+        {
+          "w": "más",
+          "startSec": 43.44,
+          "endSec": 43.6,
+          "startFrame": 2606,
+          "endFrame": 2616
+        },
+        {
+          "w": "tiempo.",
+          "startSec": 43.64,
+          "endSec": 44.28,
+          "startFrame": 2618,
+          "endFrame": 2657
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 44.56,
+      "endSec": 53.28,
+      "startFrame": 2674,
+      "endFrame": 3197,
+      "text": "Ojo con un detalle: recordar vívido no significa exacto. Cada vez que contás una anécdota vieja, tu cerebro la reescribe un poquito.",
+      "words": [
+        {
+          "w": "Ojo",
+          "startSec": 44.56,
+          "endSec": 44.8,
+          "startFrame": 2674,
+          "endFrame": 2688
+        },
+        {
+          "w": "con",
+          "startSec": 44.88,
+          "endSec": 44.96,
+          "startFrame": 2693,
+          "endFrame": 2698
+        },
+        {
+          "w": "un",
+          "startSec": 45,
+          "endSec": 45.04,
+          "startFrame": 2700,
+          "endFrame": 2702
+        },
+        {
+          "w": "detalle:",
+          "startSec": 45.28,
+          "endSec": 45.92,
+          "startFrame": 2717,
+          "endFrame": 2755
+        },
+        {
+          "w": "recordar",
+          "startSec": 46,
+          "endSec": 46.4,
+          "startFrame": 2760,
+          "endFrame": 2784
+        },
+        {
+          "w": "vívido",
+          "startSec": 46.56,
+          "endSec": 47.04,
+          "startFrame": 2794,
+          "endFrame": 2822
+        },
+        {
+          "w": "no",
+          "startSec": 47.28,
+          "endSec": 47.36,
+          "startFrame": 2837,
+          "endFrame": 2842
+        },
+        {
+          "w": "significa",
+          "startSec": 47.44,
+          "endSec": 47.92,
+          "startFrame": 2846,
+          "endFrame": 2875
+        },
+        {
+          "w": "exacto.",
+          "startSec": 48.08,
+          "endSec": 48.8,
+          "startFrame": 2885,
+          "endFrame": 2928
+        },
+        {
+          "w": "Cada",
+          "startSec": 49.2,
+          "endSec": 49.36,
+          "startFrame": 2952,
+          "endFrame": 2962
+        },
+        {
+          "w": "vez",
+          "startSec": 49.44,
+          "endSec": 49.52,
+          "startFrame": 2966,
+          "endFrame": 2971
+        },
+        {
+          "w": "que",
+          "startSec": 49.6,
+          "endSec": 49.68,
+          "startFrame": 2976,
+          "endFrame": 2981
+        },
+        {
+          "w": "contás",
+          "startSec": 49.76,
+          "endSec": 50,
+          "startFrame": 2986,
+          "endFrame": 3000
+        },
+        {
+          "w": "una",
+          "startSec": 50.04,
+          "endSec": 50.08,
+          "startFrame": 3002,
+          "endFrame": 3005
+        },
+        {
+          "w": "anécdota",
+          "startSec": 50.16,
+          "endSec": 50.56,
+          "startFrame": 3010,
+          "endFrame": 3034
+        },
+        {
+          "w": "vieja,",
+          "startSec": 50.68,
+          "endSec": 51.12,
+          "startFrame": 3041,
+          "endFrame": 3067
+        },
+        {
+          "w": "tu",
+          "startSec": 51.16,
+          "endSec": 51.2,
+          "startFrame": 3070,
+          "endFrame": 3072
+        },
+        {
+          "w": "cerebro",
+          "startSec": 51.28,
+          "endSec": 51.6,
+          "startFrame": 3077,
+          "endFrame": 3096
+        },
+        {
+          "w": "la",
+          "startSec": 51.68,
+          "endSec": 51.76,
+          "startFrame": 3101,
+          "endFrame": 3106
+        },
+        {
+          "w": "reescribe",
+          "startSec": 51.84,
+          "endSec": 52.32,
+          "startFrame": 3110,
+          "endFrame": 3139
+        },
+        {
+          "w": "un",
+          "startSec": 52.56,
+          "endSec": 52.72,
+          "startFrame": 3154,
+          "endFrame": 3163
+        },
+        {
+          "w": "poquito.",
+          "startSec": 52.8,
+          "endSec": 53.28,
+          "startFrame": 3168,
+          "endFrame": 3197
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 53.6,
+      "endSec": 60.24,
+      "startFrame": 3216,
+      "endFrame": 3614,
+      "text": "Así que no es que lo viejo 'gane' siempre: es que lo repetiste mil veces y lo de hoy compite contra la distracción.",
+      "words": [
+        {
+          "w": "Así",
+          "startSec": 53.6,
+          "endSec": 53.8,
+          "startFrame": 3216,
+          "endFrame": 3228
+        },
+        {
+          "w": "que",
+          "startSec": 53.84,
+          "endSec": 54,
+          "startFrame": 3230,
+          "endFrame": 3240
+        },
+        {
+          "w": "no",
+          "startSec": 54.16,
+          "endSec": 54.24,
+          "startFrame": 3250,
+          "endFrame": 3254
+        },
+        {
+          "w": "es",
+          "startSec": 54.28,
+          "endSec": 54.32,
+          "startFrame": 3257,
+          "endFrame": 3259
+        },
+        {
+          "w": "que",
+          "startSec": 54.4,
+          "endSec": 54.48,
+          "startFrame": 3264,
+          "endFrame": 3269
+        },
+        {
+          "w": "lo",
+          "startSec": 54.52,
+          "endSec": 54.56,
+          "startFrame": 3271,
+          "endFrame": 3274
+        },
+        {
+          "w": "viejo",
+          "startSec": 54.64,
+          "endSec": 54.96,
+          "startFrame": 3278,
+          "endFrame": 3298
+        },
+        {
+          "w": "'gane'",
+          "startSec": 55.12,
+          "endSec": 55.52,
+          "startFrame": 3307,
+          "endFrame": 3331
+        },
+        {
+          "w": "siempre:",
+          "startSec": 55.6,
+          "endSec": 56.32,
+          "startFrame": 3336,
+          "endFrame": 3379
+        },
+        {
+          "w": "es",
+          "startSec": 56.36,
+          "endSec": 56.4,
+          "startFrame": 3382,
+          "endFrame": 3384
+        },
+        {
+          "w": "que",
+          "startSec": 56.48,
+          "endSec": 56.52,
+          "startFrame": 3389,
+          "endFrame": 3391
+        },
+        {
+          "w": "lo",
+          "startSec": 56.56,
+          "endSec": 56.64,
+          "startFrame": 3394,
+          "endFrame": 3398
+        },
+        {
+          "w": "repetiste",
+          "startSec": 56.72,
+          "endSec": 57.2,
+          "startFrame": 3403,
+          "endFrame": 3432
+        },
+        {
+          "w": "mil",
+          "startSec": 57.28,
+          "endSec": 57.52,
+          "startFrame": 3437,
+          "endFrame": 3451
+        },
+        {
+          "w": "veces",
+          "startSec": 57.6,
+          "endSec": 58,
+          "startFrame": 3456,
+          "endFrame": 3480
+        },
+        {
+          "w": "y",
+          "startSec": 58.08,
+          "endSec": 58.16,
+          "startFrame": 3485,
+          "endFrame": 3490
+        },
+        {
+          "w": "lo",
+          "startSec": 58.24,
+          "endSec": 58.32,
+          "startFrame": 3494,
+          "endFrame": 3499
+        },
+        {
+          "w": "de",
+          "startSec": 58.36,
+          "endSec": 58.4,
+          "startFrame": 3502,
+          "endFrame": 3504
+        },
+        {
+          "w": "hoy",
+          "startSec": 58.48,
+          "endSec": 58.64,
+          "startFrame": 3509,
+          "endFrame": 3518
+        },
+        {
+          "w": "compite",
+          "startSec": 58.72,
+          "endSec": 59.2,
+          "startFrame": 3523,
+          "endFrame": 3552
+        },
+        {
+          "w": "contra",
+          "startSec": 59.28,
+          "endSec": 59.44,
+          "startFrame": 3557,
+          "endFrame": 3566
+        },
+        {
+          "w": "la",
+          "startSec": 59.52,
+          "endSec": 59.6,
+          "startFrame": 3571,
+          "endFrame": 3576
+        },
+        {
+          "w": "distracción.",
+          "startSec": 59.68,
+          "endSec": 60.24,
+          "startFrame": 3581,
+          "endFrame": 3614
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 60.8,
+      "endSec": 66.4,
+      "startFrame": 3648,
+      "endFrame": 3984,
+      "text": "¿Cuál es el recuerdo más viejo que tenés clarísimo? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿Cuál",
+          "startSec": 60.8,
+          "endSec": 60.96,
+          "startFrame": 3648,
+          "endFrame": 3658
+        },
+        {
+          "w": "es",
+          "startSec": 61,
+          "endSec": 61.04,
+          "startFrame": 3660,
+          "endFrame": 3662
+        },
+        {
+          "w": "el",
+          "startSec": 61.08,
+          "endSec": 61.12,
+          "startFrame": 3665,
+          "endFrame": 3667
+        },
+        {
+          "w": "recuerdo",
+          "startSec": 61.2,
+          "endSec": 61.6,
+          "startFrame": 3672,
+          "endFrame": 3696
+        },
+        {
+          "w": "más",
+          "startSec": 61.76,
+          "endSec": 61.92,
+          "startFrame": 3706,
+          "endFrame": 3715
+        },
+        {
+          "w": "viejo",
+          "startSec": 62,
+          "endSec": 62.32,
+          "startFrame": 3720,
+          "endFrame": 3739
+        },
+        {
+          "w": "que",
+          "startSec": 62.36,
+          "endSec": 62.4,
+          "startFrame": 3742,
+          "endFrame": 3744
+        },
+        {
+          "w": "tenés",
+          "startSec": 62.48,
+          "endSec": 62.72,
+          "startFrame": 3749,
+          "endFrame": 3763
+        },
+        {
+          "w": "clarísimo?",
+          "startSec": 62.8,
+          "endSec": 63.72,
+          "startFrame": 3768,
+          "endFrame": 3823
+        },
+        {
+          "w": "Seguime",
+          "startSec": 64,
+          "endSec": 64.32,
+          "startFrame": 3840,
+          "endFrame": 3859
+        },
+        {
+          "w": "para",
+          "startSec": 64.4,
+          "endSec": 64.56,
+          "startFrame": 3864,
+          "endFrame": 3874
+        },
+        {
+          "w": "más",
+          "startSec": 64.6,
+          "endSec": 64.72,
+          "startFrame": 3876,
+          "endFrame": 3883
+        },
+        {
+          "w": "datos",
+          "startSec": 64.8,
+          "endSec": 65.12,
+          "startFrame": 3888,
+          "endFrame": 3907
+        },
+        {
+          "w": "e",
+          "startSec": 65.28,
+          "endSec": 65.36,
+          "startFrame": 3917,
+          "endFrame": 3922
+        },
+        {
+          "w": "historias",
+          "startSec": 65.44,
+          "endSec": 65.68,
+          "startFrame": 3926,
+          "endFrame": 3941
+        },
+        {
+          "w": "cortas.",
+          "startSec": 65.76,
+          "endSec": 66.4,
+          "startFrame": 3946,
+          "endFrame": 3984
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1269 @@
+{
+  "totalDurationSec": 59.68,
+  "totalFrames": 3581,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 8.8,
+      "startFrame": 0,
+      "endFrame": 528,
+      "text": "¿De dónde salió el mito de que los gatos tienen siete vidas? Spoiler: no es un dato biológico, es una mezcla de física real y superstición.",
+      "words": [
+        {
+          "w": "¿De",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "dónde",
+          "startSec": 0.16,
+          "endSec": 0.373,
+          "startFrame": 10,
+          "endFrame": 22
+        },
+        {
+          "w": "salió",
+          "startSec": 0.4,
+          "endSec": 0.64,
+          "startFrame": 24,
+          "endFrame": 38
+        },
+        {
+          "w": "el",
+          "startSec": 0.72,
+          "endSec": 0.76,
+          "startFrame": 43,
+          "endFrame": 46
+        },
+        {
+          "w": "mito",
+          "startSec": 0.8,
+          "endSec": 1.12,
+          "startFrame": 48,
+          "endFrame": 67
+        },
+        {
+          "w": "de",
+          "startSec": 1.16,
+          "endSec": 1.2,
+          "startFrame": 70,
+          "endFrame": 72
+        },
+        {
+          "w": "que",
+          "startSec": 1.28,
+          "endSec": 1.36,
+          "startFrame": 77,
+          "endFrame": 82
+        },
+        {
+          "w": "los",
+          "startSec": 1.44,
+          "endSec": 1.52,
+          "startFrame": 86,
+          "endFrame": 91
+        },
+        {
+          "w": "gatos",
+          "startSec": 1.6,
+          "endSec": 1.92,
+          "startFrame": 96,
+          "endFrame": 115
+        },
+        {
+          "w": "tienen",
+          "startSec": 2,
+          "endSec": 2.16,
+          "startFrame": 120,
+          "endFrame": 130
+        },
+        {
+          "w": "siete",
+          "startSec": 2.24,
+          "endSec": 2.48,
+          "startFrame": 134,
+          "endFrame": 149
+        },
+        {
+          "w": "vidas?",
+          "startSec": 2.56,
+          "endSec": 3.2,
+          "startFrame": 154,
+          "endFrame": 192
+        },
+        {
+          "w": "Spoiler:",
+          "startSec": 3.44,
+          "endSec": 4.32,
+          "startFrame": 206,
+          "endFrame": 259
+        },
+        {
+          "w": "no",
+          "startSec": 4.4,
+          "endSec": 4.56,
+          "startFrame": 264,
+          "endFrame": 274
+        },
+        {
+          "w": "es",
+          "startSec": 4.64,
+          "endSec": 4.8,
+          "startFrame": 278,
+          "endFrame": 288
+        },
+        {
+          "w": "un",
+          "startSec": 4.84,
+          "endSec": 4.88,
+          "startFrame": 290,
+          "endFrame": 293
+        },
+        {
+          "w": "dato",
+          "startSec": 5,
+          "endSec": 5.12,
+          "startFrame": 300,
+          "endFrame": 307
+        },
+        {
+          "w": "biológico,",
+          "startSec": 5.16,
+          "endSec": 6,
+          "startFrame": 310,
+          "endFrame": 360
+        },
+        {
+          "w": "es",
+          "startSec": 6.08,
+          "endSec": 6.16,
+          "startFrame": 365,
+          "endFrame": 370
+        },
+        {
+          "w": "una",
+          "startSec": 6.24,
+          "endSec": 6.32,
+          "startFrame": 374,
+          "endFrame": 379
+        },
+        {
+          "w": "mezcla",
+          "startSec": 6.4,
+          "endSec": 6.64,
+          "startFrame": 384,
+          "endFrame": 398
+        },
+        {
+          "w": "de",
+          "startSec": 6.68,
+          "endSec": 6.72,
+          "startFrame": 401,
+          "endFrame": 403
+        },
+        {
+          "w": "física",
+          "startSec": 6.8,
+          "endSec": 7.2,
+          "startFrame": 408,
+          "endFrame": 432
+        },
+        {
+          "w": "real",
+          "startSec": 7.28,
+          "endSec": 7.6,
+          "startFrame": 437,
+          "endFrame": 456
+        },
+        {
+          "w": "y",
+          "startSec": 7.68,
+          "endSec": 7.72,
+          "startFrame": 461,
+          "endFrame": 463
+        },
+        {
+          "w": "superstición.",
+          "startSec": 7.76,
+          "endSec": 8.8,
+          "startFrame": 466,
+          "endFrame": 528
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.12,
+      "endSec": 17.04,
+      "startFrame": 547,
+      "endFrame": 1022,
+      "text": "Primero, su cuerpo es un resorte: tienen una columna súper flexible y un oído interno que los ayuda a girar en el aire para caer de patas.",
+      "words": [
+        {
+          "w": "Primero,",
+          "startSec": 9.12,
+          "endSec": 9.76,
+          "startFrame": 547,
+          "endFrame": 586
+        },
+        {
+          "w": "su",
+          "startSec": 9.84,
+          "endSec": 9.92,
+          "startFrame": 590,
+          "endFrame": 595
+        },
+        {
+          "w": "cuerpo",
+          "startSec": 10,
+          "endSec": 10.32,
+          "startFrame": 600,
+          "endFrame": 619
+        },
+        {
+          "w": "es",
+          "startSec": 10.4,
+          "endSec": 10.48,
+          "startFrame": 624,
+          "endFrame": 629
+        },
+        {
+          "w": "un",
+          "startSec": 10.52,
+          "endSec": 10.56,
+          "startFrame": 631,
+          "endFrame": 634
+        },
+        {
+          "w": "resorte:",
+          "startSec": 10.68,
+          "endSec": 11.44,
+          "startFrame": 641,
+          "endFrame": 686
+        },
+        {
+          "w": "tienen",
+          "startSec": 11.48,
+          "endSec": 11.76,
+          "startFrame": 689,
+          "endFrame": 706
+        },
+        {
+          "w": "una",
+          "startSec": 11.84,
+          "endSec": 11.92,
+          "startFrame": 710,
+          "endFrame": 715
+        },
+        {
+          "w": "columna",
+          "startSec": 12.08,
+          "endSec": 12.32,
+          "startFrame": 725,
+          "endFrame": 739
+        },
+        {
+          "w": "súper",
+          "startSec": 12.48,
+          "endSec": 12.8,
+          "startFrame": 749,
+          "endFrame": 768
+        },
+        {
+          "w": "flexible",
+          "startSec": 12.88,
+          "endSec": 13.44,
+          "startFrame": 773,
+          "endFrame": 806
+        },
+        {
+          "w": "y",
+          "startSec": 13.52,
+          "endSec": 13.6,
+          "startFrame": 811,
+          "endFrame": 816
+        },
+        {
+          "w": "un",
+          "startSec": 13.68,
+          "endSec": 13.76,
+          "startFrame": 821,
+          "endFrame": 826
+        },
+        {
+          "w": "oído",
+          "startSec": 13.8,
+          "endSec": 14,
+          "startFrame": 828,
+          "endFrame": 840
+        },
+        {
+          "w": "interno",
+          "startSec": 14.08,
+          "endSec": 14.4,
+          "startFrame": 845,
+          "endFrame": 864
+        },
+        {
+          "w": "que",
+          "startSec": 14.48,
+          "endSec": 14.56,
+          "startFrame": 869,
+          "endFrame": 874
+        },
+        {
+          "w": "los",
+          "startSec": 14.64,
+          "endSec": 14.72,
+          "startFrame": 878,
+          "endFrame": 883
+        },
+        {
+          "w": "ayuda",
+          "startSec": 14.8,
+          "endSec": 14.96,
+          "startFrame": 888,
+          "endFrame": 898
+        },
+        {
+          "w": "a",
+          "startSec": 15,
+          "endSec": 15.04,
+          "startFrame": 900,
+          "endFrame": 902
+        },
+        {
+          "w": "girar",
+          "startSec": 15.12,
+          "endSec": 15.36,
+          "startFrame": 907,
+          "endFrame": 922
+        },
+        {
+          "w": "en",
+          "startSec": 15.44,
+          "endSec": 15.52,
+          "startFrame": 926,
+          "endFrame": 931
+        },
+        {
+          "w": "el",
+          "startSec": 15.56,
+          "endSec": 15.6,
+          "startFrame": 934,
+          "endFrame": 936
+        },
+        {
+          "w": "aire",
+          "startSec": 15.68,
+          "endSec": 15.92,
+          "startFrame": 941,
+          "endFrame": 955
+        },
+        {
+          "w": "para",
+          "startSec": 16,
+          "endSec": 16.16,
+          "startFrame": 960,
+          "endFrame": 970
+        },
+        {
+          "w": "caer",
+          "startSec": 16.24,
+          "endSec": 16.4,
+          "startFrame": 974,
+          "endFrame": 984
+        },
+        {
+          "w": "de",
+          "startSec": 16.48,
+          "endSec": 16.56,
+          "startFrame": 989,
+          "endFrame": 994
+        },
+        {
+          "w": "patas.",
+          "startSec": 16.64,
+          "endSec": 17.04,
+          "startFrame": 998,
+          "endFrame": 1022
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.52,
+      "endSec": 26.4,
+      "startFrame": 1051,
+      "endFrame": 1584,
+      "text": "A eso sumale el peso cultural del número siete: durante siglos se usó como símbolo de plenitud o misterio, y en otros países directamente dicen nueve.",
+      "words": [
+        {
+          "w": "A",
+          "startSec": 17.52,
+          "endSec": 17.6,
+          "startFrame": 1051,
+          "endFrame": 1056
+        },
+        {
+          "w": "eso",
+          "startSec": 17.76,
+          "endSec": 17.92,
+          "startFrame": 1066,
+          "endFrame": 1075
+        },
+        {
+          "w": "sumale",
+          "startSec": 18,
+          "endSec": 18.32,
+          "startFrame": 1080,
+          "endFrame": 1099
+        },
+        {
+          "w": "el",
+          "startSec": 18.4,
+          "endSec": 18.48,
+          "startFrame": 1104,
+          "endFrame": 1109
+        },
+        {
+          "w": "peso",
+          "startSec": 18.56,
+          "endSec": 18.72,
+          "startFrame": 1114,
+          "endFrame": 1123
+        },
+        {
+          "w": "cultural",
+          "startSec": 18.8,
+          "endSec": 19.2,
+          "startFrame": 1128,
+          "endFrame": 1152
+        },
+        {
+          "w": "del",
+          "startSec": 19.28,
+          "endSec": 19.36,
+          "startFrame": 1157,
+          "endFrame": 1162
+        },
+        {
+          "w": "número",
+          "startSec": 19.44,
+          "endSec": 19.68,
+          "startFrame": 1166,
+          "endFrame": 1181
+        },
+        {
+          "w": "siete:",
+          "startSec": 19.76,
+          "endSec": 20.48,
+          "startFrame": 1186,
+          "endFrame": 1229
+        },
+        {
+          "w": "durante",
+          "startSec": 20.56,
+          "endSec": 20.88,
+          "startFrame": 1234,
+          "endFrame": 1253
+        },
+        {
+          "w": "siglos",
+          "startSec": 20.96,
+          "endSec": 21.36,
+          "startFrame": 1258,
+          "endFrame": 1282
+        },
+        {
+          "w": "se",
+          "startSec": 21.44,
+          "endSec": 21.52,
+          "startFrame": 1286,
+          "endFrame": 1291
+        },
+        {
+          "w": "usó",
+          "startSec": 21.6,
+          "endSec": 21.76,
+          "startFrame": 1296,
+          "endFrame": 1306
+        },
+        {
+          "w": "como",
+          "startSec": 21.84,
+          "endSec": 21.92,
+          "startFrame": 1310,
+          "endFrame": 1315
+        },
+        {
+          "w": "símbolo",
+          "startSec": 22,
+          "endSec": 22.32,
+          "startFrame": 1320,
+          "endFrame": 1339
+        },
+        {
+          "w": "de",
+          "startSec": 22.4,
+          "endSec": 22.48,
+          "startFrame": 1344,
+          "endFrame": 1349
+        },
+        {
+          "w": "plenitud",
+          "startSec": 22.56,
+          "endSec": 23.12,
+          "startFrame": 1354,
+          "endFrame": 1387
+        },
+        {
+          "w": "o",
+          "startSec": 23.2,
+          "endSec": 23.28,
+          "startFrame": 1392,
+          "endFrame": 1397
+        },
+        {
+          "w": "misterio,",
+          "startSec": 23.32,
+          "endSec": 24.08,
+          "startFrame": 1399,
+          "endFrame": 1445
+        },
+        {
+          "w": "y",
+          "startSec": 24.16,
+          "endSec": 24.187,
+          "startFrame": 1450,
+          "endFrame": 1451
+        },
+        {
+          "w": "en",
+          "startSec": 24.213,
+          "endSec": 24.24,
+          "startFrame": 1453,
+          "endFrame": 1454
+        },
+        {
+          "w": "otros",
+          "startSec": 24.32,
+          "endSec": 24.56,
+          "startFrame": 1459,
+          "endFrame": 1474
+        },
+        {
+          "w": "países",
+          "startSec": 24.64,
+          "endSec": 25.04,
+          "startFrame": 1478,
+          "endFrame": 1502
+        },
+        {
+          "w": "directamente",
+          "startSec": 25.2,
+          "endSec": 25.68,
+          "startFrame": 1512,
+          "endFrame": 1541
+        },
+        {
+          "w": "dicen",
+          "startSec": 25.76,
+          "endSec": 26,
+          "startFrame": 1546,
+          "endFrame": 1560
+        },
+        {
+          "w": "nueve.",
+          "startSec": 26.04,
+          "endSec": 26.4,
+          "startFrame": 1562,
+          "endFrame": 1584
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.88,
+      "endSec": 34.4,
+      "startFrame": 1613,
+      "endFrame": 2064,
+      "text": "En la calle, ver a un gato escabullirse de noche, saltar de un muro y reaparecer intacto alimentó la fama de invencible.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 26.88,
+          "endSec": 26.96,
+          "startFrame": 1613,
+          "endFrame": 1618
+        },
+        {
+          "w": "la",
+          "startSec": 27.04,
+          "endSec": 27.08,
+          "startFrame": 1622,
+          "endFrame": 1625
+        },
+        {
+          "w": "calle,",
+          "startSec": 27.12,
+          "endSec": 27.68,
+          "startFrame": 1627,
+          "endFrame": 1661
+        },
+        {
+          "w": "ver",
+          "startSec": 27.76,
+          "endSec": 27.84,
+          "startFrame": 1666,
+          "endFrame": 1670
+        },
+        {
+          "w": "a",
+          "startSec": 27.88,
+          "endSec": 27.92,
+          "startFrame": 1673,
+          "endFrame": 1675
+        },
+        {
+          "w": "un",
+          "startSec": 27.96,
+          "endSec": 28,
+          "startFrame": 1678,
+          "endFrame": 1680
+        },
+        {
+          "w": "gato",
+          "startSec": 28.04,
+          "endSec": 28.24,
+          "startFrame": 1682,
+          "endFrame": 1694
+        },
+        {
+          "w": "escabullirse",
+          "startSec": 28.32,
+          "endSec": 28.88,
+          "startFrame": 1699,
+          "endFrame": 1733
+        },
+        {
+          "w": "de",
+          "startSec": 28.92,
+          "endSec": 28.96,
+          "startFrame": 1735,
+          "endFrame": 1738
+        },
+        {
+          "w": "noche,",
+          "startSec": 29.04,
+          "endSec": 29.6,
+          "startFrame": 1742,
+          "endFrame": 1776
+        },
+        {
+          "w": "saltar",
+          "startSec": 29.72,
+          "endSec": 30,
+          "startFrame": 1783,
+          "endFrame": 1800
+        },
+        {
+          "w": "de",
+          "startSec": 30.04,
+          "endSec": 30.08,
+          "startFrame": 1802,
+          "endFrame": 1805
+        },
+        {
+          "w": "un",
+          "startSec": 30.12,
+          "endSec": 30.16,
+          "startFrame": 1807,
+          "endFrame": 1810
+        },
+        {
+          "w": "muro",
+          "startSec": 30.24,
+          "endSec": 30.48,
+          "startFrame": 1814,
+          "endFrame": 1829
+        },
+        {
+          "w": "y",
+          "startSec": 30.52,
+          "endSec": 30.56,
+          "startFrame": 1831,
+          "endFrame": 1834
+        },
+        {
+          "w": "reaparecer",
+          "startSec": 30.64,
+          "endSec": 31.12,
+          "startFrame": 1838,
+          "endFrame": 1867
+        },
+        {
+          "w": "intacto",
+          "startSec": 31.24,
+          "endSec": 31.72,
+          "startFrame": 1874,
+          "endFrame": 1903
+        },
+        {
+          "w": "alimentó",
+          "startSec": 31.84,
+          "endSec": 32.32,
+          "startFrame": 1910,
+          "endFrame": 1939
+        },
+        {
+          "w": "la",
+          "startSec": 32.36,
+          "endSec": 32.4,
+          "startFrame": 1942,
+          "endFrame": 1944
+        },
+        {
+          "w": "fama",
+          "startSec": 32.48,
+          "endSec": 32.72,
+          "startFrame": 1949,
+          "endFrame": 1963
+        },
+        {
+          "w": "de",
+          "startSec": 32.8,
+          "endSec": 32.88,
+          "startFrame": 1968,
+          "endFrame": 1973
+        },
+        {
+          "w": "invencible.",
+          "startSec": 33.04,
+          "endSec": 34.4,
+          "startFrame": 1982,
+          "endFrame": 2064
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 34.48,
+      "endSec": 41.16,
+      "startFrame": 2069,
+      "endFrame": 2470,
+      "text": "Pero ojo: el mito también tiene un lado peligroso. No son inmunes a autos, enfermedades ni caídas graves.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 34.48,
+          "endSec": 34.64,
+          "startFrame": 2069,
+          "endFrame": 2078
+        },
+        {
+          "w": "ojo:",
+          "startSec": 34.72,
+          "endSec": 35.28,
+          "startFrame": 2083,
+          "endFrame": 2117
+        },
+        {
+          "w": "el",
+          "startSec": 35.36,
+          "endSec": 35.44,
+          "startFrame": 2122,
+          "endFrame": 2126
+        },
+        {
+          "w": "mito",
+          "startSec": 35.52,
+          "endSec": 35.84,
+          "startFrame": 2131,
+          "endFrame": 2150
+        },
+        {
+          "w": "también",
+          "startSec": 35.88,
+          "endSec": 36.24,
+          "startFrame": 2153,
+          "endFrame": 2174
+        },
+        {
+          "w": "tiene",
+          "startSec": 36.32,
+          "endSec": 36.48,
+          "startFrame": 2179,
+          "endFrame": 2189
+        },
+        {
+          "w": "un",
+          "startSec": 36.52,
+          "endSec": 36.56,
+          "startFrame": 2191,
+          "endFrame": 2194
+        },
+        {
+          "w": "lado",
+          "startSec": 36.6,
+          "endSec": 36.72,
+          "startFrame": 2196,
+          "endFrame": 2203
+        },
+        {
+          "w": "peligroso.",
+          "startSec": 36.8,
+          "endSec": 37.56,
+          "startFrame": 2208,
+          "endFrame": 2254
+        },
+        {
+          "w": "No",
+          "startSec": 37.76,
+          "endSec": 37.84,
+          "startFrame": 2266,
+          "endFrame": 2270
+        },
+        {
+          "w": "son",
+          "startSec": 37.92,
+          "endSec": 38,
+          "startFrame": 2275,
+          "endFrame": 2280
+        },
+        {
+          "w": "inmunes",
+          "startSec": 38.08,
+          "endSec": 38.4,
+          "startFrame": 2285,
+          "endFrame": 2304
+        },
+        {
+          "w": "a",
+          "startSec": 38.44,
+          "endSec": 38.48,
+          "startFrame": 2306,
+          "endFrame": 2309
+        },
+        {
+          "w": "autos,",
+          "startSec": 38.56,
+          "endSec": 39.12,
+          "startFrame": 2314,
+          "endFrame": 2347
+        },
+        {
+          "w": "enfermedades",
+          "startSec": 39.2,
+          "endSec": 39.92,
+          "startFrame": 2352,
+          "endFrame": 2395
+        },
+        {
+          "w": "ni",
+          "startSec": 40,
+          "endSec": 40.08,
+          "startFrame": 2400,
+          "endFrame": 2405
+        },
+        {
+          "w": "caídas",
+          "startSec": 40.16,
+          "endSec": 40.48,
+          "startFrame": 2410,
+          "endFrame": 2429
+        },
+        {
+          "w": "graves.",
+          "startSec": 40.56,
+          "endSec": 41.16,
+          "startFrame": 2434,
+          "endFrame": 2470
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 41.36,
+      "endSec": 47.04,
+      "startFrame": 2482,
+      "endFrame": 2822,
+      "text": "De hecho, las caídas desde alturas extremas lastiman feo o matan, por más reflejos que tengan.",
+      "words": [
+        {
+          "w": "De",
+          "startSec": 41.36,
+          "endSec": 41.44,
+          "startFrame": 2482,
+          "endFrame": 2486
+        },
+        {
+          "w": "hecho,",
+          "startSec": 41.52,
+          "endSec": 41.92,
+          "startFrame": 2491,
+          "endFrame": 2515
+        },
+        {
+          "w": "las",
+          "startSec": 42,
+          "endSec": 42.08,
+          "startFrame": 2520,
+          "endFrame": 2525
+        },
+        {
+          "w": "caídas",
+          "startSec": 42.16,
+          "endSec": 42.48,
+          "startFrame": 2530,
+          "endFrame": 2549
+        },
+        {
+          "w": "desde",
+          "startSec": 42.56,
+          "endSec": 42.72,
+          "startFrame": 2554,
+          "endFrame": 2563
+        },
+        {
+          "w": "alturas",
+          "startSec": 42.8,
+          "endSec": 43.04,
+          "startFrame": 2568,
+          "endFrame": 2582
+        },
+        {
+          "w": "extremas",
+          "startSec": 43.12,
+          "endSec": 43.6,
+          "startFrame": 2587,
+          "endFrame": 2616
+        },
+        {
+          "w": "lastiman",
+          "startSec": 43.68,
+          "endSec": 44.16,
+          "startFrame": 2621,
+          "endFrame": 2650
+        },
+        {
+          "w": "feo",
+          "startSec": 44.32,
+          "endSec": 44.64,
+          "startFrame": 2659,
+          "endFrame": 2678
+        },
+        {
+          "w": "o",
+          "startSec": 44.8,
+          "endSec": 44.88,
+          "startFrame": 2688,
+          "endFrame": 2693
+        },
+        {
+          "w": "matan,",
+          "startSec": 44.96,
+          "endSec": 45.52,
+          "startFrame": 2698,
+          "endFrame": 2731
+        },
+        {
+          "w": "por",
+          "startSec": 45.6,
+          "endSec": 45.68,
+          "startFrame": 2736,
+          "endFrame": 2741
+        },
+        {
+          "w": "más",
+          "startSec": 45.76,
+          "endSec": 45.84,
+          "startFrame": 2746,
+          "endFrame": 2750
+        },
+        {
+          "w": "reflejos",
+          "startSec": 45.92,
+          "endSec": 46.32,
+          "startFrame": 2755,
+          "endFrame": 2779
+        },
+        {
+          "w": "que",
+          "startSec": 46.36,
+          "endSec": 46.4,
+          "startFrame": 2782,
+          "endFrame": 2784
+        },
+        {
+          "w": "tengan.",
+          "startSec": 46.48,
+          "endSec": 47.04,
+          "startFrame": 2789,
+          "endFrame": 2822
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 47.28,
+      "endSec": 53.96,
+      "startFrame": 2837,
+      "endFrame": 3238,
+      "text": "Así que tienen una sola vida, igual que nosotros… solo que con una agilidad que parece truco de magia.",
+      "words": [
+        {
+          "w": "Así",
+          "startSec": 47.28,
+          "endSec": 47.52,
+          "startFrame": 2837,
+          "endFrame": 2851
+        },
+        {
+          "w": "que",
+          "startSec": 47.6,
+          "endSec": 47.76,
+          "startFrame": 2856,
+          "endFrame": 2866
+        },
+        {
+          "w": "tienen",
+          "startSec": 48,
+          "endSec": 48.32,
+          "startFrame": 2880,
+          "endFrame": 2899
+        },
+        {
+          "w": "una",
+          "startSec": 48.48,
+          "endSec": 48.72,
+          "startFrame": 2909,
+          "endFrame": 2923
+        },
+        {
+          "w": "sola",
+          "startSec": 48.8,
+          "endSec": 49.04,
+          "startFrame": 2928,
+          "endFrame": 2942
+        },
+        {
+          "w": "vida,",
+          "startSec": 49.12,
+          "endSec": 49.68,
+          "startFrame": 2947,
+          "endFrame": 2981
+        },
+        {
+          "w": "igual",
+          "startSec": 49.76,
+          "endSec": 50,
+          "startFrame": 2986,
+          "endFrame": 3000
+        },
+        {
+          "w": "que",
+          "startSec": 50.08,
+          "endSec": 50.16,
+          "startFrame": 3005,
+          "endFrame": 3010
+        },
+        {
+          "w": "nosotros…",
+          "startSec": 50.24,
+          "endSec": 51.04,
+          "startFrame": 3014,
+          "endFrame": 3062
+        },
+        {
+          "w": "solo",
+          "startSec": 51.08,
+          "endSec": 51.28,
+          "startFrame": 3065,
+          "endFrame": 3077
+        },
+        {
+          "w": "que",
+          "startSec": 51.36,
+          "endSec": 51.44,
+          "startFrame": 3082,
+          "endFrame": 3086
+        },
+        {
+          "w": "con",
+          "startSec": 51.52,
+          "endSec": 51.6,
+          "startFrame": 3091,
+          "endFrame": 3096
+        },
+        {
+          "w": "una",
+          "startSec": 51.64,
+          "endSec": 51.68,
+          "startFrame": 3098,
+          "endFrame": 3101
+        },
+        {
+          "w": "agilidad",
+          "startSec": 51.76,
+          "endSec": 52.24,
+          "startFrame": 3106,
+          "endFrame": 3134
+        },
+        {
+          "w": "que",
+          "startSec": 52.32,
+          "endSec": 52.4,
+          "startFrame": 3139,
+          "endFrame": 3144
+        },
+        {
+          "w": "parece",
+          "startSec": 52.52,
+          "endSec": 52.72,
+          "startFrame": 3151,
+          "endFrame": 3163
+        },
+        {
+          "w": "truco",
+          "startSec": 52.88,
+          "endSec": 53.2,
+          "startFrame": 3173,
+          "endFrame": 3192
+        },
+        {
+          "w": "de",
+          "startSec": 53.24,
+          "endSec": 53.28,
+          "startFrame": 3194,
+          "endFrame": 3197
+        },
+        {
+          "w": "magia.",
+          "startSec": 53.36,
+          "endSec": 53.96,
+          "startFrame": 3202,
+          "endFrame": 3238
+        }
+      ]
+    },
+    {
+      "paragraph": 8,
+      "startSec": 54.24,
+      "endSec": 59.68,
+      "startFrame": 3254,
+      "endFrame": 3581,
+      "text": "¿En tu país dicen siete o nueve vidas? Seguime para más datos e historias cortas.",
+      "words": [
+        {
+          "w": "¿En",
+          "startSec": 54.24,
+          "endSec": 54.32,
+          "startFrame": 3254,
+          "endFrame": 3259
+        },
+        {
+          "w": "tu",
+          "startSec": 54.4,
+          "endSec": 54.48,
+          "startFrame": 3264,
+          "endFrame": 3269
+        },
+        {
+          "w": "país",
+          "startSec": 54.56,
+          "endSec": 54.72,
+          "startFrame": 3274,
+          "endFrame": 3283
+        },
+        {
+          "w": "dicen",
+          "startSec": 54.8,
+          "endSec": 55.12,
+          "startFrame": 3288,
+          "endFrame": 3307
+        },
+        {
+          "w": "siete",
+          "startSec": 55.28,
+          "endSec": 55.6,
+          "startFrame": 3317,
+          "endFrame": 3336
+        },
+        {
+          "w": "o",
+          "startSec": 55.84,
+          "endSec": 55.92,
+          "startFrame": 3350,
+          "endFrame": 3355
+        },
+        {
+          "w": "nueve",
+          "startSec": 56.08,
+          "endSec": 56.32,
+          "startFrame": 3365,
+          "endFrame": 3379
+        },
+        {
+          "w": "vidas?",
+          "startSec": 56.4,
+          "endSec": 57.04,
+          "startFrame": 3384,
+          "endFrame": 3422
+        },
+        {
+          "w": "Seguime",
+          "startSec": 57.28,
+          "endSec": 57.6,
+          "startFrame": 3437,
+          "endFrame": 3456
+        },
+        {
+          "w": "para",
+          "startSec": 57.68,
+          "endSec": 57.84,
+          "startFrame": 3461,
+          "endFrame": 3470
+        },
+        {
+          "w": "más",
+          "startSec": 57.88,
+          "endSec": 58,
+          "startFrame": 3473,
+          "endFrame": 3480
+        },
+        {
+          "w": "datos",
+          "startSec": 58.08,
+          "endSec": 58.4,
+          "startFrame": 3485,
+          "endFrame": 3504
+        },
+        {
+          "w": "e",
+          "startSec": 58.48,
+          "endSec": 58.52,
+          "startFrame": 3509,
+          "endFrame": 3511
+        },
+        {
+          "w": "historias",
+          "startSec": 58.56,
+          "endSec": 58.96,
+          "startFrame": 3514,
+          "endFrame": 3538
+        },
+        {
+          "w": "cortas.",
+          "startSec": 59,
+          "endSec": 59.68,
+          "startFrame": 3540,
+          "endFrame": 3581
+        }
+      ]
+    }
+  ]
+}
