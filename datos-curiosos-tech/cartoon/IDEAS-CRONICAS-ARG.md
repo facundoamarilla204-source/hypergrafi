@@ -1,6 +1,7 @@
-# Backlog de Ideas — `Crónicas Arg` (`datos-curiosos-tech`)
+# Backlog de Ideas — Historias de Argentina y del Mundo (`datos-curiosos-tech`)
 
 ## Reglas de producción acordadas
+- **Alcance temático:** historias reales, misterios documentados y hechos históricos de **Argentina y del mundo**.
 - **Duración:** alrededor de 1 minuto (sin superar 1:30).
 - **Tono:** serio, atrapante, documental e intrigante (sin chistes forzados ni comparaciones livianas).
 - **Voz en off:** ElevenLabs (`htFfPSZGJwjBv1CL0aMD`, `eleven_v4_turbo`, `es`, `speed: 1.05`, `mp3_44100_128`).
@@ -25,6 +26,7 @@
 - [x] **Video 48:** La fotografía de José Luis Cabezas en Pinamar (1996–1997) (`Tech48FotoCabezasPinamar` / `Tech48Cover`).
 - [x] **Video 49:** El atentado a la AMIA: ¿qué pasó realmente? (1994) (`Tech49AtentadoAmia1994` / `Tech49Cover`).
 - [x] **Video 50:** El atentado a la Embajada de Israel en Buenos Aires (1992) (`Tech50EmbajadaIsrael1992` / `Tech50Cover`).
+- [x] **Video 51:** Mehran Karimi Nasseri («Sir Alfred»): 18 años en el aeropuerto Charles de Gaulle (`Tech51SirAlfredAeropuerto` / `Tech51Cover`).
 
 ---
 

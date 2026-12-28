@@ -119,10 +119,28 @@ import { AMIA_CONFIG } from "./videos/49-atentado-amia-1994/script";
 import { EmbajadaIsraelVideo } from "./videos/50-embajada-israel-1992/EmbajadaIsraelVideo";
 import { CoverFrame as Tech50CoverFrame } from "./videos/50-embajada-israel-1992/components/CoverFrame";
 import { EMBAJADA_CONFIG } from "./videos/50-embajada-israel-1992/script";
+import { SirAlfredAeropuertoVideo } from "./videos/51-sir-alfred-aeropuerto/SirAlfredAeropuertoVideo";
+import { CoverFrame as Tech51CoverFrame } from "./videos/51-sir-alfred-aeropuerto/components/CoverFrame";
+import { SIR_ALFRED_CONFIG } from "./videos/51-sir-alfred-aeropuerto/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech51SirAlfredAeropuerto"
+        component={SirAlfredAeropuertoVideo}
+        durationInFrames={SIR_ALFRED_CONFIG.totalFrames + SIR_ALFRED_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: SIR_ALFRED_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech51Cover"
+        component={Tech51CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech50EmbajadaIsrael1992"
         component={EmbajadaIsraelVideo}

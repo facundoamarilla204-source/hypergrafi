@@ -1,0 +1,1444 @@
+{
+  "totalDurationSec": 74.4,
+  "totalFrames": 4464,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 74.4,
+      "startFrame": 0,
+      "endFrame": 4464,
+      "text": "Rodeado de miles de aviones que despegaban hacia todo el mundo, un hombre pasó dieciocho años sin poder salir de una sola terminal.\nEra Mehran Karimi Nasseri, un ciudadano iraní que en mil novecientos ochenta y ocho quedó atrapado en un limbo migratorio dentro de la Terminal Uno del aeropuerto Charles de Gaulle, en París.\nExisten distintas versiones sobre cómo perdió sus documentos antes de llegar allí, pero sin papeles válidos no podía entrar a Francia ni abordar otro vuelo.\nCon los meses, la terminal se volvió su hogar: dormía en un banco rojo, ordenaba sus pertenencias, recibía ayuda de los empleados y todos lo llamaban Sir Alfred.\nPero ¿qué pasó cuando, años después, habría recibido documentación que podía permitirle regularizar su situación? Según distintos reportes, le costó aceptar la idea de abandonar el único lugar que conocía.\nSu caso inspiró libremente la película The Terminal, con Tom Hanks, aunque no es una recreación fiel. Su estadía continua terminó en dos mil seis, cuando dejó el aeropuerto por motivos de salud.\nAños más tarde regresó a la misma terminal y murió allí el doce de noviembre de dos mil veintidós. Cuando por fin pudo irse, su hogar ya estaba adentro. ¿Conocías su historia real?",
+      "words": [
+        {
+          "w": "Rodeado",
+          "startSec": 0,
+          "endSec": 0.427,
+          "startFrame": 0,
+          "endFrame": 26
+        },
+        {
+          "w": "de",
+          "startSec": 0.48,
+          "endSec": 0.6,
+          "startFrame": 29,
+          "endFrame": 36
+        },
+        {
+          "w": "miles",
+          "startSec": 0.6,
+          "endSec": 0.6,
+          "startFrame": 36,
+          "endFrame": 36
+        },
+        {
+          "w": "de",
+          "startSec": 0.6,
+          "endSec": 0.72,
+          "startFrame": 36,
+          "endFrame": 43
+        },
+        {
+          "w": "aviones",
+          "startSec": 0.76,
+          "endSec": 1.328,
+          "startFrame": 46,
+          "endFrame": 80
+        },
+        {
+          "w": "que",
+          "startSec": 1.376,
+          "endSec": 1.52,
+          "startFrame": 83,
+          "endFrame": 91
+        },
+        {
+          "w": "despegaban",
+          "startSec": 1.56,
+          "endSec": 1.92,
+          "startFrame": 94,
+          "endFrame": 115
+        },
+        {
+          "w": "hacia",
+          "startSec": 1.98,
+          "endSec": 2.24,
+          "startFrame": 119,
+          "endFrame": 134
+        },
+        {
+          "w": "todo",
+          "startSec": 2.28,
+          "endSec": 2.56,
+          "startFrame": 137,
+          "endFrame": 154
+        },
+        {
+          "w": "el",
+          "startSec": 2.6,
+          "endSec": 2.68,
+          "startFrame": 156,
+          "endFrame": 161
+        },
+        {
+          "w": "mundo,",
+          "startSec": 2.72,
+          "endSec": 3.02,
+          "startFrame": 163,
+          "endFrame": 181
+        },
+        {
+          "w": "un",
+          "startSec": 3.08,
+          "endSec": 3.2,
+          "startFrame": 185,
+          "endFrame": 192
+        },
+        {
+          "w": "hombre",
+          "startSec": 3.6,
+          "endSec": 3.872,
+          "startFrame": 216,
+          "endFrame": 232
+        },
+        {
+          "w": "pasó",
+          "startSec": 3.904,
+          "endSec": 4.08,
+          "startFrame": 234,
+          "endFrame": 245
+        },
+        {
+          "w": "dieciocho",
+          "startSec": 4.133,
+          "endSec": 4.853,
+          "startFrame": 248,
+          "endFrame": 291
+        },
+        {
+          "w": "años",
+          "startSec": 4.96,
+          "endSec": 5.2,
+          "startFrame": 298,
+          "endFrame": 312
+        },
+        {
+          "w": "sin",
+          "startSec": 5.32,
+          "endSec": 5.44,
+          "startFrame": 319,
+          "endFrame": 326
+        },
+        {
+          "w": "poder",
+          "startSec": 5.52,
+          "endSec": 5.76,
+          "startFrame": 331,
+          "endFrame": 346
+        },
+        {
+          "w": "salir",
+          "startSec": 5.78,
+          "endSec": 5.973,
+          "startFrame": 347,
+          "endFrame": 358
+        },
+        {
+          "w": "de",
+          "startSec": 6.027,
+          "endSec": 6.16,
+          "startFrame": 362,
+          "endFrame": 370
+        },
+        {
+          "w": "una",
+          "startSec": 6.24,
+          "endSec": 6.48,
+          "startFrame": 374,
+          "endFrame": 389
+        },
+        {
+          "w": "sola",
+          "startSec": 6.56,
+          "endSec": 6.88,
+          "startFrame": 394,
+          "endFrame": 413
+        },
+        {
+          "w": "terminal.",
+          "startSec": 6.96,
+          "endSec": 7.42,
+          "startFrame": 418,
+          "endFrame": 445
+        },
+        {
+          "w": "Era",
+          "startSec": 7.48,
+          "endSec": 8.24,
+          "startFrame": 449,
+          "endFrame": 494
+        },
+        {
+          "w": "Mehran",
+          "startSec": 8.28,
+          "endSec": 8.76,
+          "startFrame": 497,
+          "endFrame": 526
+        },
+        {
+          "w": "Karimi",
+          "startSec": 8.8,
+          "endSec": 9.227,
+          "startFrame": 528,
+          "endFrame": 554
+        },
+        {
+          "w": "Nasseri,",
+          "startSec": 9.28,
+          "endSec": 9.76,
+          "startFrame": 557,
+          "endFrame": 586
+        },
+        {
+          "w": "un",
+          "startSec": 9.813,
+          "endSec": 9.92,
+          "startFrame": 589,
+          "endFrame": 595
+        },
+        {
+          "w": "ciudadano",
+          "startSec": 10.32,
+          "endSec": 10.74,
+          "startFrame": 619,
+          "endFrame": 644
+        },
+        {
+          "w": "iraní",
+          "startSec": 10.8,
+          "endSec": 11.11,
+          "startFrame": 648,
+          "endFrame": 667
+        },
+        {
+          "w": "que",
+          "startSec": 11.14,
+          "endSec": 11.36,
+          "startFrame": 668,
+          "endFrame": 682
+        },
+        {
+          "w": "en",
+          "startSec": 11.44,
+          "endSec": 11.493,
+          "startFrame": 686,
+          "endFrame": 690
+        },
+        {
+          "w": "mil",
+          "startSec": 11.52,
+          "endSec": 11.68,
+          "startFrame": 691,
+          "endFrame": 701
+        },
+        {
+          "w": "novecientos",
+          "startSec": 11.76,
+          "endSec": 12.256,
+          "startFrame": 706,
+          "endFrame": 735
+        },
+        {
+          "w": "ochenta",
+          "startSec": 12.288,
+          "endSec": 12.56,
+          "startFrame": 737,
+          "endFrame": 754
+        },
+        {
+          "w": "y",
+          "startSec": 12.6,
+          "endSec": 12.64,
+          "startFrame": 756,
+          "endFrame": 758
+        },
+        {
+          "w": "ocho",
+          "startSec": 12.68,
+          "endSec": 12.92,
+          "startFrame": 761,
+          "endFrame": 775
+        },
+        {
+          "w": "quedó",
+          "startSec": 12.96,
+          "endSec": 13.48,
+          "startFrame": 778,
+          "endFrame": 809
+        },
+        {
+          "w": "atrapado",
+          "startSec": 13.52,
+          "endSec": 13.867,
+          "startFrame": 811,
+          "endFrame": 832
+        },
+        {
+          "w": "en",
+          "startSec": 13.92,
+          "endSec": 14.027,
+          "startFrame": 835,
+          "endFrame": 842
+        },
+        {
+          "w": "un",
+          "startSec": 14.08,
+          "endSec": 14.14,
+          "startFrame": 845,
+          "endFrame": 848
+        },
+        {
+          "w": "limbo",
+          "startSec": 14.16,
+          "endSec": 14.48,
+          "startFrame": 850,
+          "endFrame": 869
+        },
+        {
+          "w": "migratorio",
+          "startSec": 14.52,
+          "endSec": 15.013,
+          "startFrame": 871,
+          "endFrame": 901
+        },
+        {
+          "w": "dentro",
+          "startSec": 15.08,
+          "endSec": 15.28,
+          "startFrame": 905,
+          "endFrame": 917
+        },
+        {
+          "w": "de",
+          "startSec": 15.36,
+          "endSec": 15.4,
+          "startFrame": 922,
+          "endFrame": 924
+        },
+        {
+          "w": "la",
+          "startSec": 15.42,
+          "endSec": 15.48,
+          "startFrame": 925,
+          "endFrame": 929
+        },
+        {
+          "w": "Terminal",
+          "startSec": 15.52,
+          "endSec": 15.89,
+          "startFrame": 931,
+          "endFrame": 953
+        },
+        {
+          "w": "Uno",
+          "startSec": 15.94,
+          "endSec": 16.09,
+          "startFrame": 956,
+          "endFrame": 965
+        },
+        {
+          "w": "del",
+          "startSec": 16.14,
+          "endSec": 16.4,
+          "startFrame": 968,
+          "endFrame": 984
+        },
+        {
+          "w": "aeropuerto",
+          "startSec": 16.453,
+          "endSec": 16.96,
+          "startFrame": 987,
+          "endFrame": 1018
+        },
+        {
+          "w": "Charles",
+          "startSec": 17.04,
+          "endSec": 17.44,
+          "startFrame": 1022,
+          "endFrame": 1046
+        },
+        {
+          "w": "de",
+          "startSec": 17.474,
+          "endSec": 17.543,
+          "startFrame": 1048,
+          "endFrame": 1053
+        },
+        {
+          "w": "Gaulle,",
+          "startSec": 17.577,
+          "endSec": 17.84,
+          "startFrame": 1055,
+          "endFrame": 1070
+        },
+        {
+          "w": "en",
+          "startSec": 17.92,
+          "endSec": 17.973,
+          "startFrame": 1075,
+          "endFrame": 1078
+        },
+        {
+          "w": "París.",
+          "startSec": 18,
+          "endSec": 18.24,
+          "startFrame": 1080,
+          "endFrame": 1094
+        },
+        {
+          "w": "Existen",
+          "startSec": 18.32,
+          "endSec": 19.36,
+          "startFrame": 1099,
+          "endFrame": 1162
+        },
+        {
+          "w": "distintas",
+          "startSec": 19.424,
+          "endSec": 19.94,
+          "startFrame": 1165,
+          "endFrame": 1196
+        },
+        {
+          "w": "versiones",
+          "startSec": 19.97,
+          "endSec": 20.577,
+          "startFrame": 1198,
+          "endFrame": 1235
+        },
+        {
+          "w": "sobre",
+          "startSec": 20.606,
+          "endSec": 20.76,
+          "startFrame": 1236,
+          "endFrame": 1246
+        },
+        {
+          "w": "cómo",
+          "startSec": 20.8,
+          "endSec": 21,
+          "startFrame": 1248,
+          "endFrame": 1260
+        },
+        {
+          "w": "perdió",
+          "startSec": 21.02,
+          "endSec": 21.36,
+          "startFrame": 1261,
+          "endFrame": 1282
+        },
+        {
+          "w": "sus",
+          "startSec": 21.44,
+          "endSec": 21.52,
+          "startFrame": 1286,
+          "endFrame": 1291
+        },
+        {
+          "w": "documentos",
+          "startSec": 21.56,
+          "endSec": 22.17,
+          "startFrame": 1294,
+          "endFrame": 1330
+        },
+        {
+          "w": "antes",
+          "startSec": 22.2,
+          "endSec": 22.36,
+          "startFrame": 1332,
+          "endFrame": 1342
+        },
+        {
+          "w": "de",
+          "startSec": 22.4,
+          "endSec": 22.608,
+          "startFrame": 1344,
+          "endFrame": 1356
+        },
+        {
+          "w": "llegar",
+          "startSec": 22.656,
+          "endSec": 22.88,
+          "startFrame": 1359,
+          "endFrame": 1373
+        },
+        {
+          "w": "allí,",
+          "startSec": 22.92,
+          "endSec": 23.08,
+          "startFrame": 1375,
+          "endFrame": 1385
+        },
+        {
+          "w": "pero",
+          "startSec": 23.12,
+          "endSec": 23.28,
+          "startFrame": 1387,
+          "endFrame": 1397
+        },
+        {
+          "w": "sin",
+          "startSec": 23.36,
+          "endSec": 23.947,
+          "startFrame": 1402,
+          "endFrame": 1437
+        },
+        {
+          "w": "papeles",
+          "startSec": 23.973,
+          "endSec": 24.24,
+          "startFrame": 1438,
+          "endFrame": 1454
+        },
+        {
+          "w": "válidos",
+          "startSec": 24.32,
+          "endSec": 24.64,
+          "startFrame": 1459,
+          "endFrame": 1478
+        },
+        {
+          "w": "no",
+          "startSec": 24.72,
+          "endSec": 24.8,
+          "startFrame": 1483,
+          "endFrame": 1488
+        },
+        {
+          "w": "podía",
+          "startSec": 24.86,
+          "endSec": 25.32,
+          "startFrame": 1492,
+          "endFrame": 1519
+        },
+        {
+          "w": "entrar",
+          "startSec": 25.36,
+          "endSec": 25.68,
+          "startFrame": 1522,
+          "endFrame": 1541
+        },
+        {
+          "w": "a",
+          "startSec": 25.8,
+          "endSec": 25.83,
+          "startFrame": 1548,
+          "endFrame": 1550
+        },
+        {
+          "w": "Francia",
+          "startSec": 25.86,
+          "endSec": 26.16,
+          "startFrame": 1552,
+          "endFrame": 1570
+        },
+        {
+          "w": "ni",
+          "startSec": 26.26,
+          "endSec": 26.4,
+          "startFrame": 1576,
+          "endFrame": 1584
+        },
+        {
+          "w": "abordar",
+          "startSec": 26.44,
+          "endSec": 26.8,
+          "startFrame": 1586,
+          "endFrame": 1608
+        },
+        {
+          "w": "otro",
+          "startSec": 26.84,
+          "endSec": 27.04,
+          "startFrame": 1610,
+          "endFrame": 1622
+        },
+        {
+          "w": "vuelo.",
+          "startSec": 27.08,
+          "endSec": 27.36,
+          "startFrame": 1625,
+          "endFrame": 1642
+        },
+        {
+          "w": "Con",
+          "startSec": 27.4,
+          "endSec": 27.547,
+          "startFrame": 1644,
+          "endFrame": 1653
+        },
+        {
+          "w": "los",
+          "startSec": 27.6,
+          "endSec": 28.32,
+          "startFrame": 1656,
+          "endFrame": 1699
+        },
+        {
+          "w": "meses,",
+          "startSec": 28.347,
+          "endSec": 28.56,
+          "startFrame": 1701,
+          "endFrame": 1714
+        },
+        {
+          "w": "la",
+          "startSec": 28.64,
+          "endSec": 28.747,
+          "startFrame": 1718,
+          "endFrame": 1725
+        },
+        {
+          "w": "terminal",
+          "startSec": 28.8,
+          "endSec": 29.4,
+          "startFrame": 1728,
+          "endFrame": 1764
+        },
+        {
+          "w": "se",
+          "startSec": 29.44,
+          "endSec": 29.52,
+          "startFrame": 1766,
+          "endFrame": 1771
+        },
+        {
+          "w": "volvió",
+          "startSec": 29.56,
+          "endSec": 29.84,
+          "startFrame": 1774,
+          "endFrame": 1790
+        },
+        {
+          "w": "su",
+          "startSec": 29.92,
+          "endSec": 29.973,
+          "startFrame": 1795,
+          "endFrame": 1798
+        },
+        {
+          "w": "hogar:",
+          "startSec": 30,
+          "endSec": 30.32,
+          "startFrame": 1800,
+          "endFrame": 1819
+        },
+        {
+          "w": "dormía",
+          "startSec": 30.4,
+          "endSec": 31.12,
+          "startFrame": 1824,
+          "endFrame": 1867
+        },
+        {
+          "w": "en",
+          "startSec": 31.2,
+          "endSec": 31.307,
+          "startFrame": 1872,
+          "endFrame": 1878
+        },
+        {
+          "w": "un",
+          "startSec": 31.333,
+          "endSec": 31.44,
+          "startFrame": 1880,
+          "endFrame": 1886
+        },
+        {
+          "w": "banco",
+          "startSec": 31.52,
+          "endSec": 31.66,
+          "startFrame": 1891,
+          "endFrame": 1900
+        },
+        {
+          "w": "rojo,",
+          "startSec": 31.68,
+          "endSec": 31.92,
+          "startFrame": 1901,
+          "endFrame": 1915
+        },
+        {
+          "w": "ordenaba",
+          "startSec": 32,
+          "endSec": 32.832,
+          "startFrame": 1920,
+          "endFrame": 1970
+        },
+        {
+          "w": "sus",
+          "startSec": 32.864,
+          "endSec": 32.96,
+          "startFrame": 1972,
+          "endFrame": 1978
+        },
+        {
+          "w": "pertenencias,",
+          "startSec": 32.987,
+          "endSec": 33.6,
+          "startFrame": 1979,
+          "endFrame": 2016
+        },
+        {
+          "w": "recibía",
+          "startSec": 33.68,
+          "endSec": 34.52,
+          "startFrame": 2021,
+          "endFrame": 2071
+        },
+        {
+          "w": "ayuda",
+          "startSec": 34.56,
+          "endSec": 34.76,
+          "startFrame": 2074,
+          "endFrame": 2086
+        },
+        {
+          "w": "de",
+          "startSec": 34.8,
+          "endSec": 34.92,
+          "startFrame": 2088,
+          "endFrame": 2095
+        },
+        {
+          "w": "los",
+          "startSec": 34.96,
+          "endSec": 35.12,
+          "startFrame": 2098,
+          "endFrame": 2107
+        },
+        {
+          "w": "empleados",
+          "startSec": 35.16,
+          "endSec": 35.584,
+          "startFrame": 2110,
+          "endFrame": 2135
+        },
+        {
+          "w": "y",
+          "startSec": 35.616,
+          "endSec": 35.648,
+          "startFrame": 2137,
+          "endFrame": 2139
+        },
+        {
+          "w": "todos",
+          "startSec": 35.68,
+          "endSec": 36.16,
+          "startFrame": 2141,
+          "endFrame": 2170
+        },
+        {
+          "w": "lo",
+          "startSec": 36.24,
+          "endSec": 36.384,
+          "startFrame": 2174,
+          "endFrame": 2183
+        },
+        {
+          "w": "llamaban",
+          "startSec": 36.448,
+          "endSec": 36.86,
+          "startFrame": 2187,
+          "endFrame": 2212
+        },
+        {
+          "w": "Sir",
+          "startSec": 36.88,
+          "endSec": 37.04,
+          "startFrame": 2213,
+          "endFrame": 2222
+        },
+        {
+          "w": "Alfred.",
+          "startSec": 37.12,
+          "endSec": 37.76,
+          "startFrame": 2227,
+          "endFrame": 2266
+        },
+        {
+          "w": "Pero",
+          "startSec": 37.88,
+          "endSec": 38.18,
+          "startFrame": 2273,
+          "endFrame": 2291
+        },
+        {
+          "w": "¿qué",
+          "startSec": 38.24,
+          "endSec": 38.987,
+          "startFrame": 2294,
+          "endFrame": 2339
+        },
+        {
+          "w": "pasó",
+          "startSec": 39.013,
+          "endSec": 39.387,
+          "startFrame": 2341,
+          "endFrame": 2363
+        },
+        {
+          "w": "cuando,",
+          "startSec": 39.413,
+          "endSec": 39.84,
+          "startFrame": 2365,
+          "endFrame": 2390
+        },
+        {
+          "w": "años",
+          "startSec": 39.88,
+          "endSec": 40.1,
+          "startFrame": 2393,
+          "endFrame": 2406
+        },
+        {
+          "w": "después,",
+          "startSec": 40.16,
+          "endSec": 40.8,
+          "startFrame": 2410,
+          "endFrame": 2448
+        },
+        {
+          "w": "habría",
+          "startSec": 40.84,
+          "endSec": 41.2,
+          "startFrame": 2450,
+          "endFrame": 2472
+        },
+        {
+          "w": "recibido",
+          "startSec": 41.28,
+          "endSec": 41.68,
+          "startFrame": 2477,
+          "endFrame": 2501
+        },
+        {
+          "w": "documentación",
+          "startSec": 41.72,
+          "endSec": 42.35,
+          "startFrame": 2503,
+          "endFrame": 2541
+        },
+        {
+          "w": "que",
+          "startSec": 42.375,
+          "endSec": 42.528,
+          "startFrame": 2543,
+          "endFrame": 2552
+        },
+        {
+          "w": "podía",
+          "startSec": 42.592,
+          "endSec": 42.853,
+          "startFrame": 2556,
+          "endFrame": 2571
+        },
+        {
+          "w": "permitirle",
+          "startSec": 42.88,
+          "endSec": 43.52,
+          "startFrame": 2573,
+          "endFrame": 2611
+        },
+        {
+          "w": "regularizar",
+          "startSec": 43.547,
+          "endSec": 44.154,
+          "startFrame": 2613,
+          "endFrame": 2649
+        },
+        {
+          "w": "su",
+          "startSec": 44.183,
+          "endSec": 44.24,
+          "startFrame": 2651,
+          "endFrame": 2654
+        },
+        {
+          "w": "situación?",
+          "startSec": 44.3,
+          "endSec": 44.773,
+          "startFrame": 2658,
+          "endFrame": 2686
+        },
+        {
+          "w": "Según",
+          "startSec": 44.8,
+          "endSec": 45.12,
+          "startFrame": 2688,
+          "endFrame": 2707
+        },
+        {
+          "w": "distintos",
+          "startSec": 45.52,
+          "endSec": 46.28,
+          "startFrame": 2731,
+          "endFrame": 2777
+        },
+        {
+          "w": "reportes,",
+          "startSec": 46.3,
+          "endSec": 46.827,
+          "startFrame": 2778,
+          "endFrame": 2810
+        },
+        {
+          "w": "le",
+          "startSec": 46.86,
+          "endSec": 46.927,
+          "startFrame": 2812,
+          "endFrame": 2816
+        },
+        {
+          "w": "costó",
+          "startSec": 46.96,
+          "endSec": 47.4,
+          "startFrame": 2818,
+          "endFrame": 2844
+        },
+        {
+          "w": "aceptar",
+          "startSec": 47.44,
+          "endSec": 47.787,
+          "startFrame": 2846,
+          "endFrame": 2867
+        },
+        {
+          "w": "la",
+          "startSec": 47.804,
+          "endSec": 47.84,
+          "startFrame": 2868,
+          "endFrame": 2870
+        },
+        {
+          "w": "idea",
+          "startSec": 47.92,
+          "endSec": 48.16,
+          "startFrame": 2875,
+          "endFrame": 2890
+        },
+        {
+          "w": "de",
+          "startSec": 48.2,
+          "endSec": 48.36,
+          "startFrame": 2892,
+          "endFrame": 2902
+        },
+        {
+          "w": "abandonar",
+          "startSec": 48.39,
+          "endSec": 48.64,
+          "startFrame": 2903,
+          "endFrame": 2918
+        },
+        {
+          "w": "el",
+          "startSec": 48.688,
+          "endSec": 48.784,
+          "startFrame": 2921,
+          "endFrame": 2927
+        },
+        {
+          "w": "único",
+          "startSec": 48.832,
+          "endSec": 49.3,
+          "startFrame": 2930,
+          "endFrame": 2958
+        },
+        {
+          "w": "lugar",
+          "startSec": 49.36,
+          "endSec": 49.707,
+          "startFrame": 2962,
+          "endFrame": 2982
+        },
+        {
+          "w": "que",
+          "startSec": 49.76,
+          "endSec": 49.9,
+          "startFrame": 2986,
+          "endFrame": 2994
+        },
+        {
+          "w": "conocía.",
+          "startSec": 49.96,
+          "endSec": 50.347,
+          "startFrame": 2998,
+          "endFrame": 3021
+        },
+        {
+          "w": "Su",
+          "startSec": 50.373,
+          "endSec": 50.44,
+          "startFrame": 3022,
+          "endFrame": 3026
+        },
+        {
+          "w": "caso",
+          "startSec": 50.48,
+          "endSec": 51.36,
+          "startFrame": 3029,
+          "endFrame": 3082
+        },
+        {
+          "w": "inspiró",
+          "startSec": 51.4,
+          "endSec": 51.92,
+          "startFrame": 3084,
+          "endFrame": 3115
+        },
+        {
+          "w": "libremente",
+          "startSec": 51.947,
+          "endSec": 52.48,
+          "startFrame": 3117,
+          "endFrame": 3149
+        },
+        {
+          "w": "la",
+          "startSec": 52.52,
+          "endSec": 52.624,
+          "startFrame": 3151,
+          "endFrame": 3157
+        },
+        {
+          "w": "película",
+          "startSec": 52.688,
+          "endSec": 53.067,
+          "startFrame": 3161,
+          "endFrame": 3184
+        },
+        {
+          "w": "The",
+          "startSec": 53.093,
+          "endSec": 53.24,
+          "startFrame": 3186,
+          "endFrame": 3194
+        },
+        {
+          "w": "Terminal,",
+          "startSec": 53.3,
+          "endSec": 53.78,
+          "startFrame": 3198,
+          "endFrame": 3227
+        },
+        {
+          "w": "con",
+          "startSec": 53.83,
+          "endSec": 53.98,
+          "startFrame": 3230,
+          "endFrame": 3239
+        },
+        {
+          "w": "Tom",
+          "startSec": 54.03,
+          "endSec": 54.24,
+          "startFrame": 3242,
+          "endFrame": 3254
+        },
+        {
+          "w": "Hanks,",
+          "startSec": 54.267,
+          "endSec": 54.56,
+          "startFrame": 3256,
+          "endFrame": 3274
+        },
+        {
+          "w": "aunque",
+          "startSec": 54.6,
+          "endSec": 55.2,
+          "startFrame": 3276,
+          "endFrame": 3312
+        },
+        {
+          "w": "no",
+          "startSec": 55.24,
+          "endSec": 55.344,
+          "startFrame": 3314,
+          "endFrame": 3321
+        },
+        {
+          "w": "es",
+          "startSec": 55.408,
+          "endSec": 55.536,
+          "startFrame": 3324,
+          "endFrame": 3332
+        },
+        {
+          "w": "una",
+          "startSec": 55.6,
+          "endSec": 55.92,
+          "startFrame": 3336,
+          "endFrame": 3355
+        },
+        {
+          "w": "recreación",
+          "startSec": 56,
+          "endSec": 56.453,
+          "startFrame": 3360,
+          "endFrame": 3387
+        },
+        {
+          "w": "fiel.",
+          "startSec": 56.507,
+          "endSec": 56.752,
+          "startFrame": 3390,
+          "endFrame": 3405
+        },
+        {
+          "w": "Su",
+          "startSec": 56.8,
+          "endSec": 56.92,
+          "startFrame": 3408,
+          "endFrame": 3415
+        },
+        {
+          "w": "estadía",
+          "startSec": 56.96,
+          "endSec": 57.92,
+          "startFrame": 3418,
+          "endFrame": 3475
+        },
+        {
+          "w": "continua",
+          "startSec": 57.947,
+          "endSec": 58.427,
+          "startFrame": 3477,
+          "endFrame": 3506
+        },
+        {
+          "w": "terminó",
+          "startSec": 58.453,
+          "endSec": 58.88,
+          "startFrame": 3507,
+          "endFrame": 3533
+        },
+        {
+          "w": "en",
+          "startSec": 58.907,
+          "endSec": 58.96,
+          "startFrame": 3534,
+          "endFrame": 3538
+        },
+        {
+          "w": "dos",
+          "startSec": 58.987,
+          "endSec": 59.08,
+          "startFrame": 3539,
+          "endFrame": 3545
+        },
+        {
+          "w": "mil",
+          "startSec": 59.12,
+          "endSec": 59.28,
+          "startFrame": 3547,
+          "endFrame": 3557
+        },
+        {
+          "w": "seis,",
+          "startSec": 59.307,
+          "endSec": 59.493,
+          "startFrame": 3558,
+          "endFrame": 3570
+        },
+        {
+          "w": "cuando",
+          "startSec": 59.52,
+          "endSec": 60.08,
+          "startFrame": 3571,
+          "endFrame": 3605
+        },
+        {
+          "w": "dejó",
+          "startSec": 60.16,
+          "endSec": 60.28,
+          "startFrame": 3610,
+          "endFrame": 3617
+        },
+        {
+          "w": "el",
+          "startSec": 60.3,
+          "endSec": 60.4,
+          "startFrame": 3618,
+          "endFrame": 3624
+        },
+        {
+          "w": "aeropuerto",
+          "startSec": 60.44,
+          "endSec": 60.8,
+          "startFrame": 3626,
+          "endFrame": 3648
+        },
+        {
+          "w": "por",
+          "startSec": 60.88,
+          "endSec": 61.08,
+          "startFrame": 3653,
+          "endFrame": 3665
+        },
+        {
+          "w": "motivos",
+          "startSec": 61.12,
+          "endSec": 61.44,
+          "startFrame": 3667,
+          "endFrame": 3686
+        },
+        {
+          "w": "de",
+          "startSec": 61.493,
+          "endSec": 61.6,
+          "startFrame": 3690,
+          "endFrame": 3696
+        },
+        {
+          "w": "salud.",
+          "startSec": 61.64,
+          "endSec": 61.88,
+          "startFrame": 3698,
+          "endFrame": 3713
+        },
+        {
+          "w": "Años",
+          "startSec": 61.92,
+          "endSec": 62.16,
+          "startFrame": 3715,
+          "endFrame": 3730
+        },
+        {
+          "w": "más",
+          "startSec": 62.24,
+          "endSec": 62.96,
+          "startFrame": 3734,
+          "endFrame": 3778
+        },
+        {
+          "w": "tarde",
+          "startSec": 63.013,
+          "endSec": 63.24,
+          "startFrame": 3781,
+          "endFrame": 3794
+        },
+        {
+          "w": "regresó",
+          "startSec": 63.28,
+          "endSec": 63.8,
+          "startFrame": 3797,
+          "endFrame": 3828
+        },
+        {
+          "w": "a",
+          "startSec": 63.84,
+          "endSec": 63.88,
+          "startFrame": 3830,
+          "endFrame": 3833
+        },
+        {
+          "w": "la",
+          "startSec": 63.92,
+          "endSec": 64.027,
+          "startFrame": 3835,
+          "endFrame": 3842
+        },
+        {
+          "w": "misma",
+          "startSec": 64.08,
+          "endSec": 64.36,
+          "startFrame": 3845,
+          "endFrame": 3862
+        },
+        {
+          "w": "terminal",
+          "startSec": 64.4,
+          "endSec": 64.78,
+          "startFrame": 3864,
+          "endFrame": 3887
+        },
+        {
+          "w": "y",
+          "startSec": 64.84,
+          "endSec": 64.9,
+          "startFrame": 3890,
+          "endFrame": 3894
+        },
+        {
+          "w": "murió",
+          "startSec": 64.96,
+          "endSec": 65.36,
+          "startFrame": 3898,
+          "endFrame": 3922
+        },
+        {
+          "w": "allí",
+          "startSec": 65.44,
+          "endSec": 65.627,
+          "startFrame": 3926,
+          "endFrame": 3938
+        },
+        {
+          "w": "el",
+          "startSec": 65.68,
+          "endSec": 65.84,
+          "startFrame": 3941,
+          "endFrame": 3950
+        },
+        {
+          "w": "doce",
+          "startSec": 65.867,
+          "endSec": 66.24,
+          "startFrame": 3952,
+          "endFrame": 3974
+        },
+        {
+          "w": "de",
+          "startSec": 66.28,
+          "endSec": 66.4,
+          "startFrame": 3977,
+          "endFrame": 3984
+        },
+        {
+          "w": "noviembre",
+          "startSec": 66.44,
+          "endSec": 66.56,
+          "startFrame": 3986,
+          "endFrame": 3994
+        },
+        {
+          "w": "de",
+          "startSec": 66.64,
+          "endSec": 66.72,
+          "startFrame": 3998,
+          "endFrame": 4003
+        },
+        {
+          "w": "dos",
+          "startSec": 66.8,
+          "endSec": 66.96,
+          "startFrame": 4008,
+          "endFrame": 4018
+        },
+        {
+          "w": "mil",
+          "startSec": 67,
+          "endSec": 67.12,
+          "startFrame": 4020,
+          "endFrame": 4027
+        },
+        {
+          "w": "veintidós.",
+          "startSec": 67.16,
+          "endSec": 67.627,
+          "startFrame": 4030,
+          "endFrame": 4058
+        },
+        {
+          "w": "Cuando",
+          "startSec": 67.653,
+          "endSec": 68.08,
+          "startFrame": 4059,
+          "endFrame": 4085
+        },
+        {
+          "w": "por",
+          "startSec": 68.2,
+          "endSec": 68.92,
+          "startFrame": 4092,
+          "endFrame": 4135
+        },
+        {
+          "w": "fin",
+          "startSec": 68.94,
+          "endSec": 69.04,
+          "startFrame": 4136,
+          "endFrame": 4142
+        },
+        {
+          "w": "pudo",
+          "startSec": 69.08,
+          "endSec": 69.253,
+          "startFrame": 4145,
+          "endFrame": 4155
+        },
+        {
+          "w": "irse,",
+          "startSec": 69.28,
+          "endSec": 69.68,
+          "startFrame": 4157,
+          "endFrame": 4181
+        },
+        {
+          "w": "su",
+          "startSec": 69.8,
+          "endSec": 69.88,
+          "startFrame": 4188,
+          "endFrame": 4193
+        },
+        {
+          "w": "hogar",
+          "startSec": 69.92,
+          "endSec": 70.24,
+          "startFrame": 4195,
+          "endFrame": 4214
+        },
+        {
+          "w": "ya",
+          "startSec": 70.56,
+          "endSec": 70.68,
+          "startFrame": 4234,
+          "endFrame": 4241
+        },
+        {
+          "w": "estaba",
+          "startSec": 70.72,
+          "endSec": 71.04,
+          "startFrame": 4243,
+          "endFrame": 4262
+        },
+        {
+          "w": "adentro.",
+          "startSec": 71.28,
+          "endSec": 71.707,
+          "startFrame": 4277,
+          "endFrame": 4302
+        },
+        {
+          "w": "¿Conocías",
+          "startSec": 71.76,
+          "endSec": 72.24,
+          "startFrame": 4306,
+          "endFrame": 4334
+        },
+        {
+          "w": "su",
+          "startSec": 72.88,
+          "endSec": 72.987,
+          "startFrame": 4373,
+          "endFrame": 4379
+        },
+        {
+          "w": "historia",
+          "startSec": 73.013,
+          "endSec": 73.76,
+          "startFrame": 4381,
+          "endFrame": 4426
+        },
+        {
+          "w": "real?",
+          "startSec": 73.84,
+          "endSec": 74.4,
+          "startFrame": 4430,
+          "endFrame": 4464
+        }
+      ]
+    }
+  ]
+}

@@ -32,9 +32,9 @@ Siempre que se cree o actualice un video dentro de `datos-curiosos-tech`, se deb
 Además del flujo principal en Remotion (`src/videos/...`), este proyecto permite crear algunos videos de datos curiosos e historia usando la skill **`/anim-cartoon`** o nuestra skill propia **`/cronicas-arg`** (ubicada en `.agents/skills/cronicas-arg/` y empaquetada en `productos/cronicas-arg.zip`). **Ninguno de los dos flujos reemplaza al otro.**
 
 - **Cuándo usar Remotion (`src/videos/`):** datos técnicos con UI, diagramas, código, ondas, hardware o estética *Dark Tech Glow & Vector Motion*.
-- **Cuándo usar `anim-cartoon` / `cronicas-arg` (`cartoon/`):** historias, anécdotas históricas de tecnología, crónicas argentinas, situaciones con personajes o metáforas visuales dibujadas.
+- **Cuándo usar `anim-cartoon` / `cronicas-arg` (`cartoon/`):** historias reales del mundo y de Argentina, anécdotas históricas, misterios documentados, crónicas políticas/judiciales, situaciones con personajes o metáforas visuales dibujadas.
 
-### Reglas acordadas para videos de `Crónicas Arg` (`/cronicas-arg`)
+### Reglas acordadas para videos de crónicas históricas (`/cronicas-arg` / `anim-cartoon`)
 
 1. **Duración:** alrededor de **1 minuto** (sin superar **1:30**).
 2. **Tono y estructura:** serio, atrapante y documental (sin chistes forzados), siguiendo la **estructura narrativa de 7 actos** documentada en `cartoon/IDEAS-CRONICAS-ARG.md`. Aprobar siempre el guion con el usuario antes de generar la voz.
