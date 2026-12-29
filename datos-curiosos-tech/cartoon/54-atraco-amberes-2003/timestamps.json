@@ -1,0 +1,1686 @@
+{
+  "totalDurationSec": 88,
+  "totalFrames": 5280,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 8.72,
+      "startFrame": 0,
+      "endFrame": 523,
+      "text": "¿Cómo puede una banda burlar la bóveda más segura del mundo, robar cien millones de dólares… y caer por un sándwich a medio comer?",
+      "words": [
+        {
+          "w": "¿Cómo",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "puede",
+          "startSec": 0.32,
+          "endSec": 0.48,
+          "startFrame": 19,
+          "endFrame": 29
+        },
+        {
+          "w": "una",
+          "startSec": 0.56,
+          "endSec": 0.72,
+          "startFrame": 34,
+          "endFrame": 43
+        },
+        {
+          "w": "banda",
+          "startSec": 0.84,
+          "endSec": 1.04,
+          "startFrame": 50,
+          "endFrame": 62
+        },
+        {
+          "w": "burlar",
+          "startSec": 1.08,
+          "endSec": 1.44,
+          "startFrame": 65,
+          "endFrame": 86
+        },
+        {
+          "w": "la",
+          "startSec": 1.48,
+          "endSec": 1.52,
+          "startFrame": 89,
+          "endFrame": 91
+        },
+        {
+          "w": "bóveda",
+          "startSec": 1.6,
+          "endSec": 2.08,
+          "startFrame": 96,
+          "endFrame": 125
+        },
+        {
+          "w": "más",
+          "startSec": 2.16,
+          "endSec": 2.32,
+          "startFrame": 130,
+          "endFrame": 139
+        },
+        {
+          "w": "segura",
+          "startSec": 2.4,
+          "endSec": 2.64,
+          "startFrame": 144,
+          "endFrame": 158
+        },
+        {
+          "w": "del",
+          "startSec": 2.72,
+          "endSec": 2.88,
+          "startFrame": 163,
+          "endFrame": 173
+        },
+        {
+          "w": "mundo,",
+          "startSec": 2.92,
+          "endSec": 3.52,
+          "startFrame": 175,
+          "endFrame": 211
+        },
+        {
+          "w": "robar",
+          "startSec": 3.6,
+          "endSec": 4,
+          "startFrame": 216,
+          "endFrame": 240
+        },
+        {
+          "w": "cien",
+          "startSec": 4.04,
+          "endSec": 4.24,
+          "startFrame": 242,
+          "endFrame": 254
+        },
+        {
+          "w": "millones",
+          "startSec": 4.32,
+          "endSec": 4.72,
+          "startFrame": 259,
+          "endFrame": 283
+        },
+        {
+          "w": "de",
+          "startSec": 4.76,
+          "endSec": 4.8,
+          "startFrame": 286,
+          "endFrame": 288
+        },
+        {
+          "w": "dólares…",
+          "startSec": 4.88,
+          "endSec": 5.92,
+          "startFrame": 293,
+          "endFrame": 355
+        },
+        {
+          "w": "y",
+          "startSec": 5.96,
+          "endSec": 6,
+          "startFrame": 358,
+          "endFrame": 360
+        },
+        {
+          "w": "caer",
+          "startSec": 6.08,
+          "endSec": 6.4,
+          "startFrame": 365,
+          "endFrame": 384
+        },
+        {
+          "w": "por",
+          "startSec": 6.44,
+          "endSec": 6.48,
+          "startFrame": 386,
+          "endFrame": 389
+        },
+        {
+          "w": "un",
+          "startSec": 6.56,
+          "endSec": 6.72,
+          "startFrame": 394,
+          "endFrame": 403
+        },
+        {
+          "w": "sándwich",
+          "startSec": 6.76,
+          "endSec": 7.12,
+          "startFrame": 406,
+          "endFrame": 427
+        },
+        {
+          "w": "a",
+          "startSec": 7.2,
+          "endSec": 7.24,
+          "startFrame": 432,
+          "endFrame": 434
+        },
+        {
+          "w": "medio",
+          "startSec": 7.28,
+          "endSec": 7.44,
+          "startFrame": 437,
+          "endFrame": 446
+        },
+        {
+          "w": "comer?",
+          "startSec": 7.52,
+          "endSec": 8.72,
+          "startFrame": 451,
+          "endFrame": 523
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 8.8,
+      "endSec": 25.12,
+      "startFrame": 528,
+      "endFrame": 1507,
+      "text": "En febrero de 2003, en el corazón del distrito de diamantes de Amberes, Bélgica, una bóveda subterránea parecía impenetrable. Estaba protegida por diez capas de seguridad, desde radares Doppler hasta sensores de calor y cien millones de combinaciones.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 8.8,
+          "endSec": 8.88,
+          "startFrame": 528,
+          "endFrame": 533
+        },
+        {
+          "w": "febrero",
+          "startSec": 8.92,
+          "endSec": 9.28,
+          "startFrame": 535,
+          "endFrame": 557
+        },
+        {
+          "w": "de",
+          "startSec": 9.32,
+          "endSec": 9.36,
+          "startFrame": 559,
+          "endFrame": 562
+        },
+        {
+          "w": "2003,",
+          "startSec": 9.44,
+          "endSec": 10.4,
+          "startFrame": 566,
+          "endFrame": 624
+        },
+        {
+          "w": "en",
+          "startSec": 10.44,
+          "endSec": 10.48,
+          "startFrame": 626,
+          "endFrame": 629
+        },
+        {
+          "w": "el",
+          "startSec": 10.56,
+          "endSec": 10.64,
+          "startFrame": 634,
+          "endFrame": 638
+        },
+        {
+          "w": "corazón",
+          "startSec": 10.72,
+          "endSec": 11.04,
+          "startFrame": 643,
+          "endFrame": 662
+        },
+        {
+          "w": "del",
+          "startSec": 11.12,
+          "endSec": 11.2,
+          "startFrame": 667,
+          "endFrame": 672
+        },
+        {
+          "w": "distrito",
+          "startSec": 11.32,
+          "endSec": 11.68,
+          "startFrame": 679,
+          "endFrame": 701
+        },
+        {
+          "w": "de",
+          "startSec": 11.72,
+          "endSec": 11.76,
+          "startFrame": 703,
+          "endFrame": 706
+        },
+        {
+          "w": "diamantes",
+          "startSec": 11.8,
+          "endSec": 12.32,
+          "startFrame": 708,
+          "endFrame": 739
+        },
+        {
+          "w": "de",
+          "startSec": 12.347,
+          "endSec": 12.373,
+          "startFrame": 741,
+          "endFrame": 742
+        },
+        {
+          "w": "Amberes,",
+          "startSec": 12.4,
+          "endSec": 13.04,
+          "startFrame": 744,
+          "endFrame": 782
+        },
+        {
+          "w": "Bélgica,",
+          "startSec": 13.08,
+          "endSec": 14,
+          "startFrame": 785,
+          "endFrame": 840
+        },
+        {
+          "w": "una",
+          "startSec": 14.08,
+          "endSec": 14.16,
+          "startFrame": 845,
+          "endFrame": 850
+        },
+        {
+          "w": "bóveda",
+          "startSec": 14.24,
+          "endSec": 14.52,
+          "startFrame": 854,
+          "endFrame": 871
+        },
+        {
+          "w": "subterránea",
+          "startSec": 14.56,
+          "endSec": 15.2,
+          "startFrame": 874,
+          "endFrame": 912
+        },
+        {
+          "w": "parecía",
+          "startSec": 15.28,
+          "endSec": 15.76,
+          "startFrame": 917,
+          "endFrame": 946
+        },
+        {
+          "w": "impenetrable.",
+          "startSec": 15.88,
+          "endSec": 17.2,
+          "startFrame": 953,
+          "endFrame": 1032
+        },
+        {
+          "w": "Estaba",
+          "startSec": 17.28,
+          "endSec": 17.52,
+          "startFrame": 1037,
+          "endFrame": 1051
+        },
+        {
+          "w": "protegida",
+          "startSec": 17.6,
+          "endSec": 18.08,
+          "startFrame": 1056,
+          "endFrame": 1085
+        },
+        {
+          "w": "por",
+          "startSec": 18.2,
+          "endSec": 18.32,
+          "startFrame": 1092,
+          "endFrame": 1099
+        },
+        {
+          "w": "diez",
+          "startSec": 18.4,
+          "endSec": 18.64,
+          "startFrame": 1104,
+          "endFrame": 1118
+        },
+        {
+          "w": "capas",
+          "startSec": 18.72,
+          "endSec": 18.96,
+          "startFrame": 1123,
+          "endFrame": 1138
+        },
+        {
+          "w": "de",
+          "startSec": 19.04,
+          "endSec": 19.12,
+          "startFrame": 1142,
+          "endFrame": 1147
+        },
+        {
+          "w": "seguridad,",
+          "startSec": 19.2,
+          "endSec": 19.92,
+          "startFrame": 1152,
+          "endFrame": 1195
+        },
+        {
+          "w": "desde",
+          "startSec": 20,
+          "endSec": 20.16,
+          "startFrame": 1200,
+          "endFrame": 1210
+        },
+        {
+          "w": "radares",
+          "startSec": 20.24,
+          "endSec": 20.56,
+          "startFrame": 1214,
+          "endFrame": 1234
+        },
+        {
+          "w": "Doppler",
+          "startSec": 20.64,
+          "endSec": 21.12,
+          "startFrame": 1238,
+          "endFrame": 1267
+        },
+        {
+          "w": "hasta",
+          "startSec": 21.16,
+          "endSec": 21.36,
+          "startFrame": 1270,
+          "endFrame": 1282
+        },
+        {
+          "w": "sensores",
+          "startSec": 21.44,
+          "endSec": 21.84,
+          "startFrame": 1286,
+          "endFrame": 1310
+        },
+        {
+          "w": "de",
+          "startSec": 21.92,
+          "endSec": 21.96,
+          "startFrame": 1315,
+          "endFrame": 1318
+        },
+        {
+          "w": "calor",
+          "startSec": 22,
+          "endSec": 22.4,
+          "startFrame": 1320,
+          "endFrame": 1344
+        },
+        {
+          "w": "y",
+          "startSec": 22.52,
+          "endSec": 22.64,
+          "startFrame": 1351,
+          "endFrame": 1358
+        },
+        {
+          "w": "cien",
+          "startSec": 22.68,
+          "endSec": 22.88,
+          "startFrame": 1361,
+          "endFrame": 1373
+        },
+        {
+          "w": "millones",
+          "startSec": 23.04,
+          "endSec": 23.44,
+          "startFrame": 1382,
+          "endFrame": 1406
+        },
+        {
+          "w": "de",
+          "startSec": 23.48,
+          "endSec": 23.52,
+          "startFrame": 1409,
+          "endFrame": 1411
+        },
+        {
+          "w": "combinaciones.",
+          "startSec": 23.6,
+          "endSec": 25.12,
+          "startFrame": 1416,
+          "endFrame": 1507
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 25.2,
+      "endSec": 38.8,
+      "startFrame": 1512,
+      "endFrame": 2328,
+      "text": "Durante más de dos años, un italiano llamado Leonardo Notarbartolo alquiló una oficina dentro del mismo edificio haciéndose pasar por comerciante de diamantes. Nadie sospechó que estaba estudiando cada cámara y cada rutina.",
+      "words": [
+        {
+          "w": "Durante",
+          "startSec": 25.2,
+          "endSec": 25.52,
+          "startFrame": 1512,
+          "endFrame": 1531
+        },
+        {
+          "w": "más",
+          "startSec": 25.56,
+          "endSec": 25.68,
+          "startFrame": 1534,
+          "endFrame": 1541
+        },
+        {
+          "w": "de",
+          "startSec": 25.76,
+          "endSec": 25.84,
+          "startFrame": 1546,
+          "endFrame": 1550
+        },
+        {
+          "w": "dos",
+          "startSec": 25.92,
+          "endSec": 26.08,
+          "startFrame": 1555,
+          "endFrame": 1565
+        },
+        {
+          "w": "años,",
+          "startSec": 26.16,
+          "endSec": 26.72,
+          "startFrame": 1570,
+          "endFrame": 1603
+        },
+        {
+          "w": "un",
+          "startSec": 26.76,
+          "endSec": 26.8,
+          "startFrame": 1606,
+          "endFrame": 1608
+        },
+        {
+          "w": "italiano",
+          "startSec": 26.88,
+          "endSec": 27.28,
+          "startFrame": 1613,
+          "endFrame": 1637
+        },
+        {
+          "w": "llamado",
+          "startSec": 27.32,
+          "endSec": 27.68,
+          "startFrame": 1639,
+          "endFrame": 1661
+        },
+        {
+          "w": "Leonardo",
+          "startSec": 27.76,
+          "endSec": 28.24,
+          "startFrame": 1666,
+          "endFrame": 1694
+        },
+        {
+          "w": "Notarbartolo",
+          "startSec": 28.32,
+          "endSec": 29.28,
+          "startFrame": 1699,
+          "endFrame": 1757
+        },
+        {
+          "w": "alquiló",
+          "startSec": 29.36,
+          "endSec": 29.68,
+          "startFrame": 1762,
+          "endFrame": 1781
+        },
+        {
+          "w": "una",
+          "startSec": 29.76,
+          "endSec": 29.84,
+          "startFrame": 1786,
+          "endFrame": 1790
+        },
+        {
+          "w": "oficina",
+          "startSec": 29.92,
+          "endSec": 30.4,
+          "startFrame": 1795,
+          "endFrame": 1824
+        },
+        {
+          "w": "dentro",
+          "startSec": 30.48,
+          "endSec": 30.64,
+          "startFrame": 1829,
+          "endFrame": 1838
+        },
+        {
+          "w": "del",
+          "startSec": 30.72,
+          "endSec": 30.88,
+          "startFrame": 1843,
+          "endFrame": 1853
+        },
+        {
+          "w": "mismo",
+          "startSec": 30.96,
+          "endSec": 31.2,
+          "startFrame": 1858,
+          "endFrame": 1872
+        },
+        {
+          "w": "edificio",
+          "startSec": 31.24,
+          "endSec": 31.76,
+          "startFrame": 1874,
+          "endFrame": 1906
+        },
+        {
+          "w": "haciéndose",
+          "startSec": 31.84,
+          "endSec": 32.32,
+          "startFrame": 1910,
+          "endFrame": 1939
+        },
+        {
+          "w": "pasar",
+          "startSec": 32.4,
+          "endSec": 32.64,
+          "startFrame": 1944,
+          "endFrame": 1958
+        },
+        {
+          "w": "por",
+          "startSec": 32.72,
+          "endSec": 32.8,
+          "startFrame": 1963,
+          "endFrame": 1968
+        },
+        {
+          "w": "comerciante",
+          "startSec": 32.88,
+          "endSec": 33.36,
+          "startFrame": 1973,
+          "endFrame": 2002
+        },
+        {
+          "w": "de",
+          "startSec": 33.44,
+          "endSec": 33.48,
+          "startFrame": 2006,
+          "endFrame": 2009
+        },
+        {
+          "w": "diamantes.",
+          "startSec": 33.52,
+          "endSec": 34.64,
+          "startFrame": 2011,
+          "endFrame": 2078
+        },
+        {
+          "w": "Nadie",
+          "startSec": 34.72,
+          "endSec": 35.04,
+          "startFrame": 2083,
+          "endFrame": 2102
+        },
+        {
+          "w": "sospechó",
+          "startSec": 35.08,
+          "endSec": 35.52,
+          "startFrame": 2105,
+          "endFrame": 2131
+        },
+        {
+          "w": "que",
+          "startSec": 35.56,
+          "endSec": 35.6,
+          "startFrame": 2134,
+          "endFrame": 2136
+        },
+        {
+          "w": "estaba",
+          "startSec": 35.68,
+          "endSec": 35.84,
+          "startFrame": 2141,
+          "endFrame": 2150
+        },
+        {
+          "w": "estudiando",
+          "startSec": 35.92,
+          "endSec": 36.48,
+          "startFrame": 2155,
+          "endFrame": 2189
+        },
+        {
+          "w": "cada",
+          "startSec": 36.56,
+          "endSec": 36.72,
+          "startFrame": 2194,
+          "endFrame": 2203
+        },
+        {
+          "w": "cámara",
+          "startSec": 36.8,
+          "endSec": 37.2,
+          "startFrame": 2208,
+          "endFrame": 2232
+        },
+        {
+          "w": "y",
+          "startSec": 37.32,
+          "endSec": 37.44,
+          "startFrame": 2239,
+          "endFrame": 2246
+        },
+        {
+          "w": "cada",
+          "startSec": 37.52,
+          "endSec": 37.68,
+          "startFrame": 2251,
+          "endFrame": 2261
+        },
+        {
+          "w": "rutina.",
+          "startSec": 37.8,
+          "endSec": 38.8,
+          "startFrame": 2268,
+          "endFrame": 2328
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 38.88,
+      "endSec": 52.08,
+      "startFrame": 2333,
+      "endFrame": 3125,
+      "text": "Aquel fin de semana vaciaron más de cien cajas de seguridad sin disparar una sola alarma. Pero si usaron laca para el pelo para cegar los sensores térmicos y no dejaron rastros adentro… ¿cómo los atrapó la policía?",
+      "words": [
+        {
+          "w": "Aquel",
+          "startSec": 38.88,
+          "endSec": 39.12,
+          "startFrame": 2333,
+          "endFrame": 2347
+        },
+        {
+          "w": "fin",
+          "startSec": 39.2,
+          "endSec": 39.28,
+          "startFrame": 2352,
+          "endFrame": 2357
+        },
+        {
+          "w": "de",
+          "startSec": 39.32,
+          "endSec": 39.36,
+          "startFrame": 2359,
+          "endFrame": 2362
+        },
+        {
+          "w": "semana",
+          "startSec": 39.44,
+          "endSec": 39.76,
+          "startFrame": 2366,
+          "endFrame": 2386
+        },
+        {
+          "w": "vaciaron",
+          "startSec": 39.84,
+          "endSec": 40.24,
+          "startFrame": 2390,
+          "endFrame": 2414
+        },
+        {
+          "w": "más",
+          "startSec": 40.28,
+          "endSec": 40.4,
+          "startFrame": 2417,
+          "endFrame": 2424
+        },
+        {
+          "w": "de",
+          "startSec": 40.52,
+          "endSec": 40.64,
+          "startFrame": 2431,
+          "endFrame": 2438
+        },
+        {
+          "w": "cien",
+          "startSec": 40.68,
+          "endSec": 40.88,
+          "startFrame": 2441,
+          "endFrame": 2453
+        },
+        {
+          "w": "cajas",
+          "startSec": 41.04,
+          "endSec": 41.28,
+          "startFrame": 2462,
+          "endFrame": 2477
+        },
+        {
+          "w": "de",
+          "startSec": 41.36,
+          "endSec": 41.4,
+          "startFrame": 2482,
+          "endFrame": 2484
+        },
+        {
+          "w": "seguridad",
+          "startSec": 41.44,
+          "endSec": 42,
+          "startFrame": 2486,
+          "endFrame": 2520
+        },
+        {
+          "w": "sin",
+          "startSec": 42.08,
+          "endSec": 42.16,
+          "startFrame": 2525,
+          "endFrame": 2530
+        },
+        {
+          "w": "disparar",
+          "startSec": 42.28,
+          "endSec": 42.8,
+          "startFrame": 2537,
+          "endFrame": 2568
+        },
+        {
+          "w": "una",
+          "startSec": 42.96,
+          "endSec": 43.12,
+          "startFrame": 2578,
+          "endFrame": 2587
+        },
+        {
+          "w": "sola",
+          "startSec": 43.2,
+          "endSec": 43.44,
+          "startFrame": 2592,
+          "endFrame": 2606
+        },
+        {
+          "w": "alarma.",
+          "startSec": 43.6,
+          "endSec": 44.64,
+          "startFrame": 2616,
+          "endFrame": 2678
+        },
+        {
+          "w": "Pero",
+          "startSec": 44.72,
+          "endSec": 44.88,
+          "startFrame": 2683,
+          "endFrame": 2693
+        },
+        {
+          "w": "si",
+          "startSec": 45.2,
+          "endSec": 45.28,
+          "startFrame": 2712,
+          "endFrame": 2717
+        },
+        {
+          "w": "usaron",
+          "startSec": 45.36,
+          "endSec": 45.68,
+          "startFrame": 2722,
+          "endFrame": 2741
+        },
+        {
+          "w": "laca",
+          "startSec": 45.76,
+          "endSec": 46,
+          "startFrame": 2746,
+          "endFrame": 2760
+        },
+        {
+          "w": "para",
+          "startSec": 46.08,
+          "endSec": 46.16,
+          "startFrame": 2765,
+          "endFrame": 2770
+        },
+        {
+          "w": "el",
+          "startSec": 46.2,
+          "endSec": 46.24,
+          "startFrame": 2772,
+          "endFrame": 2774
+        },
+        {
+          "w": "pelo",
+          "startSec": 46.32,
+          "endSec": 46.56,
+          "startFrame": 2779,
+          "endFrame": 2794
+        },
+        {
+          "w": "para",
+          "startSec": 46.64,
+          "endSec": 46.8,
+          "startFrame": 2798,
+          "endFrame": 2808
+        },
+        {
+          "w": "cegar",
+          "startSec": 46.88,
+          "endSec": 47.12,
+          "startFrame": 2813,
+          "endFrame": 2827
+        },
+        {
+          "w": "los",
+          "startSec": 47.16,
+          "endSec": 47.2,
+          "startFrame": 2830,
+          "endFrame": 2832
+        },
+        {
+          "w": "sensores",
+          "startSec": 47.28,
+          "endSec": 47.6,
+          "startFrame": 2837,
+          "endFrame": 2856
+        },
+        {
+          "w": "térmicos",
+          "startSec": 47.68,
+          "endSec": 48.32,
+          "startFrame": 2861,
+          "endFrame": 2899
+        },
+        {
+          "w": "y",
+          "startSec": 48.48,
+          "endSec": 48.64,
+          "startFrame": 2909,
+          "endFrame": 2918
+        },
+        {
+          "w": "no",
+          "startSec": 48.72,
+          "endSec": 48.8,
+          "startFrame": 2923,
+          "endFrame": 2928
+        },
+        {
+          "w": "dejaron",
+          "startSec": 48.88,
+          "endSec": 49.2,
+          "startFrame": 2933,
+          "endFrame": 2952
+        },
+        {
+          "w": "rastros",
+          "startSec": 49.24,
+          "endSec": 49.6,
+          "startFrame": 2954,
+          "endFrame": 2976
+        },
+        {
+          "w": "adentro…",
+          "startSec": 49.68,
+          "endSec": 50.72,
+          "startFrame": 2981,
+          "endFrame": 3043
+        },
+        {
+          "w": "¿cómo",
+          "startSec": 50.747,
+          "endSec": 50.88,
+          "startFrame": 3045,
+          "endFrame": 3053
+        },
+        {
+          "w": "los",
+          "startSec": 50.96,
+          "endSec": 51.04,
+          "startFrame": 3058,
+          "endFrame": 3062
+        },
+        {
+          "w": "atrapó",
+          "startSec": 51.12,
+          "endSec": 51.4,
+          "startFrame": 3067,
+          "endFrame": 3084
+        },
+        {
+          "w": "la",
+          "startSec": 51.44,
+          "endSec": 51.52,
+          "startFrame": 3086,
+          "endFrame": 3091
+        },
+        {
+          "w": "policía?",
+          "startSec": 51.56,
+          "endSec": 52.08,
+          "startFrame": 3094,
+          "endFrame": 3125
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 52.96,
+      "endSec": 66.88,
+      "startFrame": 3178,
+      "endFrame": 4013,
+      "text": "Al escapar, cometieron un error absurdo: arrojaron bolsas de basura en un terreno al costado de una autopista. El dueño del campo encontró los restos y avisó a la policía. Entre recibos del golpe había un sándwich de salame mordido.",
+      "words": [
+        {
+          "w": "Al",
+          "startSec": 52.96,
+          "endSec": 53.04,
+          "startFrame": 3178,
+          "endFrame": 3182
+        },
+        {
+          "w": "escapar,",
+          "startSec": 53.12,
+          "endSec": 53.68,
+          "startFrame": 3187,
+          "endFrame": 3221
+        },
+        {
+          "w": "cometieron",
+          "startSec": 53.76,
+          "endSec": 54.16,
+          "startFrame": 3226,
+          "endFrame": 3250
+        },
+        {
+          "w": "un",
+          "startSec": 54.2,
+          "endSec": 54.24,
+          "startFrame": 3252,
+          "endFrame": 3254
+        },
+        {
+          "w": "error",
+          "startSec": 54.32,
+          "endSec": 54.56,
+          "startFrame": 3259,
+          "endFrame": 3274
+        },
+        {
+          "w": "absurdo:",
+          "startSec": 54.72,
+          "endSec": 55.76,
+          "startFrame": 3283,
+          "endFrame": 3346
+        },
+        {
+          "w": "arrojaron",
+          "startSec": 55.88,
+          "endSec": 56.24,
+          "startFrame": 3353,
+          "endFrame": 3374
+        },
+        {
+          "w": "bolsas",
+          "startSec": 56.28,
+          "endSec": 56.64,
+          "startFrame": 3377,
+          "endFrame": 3398
+        },
+        {
+          "w": "de",
+          "startSec": 56.68,
+          "endSec": 56.72,
+          "startFrame": 3401,
+          "endFrame": 3403
+        },
+        {
+          "w": "basura",
+          "startSec": 56.8,
+          "endSec": 57.04,
+          "startFrame": 3408,
+          "endFrame": 3422
+        },
+        {
+          "w": "en",
+          "startSec": 57.08,
+          "endSec": 57.12,
+          "startFrame": 3425,
+          "endFrame": 3427
+        },
+        {
+          "w": "un",
+          "startSec": 57.2,
+          "endSec": 57.28,
+          "startFrame": 3432,
+          "endFrame": 3437
+        },
+        {
+          "w": "terreno",
+          "startSec": 57.36,
+          "endSec": 57.6,
+          "startFrame": 3442,
+          "endFrame": 3456
+        },
+        {
+          "w": "al",
+          "startSec": 57.68,
+          "endSec": 57.76,
+          "startFrame": 3461,
+          "endFrame": 3466
+        },
+        {
+          "w": "costado",
+          "startSec": 57.88,
+          "endSec": 58.16,
+          "startFrame": 3473,
+          "endFrame": 3490
+        },
+        {
+          "w": "de",
+          "startSec": 58.2,
+          "endSec": 58.24,
+          "startFrame": 3492,
+          "endFrame": 3494
+        },
+        {
+          "w": "una",
+          "startSec": 58.32,
+          "endSec": 58.4,
+          "startFrame": 3499,
+          "endFrame": 3504
+        },
+        {
+          "w": "autopista.",
+          "startSec": 58.56,
+          "endSec": 59.52,
+          "startFrame": 3514,
+          "endFrame": 3571
+        },
+        {
+          "w": "El",
+          "startSec": 59.56,
+          "endSec": 59.6,
+          "startFrame": 3574,
+          "endFrame": 3576
+        },
+        {
+          "w": "dueño",
+          "startSec": 59.68,
+          "endSec": 59.84,
+          "startFrame": 3581,
+          "endFrame": 3590
+        },
+        {
+          "w": "del",
+          "startSec": 59.92,
+          "endSec": 60,
+          "startFrame": 3595,
+          "endFrame": 3600
+        },
+        {
+          "w": "campo",
+          "startSec": 60.08,
+          "endSec": 60.32,
+          "startFrame": 3605,
+          "endFrame": 3619
+        },
+        {
+          "w": "encontró",
+          "startSec": 60.4,
+          "endSec": 60.72,
+          "startFrame": 3624,
+          "endFrame": 3643
+        },
+        {
+          "w": "los",
+          "startSec": 60.8,
+          "endSec": 60.88,
+          "startFrame": 3648,
+          "endFrame": 3653
+        },
+        {
+          "w": "restos",
+          "startSec": 61.04,
+          "endSec": 61.36,
+          "startFrame": 3662,
+          "endFrame": 3682
+        },
+        {
+          "w": "y",
+          "startSec": 61.4,
+          "endSec": 61.44,
+          "startFrame": 3684,
+          "endFrame": 3686
+        },
+        {
+          "w": "avisó",
+          "startSec": 61.56,
+          "endSec": 61.76,
+          "startFrame": 3694,
+          "endFrame": 3706
+        },
+        {
+          "w": "a",
+          "startSec": 61.8,
+          "endSec": 61.84,
+          "startFrame": 3708,
+          "endFrame": 3710
+        },
+        {
+          "w": "la",
+          "startSec": 61.88,
+          "endSec": 61.92,
+          "startFrame": 3713,
+          "endFrame": 3715
+        },
+        {
+          "w": "policía.",
+          "startSec": 61.96,
+          "endSec": 62.96,
+          "startFrame": 3718,
+          "endFrame": 3778
+        },
+        {
+          "w": "Entre",
+          "startSec": 63.08,
+          "endSec": 63.2,
+          "startFrame": 3785,
+          "endFrame": 3792
+        },
+        {
+          "w": "recibos",
+          "startSec": 63.28,
+          "endSec": 63.68,
+          "startFrame": 3797,
+          "endFrame": 3821
+        },
+        {
+          "w": "del",
+          "startSec": 63.72,
+          "endSec": 63.76,
+          "startFrame": 3823,
+          "endFrame": 3826
+        },
+        {
+          "w": "golpe",
+          "startSec": 63.84,
+          "endSec": 64.32,
+          "startFrame": 3830,
+          "endFrame": 3859
+        },
+        {
+          "w": "había",
+          "startSec": 64.4,
+          "endSec": 64.56,
+          "startFrame": 3864,
+          "endFrame": 3874
+        },
+        {
+          "w": "un",
+          "startSec": 64.64,
+          "endSec": 64.8,
+          "startFrame": 3878,
+          "endFrame": 3888
+        },
+        {
+          "w": "sándwich",
+          "startSec": 64.84,
+          "endSec": 65.28,
+          "startFrame": 3890,
+          "endFrame": 3917
+        },
+        {
+          "w": "de",
+          "startSec": 65.32,
+          "endSec": 65.36,
+          "startFrame": 3919,
+          "endFrame": 3922
+        },
+        {
+          "w": "salame",
+          "startSec": 65.44,
+          "endSec": 65.84,
+          "startFrame": 3926,
+          "endFrame": 3950
+        },
+        {
+          "w": "mordido.",
+          "startSec": 65.88,
+          "endSec": 66.88,
+          "startFrame": 3953,
+          "endFrame": 4013
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 66.92,
+      "endSec": 76.373,
+      "startFrame": 4015,
+      "endFrame": 4582,
+      "text": "Los forenses extrajeron ADN de la saliva y coincidió directamente con Notarbartolo. Fue detenido a los pocos días y condenado a diez años de prisión.",
+      "words": [
+        {
+          "w": "Los",
+          "startSec": 66.92,
+          "endSec": 66.96,
+          "startFrame": 4015,
+          "endFrame": 4018
+        },
+        {
+          "w": "forenses",
+          "startSec": 67.04,
+          "endSec": 67.44,
+          "startFrame": 4022,
+          "endFrame": 4046
+        },
+        {
+          "w": "extrajeron",
+          "startSec": 67.56,
+          "endSec": 68.08,
+          "startFrame": 4054,
+          "endFrame": 4085
+        },
+        {
+          "w": "ADN",
+          "startSec": 68.16,
+          "endSec": 68.56,
+          "startFrame": 4090,
+          "endFrame": 4114
+        },
+        {
+          "w": "de",
+          "startSec": 68.64,
+          "endSec": 68.68,
+          "startFrame": 4118,
+          "endFrame": 4121
+        },
+        {
+          "w": "la",
+          "startSec": 68.72,
+          "endSec": 68.8,
+          "startFrame": 4123,
+          "endFrame": 4128
+        },
+        {
+          "w": "saliva",
+          "startSec": 68.88,
+          "endSec": 69.36,
+          "startFrame": 4133,
+          "endFrame": 4162
+        },
+        {
+          "w": "y",
+          "startSec": 69.44,
+          "endSec": 69.52,
+          "startFrame": 4166,
+          "endFrame": 4171
+        },
+        {
+          "w": "coincidió",
+          "startSec": 69.56,
+          "endSec": 70,
+          "startFrame": 4174,
+          "endFrame": 4200
+        },
+        {
+          "w": "directamente",
+          "startSec": 70.08,
+          "endSec": 70.88,
+          "startFrame": 4205,
+          "endFrame": 4253
+        },
+        {
+          "w": "con",
+          "startSec": 70.92,
+          "endSec": 70.96,
+          "startFrame": 4255,
+          "endFrame": 4258
+        },
+        {
+          "w": "Notarbartolo.",
+          "startSec": 71.04,
+          "endSec": 72.32,
+          "startFrame": 4262,
+          "endFrame": 4339
+        },
+        {
+          "w": "Fue",
+          "startSec": 72.347,
+          "endSec": 72.4,
+          "startFrame": 4341,
+          "endFrame": 4344
+        },
+        {
+          "w": "detenido",
+          "startSec": 72.48,
+          "endSec": 72.8,
+          "startFrame": 4349,
+          "endFrame": 4368
+        },
+        {
+          "w": "a",
+          "startSec": 72.84,
+          "endSec": 72.88,
+          "startFrame": 4370,
+          "endFrame": 4373
+        },
+        {
+          "w": "los",
+          "startSec": 72.96,
+          "endSec": 73.04,
+          "startFrame": 4378,
+          "endFrame": 4382
+        },
+        {
+          "w": "pocos",
+          "startSec": 73.12,
+          "endSec": 73.36,
+          "startFrame": 4387,
+          "endFrame": 4402
+        },
+        {
+          "w": "días",
+          "startSec": 73.4,
+          "endSec": 73.76,
+          "startFrame": 4404,
+          "endFrame": 4426
+        },
+        {
+          "w": "y",
+          "startSec": 73.8,
+          "endSec": 73.84,
+          "startFrame": 4428,
+          "endFrame": 4430
+        },
+        {
+          "w": "condenado",
+          "startSec": 73.92,
+          "endSec": 74.48,
+          "startFrame": 4435,
+          "endFrame": 4469
+        },
+        {
+          "w": "a",
+          "startSec": 74.56,
+          "endSec": 74.64,
+          "startFrame": 4474,
+          "endFrame": 4478
+        },
+        {
+          "w": "diez",
+          "startSec": 74.72,
+          "endSec": 75,
+          "startFrame": 4483,
+          "endFrame": 4500
+        },
+        {
+          "w": "años",
+          "startSec": 75.04,
+          "endSec": 75.28,
+          "startFrame": 4502,
+          "endFrame": 4517
+        },
+        {
+          "w": "de",
+          "startSec": 75.32,
+          "endSec": 75.36,
+          "startFrame": 4519,
+          "endFrame": 4522
+        },
+        {
+          "w": "prisión.",
+          "startSec": 75.44,
+          "endSec": 76.373,
+          "startFrame": 4526,
+          "endFrame": 4582
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 76.427,
+      "endSec": 88,
+      "startFrame": 4586,
+      "endFrame": 5280,
+      "text": "Sin embargo, más de veinte años después, los cien millones de dólares en diamantes siguen sin aparecer. ¿Creés que fue un descuido tonto, o que alguien quiso dejar una pista a propósito?",
+      "words": [
+        {
+          "w": "Sin",
+          "startSec": 76.427,
+          "endSec": 76.48,
+          "startFrame": 4586,
+          "endFrame": 4589
+        },
+        {
+          "w": "embargo,",
+          "startSec": 76.56,
+          "endSec": 77.32,
+          "startFrame": 4594,
+          "endFrame": 4639
+        },
+        {
+          "w": "más",
+          "startSec": 77.36,
+          "endSec": 77.52,
+          "startFrame": 4642,
+          "endFrame": 4651
+        },
+        {
+          "w": "de",
+          "startSec": 77.6,
+          "endSec": 77.68,
+          "startFrame": 4656,
+          "endFrame": 4661
+        },
+        {
+          "w": "veinte",
+          "startSec": 77.72,
+          "endSec": 77.92,
+          "startFrame": 4663,
+          "endFrame": 4675
+        },
+        {
+          "w": "años",
+          "startSec": 78,
+          "endSec": 78.24,
+          "startFrame": 4680,
+          "endFrame": 4694
+        },
+        {
+          "w": "después,",
+          "startSec": 78.32,
+          "endSec": 78.96,
+          "startFrame": 4699,
+          "endFrame": 4738
+        },
+        {
+          "w": "los",
+          "startSec": 79.04,
+          "endSec": 79.2,
+          "startFrame": 4742,
+          "endFrame": 4752
+        },
+        {
+          "w": "cien",
+          "startSec": 79.28,
+          "endSec": 79.44,
+          "startFrame": 4757,
+          "endFrame": 4766
+        },
+        {
+          "w": "millones",
+          "startSec": 79.52,
+          "endSec": 79.92,
+          "startFrame": 4771,
+          "endFrame": 4795
+        },
+        {
+          "w": "de",
+          "startSec": 79.96,
+          "endSec": 80,
+          "startFrame": 4798,
+          "endFrame": 4800
+        },
+        {
+          "w": "dólares",
+          "startSec": 80.08,
+          "endSec": 80.4,
+          "startFrame": 4805,
+          "endFrame": 4824
+        },
+        {
+          "w": "en",
+          "startSec": 80.44,
+          "endSec": 80.48,
+          "startFrame": 4826,
+          "endFrame": 4829
+        },
+        {
+          "w": "diamantes",
+          "startSec": 80.52,
+          "endSec": 81.2,
+          "startFrame": 4831,
+          "endFrame": 4872
+        },
+        {
+          "w": "siguen",
+          "startSec": 81.32,
+          "endSec": 81.6,
+          "startFrame": 4879,
+          "endFrame": 4896
+        },
+        {
+          "w": "sin",
+          "startSec": 81.68,
+          "endSec": 81.76,
+          "startFrame": 4901,
+          "endFrame": 4906
+        },
+        {
+          "w": "aparecer.",
+          "startSec": 81.84,
+          "endSec": 82.88,
+          "startFrame": 4910,
+          "endFrame": 4973
+        },
+        {
+          "w": "¿Creés",
+          "startSec": 82.933,
+          "endSec": 83.2,
+          "startFrame": 4976,
+          "endFrame": 4992
+        },
+        {
+          "w": "que",
+          "startSec": 83.24,
+          "endSec": 83.28,
+          "startFrame": 4994,
+          "endFrame": 4997
+        },
+        {
+          "w": "fue",
+          "startSec": 83.36,
+          "endSec": 83.44,
+          "startFrame": 5002,
+          "endFrame": 5006
+        },
+        {
+          "w": "un",
+          "startSec": 83.52,
+          "endSec": 83.56,
+          "startFrame": 5011,
+          "endFrame": 5014
+        },
+        {
+          "w": "descuido",
+          "startSec": 83.6,
+          "endSec": 84.08,
+          "startFrame": 5016,
+          "endFrame": 5045
+        },
+        {
+          "w": "tonto,",
+          "startSec": 84.12,
+          "endSec": 84.88,
+          "startFrame": 5047,
+          "endFrame": 5093
+        },
+        {
+          "w": "o",
+          "startSec": 85,
+          "endSec": 85.12,
+          "startFrame": 5100,
+          "endFrame": 5107
+        },
+        {
+          "w": "que",
+          "startSec": 85.28,
+          "endSec": 85.36,
+          "startFrame": 5117,
+          "endFrame": 5122
+        },
+        {
+          "w": "alguien",
+          "startSec": 85.44,
+          "endSec": 85.76,
+          "startFrame": 5126,
+          "endFrame": 5146
+        },
+        {
+          "w": "quiso",
+          "startSec": 85.84,
+          "endSec": 86,
+          "startFrame": 5150,
+          "endFrame": 5160
+        },
+        {
+          "w": "dejar",
+          "startSec": 86.08,
+          "endSec": 86.24,
+          "startFrame": 5165,
+          "endFrame": 5174
+        },
+        {
+          "w": "una",
+          "startSec": 86.32,
+          "endSec": 86.4,
+          "startFrame": 5179,
+          "endFrame": 5184
+        },
+        {
+          "w": "pista",
+          "startSec": 86.56,
+          "endSec": 86.96,
+          "startFrame": 5194,
+          "endFrame": 5218
+        },
+        {
+          "w": "a",
+          "startSec": 87,
+          "endSec": 87.04,
+          "startFrame": 5220,
+          "endFrame": 5222
+        },
+        {
+          "w": "propósito?",
+          "startSec": 87.12,
+          "endSec": 88,
+          "startFrame": 5227,
+          "endFrame": 5280
+        }
+      ]
+    }
+  ]
+}

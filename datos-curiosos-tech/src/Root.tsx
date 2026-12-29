@@ -122,10 +122,82 @@ import { EMBAJADA_CONFIG } from "./videos/50-embajada-israel-1992/script";
 import { SirAlfredAeropuertoVideo } from "./videos/51-sir-alfred-aeropuerto/SirAlfredAeropuertoVideo";
 import { CoverFrame as Tech51CoverFrame } from "./videos/51-sir-alfred-aeropuerto/components/CoverFrame";
 import { SIR_ALFRED_CONFIG } from "./videos/51-sir-alfred-aeropuerto/script";
+import { DbCooperVideo } from "./videos/52-db-cooper/DbCooperVideo";
+import { CoverFrame as Tech52CoverFrame } from "./videos/52-db-cooper/components/CoverFrame";
+import { DB_COOPER_CONFIG } from "./videos/52-db-cooper/script";
+import { FrankAbagnaleVideo } from "./videos/53-frank-abagnale-jr/FrankAbagnaleVideo";
+import { CoverFrame as Tech53CoverFrame } from "./videos/53-frank-abagnale-jr/components/CoverFrame";
+import { FRANK_ABAGNALE_CONFIG } from "./videos/53-frank-abagnale-jr/script";
+import { AtracoAmberesVideo } from "./videos/54-atraco-amberes-2003/AtracoAmberesVideo";
+import { CoverFrame as Tech54CoverFrame } from "./videos/54-atraco-amberes-2003/components/CoverFrame";
+import { ATRACO_AMBERES_CONFIG } from "./videos/54-atraco-amberes-2003/script";
+import { FugaAltiplanoVideo } from "./videos/55-fuga-el-chapo-2015/FugaAltiplanoVideo";
+import { CoverFrame as Tech55CoverFrame } from "./videos/55-fuga-el-chapo-2015/components/CoverFrame";
+import { FUGA_ALTIPLANO_CONFIG } from "./videos/55-fuga-el-chapo-2015/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech55FugaAltiplano2015"
+        component={FugaAltiplanoVideo}
+        durationInFrames={FUGA_ALTIPLANO_CONFIG.totalFrames + FUGA_ALTIPLANO_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: FUGA_ALTIPLANO_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech55Cover"
+        component={Tech55CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech54AtracoAmberes2003"
+        component={AtracoAmberesVideo}
+        durationInFrames={ATRACO_AMBERES_CONFIG.totalFrames + ATRACO_AMBERES_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: ATRACO_AMBERES_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech54Cover"
+        component={Tech54CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech53FrankAbagnaleJr"
+        component={FrankAbagnaleVideo}
+        durationInFrames={FRANK_ABAGNALE_CONFIG.totalFrames + FRANK_ABAGNALE_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: FRANK_ABAGNALE_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech53Cover"
+        component={Tech53CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech52DbCooper"
+        component={DbCooperVideo}
+        durationInFrames={DB_COOPER_CONFIG.totalFrames + DB_COOPER_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: DB_COOPER_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech52Cover"
+        component={Tech52CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech51SirAlfredAeropuerto"
         component={SirAlfredAeropuertoVideo}

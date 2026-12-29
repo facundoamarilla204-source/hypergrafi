@@ -1,0 +1,1777 @@
+{
+  "totalDurationSec": 90.48,
+  "totalFrames": 5429,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.32,
+      "startFrame": 0,
+      "endFrame": 559,
+      "text": "¿Cómo logró un preso vigilado las veinticuatro horas desaparecer de la cárcel de máxima seguridad más custodiada de México… en cuestión de segundos?",
+      "words": [
+        {
+          "w": "¿Cómo",
+          "startSec": 0,
+          "endSec": 0.2,
+          "startFrame": 0,
+          "endFrame": 12
+        },
+        {
+          "w": "logró",
+          "startSec": 0.24,
+          "endSec": 0.52,
+          "startFrame": 14,
+          "endFrame": 31
+        },
+        {
+          "w": "un",
+          "startSec": 0.56,
+          "endSec": 0.72,
+          "startFrame": 34,
+          "endFrame": 43
+        },
+        {
+          "w": "preso",
+          "startSec": 0.84,
+          "endSec": 1,
+          "startFrame": 50,
+          "endFrame": 60
+        },
+        {
+          "w": "vigilado",
+          "startSec": 1.04,
+          "endSec": 1.52,
+          "startFrame": 62,
+          "endFrame": 91
+        },
+        {
+          "w": "las",
+          "startSec": 1.6,
+          "endSec": 1.68,
+          "startFrame": 96,
+          "endFrame": 101
+        },
+        {
+          "w": "veinticuatro",
+          "startSec": 1.76,
+          "endSec": 2.4,
+          "startFrame": 106,
+          "endFrame": 144
+        },
+        {
+          "w": "horas",
+          "startSec": 2.56,
+          "endSec": 2.88,
+          "startFrame": 154,
+          "endFrame": 173
+        },
+        {
+          "w": "desaparecer",
+          "startSec": 3.04,
+          "endSec": 3.6,
+          "startFrame": 182,
+          "endFrame": 216
+        },
+        {
+          "w": "de",
+          "startSec": 3.64,
+          "endSec": 3.68,
+          "startFrame": 218,
+          "endFrame": 221
+        },
+        {
+          "w": "la",
+          "startSec": 3.72,
+          "endSec": 3.76,
+          "startFrame": 223,
+          "endFrame": 226
+        },
+        {
+          "w": "cárcel",
+          "startSec": 3.84,
+          "endSec": 4.16,
+          "startFrame": 230,
+          "endFrame": 250
+        },
+        {
+          "w": "de",
+          "startSec": 4.2,
+          "endSec": 4.24,
+          "startFrame": 252,
+          "endFrame": 254
+        },
+        {
+          "w": "máxima",
+          "startSec": 4.4,
+          "endSec": 4.8,
+          "startFrame": 264,
+          "endFrame": 288
+        },
+        {
+          "w": "seguridad",
+          "startSec": 4.88,
+          "endSec": 5.36,
+          "startFrame": 293,
+          "endFrame": 322
+        },
+        {
+          "w": "más",
+          "startSec": 5.52,
+          "endSec": 5.68,
+          "startFrame": 331,
+          "endFrame": 341
+        },
+        {
+          "w": "custodiada",
+          "startSec": 5.76,
+          "endSec": 6.32,
+          "startFrame": 346,
+          "endFrame": 379
+        },
+        {
+          "w": "de",
+          "startSec": 6.36,
+          "endSec": 6.4,
+          "startFrame": 382,
+          "endFrame": 384
+        },
+        {
+          "w": "México…",
+          "startSec": 6.48,
+          "endSec": 7.44,
+          "startFrame": 389,
+          "endFrame": 446
+        },
+        {
+          "w": "en",
+          "startSec": 7.52,
+          "endSec": 7.6,
+          "startFrame": 451,
+          "endFrame": 456
+        },
+        {
+          "w": "cuestión",
+          "startSec": 7.68,
+          "endSec": 8,
+          "startFrame": 461,
+          "endFrame": 480
+        },
+        {
+          "w": "de",
+          "startSec": 8.04,
+          "endSec": 8.08,
+          "startFrame": 482,
+          "endFrame": 485
+        },
+        {
+          "w": "segundos?",
+          "startSec": 8.16,
+          "endSec": 9.32,
+          "startFrame": 490,
+          "endFrame": 559
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.84,
+      "endSec": 21.04,
+      "startFrame": 590,
+      "endFrame": 1262,
+      "text": "La noche del 11 de julio de 2015, a las ocho y cincuenta y dos, Joaquín «El Chapo» Guzmán caminaba tranquilo por su celda en el penal federal del Altiplano, frente a las cámaras de seguridad.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 9.84,
+          "endSec": 9.92,
+          "startFrame": 590,
+          "endFrame": 595
+        },
+        {
+          "w": "noche",
+          "startSec": 10,
+          "endSec": 10.24,
+          "startFrame": 600,
+          "endFrame": 614
+        },
+        {
+          "w": "del",
+          "startSec": 10.32,
+          "endSec": 10.4,
+          "startFrame": 619,
+          "endFrame": 624
+        },
+        {
+          "w": "11",
+          "startSec": 10.48,
+          "endSec": 10.72,
+          "startFrame": 629,
+          "endFrame": 643
+        },
+        {
+          "w": "de",
+          "startSec": 10.8,
+          "endSec": 10.88,
+          "startFrame": 648,
+          "endFrame": 653
+        },
+        {
+          "w": "julio",
+          "startSec": 10.96,
+          "endSec": 11.2,
+          "startFrame": 658,
+          "endFrame": 672
+        },
+        {
+          "w": "de",
+          "startSec": 11.28,
+          "endSec": 11.32,
+          "startFrame": 677,
+          "endFrame": 679
+        },
+        {
+          "w": "2015,",
+          "startSec": 11.36,
+          "endSec": 12.4,
+          "startFrame": 682,
+          "endFrame": 744
+        },
+        {
+          "w": "a",
+          "startSec": 12.44,
+          "endSec": 12.48,
+          "startFrame": 746,
+          "endFrame": 749
+        },
+        {
+          "w": "las",
+          "startSec": 12.6,
+          "endSec": 12.72,
+          "startFrame": 756,
+          "endFrame": 763
+        },
+        {
+          "w": "ocho",
+          "startSec": 12.8,
+          "endSec": 12.96,
+          "startFrame": 768,
+          "endFrame": 778
+        },
+        {
+          "w": "y",
+          "startSec": 13,
+          "endSec": 13.04,
+          "startFrame": 780,
+          "endFrame": 782
+        },
+        {
+          "w": "cincuenta",
+          "startSec": 13.12,
+          "endSec": 13.44,
+          "startFrame": 787,
+          "endFrame": 806
+        },
+        {
+          "w": "y",
+          "startSec": 13.52,
+          "endSec": 13.56,
+          "startFrame": 811,
+          "endFrame": 814
+        },
+        {
+          "w": "dos,",
+          "startSec": 13.6,
+          "endSec": 14.24,
+          "startFrame": 816,
+          "endFrame": 854
+        },
+        {
+          "w": "Joaquín",
+          "startSec": 14.28,
+          "endSec": 14.72,
+          "startFrame": 857,
+          "endFrame": 883
+        },
+        {
+          "w": "«El",
+          "startSec": 14.8,
+          "endSec": 14.88,
+          "startFrame": 888,
+          "endFrame": 893
+        },
+        {
+          "w": "Chapo»",
+          "startSec": 15.04,
+          "endSec": 15.307,
+          "startFrame": 902,
+          "endFrame": 918
+        },
+        {
+          "w": "Guzmán",
+          "startSec": 15.333,
+          "endSec": 15.76,
+          "startFrame": 920,
+          "endFrame": 946
+        },
+        {
+          "w": "caminaba",
+          "startSec": 15.92,
+          "endSec": 16.32,
+          "startFrame": 955,
+          "endFrame": 979
+        },
+        {
+          "w": "tranquilo",
+          "startSec": 16.48,
+          "endSec": 16.88,
+          "startFrame": 989,
+          "endFrame": 1013
+        },
+        {
+          "w": "por",
+          "startSec": 16.96,
+          "endSec": 17.04,
+          "startFrame": 1018,
+          "endFrame": 1022
+        },
+        {
+          "w": "su",
+          "startSec": 17.12,
+          "endSec": 17.2,
+          "startFrame": 1027,
+          "endFrame": 1032
+        },
+        {
+          "w": "celda",
+          "startSec": 17.28,
+          "endSec": 17.52,
+          "startFrame": 1037,
+          "endFrame": 1051
+        },
+        {
+          "w": "en",
+          "startSec": 17.6,
+          "endSec": 17.68,
+          "startFrame": 1056,
+          "endFrame": 1061
+        },
+        {
+          "w": "el",
+          "startSec": 17.72,
+          "endSec": 17.76,
+          "startFrame": 1063,
+          "endFrame": 1066
+        },
+        {
+          "w": "penal",
+          "startSec": 17.84,
+          "endSec": 18.08,
+          "startFrame": 1070,
+          "endFrame": 1085
+        },
+        {
+          "w": "federal",
+          "startSec": 18.16,
+          "endSec": 18.48,
+          "startFrame": 1090,
+          "endFrame": 1109
+        },
+        {
+          "w": "del",
+          "startSec": 18.56,
+          "endSec": 18.64,
+          "startFrame": 1114,
+          "endFrame": 1118
+        },
+        {
+          "w": "Altiplano,",
+          "startSec": 18.72,
+          "endSec": 19.52,
+          "startFrame": 1123,
+          "endFrame": 1171
+        },
+        {
+          "w": "frente",
+          "startSec": 19.56,
+          "endSec": 19.76,
+          "startFrame": 1174,
+          "endFrame": 1186
+        },
+        {
+          "w": "a",
+          "startSec": 19.8,
+          "endSec": 19.84,
+          "startFrame": 1188,
+          "endFrame": 1190
+        },
+        {
+          "w": "las",
+          "startSec": 19.92,
+          "endSec": 20,
+          "startFrame": 1195,
+          "endFrame": 1200
+        },
+        {
+          "w": "cámaras",
+          "startSec": 20.04,
+          "endSec": 20.32,
+          "startFrame": 1202,
+          "endFrame": 1219
+        },
+        {
+          "w": "de",
+          "startSec": 20.4,
+          "endSec": 20.44,
+          "startFrame": 1224,
+          "endFrame": 1226
+        },
+        {
+          "w": "seguridad.",
+          "startSec": 20.48,
+          "endSec": 21.04,
+          "startFrame": 1229,
+          "endFrame": 1262
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 21.76,
+      "endSec": 35.64,
+      "startFrame": 1306,
+      "endFrame": 2138,
+      "text": "Dio un paso detrás del pequeño muro de la ducha —el único punto ciego de toda la habitación— y no volvió a salir. Cuando los guardias revisaron el lugar, encontraron un hueco exacto de cincuenta por cincuenta centímetros en el piso.",
+      "words": [
+        {
+          "w": "Dio",
+          "startSec": 21.76,
+          "endSec": 21.92,
+          "startFrame": 1306,
+          "endFrame": 1315
+        },
+        {
+          "w": "un",
+          "startSec": 22,
+          "endSec": 22.08,
+          "startFrame": 1320,
+          "endFrame": 1325
+        },
+        {
+          "w": "paso",
+          "startSec": 22.16,
+          "endSec": 22.32,
+          "startFrame": 1330,
+          "endFrame": 1339
+        },
+        {
+          "w": "detrás",
+          "startSec": 22.36,
+          "endSec": 22.64,
+          "startFrame": 1342,
+          "endFrame": 1358
+        },
+        {
+          "w": "del",
+          "startSec": 22.72,
+          "endSec": 22.8,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "w": "pequeño",
+          "startSec": 22.88,
+          "endSec": 23.28,
+          "startFrame": 1373,
+          "endFrame": 1397
+        },
+        {
+          "w": "muro",
+          "startSec": 23.36,
+          "endSec": 23.52,
+          "startFrame": 1402,
+          "endFrame": 1411
+        },
+        {
+          "w": "de",
+          "startSec": 23.6,
+          "endSec": 23.64,
+          "startFrame": 1416,
+          "endFrame": 1418
+        },
+        {
+          "w": "la",
+          "startSec": 23.68,
+          "endSec": 23.76,
+          "startFrame": 1421,
+          "endFrame": 1426
+        },
+        {
+          "w": "ducha",
+          "startSec": 23.84,
+          "endSec": 24.08,
+          "startFrame": 1430,
+          "endFrame": 1445
+        },
+        {
+          "w": "—el",
+          "startSec": 24.48,
+          "endSec": 24.64,
+          "startFrame": 1469,
+          "endFrame": 1478
+        },
+        {
+          "w": "único",
+          "startSec": 24.72,
+          "endSec": 24.96,
+          "startFrame": 1483,
+          "endFrame": 1498
+        },
+        {
+          "w": "punto",
+          "startSec": 25.04,
+          "endSec": 25.28,
+          "startFrame": 1502,
+          "endFrame": 1517
+        },
+        {
+          "w": "ciego",
+          "startSec": 25.36,
+          "endSec": 25.6,
+          "startFrame": 1522,
+          "endFrame": 1536
+        },
+        {
+          "w": "de",
+          "startSec": 25.64,
+          "endSec": 25.68,
+          "startFrame": 1538,
+          "endFrame": 1541
+        },
+        {
+          "w": "toda",
+          "startSec": 25.84,
+          "endSec": 26,
+          "startFrame": 1550,
+          "endFrame": 1560
+        },
+        {
+          "w": "la",
+          "startSec": 26.08,
+          "endSec": 26.16,
+          "startFrame": 1565,
+          "endFrame": 1570
+        },
+        {
+          "w": "habitación—",
+          "startSec": 26.24,
+          "endSec": 27.2,
+          "startFrame": 1574,
+          "endFrame": 1632
+        },
+        {
+          "w": "y",
+          "startSec": 27.28,
+          "endSec": 27.36,
+          "startFrame": 1637,
+          "endFrame": 1642
+        },
+        {
+          "w": "no",
+          "startSec": 27.44,
+          "endSec": 27.52,
+          "startFrame": 1646,
+          "endFrame": 1651
+        },
+        {
+          "w": "volvió",
+          "startSec": 27.6,
+          "endSec": 27.867,
+          "startFrame": 1656,
+          "endFrame": 1672
+        },
+        {
+          "w": "a",
+          "startSec": 27.893,
+          "endSec": 27.92,
+          "startFrame": 1674,
+          "endFrame": 1675
+        },
+        {
+          "w": "salir.",
+          "startSec": 28,
+          "endSec": 28.4,
+          "startFrame": 1680,
+          "endFrame": 1704
+        },
+        {
+          "w": "Cuando",
+          "startSec": 29.28,
+          "endSec": 29.44,
+          "startFrame": 1757,
+          "endFrame": 1766
+        },
+        {
+          "w": "los",
+          "startSec": 29.52,
+          "endSec": 29.6,
+          "startFrame": 1771,
+          "endFrame": 1776
+        },
+        {
+          "w": "guardias",
+          "startSec": 29.68,
+          "endSec": 29.92,
+          "startFrame": 1781,
+          "endFrame": 1795
+        },
+        {
+          "w": "revisaron",
+          "startSec": 30,
+          "endSec": 30.4,
+          "startFrame": 1800,
+          "endFrame": 1824
+        },
+        {
+          "w": "el",
+          "startSec": 30.44,
+          "endSec": 30.48,
+          "startFrame": 1826,
+          "endFrame": 1829
+        },
+        {
+          "w": "lugar,",
+          "startSec": 30.56,
+          "endSec": 31.12,
+          "startFrame": 1834,
+          "endFrame": 1867
+        },
+        {
+          "w": "encontraron",
+          "startSec": 31.2,
+          "endSec": 31.68,
+          "startFrame": 1872,
+          "endFrame": 1901
+        },
+        {
+          "w": "un",
+          "startSec": 31.72,
+          "endSec": 31.76,
+          "startFrame": 1903,
+          "endFrame": 1906
+        },
+        {
+          "w": "hueco",
+          "startSec": 31.84,
+          "endSec": 32.08,
+          "startFrame": 1910,
+          "endFrame": 1925
+        },
+        {
+          "w": "exacto",
+          "startSec": 32.32,
+          "endSec": 32.64,
+          "startFrame": 1939,
+          "endFrame": 1958
+        },
+        {
+          "w": "de",
+          "startSec": 32.72,
+          "endSec": 32.8,
+          "startFrame": 1963,
+          "endFrame": 1968
+        },
+        {
+          "w": "cincuenta",
+          "startSec": 32.84,
+          "endSec": 33.36,
+          "startFrame": 1970,
+          "endFrame": 2002
+        },
+        {
+          "w": "por",
+          "startSec": 33.44,
+          "endSec": 33.6,
+          "startFrame": 2006,
+          "endFrame": 2016
+        },
+        {
+          "w": "cincuenta",
+          "startSec": 33.64,
+          "endSec": 34,
+          "startFrame": 2018,
+          "endFrame": 2040
+        },
+        {
+          "w": "centímetros",
+          "startSec": 34.08,
+          "endSec": 34.72,
+          "startFrame": 2045,
+          "endFrame": 2083
+        },
+        {
+          "w": "en",
+          "startSec": 34.76,
+          "endSec": 34.8,
+          "startFrame": 2086,
+          "endFrame": 2088
+        },
+        {
+          "w": "el",
+          "startSec": 34.84,
+          "endSec": 34.88,
+          "startFrame": 2090,
+          "endFrame": 2093
+        },
+        {
+          "w": "piso.",
+          "startSec": 34.96,
+          "endSec": 35.64,
+          "startFrame": 2098,
+          "endFrame": 2138
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 36,
+      "endSec": 50.56,
+      "startFrame": 2160,
+      "endFrame": 3034,
+      "text": "Ese agujero bajaba más de diez metros hacia un túnel de un kilómetro y medio de largo, con luz eléctrica, ventilación y hasta una moto adaptada sobre rieles. Pero ¿cómo pudieron cavar con semejante precisión sin que nadie lo notara?",
+      "words": [
+        {
+          "w": "Ese",
+          "startSec": 36,
+          "endSec": 36.16,
+          "startFrame": 2160,
+          "endFrame": 2170
+        },
+        {
+          "w": "agujero",
+          "startSec": 36.2,
+          "endSec": 36.64,
+          "startFrame": 2172,
+          "endFrame": 2198
+        },
+        {
+          "w": "bajaba",
+          "startSec": 36.68,
+          "endSec": 37.04,
+          "startFrame": 2201,
+          "endFrame": 2222
+        },
+        {
+          "w": "más",
+          "startSec": 37.08,
+          "endSec": 37.2,
+          "startFrame": 2225,
+          "endFrame": 2232
+        },
+        {
+          "w": "de",
+          "startSec": 37.28,
+          "endSec": 37.36,
+          "startFrame": 2237,
+          "endFrame": 2242
+        },
+        {
+          "w": "diez",
+          "startSec": 37.44,
+          "endSec": 37.68,
+          "startFrame": 2246,
+          "endFrame": 2261
+        },
+        {
+          "w": "metros",
+          "startSec": 37.76,
+          "endSec": 38.16,
+          "startFrame": 2266,
+          "endFrame": 2290
+        },
+        {
+          "w": "hacia",
+          "startSec": 38.24,
+          "endSec": 38.48,
+          "startFrame": 2294,
+          "endFrame": 2309
+        },
+        {
+          "w": "un",
+          "startSec": 38.52,
+          "endSec": 38.56,
+          "startFrame": 2311,
+          "endFrame": 2314
+        },
+        {
+          "w": "túnel",
+          "startSec": 38.64,
+          "endSec": 38.88,
+          "startFrame": 2318,
+          "endFrame": 2333
+        },
+        {
+          "w": "de",
+          "startSec": 38.96,
+          "endSec": 39.12,
+          "startFrame": 2338,
+          "endFrame": 2347
+        },
+        {
+          "w": "un",
+          "startSec": 39.2,
+          "endSec": 39.28,
+          "startFrame": 2352,
+          "endFrame": 2357
+        },
+        {
+          "w": "kilómetro",
+          "startSec": 39.36,
+          "endSec": 39.84,
+          "startFrame": 2362,
+          "endFrame": 2390
+        },
+        {
+          "w": "y",
+          "startSec": 39.88,
+          "endSec": 39.92,
+          "startFrame": 2393,
+          "endFrame": 2395
+        },
+        {
+          "w": "medio",
+          "startSec": 40,
+          "endSec": 40.16,
+          "startFrame": 2400,
+          "endFrame": 2410
+        },
+        {
+          "w": "de",
+          "startSec": 40.2,
+          "endSec": 40.24,
+          "startFrame": 2412,
+          "endFrame": 2414
+        },
+        {
+          "w": "largo,",
+          "startSec": 40.32,
+          "endSec": 40.96,
+          "startFrame": 2419,
+          "endFrame": 2458
+        },
+        {
+          "w": "con",
+          "startSec": 41.04,
+          "endSec": 41.12,
+          "startFrame": 2462,
+          "endFrame": 2467
+        },
+        {
+          "w": "luz",
+          "startSec": 41.16,
+          "endSec": 41.28,
+          "startFrame": 2470,
+          "endFrame": 2477
+        },
+        {
+          "w": "eléctrica,",
+          "startSec": 41.36,
+          "endSec": 42.08,
+          "startFrame": 2482,
+          "endFrame": 2525
+        },
+        {
+          "w": "ventilación",
+          "startSec": 42.2,
+          "endSec": 42.8,
+          "startFrame": 2532,
+          "endFrame": 2568
+        },
+        {
+          "w": "y",
+          "startSec": 43.12,
+          "endSec": 43.2,
+          "startFrame": 2587,
+          "endFrame": 2592
+        },
+        {
+          "w": "hasta",
+          "startSec": 43.28,
+          "endSec": 43.44,
+          "startFrame": 2597,
+          "endFrame": 2606
+        },
+        {
+          "w": "una",
+          "startSec": 43.52,
+          "endSec": 43.6,
+          "startFrame": 2611,
+          "endFrame": 2616
+        },
+        {
+          "w": "moto",
+          "startSec": 43.76,
+          "endSec": 44,
+          "startFrame": 2626,
+          "endFrame": 2640
+        },
+        {
+          "w": "adaptada",
+          "startSec": 44.16,
+          "endSec": 44.48,
+          "startFrame": 2650,
+          "endFrame": 2669
+        },
+        {
+          "w": "sobre",
+          "startSec": 44.52,
+          "endSec": 44.72,
+          "startFrame": 2671,
+          "endFrame": 2683
+        },
+        {
+          "w": "rieles.",
+          "startSec": 44.8,
+          "endSec": 45.28,
+          "startFrame": 2688,
+          "endFrame": 2717
+        },
+        {
+          "w": "Pero",
+          "startSec": 45.92,
+          "endSec": 46.16,
+          "startFrame": 2755,
+          "endFrame": 2770
+        },
+        {
+          "w": "¿cómo",
+          "startSec": 46.56,
+          "endSec": 46.8,
+          "startFrame": 2794,
+          "endFrame": 2808
+        },
+        {
+          "w": "pudieron",
+          "startSec": 46.88,
+          "endSec": 47.2,
+          "startFrame": 2813,
+          "endFrame": 2832
+        },
+        {
+          "w": "cavar",
+          "startSec": 47.24,
+          "endSec": 47.52,
+          "startFrame": 2834,
+          "endFrame": 2851
+        },
+        {
+          "w": "con",
+          "startSec": 47.6,
+          "endSec": 47.68,
+          "startFrame": 2856,
+          "endFrame": 2861
+        },
+        {
+          "w": "semejante",
+          "startSec": 47.76,
+          "endSec": 48.32,
+          "startFrame": 2866,
+          "endFrame": 2899
+        },
+        {
+          "w": "precisión",
+          "startSec": 48.4,
+          "endSec": 48.88,
+          "startFrame": 2904,
+          "endFrame": 2933
+        },
+        {
+          "w": "sin",
+          "startSec": 48.96,
+          "endSec": 49.04,
+          "startFrame": 2938,
+          "endFrame": 2942
+        },
+        {
+          "w": "que",
+          "startSec": 49.12,
+          "endSec": 49.2,
+          "startFrame": 2947,
+          "endFrame": 2952
+        },
+        {
+          "w": "nadie",
+          "startSec": 49.28,
+          "endSec": 49.52,
+          "startFrame": 2957,
+          "endFrame": 2971
+        },
+        {
+          "w": "lo",
+          "startSec": 49.56,
+          "endSec": 49.6,
+          "startFrame": 2974,
+          "endFrame": 2976
+        },
+        {
+          "w": "notara?",
+          "startSec": 49.68,
+          "endSec": 50.56,
+          "startFrame": 2981,
+          "endFrame": 3034
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 51.04,
+      "endSec": 65.92,
+      "startFrame": 3062,
+      "endFrame": 3955,
+      "text": "El pasaje salía dentro de una casa a medio construir comprada fuera del perímetro. Para llegar justo debajo de su ducha, los excavadores necesitaron los planos exactos del penal y meses de obra subterránea bajo una prisión con sensores sísmicos.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 51.04,
+          "endSec": 51.12,
+          "startFrame": 3062,
+          "endFrame": 3067
+        },
+        {
+          "w": "pasaje",
+          "startSec": 51.2,
+          "endSec": 51.52,
+          "startFrame": 3072,
+          "endFrame": 3091
+        },
+        {
+          "w": "salía",
+          "startSec": 51.64,
+          "endSec": 51.92,
+          "startFrame": 3098,
+          "endFrame": 3115
+        },
+        {
+          "w": "dentro",
+          "startSec": 52.04,
+          "endSec": 52.24,
+          "startFrame": 3122,
+          "endFrame": 3134
+        },
+        {
+          "w": "de",
+          "startSec": 52.28,
+          "endSec": 52.32,
+          "startFrame": 3137,
+          "endFrame": 3139
+        },
+        {
+          "w": "una",
+          "startSec": 52.4,
+          "endSec": 52.56,
+          "startFrame": 3144,
+          "endFrame": 3154
+        },
+        {
+          "w": "casa",
+          "startSec": 52.64,
+          "endSec": 52.88,
+          "startFrame": 3158,
+          "endFrame": 3173
+        },
+        {
+          "w": "a",
+          "startSec": 52.92,
+          "endSec": 52.96,
+          "startFrame": 3175,
+          "endFrame": 3178
+        },
+        {
+          "w": "medio",
+          "startSec": 53.04,
+          "endSec": 53.2,
+          "startFrame": 3182,
+          "endFrame": 3192
+        },
+        {
+          "w": "construir",
+          "startSec": 53.28,
+          "endSec": 53.84,
+          "startFrame": 3197,
+          "endFrame": 3230
+        },
+        {
+          "w": "comprada",
+          "startSec": 53.92,
+          "endSec": 54.32,
+          "startFrame": 3235,
+          "endFrame": 3259
+        },
+        {
+          "w": "fuera",
+          "startSec": 54.48,
+          "endSec": 54.64,
+          "startFrame": 3269,
+          "endFrame": 3278
+        },
+        {
+          "w": "del",
+          "startSec": 54.72,
+          "endSec": 54.8,
+          "startFrame": 3283,
+          "endFrame": 3288
+        },
+        {
+          "w": "perímetro.",
+          "startSec": 54.88,
+          "endSec": 55.44,
+          "startFrame": 3293,
+          "endFrame": 3326
+        },
+        {
+          "w": "Para",
+          "startSec": 56,
+          "endSec": 56.16,
+          "startFrame": 3360,
+          "endFrame": 3370
+        },
+        {
+          "w": "llegar",
+          "startSec": 56.213,
+          "endSec": 56.48,
+          "startFrame": 3373,
+          "endFrame": 3389
+        },
+        {
+          "w": "justo",
+          "startSec": 56.56,
+          "endSec": 56.88,
+          "startFrame": 3394,
+          "endFrame": 3413
+        },
+        {
+          "w": "debajo",
+          "startSec": 56.96,
+          "endSec": 57.2,
+          "startFrame": 3418,
+          "endFrame": 3432
+        },
+        {
+          "w": "de",
+          "startSec": 57.24,
+          "endSec": 57.28,
+          "startFrame": 3434,
+          "endFrame": 3437
+        },
+        {
+          "w": "su",
+          "startSec": 57.36,
+          "endSec": 57.44,
+          "startFrame": 3442,
+          "endFrame": 3446
+        },
+        {
+          "w": "ducha,",
+          "startSec": 57.52,
+          "endSec": 58.16,
+          "startFrame": 3451,
+          "endFrame": 3490
+        },
+        {
+          "w": "los",
+          "startSec": 58.24,
+          "endSec": 58.32,
+          "startFrame": 3494,
+          "endFrame": 3499
+        },
+        {
+          "w": "excavadores",
+          "startSec": 58.44,
+          "endSec": 58.96,
+          "startFrame": 3506,
+          "endFrame": 3538
+        },
+        {
+          "w": "necesitaron",
+          "startSec": 59.013,
+          "endSec": 59.52,
+          "startFrame": 3541,
+          "endFrame": 3571
+        },
+        {
+          "w": "los",
+          "startSec": 59.6,
+          "endSec": 59.68,
+          "startFrame": 3576,
+          "endFrame": 3581
+        },
+        {
+          "w": "planos",
+          "startSec": 59.76,
+          "endSec": 60.08,
+          "startFrame": 3586,
+          "endFrame": 3605
+        },
+        {
+          "w": "exactos",
+          "startSec": 60.16,
+          "endSec": 60.72,
+          "startFrame": 3610,
+          "endFrame": 3643
+        },
+        {
+          "w": "del",
+          "startSec": 60.8,
+          "endSec": 60.88,
+          "startFrame": 3648,
+          "endFrame": 3653
+        },
+        {
+          "w": "penal",
+          "startSec": 60.96,
+          "endSec": 61.28,
+          "startFrame": 3658,
+          "endFrame": 3677
+        },
+        {
+          "w": "y",
+          "startSec": 61.6,
+          "endSec": 61.68,
+          "startFrame": 3696,
+          "endFrame": 3701
+        },
+        {
+          "w": "meses",
+          "startSec": 61.84,
+          "endSec": 62.16,
+          "startFrame": 3710,
+          "endFrame": 3730
+        },
+        {
+          "w": "de",
+          "startSec": 62.24,
+          "endSec": 62.32,
+          "startFrame": 3734,
+          "endFrame": 3739
+        },
+        {
+          "w": "obra",
+          "startSec": 62.44,
+          "endSec": 62.56,
+          "startFrame": 3746,
+          "endFrame": 3754
+        },
+        {
+          "w": "subterránea",
+          "startSec": 62.68,
+          "endSec": 63.2,
+          "startFrame": 3761,
+          "endFrame": 3792
+        },
+        {
+          "w": "bajo",
+          "startSec": 63.28,
+          "endSec": 63.44,
+          "startFrame": 3797,
+          "endFrame": 3806
+        },
+        {
+          "w": "una",
+          "startSec": 63.52,
+          "endSec": 63.68,
+          "startFrame": 3811,
+          "endFrame": 3821
+        },
+        {
+          "w": "prisión",
+          "startSec": 63.76,
+          "endSec": 64.08,
+          "startFrame": 3826,
+          "endFrame": 3845
+        },
+        {
+          "w": "con",
+          "startSec": 64.16,
+          "endSec": 64.24,
+          "startFrame": 3850,
+          "endFrame": 3854
+        },
+        {
+          "w": "sensores",
+          "startSec": 64.32,
+          "endSec": 64.72,
+          "startFrame": 3859,
+          "endFrame": 3883
+        },
+        {
+          "w": "sísmicos.",
+          "startSec": 64.76,
+          "endSec": 65.92,
+          "startFrame": 3886,
+          "endFrame": 3955
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 66,
+      "endSec": 77.2,
+      "startFrame": 3960,
+      "endFrame": 4632,
+      "text": "Además, pese al protocolo de emergencia, tardaron casi media hora en dar la alerta roja. La fuga expuso una red de complicidad interna que sacudió al sistema penitenciario mexicano.",
+      "words": [
+        {
+          "w": "Además,",
+          "startSec": 66,
+          "endSec": 66.72,
+          "startFrame": 3960,
+          "endFrame": 4003
+        },
+        {
+          "w": "pese",
+          "startSec": 66.773,
+          "endSec": 66.88,
+          "startFrame": 4006,
+          "endFrame": 4013
+        },
+        {
+          "w": "al",
+          "startSec": 66.96,
+          "endSec": 67.04,
+          "startFrame": 4018,
+          "endFrame": 4022
+        },
+        {
+          "w": "protocolo",
+          "startSec": 67.24,
+          "endSec": 67.52,
+          "startFrame": 4034,
+          "endFrame": 4051
+        },
+        {
+          "w": "de",
+          "startSec": 67.547,
+          "endSec": 67.573,
+          "startFrame": 4053,
+          "endFrame": 4054
+        },
+        {
+          "w": "emergencia,",
+          "startSec": 67.6,
+          "endSec": 68.4,
+          "startFrame": 4056,
+          "endFrame": 4104
+        },
+        {
+          "w": "tardaron",
+          "startSec": 68.48,
+          "endSec": 68.88,
+          "startFrame": 4109,
+          "endFrame": 4133
+        },
+        {
+          "w": "casi",
+          "startSec": 68.987,
+          "endSec": 69.2,
+          "startFrame": 4139,
+          "endFrame": 4152
+        },
+        {
+          "w": "media",
+          "startSec": 69.28,
+          "endSec": 69.6,
+          "startFrame": 4157,
+          "endFrame": 4176
+        },
+        {
+          "w": "hora",
+          "startSec": 69.68,
+          "endSec": 69.84,
+          "startFrame": 4181,
+          "endFrame": 4190
+        },
+        {
+          "w": "en",
+          "startSec": 69.92,
+          "endSec": 70,
+          "startFrame": 4195,
+          "endFrame": 4200
+        },
+        {
+          "w": "dar",
+          "startSec": 70.08,
+          "endSec": 70.16,
+          "startFrame": 4205,
+          "endFrame": 4210
+        },
+        {
+          "w": "la",
+          "startSec": 70.24,
+          "endSec": 70.28,
+          "startFrame": 4214,
+          "endFrame": 4217
+        },
+        {
+          "w": "alerta",
+          "startSec": 70.32,
+          "endSec": 70.64,
+          "startFrame": 4219,
+          "endFrame": 4238
+        },
+        {
+          "w": "roja.",
+          "startSec": 70.72,
+          "endSec": 71.04,
+          "startFrame": 4243,
+          "endFrame": 4262
+        },
+        {
+          "w": "La",
+          "startSec": 71.92,
+          "endSec": 72,
+          "startFrame": 4315,
+          "endFrame": 4320
+        },
+        {
+          "w": "fuga",
+          "startSec": 72.08,
+          "endSec": 72.32,
+          "startFrame": 4325,
+          "endFrame": 4339
+        },
+        {
+          "w": "expuso",
+          "startSec": 72.44,
+          "endSec": 72.72,
+          "startFrame": 4346,
+          "endFrame": 4363
+        },
+        {
+          "w": "una",
+          "startSec": 72.8,
+          "endSec": 72.96,
+          "startFrame": 4368,
+          "endFrame": 4378
+        },
+        {
+          "w": "red",
+          "startSec": 73.04,
+          "endSec": 73.12,
+          "startFrame": 4382,
+          "endFrame": 4387
+        },
+        {
+          "w": "de",
+          "startSec": 73.2,
+          "endSec": 73.28,
+          "startFrame": 4392,
+          "endFrame": 4397
+        },
+        {
+          "w": "complicidad",
+          "startSec": 73.4,
+          "endSec": 73.84,
+          "startFrame": 4404,
+          "endFrame": 4430
+        },
+        {
+          "w": "interna",
+          "startSec": 73.92,
+          "endSec": 74.4,
+          "startFrame": 4435,
+          "endFrame": 4464
+        },
+        {
+          "w": "que",
+          "startSec": 74.44,
+          "endSec": 74.48,
+          "startFrame": 4466,
+          "endFrame": 4469
+        },
+        {
+          "w": "sacudió",
+          "startSec": 74.56,
+          "endSec": 75.04,
+          "startFrame": 4474,
+          "endFrame": 4502
+        },
+        {
+          "w": "al",
+          "startSec": 75.12,
+          "endSec": 75.2,
+          "startFrame": 4507,
+          "endFrame": 4512
+        },
+        {
+          "w": "sistema",
+          "startSec": 75.333,
+          "endSec": 75.6,
+          "startFrame": 4520,
+          "endFrame": 4536
+        },
+        {
+          "w": "penitenciario",
+          "startSec": 75.68,
+          "endSec": 76.32,
+          "startFrame": 4541,
+          "endFrame": 4579
+        },
+        {
+          "w": "mexicano.",
+          "startSec": 76.36,
+          "endSec": 77.2,
+          "startFrame": 4582,
+          "endFrame": 4632
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 77.52,
+      "endSec": 90.48,
+      "startFrame": 4651,
+      "endFrame": 5429,
+      "text": "Guzmán estuvo prófugo casi seis meses hasta su recaptura en enero de 2016 y posterior extradición a Estados Unidos. ¿Creés que fue una hazaña de ingeniería, o una fuga imposible sin ayuda desde adentro?",
+      "words": [
+        {
+          "w": "Guzmán",
+          "startSec": 77.52,
+          "endSec": 77.92,
+          "startFrame": 4651,
+          "endFrame": 4675
+        },
+        {
+          "w": "estuvo",
+          "startSec": 78,
+          "endSec": 78.24,
+          "startFrame": 4680,
+          "endFrame": 4694
+        },
+        {
+          "w": "prófugo",
+          "startSec": 78.28,
+          "endSec": 78.64,
+          "startFrame": 4697,
+          "endFrame": 4718
+        },
+        {
+          "w": "casi",
+          "startSec": 78.72,
+          "endSec": 79.04,
+          "startFrame": 4723,
+          "endFrame": 4742
+        },
+        {
+          "w": "seis",
+          "startSec": 79.12,
+          "endSec": 79.36,
+          "startFrame": 4747,
+          "endFrame": 4762
+        },
+        {
+          "w": "meses",
+          "startSec": 79.44,
+          "endSec": 79.84,
+          "startFrame": 4766,
+          "endFrame": 4790
+        },
+        {
+          "w": "hasta",
+          "startSec": 79.92,
+          "endSec": 80.08,
+          "startFrame": 4795,
+          "endFrame": 4805
+        },
+        {
+          "w": "su",
+          "startSec": 80.16,
+          "endSec": 80.24,
+          "startFrame": 4810,
+          "endFrame": 4814
+        },
+        {
+          "w": "recaptura",
+          "startSec": 80.32,
+          "endSec": 80.8,
+          "startFrame": 4819,
+          "endFrame": 4848
+        },
+        {
+          "w": "en",
+          "startSec": 80.84,
+          "endSec": 80.88,
+          "startFrame": 4850,
+          "endFrame": 4853
+        },
+        {
+          "w": "enero",
+          "startSec": 80.96,
+          "endSec": 81.24,
+          "startFrame": 4858,
+          "endFrame": 4874
+        },
+        {
+          "w": "de",
+          "startSec": 81.28,
+          "endSec": 81.36,
+          "startFrame": 4877,
+          "endFrame": 4882
+        },
+        {
+          "w": "2016",
+          "startSec": 81.44,
+          "endSec": 82.36,
+          "startFrame": 4886,
+          "endFrame": 4942
+        },
+        {
+          "w": "y",
+          "startSec": 82.56,
+          "endSec": 82.64,
+          "startFrame": 4954,
+          "endFrame": 4958
+        },
+        {
+          "w": "posterior",
+          "startSec": 82.72,
+          "endSec": 83.12,
+          "startFrame": 4963,
+          "endFrame": 4987
+        },
+        {
+          "w": "extradición",
+          "startSec": 83.24,
+          "endSec": 83.76,
+          "startFrame": 4994,
+          "endFrame": 5026
+        },
+        {
+          "w": "a",
+          "startSec": 83.787,
+          "endSec": 83.813,
+          "startFrame": 5027,
+          "endFrame": 5029
+        },
+        {
+          "w": "Estados",
+          "startSec": 83.84,
+          "endSec": 84.16,
+          "startFrame": 5030,
+          "endFrame": 5050
+        },
+        {
+          "w": "Unidos.",
+          "startSec": 84.24,
+          "endSec": 85.08,
+          "startFrame": 5054,
+          "endFrame": 5105
+        },
+        {
+          "w": "¿Creés",
+          "startSec": 85.52,
+          "endSec": 85.84,
+          "startFrame": 5131,
+          "endFrame": 5150
+        },
+        {
+          "w": "que",
+          "startSec": 85.88,
+          "endSec": 85.92,
+          "startFrame": 5153,
+          "endFrame": 5155
+        },
+        {
+          "w": "fue",
+          "startSec": 86,
+          "endSec": 86.08,
+          "startFrame": 5160,
+          "endFrame": 5165
+        },
+        {
+          "w": "una",
+          "startSec": 86.16,
+          "endSec": 86.24,
+          "startFrame": 5170,
+          "endFrame": 5174
+        },
+        {
+          "w": "hazaña",
+          "startSec": 86.28,
+          "endSec": 86.64,
+          "startFrame": 5177,
+          "endFrame": 5198
+        },
+        {
+          "w": "de",
+          "startSec": 86.68,
+          "endSec": 86.72,
+          "startFrame": 5201,
+          "endFrame": 5203
+        },
+        {
+          "w": "ingeniería,",
+          "startSec": 86.84,
+          "endSec": 87.68,
+          "startFrame": 5210,
+          "endFrame": 5261
+        },
+        {
+          "w": "o",
+          "startSec": 87.72,
+          "endSec": 87.76,
+          "startFrame": 5263,
+          "endFrame": 5266
+        },
+        {
+          "w": "una",
+          "startSec": 87.84,
+          "endSec": 88,
+          "startFrame": 5270,
+          "endFrame": 5280
+        },
+        {
+          "w": "fuga",
+          "startSec": 88.08,
+          "endSec": 88.24,
+          "startFrame": 5285,
+          "endFrame": 5294
+        },
+        {
+          "w": "imposible",
+          "startSec": 88.32,
+          "endSec": 88.96,
+          "startFrame": 5299,
+          "endFrame": 5338
+        },
+        {
+          "w": "sin",
+          "startSec": 89.04,
+          "endSec": 89.2,
+          "startFrame": 5342,
+          "endFrame": 5352
+        },
+        {
+          "w": "ayuda",
+          "startSec": 89.28,
+          "endSec": 89.52,
+          "startFrame": 5357,
+          "endFrame": 5371
+        },
+        {
+          "w": "desde",
+          "startSec": 89.6,
+          "endSec": 89.76,
+          "startFrame": 5376,
+          "endFrame": 5386
+        },
+        {
+          "w": "adentro?",
+          "startSec": 89.84,
+          "endSec": 90.48,
+          "startFrame": 5390,
+          "endFrame": 5429
+        }
+      ]
+    }
+  ]
+}

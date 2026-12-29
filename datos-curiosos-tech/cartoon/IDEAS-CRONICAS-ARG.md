@@ -27,6 +27,10 @@
 - [x] **Video 49:** El atentado a la AMIA: ¿qué pasó realmente? (1994) (`Tech49AtentadoAmia1994` / `Tech49Cover`).
 - [x] **Video 50:** El atentado a la Embajada de Israel en Buenos Aires (1992) (`Tech50EmbajadaIsrael1992` / `Tech50Cover`).
 - [x] **Video 51:** Mehran Karimi Nasseri («Sir Alfred»): 18 años en el aeropuerto Charles de Gaulle (`Tech51SirAlfredAeropuerto` / `Tech51Cover`).
+- [x] **Video 52:** D. B. Cooper: el único secuestro aéreo sin resolver de EE. UU. (1971) (`Tech52DbCooper` / `Tech52Cover`).
+- [x] **Video 53:** Frank Abagnale Jr.: la verdadera estafa detrás de *Atrápame si puedes* (`Tech53FrankAbagnaleJr` / `Tech53Cover`).
+- [x] **Video 54:** El atraco de Amberes (2003): el sándwich que arruinó el golpe perfecto (`Tech54AtracoAmberes2003` / `Tech54Cover`).
+- [x] **Video 55:** La fuga de Joaquín «El Chapo» Guzmán del penal del Altiplano (2015) (`Tech55FugaAltiplano2015` / `Tech55Cover`).
 
 ---
 

@@ -1,0 +1,1382 @@
+[
+  {
+    "i": 0,
+    "texto": "¿Cómo",
+    "ini": 0,
+    "fin": 0.24
+  },
+  {
+    "i": 1,
+    "texto": "puede",
+    "ini": 0.32,
+    "fin": 0.48
+  },
+  {
+    "i": 2,
+    "texto": "una",
+    "ini": 0.56,
+    "fin": 0.72
+  },
+  {
+    "i": 3,
+    "texto": "banda",
+    "ini": 0.84,
+    "fin": 1.04
+  },
+  {
+    "i": 4,
+    "texto": "burlar",
+    "ini": 1.08,
+    "fin": 1.44
+  },
+  {
+    "i": 5,
+    "texto": "la",
+    "ini": 1.48,
+    "fin": 1.52
+  },
+  {
+    "i": 6,
+    "texto": "bóveda",
+    "ini": 1.6,
+    "fin": 2.08
+  },
+  {
+    "i": 7,
+    "texto": "más",
+    "ini": 2.16,
+    "fin": 2.32
+  },
+  {
+    "i": 8,
+    "texto": "segura",
+    "ini": 2.4,
+    "fin": 2.64
+  },
+  {
+    "i": 9,
+    "texto": "del",
+    "ini": 2.72,
+    "fin": 2.88
+  },
+  {
+    "i": 10,
+    "texto": "mundo,",
+    "ini": 2.92,
+    "fin": 3.52
+  },
+  {
+    "i": 11,
+    "texto": "robar",
+    "ini": 3.6,
+    "fin": 4
+  },
+  {
+    "i": 12,
+    "texto": "cien",
+    "ini": 4.04,
+    "fin": 4.24
+  },
+  {
+    "i": 13,
+    "texto": "millones",
+    "ini": 4.32,
+    "fin": 4.72
+  },
+  {
+    "i": 14,
+    "texto": "de",
+    "ini": 4.76,
+    "fin": 4.8
+  },
+  {
+    "i": 15,
+    "texto": "dólares…",
+    "ini": 4.88,
+    "fin": 5.92
+  },
+  {
+    "i": 16,
+    "texto": "y",
+    "ini": 5.96,
+    "fin": 6
+  },
+  {
+    "i": 17,
+    "texto": "caer",
+    "ini": 6.08,
+    "fin": 6.4
+  },
+  {
+    "i": 18,
+    "texto": "por",
+    "ini": 6.44,
+    "fin": 6.48
+  },
+  {
+    "i": 19,
+    "texto": "un",
+    "ini": 6.56,
+    "fin": 6.72
+  },
+  {
+    "i": 20,
+    "texto": "sándwich",
+    "ini": 6.76,
+    "fin": 7.12
+  },
+  {
+    "i": 21,
+    "texto": "a",
+    "ini": 7.2,
+    "fin": 7.24
+  },
+  {
+    "i": 22,
+    "texto": "medio",
+    "ini": 7.28,
+    "fin": 7.44
+  },
+  {
+    "i": 23,
+    "texto": "comer?",
+    "ini": 7.52,
+    "fin": 8.72
+  },
+  {
+    "i": 24,
+    "texto": "En",
+    "ini": 8.8,
+    "fin": 8.88
+  },
+  {
+    "i": 25,
+    "texto": "febrero",
+    "ini": 8.92,
+    "fin": 9.28
+  },
+  {
+    "i": 26,
+    "texto": "de",
+    "ini": 9.32,
+    "fin": 9.36
+  },
+  {
+    "i": 27,
+    "texto": "2003,",
+    "ini": 9.44,
+    "fin": 10.4
+  },
+  {
+    "i": 28,
+    "texto": "en",
+    "ini": 10.44,
+    "fin": 10.48
+  },
+  {
+    "i": 29,
+    "texto": "el",
+    "ini": 10.56,
+    "fin": 10.64
+  },
+  {
+    "i": 30,
+    "texto": "corazón",
+    "ini": 10.72,
+    "fin": 11.04
+  },
+  {
+    "i": 31,
+    "texto": "del",
+    "ini": 11.12,
+    "fin": 11.2
+  },
+  {
+    "i": 32,
+    "texto": "distrito",
+    "ini": 11.32,
+    "fin": 11.68
+  },
+  {
+    "i": 33,
+    "texto": "de",
+    "ini": 11.72,
+    "fin": 11.76
+  },
+  {
+    "i": 34,
+    "texto": "diamantes",
+    "ini": 11.8,
+    "fin": 12.32
+  },
+  {
+    "i": 35,
+    "texto": "de",
+    "ini": 12.347,
+    "fin": 12.373
+  },
+  {
+    "i": 36,
+    "texto": "Amberes,",
+    "ini": 12.4,
+    "fin": 13.04
+  },
+  {
+    "i": 37,
+    "texto": "Bélgica,",
+    "ini": 13.08,
+    "fin": 14
+  },
+  {
+    "i": 38,
+    "texto": "una",
+    "ini": 14.08,
+    "fin": 14.16
+  },
+  {
+    "i": 39,
+    "texto": "bóveda",
+    "ini": 14.24,
+    "fin": 14.52
+  },
+  {
+    "i": 40,
+    "texto": "subterránea",
+    "ini": 14.56,
+    "fin": 15.2
+  },
+  {
+    "i": 41,
+    "texto": "parecía",
+    "ini": 15.28,
+    "fin": 15.76
+  },
+  {
+    "i": 42,
+    "texto": "impenetrable.",
+    "ini": 15.88,
+    "fin": 17.2
+  },
+  {
+    "i": 43,
+    "texto": "Estaba",
+    "ini": 17.28,
+    "fin": 17.52
+  },
+  {
+    "i": 44,
+    "texto": "protegida",
+    "ini": 17.6,
+    "fin": 18.08
+  },
+  {
+    "i": 45,
+    "texto": "por",
+    "ini": 18.2,
+    "fin": 18.32
+  },
+  {
+    "i": 46,
+    "texto": "diez",
+    "ini": 18.4,
+    "fin": 18.64
+  },
+  {
+    "i": 47,
+    "texto": "capas",
+    "ini": 18.72,
+    "fin": 18.96
+  },
+  {
+    "i": 48,
+    "texto": "de",
+    "ini": 19.04,
+    "fin": 19.12
+  },
+  {
+    "i": 49,
+    "texto": "seguridad,",
+    "ini": 19.2,
+    "fin": 19.92
+  },
+  {
+    "i": 50,
+    "texto": "desde",
+    "ini": 20,
+    "fin": 20.16
+  },
+  {
+    "i": 51,
+    "texto": "radares",
+    "ini": 20.24,
+    "fin": 20.56
+  },
+  {
+    "i": 52,
+    "texto": "Doppler",
+    "ini": 20.64,
+    "fin": 21.12
+  },
+  {
+    "i": 53,
+    "texto": "hasta",
+    "ini": 21.16,
+    "fin": 21.36
+  },
+  {
+    "i": 54,
+    "texto": "sensores",
+    "ini": 21.44,
+    "fin": 21.84
+  },
+  {
+    "i": 55,
+    "texto": "de",
+    "ini": 21.92,
+    "fin": 21.96
+  },
+  {
+    "i": 56,
+    "texto": "calor",
+    "ini": 22,
+    "fin": 22.4
+  },
+  {
+    "i": 57,
+    "texto": "y",
+    "ini": 22.52,
+    "fin": 22.64
+  },
+  {
+    "i": 58,
+    "texto": "cien",
+    "ini": 22.68,
+    "fin": 22.88
+  },
+  {
+    "i": 59,
+    "texto": "millones",
+    "ini": 23.04,
+    "fin": 23.44
+  },
+  {
+    "i": 60,
+    "texto": "de",
+    "ini": 23.48,
+    "fin": 23.52
+  },
+  {
+    "i": 61,
+    "texto": "combinaciones.",
+    "ini": 23.6,
+    "fin": 25.12
+  },
+  {
+    "i": 62,
+    "texto": "Durante",
+    "ini": 25.2,
+    "fin": 25.52
+  },
+  {
+    "i": 63,
+    "texto": "más",
+    "ini": 25.56,
+    "fin": 25.68
+  },
+  {
+    "i": 64,
+    "texto": "de",
+    "ini": 25.76,
+    "fin": 25.84
+  },
+  {
+    "i": 65,
+    "texto": "dos",
+    "ini": 25.92,
+    "fin": 26.08
+  },
+  {
+    "i": 66,
+    "texto": "años,",
+    "ini": 26.16,
+    "fin": 26.72
+  },
+  {
+    "i": 67,
+    "texto": "un",
+    "ini": 26.76,
+    "fin": 26.8
+  },
+  {
+    "i": 68,
+    "texto": "italiano",
+    "ini": 26.88,
+    "fin": 27.28
+  },
+  {
+    "i": 69,
+    "texto": "llamado",
+    "ini": 27.32,
+    "fin": 27.68
+  },
+  {
+    "i": 70,
+    "texto": "Leonardo",
+    "ini": 27.76,
+    "fin": 28.24
+  },
+  {
+    "i": 71,
+    "texto": "Notarbartolo",
+    "ini": 28.32,
+    "fin": 29.28
+  },
+  {
+    "i": 72,
+    "texto": "alquiló",
+    "ini": 29.36,
+    "fin": 29.68
+  },
+  {
+    "i": 73,
+    "texto": "una",
+    "ini": 29.76,
+    "fin": 29.84
+  },
+  {
+    "i": 74,
+    "texto": "oficina",
+    "ini": 29.92,
+    "fin": 30.4
+  },
+  {
+    "i": 75,
+    "texto": "dentro",
+    "ini": 30.48,
+    "fin": 30.64
+  },
+  {
+    "i": 76,
+    "texto": "del",
+    "ini": 30.72,
+    "fin": 30.88
+  },
+  {
+    "i": 77,
+    "texto": "mismo",
+    "ini": 30.96,
+    "fin": 31.2
+  },
+  {
+    "i": 78,
+    "texto": "edificio",
+    "ini": 31.24,
+    "fin": 31.76
+  },
+  {
+    "i": 79,
+    "texto": "haciéndose",
+    "ini": 31.84,
+    "fin": 32.32
+  },
+  {
+    "i": 80,
+    "texto": "pasar",
+    "ini": 32.4,
+    "fin": 32.64
+  },
+  {
+    "i": 81,
+    "texto": "por",
+    "ini": 32.72,
+    "fin": 32.8
+  },
+  {
+    "i": 82,
+    "texto": "comerciante",
+    "ini": 32.88,
+    "fin": 33.36
+  },
+  {
+    "i": 83,
+    "texto": "de",
+    "ini": 33.44,
+    "fin": 33.48
+  },
+  {
+    "i": 84,
+    "texto": "diamantes.",
+    "ini": 33.52,
+    "fin": 34.64
+  },
+  {
+    "i": 85,
+    "texto": "Nadie",
+    "ini": 34.72,
+    "fin": 35.04
+  },
+  {
+    "i": 86,
+    "texto": "sospechó",
+    "ini": 35.08,
+    "fin": 35.52
+  },
+  {
+    "i": 87,
+    "texto": "que",
+    "ini": 35.56,
+    "fin": 35.6
+  },
+  {
+    "i": 88,
+    "texto": "estaba",
+    "ini": 35.68,
+    "fin": 35.84
+  },
+  {
+    "i": 89,
+    "texto": "estudiando",
+    "ini": 35.92,
+    "fin": 36.48
+  },
+  {
+    "i": 90,
+    "texto": "cada",
+    "ini": 36.56,
+    "fin": 36.72
+  },
+  {
+    "i": 91,
+    "texto": "cámara",
+    "ini": 36.8,
+    "fin": 37.2
+  },
+  {
+    "i": 92,
+    "texto": "y",
+    "ini": 37.32,
+    "fin": 37.44
+  },
+  {
+    "i": 93,
+    "texto": "cada",
+    "ini": 37.52,
+    "fin": 37.68
+  },
+  {
+    "i": 94,
+    "texto": "rutina.",
+    "ini": 37.8,
+    "fin": 38.8
+  },
+  {
+    "i": 95,
+    "texto": "Aquel",
+    "ini": 38.88,
+    "fin": 39.12
+  },
+  {
+    "i": 96,
+    "texto": "fin",
+    "ini": 39.2,
+    "fin": 39.28
+  },
+  {
+    "i": 97,
+    "texto": "de",
+    "ini": 39.32,
+    "fin": 39.36
+  },
+  {
+    "i": 98,
+    "texto": "semana",
+    "ini": 39.44,
+    "fin": 39.76
+  },
+  {
+    "i": 99,
+    "texto": "vaciaron",
+    "ini": 39.84,
+    "fin": 40.24
+  },
+  {
+    "i": 100,
+    "texto": "más",
+    "ini": 40.28,
+    "fin": 40.4
+  },
+  {
+    "i": 101,
+    "texto": "de",
+    "ini": 40.52,
+    "fin": 40.64
+  },
+  {
+    "i": 102,
+    "texto": "cien",
+    "ini": 40.68,
+    "fin": 40.88
+  },
+  {
+    "i": 103,
+    "texto": "cajas",
+    "ini": 41.04,
+    "fin": 41.28
+  },
+  {
+    "i": 104,
+    "texto": "de",
+    "ini": 41.36,
+    "fin": 41.4
+  },
+  {
+    "i": 105,
+    "texto": "seguridad",
+    "ini": 41.44,
+    "fin": 42
+  },
+  {
+    "i": 106,
+    "texto": "sin",
+    "ini": 42.08,
+    "fin": 42.16
+  },
+  {
+    "i": 107,
+    "texto": "disparar",
+    "ini": 42.28,
+    "fin": 42.8
+  },
+  {
+    "i": 108,
+    "texto": "una",
+    "ini": 42.96,
+    "fin": 43.12
+  },
+  {
+    "i": 109,
+    "texto": "sola",
+    "ini": 43.2,
+    "fin": 43.44
+  },
+  {
+    "i": 110,
+    "texto": "alarma.",
+    "ini": 43.6,
+    "fin": 44.64
+  },
+  {
+    "i": 111,
+    "texto": "Pero",
+    "ini": 44.72,
+    "fin": 44.88
+  },
+  {
+    "i": 112,
+    "texto": "si",
+    "ini": 45.2,
+    "fin": 45.28
+  },
+  {
+    "i": 113,
+    "texto": "usaron",
+    "ini": 45.36,
+    "fin": 45.68
+  },
+  {
+    "i": 114,
+    "texto": "laca",
+    "ini": 45.76,
+    "fin": 46
+  },
+  {
+    "i": 115,
+    "texto": "para",
+    "ini": 46.08,
+    "fin": 46.16
+  },
+  {
+    "i": 116,
+    "texto": "el",
+    "ini": 46.2,
+    "fin": 46.24
+  },
+  {
+    "i": 117,
+    "texto": "pelo",
+    "ini": 46.32,
+    "fin": 46.56
+  },
+  {
+    "i": 118,
+    "texto": "para",
+    "ini": 46.64,
+    "fin": 46.8
+  },
+  {
+    "i": 119,
+    "texto": "cegar",
+    "ini": 46.88,
+    "fin": 47.12
+  },
+  {
+    "i": 120,
+    "texto": "los",
+    "ini": 47.16,
+    "fin": 47.2
+  },
+  {
+    "i": 121,
+    "texto": "sensores",
+    "ini": 47.28,
+    "fin": 47.6
+  },
+  {
+    "i": 122,
+    "texto": "térmicos",
+    "ini": 47.68,
+    "fin": 48.32
+  },
+  {
+    "i": 123,
+    "texto": "y",
+    "ini": 48.48,
+    "fin": 48.64
+  },
+  {
+    "i": 124,
+    "texto": "no",
+    "ini": 48.72,
+    "fin": 48.8
+  },
+  {
+    "i": 125,
+    "texto": "dejaron",
+    "ini": 48.88,
+    "fin": 49.2
+  },
+  {
+    "i": 126,
+    "texto": "rastros",
+    "ini": 49.24,
+    "fin": 49.6
+  },
+  {
+    "i": 127,
+    "texto": "adentro…",
+    "ini": 49.68,
+    "fin": 50.72
+  },
+  {
+    "i": 128,
+    "texto": "¿cómo",
+    "ini": 50.747,
+    "fin": 50.88
+  },
+  {
+    "i": 129,
+    "texto": "los",
+    "ini": 50.96,
+    "fin": 51.04
+  },
+  {
+    "i": 130,
+    "texto": "atrapó",
+    "ini": 51.12,
+    "fin": 51.4
+  },
+  {
+    "i": 131,
+    "texto": "la",
+    "ini": 51.44,
+    "fin": 51.52
+  },
+  {
+    "i": 132,
+    "texto": "policía?",
+    "ini": 51.56,
+    "fin": 52.08
+  },
+  {
+    "i": 133,
+    "texto": "Al",
+    "ini": 52.96,
+    "fin": 53.04
+  },
+  {
+    "i": 134,
+    "texto": "escapar,",
+    "ini": 53.12,
+    "fin": 53.68
+  },
+  {
+    "i": 135,
+    "texto": "cometieron",
+    "ini": 53.76,
+    "fin": 54.16
+  },
+  {
+    "i": 136,
+    "texto": "un",
+    "ini": 54.2,
+    "fin": 54.24
+  },
+  {
+    "i": 137,
+    "texto": "error",
+    "ini": 54.32,
+    "fin": 54.56
+  },
+  {
+    "i": 138,
+    "texto": "absurdo:",
+    "ini": 54.72,
+    "fin": 55.76
+  },
+  {
+    "i": 139,
+    "texto": "arrojaron",
+    "ini": 55.88,
+    "fin": 56.24
+  },
+  {
+    "i": 140,
+    "texto": "bolsas",
+    "ini": 56.28,
+    "fin": 56.64
+  },
+  {
+    "i": 141,
+    "texto": "de",
+    "ini": 56.68,
+    "fin": 56.72
+  },
+  {
+    "i": 142,
+    "texto": "basura",
+    "ini": 56.8,
+    "fin": 57.04
+  },
+  {
+    "i": 143,
+    "texto": "en",
+    "ini": 57.08,
+    "fin": 57.12
+  },
+  {
+    "i": 144,
+    "texto": "un",
+    "ini": 57.2,
+    "fin": 57.28
+  },
+  {
+    "i": 145,
+    "texto": "terreno",
+    "ini": 57.36,
+    "fin": 57.6
+  },
+  {
+    "i": 146,
+    "texto": "al",
+    "ini": 57.68,
+    "fin": 57.76
+  },
+  {
+    "i": 147,
+    "texto": "costado",
+    "ini": 57.88,
+    "fin": 58.16
+  },
+  {
+    "i": 148,
+    "texto": "de",
+    "ini": 58.2,
+    "fin": 58.24
+  },
+  {
+    "i": 149,
+    "texto": "una",
+    "ini": 58.32,
+    "fin": 58.4
+  },
+  {
+    "i": 150,
+    "texto": "autopista.",
+    "ini": 58.56,
+    "fin": 59.52
+  },
+  {
+    "i": 151,
+    "texto": "El",
+    "ini": 59.56,
+    "fin": 59.6
+  },
+  {
+    "i": 152,
+    "texto": "dueño",
+    "ini": 59.68,
+    "fin": 59.84
+  },
+  {
+    "i": 153,
+    "texto": "del",
+    "ini": 59.92,
+    "fin": 60
+  },
+  {
+    "i": 154,
+    "texto": "campo",
+    "ini": 60.08,
+    "fin": 60.32
+  },
+  {
+    "i": 155,
+    "texto": "encontró",
+    "ini": 60.4,
+    "fin": 60.72
+  },
+  {
+    "i": 156,
+    "texto": "los",
+    "ini": 60.8,
+    "fin": 60.88
+  },
+  {
+    "i": 157,
+    "texto": "restos",
+    "ini": 61.04,
+    "fin": 61.36
+  },
+  {
+    "i": 158,
+    "texto": "y",
+    "ini": 61.4,
+    "fin": 61.44
+  },
+  {
+    "i": 159,
+    "texto": "avisó",
+    "ini": 61.56,
+    "fin": 61.76
+  },
+  {
+    "i": 160,
+    "texto": "a",
+    "ini": 61.8,
+    "fin": 61.84
+  },
+  {
+    "i": 161,
+    "texto": "la",
+    "ini": 61.88,
+    "fin": 61.92
+  },
+  {
+    "i": 162,
+    "texto": "policía.",
+    "ini": 61.96,
+    "fin": 62.96
+  },
+  {
+    "i": 163,
+    "texto": "Entre",
+    "ini": 63.08,
+    "fin": 63.2
+  },
+  {
+    "i": 164,
+    "texto": "recibos",
+    "ini": 63.28,
+    "fin": 63.68
+  },
+  {
+    "i": 165,
+    "texto": "del",
+    "ini": 63.72,
+    "fin": 63.76
+  },
+  {
+    "i": 166,
+    "texto": "golpe",
+    "ini": 63.84,
+    "fin": 64.32
+  },
+  {
+    "i": 167,
+    "texto": "había",
+    "ini": 64.4,
+    "fin": 64.56
+  },
+  {
+    "i": 168,
+    "texto": "un",
+    "ini": 64.64,
+    "fin": 64.8
+  },
+  {
+    "i": 169,
+    "texto": "sándwich",
+    "ini": 64.84,
+    "fin": 65.28
+  },
+  {
+    "i": 170,
+    "texto": "de",
+    "ini": 65.32,
+    "fin": 65.36
+  },
+  {
+    "i": 171,
+    "texto": "salame",
+    "ini": 65.44,
+    "fin": 65.84
+  },
+  {
+    "i": 172,
+    "texto": "mordido.",
+    "ini": 65.88,
+    "fin": 66.88
+  },
+  {
+    "i": 173,
+    "texto": "Los",
+    "ini": 66.92,
+    "fin": 66.96
+  },
+  {
+    "i": 174,
+    "texto": "forenses",
+    "ini": 67.04,
+    "fin": 67.44
+  },
+  {
+    "i": 175,
+    "texto": "extrajeron",
+    "ini": 67.56,
+    "fin": 68.08
+  },
+  {
+    "i": 176,
+    "texto": "ADN",
+    "ini": 68.16,
+    "fin": 68.56
+  },
+  {
+    "i": 177,
+    "texto": "de",
+    "ini": 68.64,
+    "fin": 68.68
+  },
+  {
+    "i": 178,
+    "texto": "la",
+    "ini": 68.72,
+    "fin": 68.8
+  },
+  {
+    "i": 179,
+    "texto": "saliva",
+    "ini": 68.88,
+    "fin": 69.36
+  },
+  {
+    "i": 180,
+    "texto": "y",
+    "ini": 69.44,
+    "fin": 69.52
+  },
+  {
+    "i": 181,
+    "texto": "coincidió",
+    "ini": 69.56,
+    "fin": 70
+  },
+  {
+    "i": 182,
+    "texto": "directamente",
+    "ini": 70.08,
+    "fin": 70.88
+  },
+  {
+    "i": 183,
+    "texto": "con",
+    "ini": 70.92,
+    "fin": 70.96
+  },
+  {
+    "i": 184,
+    "texto": "Notarbartolo.",
+    "ini": 71.04,
+    "fin": 72.32
+  },
+  {
+    "i": 185,
+    "texto": "Fue",
+    "ini": 72.347,
+    "fin": 72.4
+  },
+  {
+    "i": 186,
+    "texto": "detenido",
+    "ini": 72.48,
+    "fin": 72.8
+  },
+  {
+    "i": 187,
+    "texto": "a",
+    "ini": 72.84,
+    "fin": 72.88
+  },
+  {
+    "i": 188,
+    "texto": "los",
+    "ini": 72.96,
+    "fin": 73.04
+  },
+  {
+    "i": 189,
+    "texto": "pocos",
+    "ini": 73.12,
+    "fin": 73.36
+  },
+  {
+    "i": 190,
+    "texto": "días",
+    "ini": 73.4,
+    "fin": 73.76
+  },
+  {
+    "i": 191,
+    "texto": "y",
+    "ini": 73.8,
+    "fin": 73.84
+  },
+  {
+    "i": 192,
+    "texto": "condenado",
+    "ini": 73.92,
+    "fin": 74.48
+  },
+  {
+    "i": 193,
+    "texto": "a",
+    "ini": 74.56,
+    "fin": 74.64
+  },
+  {
+    "i": 194,
+    "texto": "diez",
+    "ini": 74.72,
+    "fin": 75
+  },
+  {
+    "i": 195,
+    "texto": "años",
+    "ini": 75.04,
+    "fin": 75.28
+  },
+  {
+    "i": 196,
+    "texto": "de",
+    "ini": 75.32,
+    "fin": 75.36
+  },
+  {
+    "i": 197,
+    "texto": "prisión.",
+    "ini": 75.44,
+    "fin": 76.373
+  },
+  {
+    "i": 198,
+    "texto": "Sin",
+    "ini": 76.427,
+    "fin": 76.48
+  },
+  {
+    "i": 199,
+    "texto": "embargo,",
+    "ini": 76.56,
+    "fin": 77.32
+  },
+  {
+    "i": 200,
+    "texto": "más",
+    "ini": 77.36,
+    "fin": 77.52
+  },
+  {
+    "i": 201,
+    "texto": "de",
+    "ini": 77.6,
+    "fin": 77.68
+  },
+  {
+    "i": 202,
+    "texto": "veinte",
+    "ini": 77.72,
+    "fin": 77.92
+  },
+  {
+    "i": 203,
+    "texto": "años",
+    "ini": 78,
+    "fin": 78.24
+  },
+  {
+    "i": 204,
+    "texto": "después,",
+    "ini": 78.32,
+    "fin": 78.96
+  },
+  {
+    "i": 205,
+    "texto": "los",
+    "ini": 79.04,
+    "fin": 79.2
+  },
+  {
+    "i": 206,
+    "texto": "cien",
+    "ini": 79.28,
+    "fin": 79.44
+  },
+  {
+    "i": 207,
+    "texto": "millones",
+    "ini": 79.52,
+    "fin": 79.92
+  },
+  {
+    "i": 208,
+    "texto": "de",
+    "ini": 79.96,
+    "fin": 80
+  },
+  {
+    "i": 209,
+    "texto": "dólares",
+    "ini": 80.08,
+    "fin": 80.4
+  },
+  {
+    "i": 210,
+    "texto": "en",
+    "ini": 80.44,
+    "fin": 80.48
+  },
+  {
+    "i": 211,
+    "texto": "diamantes",
+    "ini": 80.52,
+    "fin": 81.2
+  },
+  {
+    "i": 212,
+    "texto": "siguen",
+    "ini": 81.32,
+    "fin": 81.6
+  },
+  {
+    "i": 213,
+    "texto": "sin",
+    "ini": 81.68,
+    "fin": 81.76
+  },
+  {
+    "i": 214,
+    "texto": "aparecer.",
+    "ini": 81.84,
+    "fin": 82.88
+  },
+  {
+    "i": 215,
+    "texto": "¿Creés",
+    "ini": 82.933,
+    "fin": 83.2
+  },
+  {
+    "i": 216,
+    "texto": "que",
+    "ini": 83.24,
+    "fin": 83.28
+  },
+  {
+    "i": 217,
+    "texto": "fue",
+    "ini": 83.36,
+    "fin": 83.44
+  },
+  {
+    "i": 218,
+    "texto": "un",
+    "ini": 83.52,
+    "fin": 83.56
+  },
+  {
+    "i": 219,
+    "texto": "descuido",
+    "ini": 83.6,
+    "fin": 84.08
+  },
+  {
+    "i": 220,
+    "texto": "tonto,",
+    "ini": 84.12,
+    "fin": 84.88
+  },
+  {
+    "i": 221,
+    "texto": "o",
+    "ini": 85,
+    "fin": 85.12
+  },
+  {
+    "i": 222,
+    "texto": "que",
+    "ini": 85.28,
+    "fin": 85.36
+  },
+  {
+    "i": 223,
+    "texto": "alguien",
+    "ini": 85.44,
+    "fin": 85.76
+  },
+  {
+    "i": 224,
+    "texto": "quiso",
+    "ini": 85.84,
+    "fin": 86
+  },
+  {
+    "i": 225,
+    "texto": "dejar",
+    "ini": 86.08,
+    "fin": 86.24
+  },
+  {
+    "i": 226,
+    "texto": "una",
+    "ini": 86.32,
+    "fin": 86.4
+  },
+  {
+    "i": 227,
+    "texto": "pista",
+    "ini": 86.56,
+    "fin": 86.96
+  },
+  {
+    "i": 228,
+    "texto": "a",
+    "ini": 87,
+    "fin": 87.04
+  },
+  {
+    "i": 229,
+    "texto": "propósito?",
+    "ini": 87.12,
+    "fin": 88
+  }
+]

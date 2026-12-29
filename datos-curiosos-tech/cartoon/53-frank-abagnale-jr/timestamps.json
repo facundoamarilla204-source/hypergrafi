@@ -1,0 +1,1525 @@
+{
+  "totalDurationSec": 75.6,
+  "totalFrames": 4536,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 6.08,
+      "startFrame": 0,
+      "endFrame": 365,
+      "text": "¿Y si el estafador más famoso de Hollywood hubiera cometido su mayor engaño… después de salir de prisión?",
+      "words": [
+        {
+          "w": "¿Y",
+          "startSec": 0,
+          "endSec": 0.053,
+          "startFrame": 0,
+          "endFrame": 3
+        },
+        {
+          "w": "si",
+          "startSec": 0.08,
+          "endSec": 0.14,
+          "startFrame": 5,
+          "endFrame": 8
+        },
+        {
+          "w": "el",
+          "startSec": 0.16,
+          "endSec": 0.22,
+          "startFrame": 10,
+          "endFrame": 13
+        },
+        {
+          "w": "estafador",
+          "startSec": 0.24,
+          "endSec": 0.74,
+          "startFrame": 14,
+          "endFrame": 44
+        },
+        {
+          "w": "más",
+          "startSec": 0.8,
+          "endSec": 1.08,
+          "startFrame": 48,
+          "endFrame": 65
+        },
+        {
+          "w": "famoso",
+          "startSec": 1.12,
+          "endSec": 1.6,
+          "startFrame": 67,
+          "endFrame": 96
+        },
+        {
+          "w": "de",
+          "startSec": 1.64,
+          "endSec": 1.68,
+          "startFrame": 98,
+          "endFrame": 101
+        },
+        {
+          "w": "Hollywood",
+          "startSec": 1.76,
+          "endSec": 2.24,
+          "startFrame": 106,
+          "endFrame": 134
+        },
+        {
+          "w": "hubiera",
+          "startSec": 2.32,
+          "endSec": 2.64,
+          "startFrame": 139,
+          "endFrame": 158
+        },
+        {
+          "w": "cometido",
+          "startSec": 2.72,
+          "endSec": 3.12,
+          "startFrame": 163,
+          "endFrame": 187
+        },
+        {
+          "w": "su",
+          "startSec": 3.2,
+          "endSec": 3.28,
+          "startFrame": 192,
+          "endFrame": 197
+        },
+        {
+          "w": "mayor",
+          "startSec": 3.36,
+          "endSec": 3.68,
+          "startFrame": 202,
+          "endFrame": 221
+        },
+        {
+          "w": "engaño…",
+          "startSec": 3.76,
+          "endSec": 4.64,
+          "startFrame": 226,
+          "endFrame": 278
+        },
+        {
+          "w": "después",
+          "startSec": 4.8,
+          "endSec": 5.12,
+          "startFrame": 288,
+          "endFrame": 307
+        },
+        {
+          "w": "de",
+          "startSec": 5.16,
+          "endSec": 5.2,
+          "startFrame": 310,
+          "endFrame": 312
+        },
+        {
+          "w": "salir",
+          "startSec": 5.28,
+          "endSec": 5.52,
+          "startFrame": 317,
+          "endFrame": 331
+        },
+        {
+          "w": "de",
+          "startSec": 5.56,
+          "endSec": 5.6,
+          "startFrame": 334,
+          "endFrame": 336
+        },
+        {
+          "w": "prisión?",
+          "startSec": 5.68,
+          "endSec": 6.08,
+          "startFrame": 341,
+          "endFrame": 365
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 6.8,
+      "endSec": 17.2,
+      "startFrame": 408,
+      "endFrame": 1032,
+      "text": "En 1980, Frank Abagnale Junior publicó sus memorias y convenció al mundo de que, antes de los veintiún años, había cobrado dos millones y medio de dólares en cheques falsos.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 6.8,
+          "endSec": 6.88,
+          "startFrame": 408,
+          "endFrame": 413
+        },
+        {
+          "w": "1980,",
+          "startSec": 6.96,
+          "endSec": 8.24,
+          "startFrame": 418,
+          "endFrame": 494
+        },
+        {
+          "w": "Frank",
+          "startSec": 8.32,
+          "endSec": 8.56,
+          "startFrame": 499,
+          "endFrame": 514
+        },
+        {
+          "w": "Abagnale",
+          "startSec": 8.64,
+          "endSec": 9.04,
+          "startFrame": 518,
+          "endFrame": 542
+        },
+        {
+          "w": "Junior",
+          "startSec": 9.12,
+          "endSec": 9.44,
+          "startFrame": 547,
+          "endFrame": 566
+        },
+        {
+          "w": "publicó",
+          "startSec": 9.52,
+          "endSec": 9.92,
+          "startFrame": 571,
+          "endFrame": 595
+        },
+        {
+          "w": "sus",
+          "startSec": 10,
+          "endSec": 10.08,
+          "startFrame": 600,
+          "endFrame": 605
+        },
+        {
+          "w": "memorias",
+          "startSec": 10.2,
+          "endSec": 10.64,
+          "startFrame": 612,
+          "endFrame": 638
+        },
+        {
+          "w": "y",
+          "startSec": 10.72,
+          "endSec": 10.8,
+          "startFrame": 643,
+          "endFrame": 648
+        },
+        {
+          "w": "convenció",
+          "startSec": 10.92,
+          "endSec": 11.28,
+          "startFrame": 655,
+          "endFrame": 677
+        },
+        {
+          "w": "al",
+          "startSec": 11.32,
+          "endSec": 11.36,
+          "startFrame": 679,
+          "endFrame": 682
+        },
+        {
+          "w": "mundo",
+          "startSec": 11.44,
+          "endSec": 11.68,
+          "startFrame": 686,
+          "endFrame": 701
+        },
+        {
+          "w": "de",
+          "startSec": 11.72,
+          "endSec": 11.76,
+          "startFrame": 703,
+          "endFrame": 706
+        },
+        {
+          "w": "que,",
+          "startSec": 11.84,
+          "endSec": 12.24,
+          "startFrame": 710,
+          "endFrame": 734
+        },
+        {
+          "w": "antes",
+          "startSec": 12.4,
+          "endSec": 12.56,
+          "startFrame": 744,
+          "endFrame": 754
+        },
+        {
+          "w": "de",
+          "startSec": 12.64,
+          "endSec": 12.68,
+          "startFrame": 758,
+          "endFrame": 761
+        },
+        {
+          "w": "los",
+          "startSec": 12.72,
+          "endSec": 12.8,
+          "startFrame": 763,
+          "endFrame": 768
+        },
+        {
+          "w": "veintiún",
+          "startSec": 12.88,
+          "endSec": 13.2,
+          "startFrame": 773,
+          "endFrame": 792
+        },
+        {
+          "w": "años,",
+          "startSec": 13.28,
+          "endSec": 13.84,
+          "startFrame": 797,
+          "endFrame": 830
+        },
+        {
+          "w": "había",
+          "startSec": 13.92,
+          "endSec": 14.08,
+          "startFrame": 835,
+          "endFrame": 845
+        },
+        {
+          "w": "cobrado",
+          "startSec": 14.16,
+          "endSec": 14.56,
+          "startFrame": 850,
+          "endFrame": 874
+        },
+        {
+          "w": "dos",
+          "startSec": 14.64,
+          "endSec": 14.8,
+          "startFrame": 878,
+          "endFrame": 888
+        },
+        {
+          "w": "millones",
+          "startSec": 14.88,
+          "endSec": 15.28,
+          "startFrame": 893,
+          "endFrame": 917
+        },
+        {
+          "w": "y",
+          "startSec": 15.36,
+          "endSec": 15.4,
+          "startFrame": 922,
+          "endFrame": 924
+        },
+        {
+          "w": "medio",
+          "startSec": 15.44,
+          "endSec": 15.64,
+          "startFrame": 926,
+          "endFrame": 938
+        },
+        {
+          "w": "de",
+          "startSec": 15.68,
+          "endSec": 15.76,
+          "startFrame": 941,
+          "endFrame": 946
+        },
+        {
+          "w": "dólares",
+          "startSec": 15.84,
+          "endSec": 16.16,
+          "startFrame": 950,
+          "endFrame": 970
+        },
+        {
+          "w": "en",
+          "startSec": 16.24,
+          "endSec": 16.32,
+          "startFrame": 974,
+          "endFrame": 979
+        },
+        {
+          "w": "cheques",
+          "startSec": 16.4,
+          "endSec": 16.64,
+          "startFrame": 984,
+          "endFrame": 998
+        },
+        {
+          "w": "falsos.",
+          "startSec": 16.72,
+          "endSec": 17.2,
+          "startFrame": 1003,
+          "endFrame": 1032
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.68,
+      "endSec": 28.8,
+      "startFrame": 1061,
+      "endFrame": 1728,
+      "text": "Contó que se hizo pasar por piloto de Pan Am, médico, abogado y profesor universitario, y que al final el FBI lo contrató como asesor estrella. Hasta Spielberg llevó su vida al cine.",
+      "words": [
+        {
+          "w": "Contó",
+          "startSec": 17.68,
+          "endSec": 17.92,
+          "startFrame": 1061,
+          "endFrame": 1075
+        },
+        {
+          "w": "que",
+          "startSec": 17.96,
+          "endSec": 18,
+          "startFrame": 1078,
+          "endFrame": 1080
+        },
+        {
+          "w": "se",
+          "startSec": 18.04,
+          "endSec": 18.08,
+          "startFrame": 1082,
+          "endFrame": 1085
+        },
+        {
+          "w": "hizo",
+          "startSec": 18.16,
+          "endSec": 18.32,
+          "startFrame": 1090,
+          "endFrame": 1099
+        },
+        {
+          "w": "pasar",
+          "startSec": 18.4,
+          "endSec": 18.64,
+          "startFrame": 1104,
+          "endFrame": 1118
+        },
+        {
+          "w": "por",
+          "startSec": 18.72,
+          "endSec": 18.8,
+          "startFrame": 1123,
+          "endFrame": 1128
+        },
+        {
+          "w": "piloto",
+          "startSec": 18.88,
+          "endSec": 19.2,
+          "startFrame": 1133,
+          "endFrame": 1152
+        },
+        {
+          "w": "de",
+          "startSec": 19.24,
+          "endSec": 19.28,
+          "startFrame": 1154,
+          "endFrame": 1157
+        },
+        {
+          "w": "Pan",
+          "startSec": 19.36,
+          "endSec": 19.52,
+          "startFrame": 1162,
+          "endFrame": 1171
+        },
+        {
+          "w": "Am,",
+          "startSec": 19.64,
+          "endSec": 20,
+          "startFrame": 1178,
+          "endFrame": 1200
+        },
+        {
+          "w": "médico,",
+          "startSec": 20.08,
+          "endSec": 20.72,
+          "startFrame": 1205,
+          "endFrame": 1243
+        },
+        {
+          "w": "abogado",
+          "startSec": 20.8,
+          "endSec": 21.36,
+          "startFrame": 1248,
+          "endFrame": 1282
+        },
+        {
+          "w": "y",
+          "startSec": 21.44,
+          "endSec": 21.52,
+          "startFrame": 1286,
+          "endFrame": 1291
+        },
+        {
+          "w": "profesor",
+          "startSec": 21.6,
+          "endSec": 21.92,
+          "startFrame": 1296,
+          "endFrame": 1315
+        },
+        {
+          "w": "universitario,",
+          "startSec": 22,
+          "endSec": 23.04,
+          "startFrame": 1320,
+          "endFrame": 1382
+        },
+        {
+          "w": "y",
+          "startSec": 23.08,
+          "endSec": 23.12,
+          "startFrame": 1385,
+          "endFrame": 1387
+        },
+        {
+          "w": "que",
+          "startSec": 23.16,
+          "endSec": 23.2,
+          "startFrame": 1390,
+          "endFrame": 1392
+        },
+        {
+          "w": "al",
+          "startSec": 23.24,
+          "endSec": 23.28,
+          "startFrame": 1394,
+          "endFrame": 1397
+        },
+        {
+          "w": "final",
+          "startSec": 23.36,
+          "endSec": 23.68,
+          "startFrame": 1402,
+          "endFrame": 1421
+        },
+        {
+          "w": "el",
+          "startSec": 23.84,
+          "endSec": 23.92,
+          "startFrame": 1430,
+          "endFrame": 1435
+        },
+        {
+          "w": "FBI",
+          "startSec": 24,
+          "endSec": 24.4,
+          "startFrame": 1440,
+          "endFrame": 1464
+        },
+        {
+          "w": "lo",
+          "startSec": 24.44,
+          "endSec": 24.48,
+          "startFrame": 1466,
+          "endFrame": 1469
+        },
+        {
+          "w": "contrató",
+          "startSec": 24.56,
+          "endSec": 24.96,
+          "startFrame": 1474,
+          "endFrame": 1498
+        },
+        {
+          "w": "como",
+          "startSec": 25.04,
+          "endSec": 25.2,
+          "startFrame": 1502,
+          "endFrame": 1512
+        },
+        {
+          "w": "asesor",
+          "startSec": 25.36,
+          "endSec": 25.6,
+          "startFrame": 1522,
+          "endFrame": 1536
+        },
+        {
+          "w": "estrella.",
+          "startSec": 25.68,
+          "endSec": 26.32,
+          "startFrame": 1541,
+          "endFrame": 1579
+        },
+        {
+          "w": "Hasta",
+          "startSec": 26.56,
+          "endSec": 26.88,
+          "startFrame": 1594,
+          "endFrame": 1613
+        },
+        {
+          "w": "Spielberg",
+          "startSec": 26.96,
+          "endSec": 27.52,
+          "startFrame": 1618,
+          "endFrame": 1651
+        },
+        {
+          "w": "llevó",
+          "startSec": 27.573,
+          "endSec": 27.76,
+          "startFrame": 1654,
+          "endFrame": 1666
+        },
+        {
+          "w": "su",
+          "startSec": 27.8,
+          "endSec": 27.84,
+          "startFrame": 1668,
+          "endFrame": 1670
+        },
+        {
+          "w": "vida",
+          "startSec": 27.92,
+          "endSec": 28.08,
+          "startFrame": 1675,
+          "endFrame": 1685
+        },
+        {
+          "w": "al",
+          "startSec": 28.12,
+          "endSec": 28.16,
+          "startFrame": 1687,
+          "endFrame": 1690
+        },
+        {
+          "w": "cine.",
+          "startSec": 28.24,
+          "endSec": 28.8,
+          "startFrame": 1694,
+          "endFrame": 1728
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 29.12,
+      "endSec": 39.12,
+      "startFrame": 1747,
+      "endFrame": 2347,
+      "text": "Pero cuando empezaron a cruzar fechas en archivos judiciales y registros carcelarios, apareció una pregunta incómoda: ¿cómo podía estar volando por el mundo si las planillas decían otra cosa?",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 29.12,
+          "endSec": 29.28,
+          "startFrame": 1747,
+          "endFrame": 1757
+        },
+        {
+          "w": "cuando",
+          "startSec": 29.32,
+          "endSec": 29.44,
+          "startFrame": 1759,
+          "endFrame": 1766
+        },
+        {
+          "w": "empezaron",
+          "startSec": 29.52,
+          "endSec": 29.92,
+          "startFrame": 1771,
+          "endFrame": 1795
+        },
+        {
+          "w": "a",
+          "startSec": 29.96,
+          "endSec": 30,
+          "startFrame": 1798,
+          "endFrame": 1800
+        },
+        {
+          "w": "cruzar",
+          "startSec": 30.04,
+          "endSec": 30.32,
+          "startFrame": 1802,
+          "endFrame": 1819
+        },
+        {
+          "w": "fechas",
+          "startSec": 30.4,
+          "endSec": 30.72,
+          "startFrame": 1824,
+          "endFrame": 1843
+        },
+        {
+          "w": "en",
+          "startSec": 30.76,
+          "endSec": 30.8,
+          "startFrame": 1846,
+          "endFrame": 1848
+        },
+        {
+          "w": "archivos",
+          "startSec": 30.88,
+          "endSec": 31.2,
+          "startFrame": 1853,
+          "endFrame": 1872
+        },
+        {
+          "w": "judiciales",
+          "startSec": 31.28,
+          "endSec": 31.92,
+          "startFrame": 1877,
+          "endFrame": 1915
+        },
+        {
+          "w": "y",
+          "startSec": 31.96,
+          "endSec": 32,
+          "startFrame": 1918,
+          "endFrame": 1920
+        },
+        {
+          "w": "registros",
+          "startSec": 32.2,
+          "endSec": 32.48,
+          "startFrame": 1932,
+          "endFrame": 1949
+        },
+        {
+          "w": "carcelarios,",
+          "startSec": 32.56,
+          "endSec": 33.36,
+          "startFrame": 1954,
+          "endFrame": 2002
+        },
+        {
+          "w": "apareció",
+          "startSec": 33.44,
+          "endSec": 33.84,
+          "startFrame": 2006,
+          "endFrame": 2030
+        },
+        {
+          "w": "una",
+          "startSec": 33.92,
+          "endSec": 34,
+          "startFrame": 2035,
+          "endFrame": 2040
+        },
+        {
+          "w": "pregunta",
+          "startSec": 34.08,
+          "endSec": 34.4,
+          "startFrame": 2045,
+          "endFrame": 2064
+        },
+        {
+          "w": "incómoda:",
+          "startSec": 34.48,
+          "endSec": 35.28,
+          "startFrame": 2069,
+          "endFrame": 2117
+        },
+        {
+          "w": "¿cómo",
+          "startSec": 35.6,
+          "endSec": 35.84,
+          "startFrame": 2136,
+          "endFrame": 2150
+        },
+        {
+          "w": "podía",
+          "startSec": 35.92,
+          "endSec": 36.16,
+          "startFrame": 2155,
+          "endFrame": 2170
+        },
+        {
+          "w": "estar",
+          "startSec": 36.24,
+          "endSec": 36.4,
+          "startFrame": 2174,
+          "endFrame": 2184
+        },
+        {
+          "w": "volando",
+          "startSec": 36.48,
+          "endSec": 36.8,
+          "startFrame": 2189,
+          "endFrame": 2208
+        },
+        {
+          "w": "por",
+          "startSec": 36.88,
+          "endSec": 36.96,
+          "startFrame": 2213,
+          "endFrame": 2218
+        },
+        {
+          "w": "el",
+          "startSec": 37,
+          "endSec": 37.04,
+          "startFrame": 2220,
+          "endFrame": 2222
+        },
+        {
+          "w": "mundo",
+          "startSec": 37.12,
+          "endSec": 37.44,
+          "startFrame": 2227,
+          "endFrame": 2246
+        },
+        {
+          "w": "si",
+          "startSec": 37.52,
+          "endSec": 37.6,
+          "startFrame": 2251,
+          "endFrame": 2256
+        },
+        {
+          "w": "las",
+          "startSec": 37.68,
+          "endSec": 37.76,
+          "startFrame": 2261,
+          "endFrame": 2266
+        },
+        {
+          "w": "planillas",
+          "startSec": 37.84,
+          "endSec": 38.16,
+          "startFrame": 2270,
+          "endFrame": 2290
+        },
+        {
+          "w": "decían",
+          "startSec": 38.24,
+          "endSec": 38.56,
+          "startFrame": 2294,
+          "endFrame": 2314
+        },
+        {
+          "w": "otra",
+          "startSec": 38.6,
+          "endSec": 38.72,
+          "startFrame": 2316,
+          "endFrame": 2323
+        },
+        {
+          "w": "cosa?",
+          "startSec": 38.8,
+          "endSec": 39.12,
+          "startFrame": 2328,
+          "endFrame": 2347
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 39.92,
+      "endSec": 54.96,
+      "startFrame": 2395,
+      "endFrame": 3298,
+      "text": "En 2020, el investigador Alan Logan revisó documentos oficiales y descubrió la verdad: durante gran parte de esa supuesta gira millonaria, Abagnale estaba preso por estafas menores. Sus cheques reales de Pan Am sumaron menos de mil quinientos dólares.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 39.92,
+          "endSec": 40,
+          "startFrame": 2395,
+          "endFrame": 2400
+        },
+        {
+          "w": "2020,",
+          "startSec": 40.08,
+          "endSec": 40.88,
+          "startFrame": 2405,
+          "endFrame": 2453
+        },
+        {
+          "w": "el",
+          "startSec": 40.92,
+          "endSec": 40.96,
+          "startFrame": 2455,
+          "endFrame": 2458
+        },
+        {
+          "w": "investigador",
+          "startSec": 41.04,
+          "endSec": 41.6,
+          "startFrame": 2462,
+          "endFrame": 2496
+        },
+        {
+          "w": "Alan",
+          "startSec": 41.68,
+          "endSec": 41.92,
+          "startFrame": 2501,
+          "endFrame": 2515
+        },
+        {
+          "w": "Logan",
+          "startSec": 42,
+          "endSec": 42.4,
+          "startFrame": 2520,
+          "endFrame": 2544
+        },
+        {
+          "w": "revisó",
+          "startSec": 42.48,
+          "endSec": 42.8,
+          "startFrame": 2549,
+          "endFrame": 2568
+        },
+        {
+          "w": "documentos",
+          "startSec": 43,
+          "endSec": 43.28,
+          "startFrame": 2580,
+          "endFrame": 2597
+        },
+        {
+          "w": "oficiales",
+          "startSec": 43.36,
+          "endSec": 43.92,
+          "startFrame": 2602,
+          "endFrame": 2635
+        },
+        {
+          "w": "y",
+          "startSec": 44,
+          "endSec": 44.08,
+          "startFrame": 2640,
+          "endFrame": 2645
+        },
+        {
+          "w": "descubrió",
+          "startSec": 44.2,
+          "endSec": 44.56,
+          "startFrame": 2652,
+          "endFrame": 2674
+        },
+        {
+          "w": "la",
+          "startSec": 44.6,
+          "endSec": 44.64,
+          "startFrame": 2676,
+          "endFrame": 2678
+        },
+        {
+          "w": "verdad:",
+          "startSec": 44.72,
+          "endSec": 45.52,
+          "startFrame": 2683,
+          "endFrame": 2731
+        },
+        {
+          "w": "durante",
+          "startSec": 45.56,
+          "endSec": 45.84,
+          "startFrame": 2734,
+          "endFrame": 2750
+        },
+        {
+          "w": "gran",
+          "startSec": 45.92,
+          "endSec": 46.16,
+          "startFrame": 2755,
+          "endFrame": 2770
+        },
+        {
+          "w": "parte",
+          "startSec": 46.24,
+          "endSec": 46.48,
+          "startFrame": 2774,
+          "endFrame": 2789
+        },
+        {
+          "w": "de",
+          "startSec": 46.56,
+          "endSec": 46.6,
+          "startFrame": 2794,
+          "endFrame": 2796
+        },
+        {
+          "w": "esa",
+          "startSec": 46.64,
+          "endSec": 46.8,
+          "startFrame": 2798,
+          "endFrame": 2808
+        },
+        {
+          "w": "supuesta",
+          "startSec": 46.88,
+          "endSec": 47.36,
+          "startFrame": 2813,
+          "endFrame": 2842
+        },
+        {
+          "w": "gira",
+          "startSec": 47.44,
+          "endSec": 47.68,
+          "startFrame": 2846,
+          "endFrame": 2861
+        },
+        {
+          "w": "millonaria,",
+          "startSec": 47.76,
+          "endSec": 48.56,
+          "startFrame": 2866,
+          "endFrame": 2914
+        },
+        {
+          "w": "Abagnale",
+          "startSec": 48.64,
+          "endSec": 49.12,
+          "startFrame": 2918,
+          "endFrame": 2947
+        },
+        {
+          "w": "estaba",
+          "startSec": 49.2,
+          "endSec": 49.44,
+          "startFrame": 2952,
+          "endFrame": 2966
+        },
+        {
+          "w": "preso",
+          "startSec": 49.6,
+          "endSec": 49.88,
+          "startFrame": 2976,
+          "endFrame": 2993
+        },
+        {
+          "w": "por",
+          "startSec": 49.92,
+          "endSec": 50.08,
+          "startFrame": 2995,
+          "endFrame": 3005
+        },
+        {
+          "w": "estafas",
+          "startSec": 50.16,
+          "endSec": 50.48,
+          "startFrame": 3010,
+          "endFrame": 3029
+        },
+        {
+          "w": "menores.",
+          "startSec": 50.56,
+          "endSec": 51.04,
+          "startFrame": 3034,
+          "endFrame": 3062
+        },
+        {
+          "w": "Sus",
+          "startSec": 51.52,
+          "endSec": 51.68,
+          "startFrame": 3091,
+          "endFrame": 3101
+        },
+        {
+          "w": "cheques",
+          "startSec": 51.76,
+          "endSec": 51.92,
+          "startFrame": 3106,
+          "endFrame": 3115
+        },
+        {
+          "w": "reales",
+          "startSec": 52,
+          "endSec": 52.32,
+          "startFrame": 3120,
+          "endFrame": 3139
+        },
+        {
+          "w": "de",
+          "startSec": 52.36,
+          "endSec": 52.4,
+          "startFrame": 3142,
+          "endFrame": 3144
+        },
+        {
+          "w": "Pan",
+          "startSec": 52.48,
+          "endSec": 52.56,
+          "startFrame": 3149,
+          "endFrame": 3154
+        },
+        {
+          "w": "Am",
+          "startSec": 52.64,
+          "endSec": 52.8,
+          "startFrame": 3158,
+          "endFrame": 3168
+        },
+        {
+          "w": "sumaron",
+          "startSec": 52.88,
+          "endSec": 53.28,
+          "startFrame": 3173,
+          "endFrame": 3197
+        },
+        {
+          "w": "menos",
+          "startSec": 53.36,
+          "endSec": 53.52,
+          "startFrame": 3202,
+          "endFrame": 3211
+        },
+        {
+          "w": "de",
+          "startSec": 53.6,
+          "endSec": 53.68,
+          "startFrame": 3216,
+          "endFrame": 3221
+        },
+        {
+          "w": "mil",
+          "startSec": 53.76,
+          "endSec": 53.84,
+          "startFrame": 3226,
+          "endFrame": 3230
+        },
+        {
+          "w": "quinientos",
+          "startSec": 54,
+          "endSec": 54.4,
+          "startFrame": 3240,
+          "endFrame": 3264
+        },
+        {
+          "w": "dólares.",
+          "startSec": 54.48,
+          "endSec": 54.96,
+          "startFrame": 3269,
+          "endFrame": 3298
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 55.36,
+      "endSec": 66.56,
+      "startFrame": 3322,
+      "endFrame": 3994,
+      "text": "Tampoco trabajó jamás para el FBI, que solo lo invitó a dar charlas sin sueldo. Su verdadera gran estafa no fueron los disfraces ni los cheques: fue vender su propia historia inventada.",
+      "words": [
+        {
+          "w": "Tampoco",
+          "startSec": 55.36,
+          "endSec": 55.68,
+          "startFrame": 3322,
+          "endFrame": 3341
+        },
+        {
+          "w": "trabajó",
+          "startSec": 55.76,
+          "endSec": 56.08,
+          "startFrame": 3346,
+          "endFrame": 3365
+        },
+        {
+          "w": "jamás",
+          "startSec": 56.16,
+          "endSec": 56.56,
+          "startFrame": 3370,
+          "endFrame": 3394
+        },
+        {
+          "w": "para",
+          "startSec": 56.64,
+          "endSec": 56.72,
+          "startFrame": 3398,
+          "endFrame": 3403
+        },
+        {
+          "w": "el",
+          "startSec": 56.76,
+          "endSec": 56.8,
+          "startFrame": 3406,
+          "endFrame": 3408
+        },
+        {
+          "w": "FBI,",
+          "startSec": 56.88,
+          "endSec": 57.6,
+          "startFrame": 3413,
+          "endFrame": 3456
+        },
+        {
+          "w": "que",
+          "startSec": 57.64,
+          "endSec": 57.68,
+          "startFrame": 3458,
+          "endFrame": 3461
+        },
+        {
+          "w": "solo",
+          "startSec": 57.76,
+          "endSec": 57.92,
+          "startFrame": 3466,
+          "endFrame": 3475
+        },
+        {
+          "w": "lo",
+          "startSec": 57.96,
+          "endSec": 58,
+          "startFrame": 3478,
+          "endFrame": 3480
+        },
+        {
+          "w": "invitó",
+          "startSec": 58.08,
+          "endSec": 58.347,
+          "startFrame": 3485,
+          "endFrame": 3501
+        },
+        {
+          "w": "a",
+          "startSec": 58.373,
+          "endSec": 58.4,
+          "startFrame": 3502,
+          "endFrame": 3504
+        },
+        {
+          "w": "dar",
+          "startSec": 58.48,
+          "endSec": 58.56,
+          "startFrame": 3509,
+          "endFrame": 3514
+        },
+        {
+          "w": "charlas",
+          "startSec": 58.64,
+          "endSec": 58.96,
+          "startFrame": 3518,
+          "endFrame": 3538
+        },
+        {
+          "w": "sin",
+          "startSec": 59.04,
+          "endSec": 59.12,
+          "startFrame": 3542,
+          "endFrame": 3547
+        },
+        {
+          "w": "sueldo.",
+          "startSec": 59.2,
+          "endSec": 60.08,
+          "startFrame": 3552,
+          "endFrame": 3605
+        },
+        {
+          "w": "Su",
+          "startSec": 60.16,
+          "endSec": 60.24,
+          "startFrame": 3610,
+          "endFrame": 3614
+        },
+        {
+          "w": "verdadera",
+          "startSec": 60.32,
+          "endSec": 60.72,
+          "startFrame": 3619,
+          "endFrame": 3643
+        },
+        {
+          "w": "gran",
+          "startSec": 60.8,
+          "endSec": 61.04,
+          "startFrame": 3648,
+          "endFrame": 3662
+        },
+        {
+          "w": "estafa",
+          "startSec": 61.16,
+          "endSec": 61.6,
+          "startFrame": 3670,
+          "endFrame": 3696
+        },
+        {
+          "w": "no",
+          "startSec": 61.68,
+          "endSec": 61.76,
+          "startFrame": 3701,
+          "endFrame": 3706
+        },
+        {
+          "w": "fueron",
+          "startSec": 61.8,
+          "endSec": 62,
+          "startFrame": 3708,
+          "endFrame": 3720
+        },
+        {
+          "w": "los",
+          "startSec": 62.08,
+          "endSec": 62.16,
+          "startFrame": 3725,
+          "endFrame": 3730
+        },
+        {
+          "w": "disfraces",
+          "startSec": 62.28,
+          "endSec": 62.8,
+          "startFrame": 3737,
+          "endFrame": 3768
+        },
+        {
+          "w": "ni",
+          "startSec": 62.84,
+          "endSec": 62.88,
+          "startFrame": 3770,
+          "endFrame": 3773
+        },
+        {
+          "w": "los",
+          "startSec": 62.96,
+          "endSec": 63.04,
+          "startFrame": 3778,
+          "endFrame": 3782
+        },
+        {
+          "w": "cheques:",
+          "startSec": 63.12,
+          "endSec": 63.92,
+          "startFrame": 3787,
+          "endFrame": 3835
+        },
+        {
+          "w": "fue",
+          "startSec": 63.96,
+          "endSec": 64.08,
+          "startFrame": 3838,
+          "endFrame": 3845
+        },
+        {
+          "w": "vender",
+          "startSec": 64.12,
+          "endSec": 64.48,
+          "startFrame": 3847,
+          "endFrame": 3869
+        },
+        {
+          "w": "su",
+          "startSec": 64.6,
+          "endSec": 64.72,
+          "startFrame": 3876,
+          "endFrame": 3883
+        },
+        {
+          "w": "propia",
+          "startSec": 64.8,
+          "endSec": 65.12,
+          "startFrame": 3888,
+          "endFrame": 3907
+        },
+        {
+          "w": "historia",
+          "startSec": 65.28,
+          "endSec": 65.48,
+          "startFrame": 3917,
+          "endFrame": 3929
+        },
+        {
+          "w": "inventada.",
+          "startSec": 65.52,
+          "endSec": 66.56,
+          "startFrame": 3931,
+          "endFrame": 3994
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 66.64,
+      "endSec": 75.6,
+      "startFrame": 3998,
+      "endFrame": 4536,
+      "text": "Con ese mito se volvió consultor millonario en seguridad. ¿Creías que la historia de Atrápame si puedes era real, o ya sospechabas que algo no cerraba?",
+      "words": [
+        {
+          "w": "Con",
+          "startSec": 66.64,
+          "endSec": 66.72,
+          "startFrame": 3998,
+          "endFrame": 4003
+        },
+        {
+          "w": "ese",
+          "startSec": 66.8,
+          "endSec": 66.88,
+          "startFrame": 4008,
+          "endFrame": 4013
+        },
+        {
+          "w": "mito",
+          "startSec": 66.96,
+          "endSec": 67.28,
+          "startFrame": 4018,
+          "endFrame": 4037
+        },
+        {
+          "w": "se",
+          "startSec": 67.32,
+          "endSec": 67.36,
+          "startFrame": 4039,
+          "endFrame": 4042
+        },
+        {
+          "w": "volvió",
+          "startSec": 67.44,
+          "endSec": 67.68,
+          "startFrame": 4046,
+          "endFrame": 4061
+        },
+        {
+          "w": "consultor",
+          "startSec": 67.92,
+          "endSec": 68.24,
+          "startFrame": 4075,
+          "endFrame": 4094
+        },
+        {
+          "w": "millonario",
+          "startSec": 68.32,
+          "endSec": 68.72,
+          "startFrame": 4099,
+          "endFrame": 4123
+        },
+        {
+          "w": "en",
+          "startSec": 68.8,
+          "endSec": 68.88,
+          "startFrame": 4128,
+          "endFrame": 4133
+        },
+        {
+          "w": "seguridad.",
+          "startSec": 68.96,
+          "endSec": 70.24,
+          "startFrame": 4138,
+          "endFrame": 4214
+        },
+        {
+          "w": "¿Creías",
+          "startSec": 70.293,
+          "endSec": 70.64,
+          "startFrame": 4218,
+          "endFrame": 4238
+        },
+        {
+          "w": "que",
+          "startSec": 70.68,
+          "endSec": 70.72,
+          "startFrame": 4241,
+          "endFrame": 4243
+        },
+        {
+          "w": "la",
+          "startSec": 70.8,
+          "endSec": 70.907,
+          "startFrame": 4248,
+          "endFrame": 4254
+        },
+        {
+          "w": "historia",
+          "startSec": 71.013,
+          "endSec": 71.2,
+          "startFrame": 4261,
+          "endFrame": 4272
+        },
+        {
+          "w": "de",
+          "startSec": 71.24,
+          "endSec": 71.28,
+          "startFrame": 4274,
+          "endFrame": 4277
+        },
+        {
+          "w": "Atrápame",
+          "startSec": 71.36,
+          "endSec": 71.84,
+          "startFrame": 4282,
+          "endFrame": 4310
+        },
+        {
+          "w": "si",
+          "startSec": 71.92,
+          "endSec": 72,
+          "startFrame": 4315,
+          "endFrame": 4320
+        },
+        {
+          "w": "puedes",
+          "startSec": 72.053,
+          "endSec": 72.4,
+          "startFrame": 4323,
+          "endFrame": 4344
+        },
+        {
+          "w": "era",
+          "startSec": 72.52,
+          "endSec": 72.64,
+          "startFrame": 4351,
+          "endFrame": 4358
+        },
+        {
+          "w": "real,",
+          "startSec": 72.84,
+          "endSec": 73.2,
+          "startFrame": 4370,
+          "endFrame": 4392
+        },
+        {
+          "w": "o",
+          "startSec": 73.28,
+          "endSec": 73.36,
+          "startFrame": 4397,
+          "endFrame": 4402
+        },
+        {
+          "w": "ya",
+          "startSec": 73.52,
+          "endSec": 73.6,
+          "startFrame": 4411,
+          "endFrame": 4416
+        },
+        {
+          "w": "sospechabas",
+          "startSec": 73.68,
+          "endSec": 74.32,
+          "startFrame": 4421,
+          "endFrame": 4459
+        },
+        {
+          "w": "que",
+          "startSec": 74.36,
+          "endSec": 74.4,
+          "startFrame": 4462,
+          "endFrame": 4464
+        },
+        {
+          "w": "algo",
+          "startSec": 74.52,
+          "endSec": 74.64,
+          "startFrame": 4471,
+          "endFrame": 4478
+        },
+        {
+          "w": "no",
+          "startSec": 74.8,
+          "endSec": 74.88,
+          "startFrame": 4488,
+          "endFrame": 4493
+        },
+        {
+          "w": "cerraba?",
+          "startSec": 74.96,
+          "endSec": 75.6,
+          "startFrame": 4498,
+          "endFrame": 4536
+        }
+      ]
+    }
+  ]
+}

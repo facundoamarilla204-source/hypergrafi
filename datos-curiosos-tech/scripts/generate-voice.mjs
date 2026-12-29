@@ -78,6 +78,19 @@ function resolveElevenLabsCommand() {
       return { cmd: process.execPath, prefixArgs: [cliJs] };
     }
   }
+  const unixCliJs = path.join(
+    os.homedir(),
+    ".npm-global",
+    "lib",
+    "node_modules",
+    "@elevenlabs",
+    "cli",
+    "bin",
+    "cli.js"
+  );
+  if (fs.existsSync(unixCliJs)) {
+    return { cmd: process.execPath, prefixArgs: [unixCliJs] };
+  }
   const candidates = [
     path.join(os.homedir(), ".npm-global", "bin", "elevenlabs"),
     "/usr/local/bin/elevenlabs",

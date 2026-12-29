@@ -1,0 +1,1756 @@
+{
+  "totalDurationSec": 89.04,
+  "totalFrames": 5342,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 7.92,
+      "startFrame": 0,
+      "endFrame": 475,
+      "text": "¿Cómo hizo un hombre de traje para secuestrar un avión en Estados Unidos, saltar en plena tormenta y desaparecer sin dejar rastro?",
+      "words": [
+        {
+          "w": "¿Cómo",
+          "startSec": 0,
+          "endSec": 0.24,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "w": "hizo",
+          "startSec": 0.32,
+          "endSec": 0.48,
+          "startFrame": 19,
+          "endFrame": 29
+        },
+        {
+          "w": "un",
+          "startSec": 0.56,
+          "endSec": 0.64,
+          "startFrame": 34,
+          "endFrame": 38
+        },
+        {
+          "w": "hombre",
+          "startSec": 0.72,
+          "endSec": 0.96,
+          "startFrame": 43,
+          "endFrame": 58
+        },
+        {
+          "w": "de",
+          "startSec": 1,
+          "endSec": 1.04,
+          "startFrame": 60,
+          "endFrame": 62
+        },
+        {
+          "w": "traje",
+          "startSec": 1.12,
+          "endSec": 1.52,
+          "startFrame": 67,
+          "endFrame": 91
+        },
+        {
+          "w": "para",
+          "startSec": 1.6,
+          "endSec": 1.68,
+          "startFrame": 96,
+          "endFrame": 101
+        },
+        {
+          "w": "secuestrar",
+          "startSec": 1.76,
+          "endSec": 2.24,
+          "startFrame": 106,
+          "endFrame": 134
+        },
+        {
+          "w": "un",
+          "startSec": 2.28,
+          "endSec": 2.32,
+          "startFrame": 137,
+          "endFrame": 139
+        },
+        {
+          "w": "avión",
+          "startSec": 2.4,
+          "endSec": 2.56,
+          "startFrame": 144,
+          "endFrame": 154
+        },
+        {
+          "w": "en",
+          "startSec": 2.64,
+          "endSec": 2.72,
+          "startFrame": 158,
+          "endFrame": 163
+        },
+        {
+          "w": "Estados",
+          "startSec": 2.84,
+          "endSec": 3.12,
+          "startFrame": 170,
+          "endFrame": 187
+        },
+        {
+          "w": "Unidos,",
+          "startSec": 3.2,
+          "endSec": 3.84,
+          "startFrame": 192,
+          "endFrame": 230
+        },
+        {
+          "w": "saltar",
+          "startSec": 4,
+          "endSec": 4.24,
+          "startFrame": 240,
+          "endFrame": 254
+        },
+        {
+          "w": "en",
+          "startSec": 4.32,
+          "endSec": 4.48,
+          "startFrame": 259,
+          "endFrame": 269
+        },
+        {
+          "w": "plena",
+          "startSec": 4.52,
+          "endSec": 4.8,
+          "startFrame": 271,
+          "endFrame": 288
+        },
+        {
+          "w": "tormenta",
+          "startSec": 4.88,
+          "endSec": 5.6,
+          "startFrame": 293,
+          "endFrame": 336
+        },
+        {
+          "w": "y",
+          "startSec": 5.64,
+          "endSec": 5.68,
+          "startFrame": 338,
+          "endFrame": 341
+        },
+        {
+          "w": "desaparecer",
+          "startSec": 5.76,
+          "endSec": 6.4,
+          "startFrame": 346,
+          "endFrame": 384
+        },
+        {
+          "w": "sin",
+          "startSec": 6.48,
+          "endSec": 6.64,
+          "startFrame": 389,
+          "endFrame": 398
+        },
+        {
+          "w": "dejar",
+          "startSec": 6.72,
+          "endSec": 6.96,
+          "startFrame": 403,
+          "endFrame": 418
+        },
+        {
+          "w": "rastro?",
+          "startSec": 7.04,
+          "endSec": 7.92,
+          "startFrame": 422,
+          "endFrame": 475
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 8.4,
+      "endSec": 21.8,
+      "startFrame": 504,
+      "endFrame": 1308,
+      "text": "El 24 de noviembre de 1971, un pasajero tranquilo abordó el vuelo 305 de Northwest Orient rumbo a Seattle bajo el nombre de Dan Cooper. Un error de prensa lo inmortalizó como D. B. Cooper.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 8.4,
+          "endSec": 8.48,
+          "startFrame": 504,
+          "endFrame": 509
+        },
+        {
+          "w": "24",
+          "startSec": 8.52,
+          "endSec": 8.96,
+          "startFrame": 511,
+          "endFrame": 538
+        },
+        {
+          "w": "de",
+          "startSec": 9.04,
+          "endSec": 9.08,
+          "startFrame": 542,
+          "endFrame": 545
+        },
+        {
+          "w": "noviembre",
+          "startSec": 9.12,
+          "endSec": 9.52,
+          "startFrame": 547,
+          "endFrame": 571
+        },
+        {
+          "w": "de",
+          "startSec": 9.6,
+          "endSec": 9.68,
+          "startFrame": 576,
+          "endFrame": 581
+        },
+        {
+          "w": "1971,",
+          "startSec": 9.76,
+          "endSec": 11.36,
+          "startFrame": 586,
+          "endFrame": 682
+        },
+        {
+          "w": "un",
+          "startSec": 11.4,
+          "endSec": 11.44,
+          "startFrame": 684,
+          "endFrame": 686
+        },
+        {
+          "w": "pasajero",
+          "startSec": 11.52,
+          "endSec": 11.92,
+          "startFrame": 691,
+          "endFrame": 715
+        },
+        {
+          "w": "tranquilo",
+          "startSec": 12,
+          "endSec": 12.56,
+          "startFrame": 720,
+          "endFrame": 754
+        },
+        {
+          "w": "abordó",
+          "startSec": 12.64,
+          "endSec": 12.907,
+          "startFrame": 758,
+          "endFrame": 774
+        },
+        {
+          "w": "el",
+          "startSec": 12.933,
+          "endSec": 12.96,
+          "startFrame": 776,
+          "endFrame": 778
+        },
+        {
+          "w": "vuelo",
+          "startSec": 13.04,
+          "endSec": 13.28,
+          "startFrame": 782,
+          "endFrame": 797
+        },
+        {
+          "w": "305",
+          "startSec": 13.36,
+          "endSec": 13.84,
+          "startFrame": 802,
+          "endFrame": 830
+        },
+        {
+          "w": "de",
+          "startSec": 13.92,
+          "endSec": 14.32,
+          "startFrame": 835,
+          "endFrame": 859
+        },
+        {
+          "w": "Northwest",
+          "startSec": 14.4,
+          "endSec": 14.88,
+          "startFrame": 864,
+          "endFrame": 893
+        },
+        {
+          "w": "Orient",
+          "startSec": 14.96,
+          "endSec": 15.36,
+          "startFrame": 898,
+          "endFrame": 922
+        },
+        {
+          "w": "rumbo",
+          "startSec": 15.44,
+          "endSec": 15.68,
+          "startFrame": 926,
+          "endFrame": 941
+        },
+        {
+          "w": "a",
+          "startSec": 15.72,
+          "endSec": 15.76,
+          "startFrame": 943,
+          "endFrame": 946
+        },
+        {
+          "w": "Seattle",
+          "startSec": 15.84,
+          "endSec": 16.24,
+          "startFrame": 950,
+          "endFrame": 974
+        },
+        {
+          "w": "bajo",
+          "startSec": 16.32,
+          "endSec": 16.48,
+          "startFrame": 979,
+          "endFrame": 989
+        },
+        {
+          "w": "el",
+          "startSec": 16.56,
+          "endSec": 16.6,
+          "startFrame": 994,
+          "endFrame": 996
+        },
+        {
+          "w": "nombre",
+          "startSec": 16.64,
+          "endSec": 16.88,
+          "startFrame": 998,
+          "endFrame": 1013
+        },
+        {
+          "w": "de",
+          "startSec": 16.96,
+          "endSec": 17.04,
+          "startFrame": 1018,
+          "endFrame": 1022
+        },
+        {
+          "w": "Dan",
+          "startSec": 17.2,
+          "endSec": 17.44,
+          "startFrame": 1032,
+          "endFrame": 1046
+        },
+        {
+          "w": "Cooper.",
+          "startSec": 17.52,
+          "endSec": 18.2,
+          "startFrame": 1051,
+          "endFrame": 1092
+        },
+        {
+          "w": "Un",
+          "startSec": 18.48,
+          "endSec": 18.56,
+          "startFrame": 1109,
+          "endFrame": 1114
+        },
+        {
+          "w": "error",
+          "startSec": 18.64,
+          "endSec": 18.88,
+          "startFrame": 1118,
+          "endFrame": 1133
+        },
+        {
+          "w": "de",
+          "startSec": 18.96,
+          "endSec": 19.04,
+          "startFrame": 1138,
+          "endFrame": 1142
+        },
+        {
+          "w": "prensa",
+          "startSec": 19.093,
+          "endSec": 19.36,
+          "startFrame": 1146,
+          "endFrame": 1162
+        },
+        {
+          "w": "lo",
+          "startSec": 19.4,
+          "endSec": 19.44,
+          "startFrame": 1164,
+          "endFrame": 1166
+        },
+        {
+          "w": "inmortalizó",
+          "startSec": 19.52,
+          "endSec": 20.08,
+          "startFrame": 1171,
+          "endFrame": 1205
+        },
+        {
+          "w": "como",
+          "startSec": 20.16,
+          "endSec": 20.4,
+          "startFrame": 1210,
+          "endFrame": 1224
+        },
+        {
+          "w": "D.",
+          "startSec": 20.56,
+          "endSec": 20.8,
+          "startFrame": 1234,
+          "endFrame": 1248
+        },
+        {
+          "w": "B.",
+          "startSec": 20.88,
+          "endSec": 21.04,
+          "startFrame": 1253,
+          "endFrame": 1262
+        },
+        {
+          "w": "Cooper.",
+          "startSec": 21.08,
+          "endSec": 21.8,
+          "startFrame": 1265,
+          "endFrame": 1308
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 22.16,
+      "endSec": 30.64,
+      "startFrame": 1330,
+      "endFrame": 1838,
+      "text": "Tras despegar, le entregó una nota a la azafata: tenía una bomba en su maletín. Exigió doscientos mil dólares en efectivo y cuatro paracaídas.",
+      "words": [
+        {
+          "w": "Tras",
+          "startSec": 22.16,
+          "endSec": 22.32,
+          "startFrame": 1330,
+          "endFrame": 1339
+        },
+        {
+          "w": "despegar,",
+          "startSec": 22.4,
+          "endSec": 22.96,
+          "startFrame": 1344,
+          "endFrame": 1378
+        },
+        {
+          "w": "le",
+          "startSec": 23,
+          "endSec": 23.04,
+          "startFrame": 1380,
+          "endFrame": 1382
+        },
+        {
+          "w": "entregó",
+          "startSec": 23.12,
+          "endSec": 23.44,
+          "startFrame": 1387,
+          "endFrame": 1406
+        },
+        {
+          "w": "una",
+          "startSec": 23.52,
+          "endSec": 23.6,
+          "startFrame": 1411,
+          "endFrame": 1416
+        },
+        {
+          "w": "nota",
+          "startSec": 23.68,
+          "endSec": 23.84,
+          "startFrame": 1421,
+          "endFrame": 1430
+        },
+        {
+          "w": "a",
+          "startSec": 23.88,
+          "endSec": 23.92,
+          "startFrame": 1433,
+          "endFrame": 1435
+        },
+        {
+          "w": "la",
+          "startSec": 24,
+          "endSec": 24.053,
+          "startFrame": 1440,
+          "endFrame": 1443
+        },
+        {
+          "w": "azafata:",
+          "startSec": 24.107,
+          "endSec": 24.96,
+          "startFrame": 1446,
+          "endFrame": 1498
+        },
+        {
+          "w": "tenía",
+          "startSec": 25.08,
+          "endSec": 25.36,
+          "startFrame": 1505,
+          "endFrame": 1522
+        },
+        {
+          "w": "una",
+          "startSec": 25.44,
+          "endSec": 25.52,
+          "startFrame": 1526,
+          "endFrame": 1531
+        },
+        {
+          "w": "bomba",
+          "startSec": 25.68,
+          "endSec": 25.92,
+          "startFrame": 1541,
+          "endFrame": 1555
+        },
+        {
+          "w": "en",
+          "startSec": 25.96,
+          "endSec": 26,
+          "startFrame": 1558,
+          "endFrame": 1560
+        },
+        {
+          "w": "su",
+          "startSec": 26.04,
+          "endSec": 26.08,
+          "startFrame": 1562,
+          "endFrame": 1565
+        },
+        {
+          "w": "maletín.",
+          "startSec": 26.16,
+          "endSec": 26.64,
+          "startFrame": 1570,
+          "endFrame": 1598
+        },
+        {
+          "w": "Exigió",
+          "startSec": 27.12,
+          "endSec": 27.52,
+          "startFrame": 1627,
+          "endFrame": 1651
+        },
+        {
+          "w": "doscientos",
+          "startSec": 27.6,
+          "endSec": 28,
+          "startFrame": 1656,
+          "endFrame": 1680
+        },
+        {
+          "w": "mil",
+          "startSec": 28.08,
+          "endSec": 28.24,
+          "startFrame": 1685,
+          "endFrame": 1694
+        },
+        {
+          "w": "dólares",
+          "startSec": 28.32,
+          "endSec": 28.64,
+          "startFrame": 1699,
+          "endFrame": 1718
+        },
+        {
+          "w": "en",
+          "startSec": 28.68,
+          "endSec": 28.72,
+          "startFrame": 1721,
+          "endFrame": 1723
+        },
+        {
+          "w": "efectivo",
+          "startSec": 28.76,
+          "endSec": 29.28,
+          "startFrame": 1726,
+          "endFrame": 1757
+        },
+        {
+          "w": "y",
+          "startSec": 29.36,
+          "endSec": 29.44,
+          "startFrame": 1762,
+          "endFrame": 1766
+        },
+        {
+          "w": "cuatro",
+          "startSec": 29.6,
+          "endSec": 29.84,
+          "startFrame": 1776,
+          "endFrame": 1790
+        },
+        {
+          "w": "paracaídas.",
+          "startSec": 29.92,
+          "endSec": 30.64,
+          "startFrame": 1795,
+          "endFrame": 1838
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 31.12,
+      "endSec": 44,
+      "startFrame": 1867,
+      "endFrame": 2640,
+      "text": "Al aterrizar en Seattle liberó a los treinta y seis pasajeros, recibió el rescate y ordenó despegar otra vez. Pero si pidió cuatro paracaídas… ¿por qué saltó solo, de noche y sobre un bosque helado?",
+      "words": [
+        {
+          "w": "Al",
+          "startSec": 31.12,
+          "endSec": 31.28,
+          "startFrame": 1867,
+          "endFrame": 1877
+        },
+        {
+          "w": "aterrizar",
+          "startSec": 31.32,
+          "endSec": 31.68,
+          "startFrame": 1879,
+          "endFrame": 1901
+        },
+        {
+          "w": "en",
+          "startSec": 31.72,
+          "endSec": 31.76,
+          "startFrame": 1903,
+          "endFrame": 1906
+        },
+        {
+          "w": "Seattle",
+          "startSec": 31.84,
+          "endSec": 32.24,
+          "startFrame": 1910,
+          "endFrame": 1934
+        },
+        {
+          "w": "liberó",
+          "startSec": 32.32,
+          "endSec": 32.6,
+          "startFrame": 1939,
+          "endFrame": 1956
+        },
+        {
+          "w": "a",
+          "startSec": 32.64,
+          "endSec": 32.693,
+          "startFrame": 1958,
+          "endFrame": 1962
+        },
+        {
+          "w": "los",
+          "startSec": 32.747,
+          "endSec": 32.8,
+          "startFrame": 1965,
+          "endFrame": 1968
+        },
+        {
+          "w": "treinta",
+          "startSec": 32.88,
+          "endSec": 33.12,
+          "startFrame": 1973,
+          "endFrame": 1987
+        },
+        {
+          "w": "y",
+          "startSec": 33.16,
+          "endSec": 33.2,
+          "startFrame": 1990,
+          "endFrame": 1992
+        },
+        {
+          "w": "seis",
+          "startSec": 33.28,
+          "endSec": 33.44,
+          "startFrame": 1997,
+          "endFrame": 2006
+        },
+        {
+          "w": "pasajeros,",
+          "startSec": 33.52,
+          "endSec": 34.24,
+          "startFrame": 2011,
+          "endFrame": 2054
+        },
+        {
+          "w": "recibió",
+          "startSec": 34.32,
+          "endSec": 34.64,
+          "startFrame": 2059,
+          "endFrame": 2078
+        },
+        {
+          "w": "el",
+          "startSec": 34.68,
+          "endSec": 34.72,
+          "startFrame": 2081,
+          "endFrame": 2083
+        },
+        {
+          "w": "rescate",
+          "startSec": 34.8,
+          "endSec": 35.28,
+          "startFrame": 2088,
+          "endFrame": 2117
+        },
+        {
+          "w": "y",
+          "startSec": 35.44,
+          "endSec": 35.48,
+          "startFrame": 2126,
+          "endFrame": 2129
+        },
+        {
+          "w": "ordenó",
+          "startSec": 35.52,
+          "endSec": 35.88,
+          "startFrame": 2131,
+          "endFrame": 2153
+        },
+        {
+          "w": "despegar",
+          "startSec": 35.92,
+          "endSec": 36.32,
+          "startFrame": 2155,
+          "endFrame": 2179
+        },
+        {
+          "w": "otra",
+          "startSec": 36.56,
+          "endSec": 36.8,
+          "startFrame": 2194,
+          "endFrame": 2208
+        },
+        {
+          "w": "vez.",
+          "startSec": 36.88,
+          "endSec": 37.48,
+          "startFrame": 2213,
+          "endFrame": 2249
+        },
+        {
+          "w": "Pero",
+          "startSec": 37.84,
+          "endSec": 38.08,
+          "startFrame": 2270,
+          "endFrame": 2285
+        },
+        {
+          "w": "si",
+          "startSec": 38.4,
+          "endSec": 38.48,
+          "startFrame": 2304,
+          "endFrame": 2309
+        },
+        {
+          "w": "pidió",
+          "startSec": 38.56,
+          "endSec": 38.88,
+          "startFrame": 2314,
+          "endFrame": 2333
+        },
+        {
+          "w": "cuatro",
+          "startSec": 38.96,
+          "endSec": 39.2,
+          "startFrame": 2338,
+          "endFrame": 2352
+        },
+        {
+          "w": "paracaídas…",
+          "startSec": 39.28,
+          "endSec": 40.32,
+          "startFrame": 2357,
+          "endFrame": 2419
+        },
+        {
+          "w": "¿por",
+          "startSec": 40.56,
+          "endSec": 40.64,
+          "startFrame": 2434,
+          "endFrame": 2438
+        },
+        {
+          "w": "qué",
+          "startSec": 40.72,
+          "endSec": 40.8,
+          "startFrame": 2443,
+          "endFrame": 2448
+        },
+        {
+          "w": "saltó",
+          "startSec": 40.96,
+          "endSec": 41.2,
+          "startFrame": 2458,
+          "endFrame": 2472
+        },
+        {
+          "w": "solo,",
+          "startSec": 41.28,
+          "endSec": 41.92,
+          "startFrame": 2477,
+          "endFrame": 2515
+        },
+        {
+          "w": "de",
+          "startSec": 41.96,
+          "endSec": 42,
+          "startFrame": 2518,
+          "endFrame": 2520
+        },
+        {
+          "w": "noche",
+          "startSec": 42.16,
+          "endSec": 42.56,
+          "startFrame": 2530,
+          "endFrame": 2554
+        },
+        {
+          "w": "y",
+          "startSec": 42.72,
+          "endSec": 42.8,
+          "startFrame": 2563,
+          "endFrame": 2568
+        },
+        {
+          "w": "sobre",
+          "startSec": 42.84,
+          "endSec": 43.04,
+          "startFrame": 2570,
+          "endFrame": 2582
+        },
+        {
+          "w": "un",
+          "startSec": 43.12,
+          "endSec": 43.16,
+          "startFrame": 2587,
+          "endFrame": 2590
+        },
+        {
+          "w": "bosque",
+          "startSec": 43.2,
+          "endSec": 43.52,
+          "startFrame": 2592,
+          "endFrame": 2611
+        },
+        {
+          "w": "helado?",
+          "startSec": 43.64,
+          "endSec": 44,
+          "startFrame": 2618,
+          "endFrame": 2640
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 44.88,
+      "endSec": 61.2,
+      "startFrame": 2693,
+      "endFrame": 3672,
+      "text": "En medio de la tormenta sobre el estado de Washington, Cooper bajó la escalera trasera del Boeing 727 y se lanzó al vacío. El FBI nunca encontró su cuerpo ni tampoco uno de los paracaídas, aunque descubrieron que uno de reserva estaba cosido para entrenamiento y no servía.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 44.88,
+          "endSec": 45.04,
+          "startFrame": 2693,
+          "endFrame": 2702
+        },
+        {
+          "w": "medio",
+          "startSec": 45.08,
+          "endSec": 45.2,
+          "startFrame": 2705,
+          "endFrame": 2712
+        },
+        {
+          "w": "de",
+          "startSec": 45.28,
+          "endSec": 45.36,
+          "startFrame": 2717,
+          "endFrame": 2722
+        },
+        {
+          "w": "la",
+          "startSec": 45.4,
+          "endSec": 45.44,
+          "startFrame": 2724,
+          "endFrame": 2726
+        },
+        {
+          "w": "tormenta",
+          "startSec": 45.52,
+          "endSec": 45.92,
+          "startFrame": 2731,
+          "endFrame": 2755
+        },
+        {
+          "w": "sobre",
+          "startSec": 46,
+          "endSec": 46.16,
+          "startFrame": 2760,
+          "endFrame": 2770
+        },
+        {
+          "w": "el",
+          "startSec": 46.2,
+          "endSec": 46.24,
+          "startFrame": 2772,
+          "endFrame": 2774
+        },
+        {
+          "w": "estado",
+          "startSec": 46.32,
+          "endSec": 46.56,
+          "startFrame": 2779,
+          "endFrame": 2794
+        },
+        {
+          "w": "de",
+          "startSec": 46.6,
+          "endSec": 46.64,
+          "startFrame": 2796,
+          "endFrame": 2798
+        },
+        {
+          "w": "Washington,",
+          "startSec": 46.72,
+          "endSec": 47.52,
+          "startFrame": 2803,
+          "endFrame": 2851
+        },
+        {
+          "w": "Cooper",
+          "startSec": 47.56,
+          "endSec": 47.84,
+          "startFrame": 2854,
+          "endFrame": 2870
+        },
+        {
+          "w": "bajó",
+          "startSec": 47.893,
+          "endSec": 48.08,
+          "startFrame": 2874,
+          "endFrame": 2885
+        },
+        {
+          "w": "la",
+          "startSec": 48.12,
+          "endSec": 48.16,
+          "startFrame": 2887,
+          "endFrame": 2890
+        },
+        {
+          "w": "escalera",
+          "startSec": 48.28,
+          "endSec": 48.56,
+          "startFrame": 2897,
+          "endFrame": 2914
+        },
+        {
+          "w": "trasera",
+          "startSec": 48.68,
+          "endSec": 48.96,
+          "startFrame": 2921,
+          "endFrame": 2938
+        },
+        {
+          "w": "del",
+          "startSec": 49.04,
+          "endSec": 49.12,
+          "startFrame": 2942,
+          "endFrame": 2947
+        },
+        {
+          "w": "Boeing",
+          "startSec": 49.2,
+          "endSec": 49.44,
+          "startFrame": 2952,
+          "endFrame": 2966
+        },
+        {
+          "w": "727",
+          "startSec": 49.52,
+          "endSec": 50,
+          "startFrame": 2971,
+          "endFrame": 3000
+        },
+        {
+          "w": "y",
+          "startSec": 50.08,
+          "endSec": 50.92,
+          "startFrame": 3005,
+          "endFrame": 3055
+        },
+        {
+          "w": "se",
+          "startSec": 50.96,
+          "endSec": 51.04,
+          "startFrame": 3058,
+          "endFrame": 3062
+        },
+        {
+          "w": "lanzó",
+          "startSec": 51.12,
+          "endSec": 51.44,
+          "startFrame": 3067,
+          "endFrame": 3086
+        },
+        {
+          "w": "al",
+          "startSec": 51.52,
+          "endSec": 51.6,
+          "startFrame": 3091,
+          "endFrame": 3096
+        },
+        {
+          "w": "vacío.",
+          "startSec": 51.72,
+          "endSec": 52.64,
+          "startFrame": 3103,
+          "endFrame": 3158
+        },
+        {
+          "w": "El",
+          "startSec": 52.72,
+          "endSec": 52.8,
+          "startFrame": 3163,
+          "endFrame": 3168
+        },
+        {
+          "w": "FBI",
+          "startSec": 52.88,
+          "endSec": 53.36,
+          "startFrame": 3173,
+          "endFrame": 3202
+        },
+        {
+          "w": "nunca",
+          "startSec": 53.52,
+          "endSec": 53.76,
+          "startFrame": 3211,
+          "endFrame": 3226
+        },
+        {
+          "w": "encontró",
+          "startSec": 53.84,
+          "endSec": 54.16,
+          "startFrame": 3230,
+          "endFrame": 3250
+        },
+        {
+          "w": "su",
+          "startSec": 54.2,
+          "endSec": 54.24,
+          "startFrame": 3252,
+          "endFrame": 3254
+        },
+        {
+          "w": "cuerpo",
+          "startSec": 54.32,
+          "endSec": 54.72,
+          "startFrame": 3259,
+          "endFrame": 3283
+        },
+        {
+          "w": "ni",
+          "startSec": 54.8,
+          "endSec": 54.88,
+          "startFrame": 3288,
+          "endFrame": 3293
+        },
+        {
+          "w": "tampoco",
+          "startSec": 54.96,
+          "endSec": 55.36,
+          "startFrame": 3298,
+          "endFrame": 3322
+        },
+        {
+          "w": "uno",
+          "startSec": 55.52,
+          "endSec": 55.68,
+          "startFrame": 3331,
+          "endFrame": 3341
+        },
+        {
+          "w": "de",
+          "startSec": 55.72,
+          "endSec": 55.76,
+          "startFrame": 3343,
+          "endFrame": 3346
+        },
+        {
+          "w": "los",
+          "startSec": 55.84,
+          "endSec": 55.92,
+          "startFrame": 3350,
+          "endFrame": 3355
+        },
+        {
+          "w": "paracaídas,",
+          "startSec": 56,
+          "endSec": 56.88,
+          "startFrame": 3360,
+          "endFrame": 3413
+        },
+        {
+          "w": "aunque",
+          "startSec": 56.92,
+          "endSec": 57.12,
+          "startFrame": 3415,
+          "endFrame": 3427
+        },
+        {
+          "w": "descubrieron",
+          "startSec": 57.24,
+          "endSec": 57.68,
+          "startFrame": 3434,
+          "endFrame": 3461
+        },
+        {
+          "w": "que",
+          "startSec": 57.76,
+          "endSec": 57.84,
+          "startFrame": 3466,
+          "endFrame": 3470
+        },
+        {
+          "w": "uno",
+          "startSec": 57.92,
+          "endSec": 58.08,
+          "startFrame": 3475,
+          "endFrame": 3485
+        },
+        {
+          "w": "de",
+          "startSec": 58.12,
+          "endSec": 58.16,
+          "startFrame": 3487,
+          "endFrame": 3490
+        },
+        {
+          "w": "reserva",
+          "startSec": 58.24,
+          "endSec": 58.64,
+          "startFrame": 3494,
+          "endFrame": 3518
+        },
+        {
+          "w": "estaba",
+          "startSec": 58.72,
+          "endSec": 58.96,
+          "startFrame": 3523,
+          "endFrame": 3538
+        },
+        {
+          "w": "cosido",
+          "startSec": 59.04,
+          "endSec": 59.44,
+          "startFrame": 3542,
+          "endFrame": 3566
+        },
+        {
+          "w": "para",
+          "startSec": 59.52,
+          "endSec": 59.6,
+          "startFrame": 3571,
+          "endFrame": 3576
+        },
+        {
+          "w": "entrenamiento",
+          "startSec": 59.64,
+          "endSec": 60.32,
+          "startFrame": 3578,
+          "endFrame": 3619
+        },
+        {
+          "w": "y",
+          "startSec": 60.48,
+          "endSec": 60.52,
+          "startFrame": 3629,
+          "endFrame": 3631
+        },
+        {
+          "w": "no",
+          "startSec": 60.56,
+          "endSec": 60.64,
+          "startFrame": 3634,
+          "endFrame": 3638
+        },
+        {
+          "w": "servía.",
+          "startSec": 60.72,
+          "endSec": 61.2,
+          "startFrame": 3643,
+          "endFrame": 3672
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 61.84,
+      "endSec": 77.2,
+      "startFrame": 3710,
+      "endFrame": 4632,
+      "text": "Durante casi nueve años no apareció ni un solo billete. Hasta que en 1980, un chico de ocho años llamado Brian Ingram desenterró cinco mil ochocientos dólares en la orilla del río Columbia, con los mismos números de serie del rescate.",
+      "words": [
+        {
+          "w": "Durante",
+          "startSec": 61.84,
+          "endSec": 62.16,
+          "startFrame": 3710,
+          "endFrame": 3730
+        },
+        {
+          "w": "casi",
+          "startSec": 62.24,
+          "endSec": 62.48,
+          "startFrame": 3734,
+          "endFrame": 3749
+        },
+        {
+          "w": "nueve",
+          "startSec": 62.56,
+          "endSec": 62.88,
+          "startFrame": 3754,
+          "endFrame": 3773
+        },
+        {
+          "w": "años",
+          "startSec": 62.96,
+          "endSec": 63.28,
+          "startFrame": 3778,
+          "endFrame": 3797
+        },
+        {
+          "w": "no",
+          "startSec": 63.36,
+          "endSec": 63.44,
+          "startFrame": 3802,
+          "endFrame": 3806
+        },
+        {
+          "w": "apareció",
+          "startSec": 63.52,
+          "endSec": 64,
+          "startFrame": 3811,
+          "endFrame": 3840
+        },
+        {
+          "w": "ni",
+          "startSec": 64.16,
+          "endSec": 64.32,
+          "startFrame": 3850,
+          "endFrame": 3859
+        },
+        {
+          "w": "un",
+          "startSec": 64.4,
+          "endSec": 64.48,
+          "startFrame": 3864,
+          "endFrame": 3869
+        },
+        {
+          "w": "solo",
+          "startSec": 64.64,
+          "endSec": 64.88,
+          "startFrame": 3878,
+          "endFrame": 3893
+        },
+        {
+          "w": "billete.",
+          "startSec": 64.96,
+          "endSec": 65.6,
+          "startFrame": 3898,
+          "endFrame": 3936
+        },
+        {
+          "w": "Hasta",
+          "startSec": 65.84,
+          "endSec": 66.08,
+          "startFrame": 3950,
+          "endFrame": 3965
+        },
+        {
+          "w": "que",
+          "startSec": 66.12,
+          "endSec": 66.16,
+          "startFrame": 3967,
+          "endFrame": 3970
+        },
+        {
+          "w": "en",
+          "startSec": 66.24,
+          "endSec": 66.32,
+          "startFrame": 3974,
+          "endFrame": 3979
+        },
+        {
+          "w": "1980,",
+          "startSec": 66.4,
+          "endSec": 67.68,
+          "startFrame": 3984,
+          "endFrame": 4061
+        },
+        {
+          "w": "un",
+          "startSec": 67.76,
+          "endSec": 67.84,
+          "startFrame": 4066,
+          "endFrame": 4070
+        },
+        {
+          "w": "chico",
+          "startSec": 67.88,
+          "endSec": 68.08,
+          "startFrame": 4073,
+          "endFrame": 4085
+        },
+        {
+          "w": "de",
+          "startSec": 68.16,
+          "endSec": 68.24,
+          "startFrame": 4090,
+          "endFrame": 4094
+        },
+        {
+          "w": "ocho",
+          "startSec": 68.32,
+          "endSec": 68.56,
+          "startFrame": 4099,
+          "endFrame": 4114
+        },
+        {
+          "w": "años",
+          "startSec": 68.64,
+          "endSec": 68.96,
+          "startFrame": 4118,
+          "endFrame": 4138
+        },
+        {
+          "w": "llamado",
+          "startSec": 69,
+          "endSec": 69.28,
+          "startFrame": 4140,
+          "endFrame": 4157
+        },
+        {
+          "w": "Brian",
+          "startSec": 69.36,
+          "endSec": 69.68,
+          "startFrame": 4162,
+          "endFrame": 4181
+        },
+        {
+          "w": "Ingram",
+          "startSec": 69.84,
+          "endSec": 70.16,
+          "startFrame": 4190,
+          "endFrame": 4210
+        },
+        {
+          "w": "desenterró",
+          "startSec": 70.4,
+          "endSec": 70.96,
+          "startFrame": 4224,
+          "endFrame": 4258
+        },
+        {
+          "w": "cinco",
+          "startSec": 71.04,
+          "endSec": 71.28,
+          "startFrame": 4262,
+          "endFrame": 4277
+        },
+        {
+          "w": "mil",
+          "startSec": 71.44,
+          "endSec": 71.6,
+          "startFrame": 4286,
+          "endFrame": 4296
+        },
+        {
+          "w": "ochocientos",
+          "startSec": 71.68,
+          "endSec": 72.24,
+          "startFrame": 4301,
+          "endFrame": 4334
+        },
+        {
+          "w": "dólares",
+          "startSec": 72.32,
+          "endSec": 72.72,
+          "startFrame": 4339,
+          "endFrame": 4363
+        },
+        {
+          "w": "en",
+          "startSec": 72.76,
+          "endSec": 72.8,
+          "startFrame": 4366,
+          "endFrame": 4368
+        },
+        {
+          "w": "la",
+          "startSec": 72.84,
+          "endSec": 72.88,
+          "startFrame": 4370,
+          "endFrame": 4373
+        },
+        {
+          "w": "orilla",
+          "startSec": 72.96,
+          "endSec": 73.2,
+          "startFrame": 4378,
+          "endFrame": 4392
+        },
+        {
+          "w": "del",
+          "startSec": 73.28,
+          "endSec": 73.36,
+          "startFrame": 4397,
+          "endFrame": 4402
+        },
+        {
+          "w": "río",
+          "startSec": 73.4,
+          "endSec": 73.52,
+          "startFrame": 4404,
+          "endFrame": 4411
+        },
+        {
+          "w": "Columbia,",
+          "startSec": 73.6,
+          "endSec": 74.32,
+          "startFrame": 4416,
+          "endFrame": 4459
+        },
+        {
+          "w": "con",
+          "startSec": 74.4,
+          "endSec": 74.48,
+          "startFrame": 4464,
+          "endFrame": 4469
+        },
+        {
+          "w": "los",
+          "startSec": 74.6,
+          "endSec": 74.72,
+          "startFrame": 4476,
+          "endFrame": 4483
+        },
+        {
+          "w": "mismos",
+          "startSec": 74.8,
+          "endSec": 75.12,
+          "startFrame": 4488,
+          "endFrame": 4507
+        },
+        {
+          "w": "números",
+          "startSec": 75.2,
+          "endSec": 75.52,
+          "startFrame": 4512,
+          "endFrame": 4531
+        },
+        {
+          "w": "de",
+          "startSec": 75.56,
+          "endSec": 75.6,
+          "startFrame": 4534,
+          "endFrame": 4536
+        },
+        {
+          "w": "serie",
+          "startSec": 75.68,
+          "endSec": 75.92,
+          "startFrame": 4541,
+          "endFrame": 4555
+        },
+        {
+          "w": "del",
+          "startSec": 76,
+          "endSec": 76.08,
+          "startFrame": 4560,
+          "endFrame": 4565
+        },
+        {
+          "w": "rescate.",
+          "startSec": 76.2,
+          "endSec": 77.2,
+          "startFrame": 4572,
+          "endFrame": 4632
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 77.28,
+      "endSec": 89.04,
+      "startFrame": 4637,
+      "endFrame": 5342,
+      "text": "En 2016 el FBI suspendió el caso, que sigue siendo el único secuestro aéreo sin resolver en la historia de Estados Unidos. ¿Creés que sobrevivió al salto, o el bosque se quedó con el secreto?",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 77.28,
+          "endSec": 77.36,
+          "startFrame": 4637,
+          "endFrame": 4642
+        },
+        {
+          "w": "2016",
+          "startSec": 77.4,
+          "endSec": 77.6,
+          "startFrame": 4644,
+          "endFrame": 4656
+        },
+        {
+          "w": "el",
+          "startSec": 77.68,
+          "endSec": 78.4,
+          "startFrame": 4661,
+          "endFrame": 4704
+        },
+        {
+          "w": "FBI",
+          "startSec": 78.48,
+          "endSec": 78.88,
+          "startFrame": 4709,
+          "endFrame": 4733
+        },
+        {
+          "w": "suspendió",
+          "startSec": 78.96,
+          "endSec": 79.36,
+          "startFrame": 4738,
+          "endFrame": 4762
+        },
+        {
+          "w": "el",
+          "startSec": 79.4,
+          "endSec": 79.44,
+          "startFrame": 4764,
+          "endFrame": 4766
+        },
+        {
+          "w": "caso,",
+          "startSec": 79.52,
+          "endSec": 80,
+          "startFrame": 4771,
+          "endFrame": 4800
+        },
+        {
+          "w": "que",
+          "startSec": 80.04,
+          "endSec": 80.08,
+          "startFrame": 4802,
+          "endFrame": 4805
+        },
+        {
+          "w": "sigue",
+          "startSec": 80.16,
+          "endSec": 80.32,
+          "startFrame": 4810,
+          "endFrame": 4819
+        },
+        {
+          "w": "siendo",
+          "startSec": 80.36,
+          "endSec": 80.64,
+          "startFrame": 4822,
+          "endFrame": 4838
+        },
+        {
+          "w": "el",
+          "startSec": 80.72,
+          "endSec": 80.96,
+          "startFrame": 4843,
+          "endFrame": 4858
+        },
+        {
+          "w": "único",
+          "startSec": 81.08,
+          "endSec": 81.28,
+          "startFrame": 4865,
+          "endFrame": 4877
+        },
+        {
+          "w": "secuestro",
+          "startSec": 81.36,
+          "endSec": 81.84,
+          "startFrame": 4882,
+          "endFrame": 4910
+        },
+        {
+          "w": "aéreo",
+          "startSec": 81.92,
+          "endSec": 82.16,
+          "startFrame": 4915,
+          "endFrame": 4930
+        },
+        {
+          "w": "sin",
+          "startSec": 82.24,
+          "endSec": 82.4,
+          "startFrame": 4934,
+          "endFrame": 4944
+        },
+        {
+          "w": "resolver",
+          "startSec": 82.68,
+          "endSec": 82.96,
+          "startFrame": 4961,
+          "endFrame": 4978
+        },
+        {
+          "w": "en",
+          "startSec": 83.04,
+          "endSec": 83.12,
+          "startFrame": 4982,
+          "endFrame": 4987
+        },
+        {
+          "w": "la",
+          "startSec": 83.16,
+          "endSec": 83.2,
+          "startFrame": 4990,
+          "endFrame": 4992
+        },
+        {
+          "w": "historia",
+          "startSec": 83.36,
+          "endSec": 83.6,
+          "startFrame": 5002,
+          "endFrame": 5016
+        },
+        {
+          "w": "de",
+          "startSec": 83.64,
+          "endSec": 83.68,
+          "startFrame": 5018,
+          "endFrame": 5021
+        },
+        {
+          "w": "Estados",
+          "startSec": 83.76,
+          "endSec": 84,
+          "startFrame": 5026,
+          "endFrame": 5040
+        },
+        {
+          "w": "Unidos.",
+          "startSec": 84.08,
+          "endSec": 84.8,
+          "startFrame": 5045,
+          "endFrame": 5088
+        },
+        {
+          "w": "¿Creés",
+          "startSec": 85.12,
+          "endSec": 85.44,
+          "startFrame": 5107,
+          "endFrame": 5126
+        },
+        {
+          "w": "que",
+          "startSec": 85.48,
+          "endSec": 85.52,
+          "startFrame": 5129,
+          "endFrame": 5131
+        },
+        {
+          "w": "sobrevivió",
+          "startSec": 85.6,
+          "endSec": 86.08,
+          "startFrame": 5136,
+          "endFrame": 5165
+        },
+        {
+          "w": "al",
+          "startSec": 86.12,
+          "endSec": 86.16,
+          "startFrame": 5167,
+          "endFrame": 5170
+        },
+        {
+          "w": "salto,",
+          "startSec": 86.24,
+          "endSec": 86.96,
+          "startFrame": 5174,
+          "endFrame": 5218
+        },
+        {
+          "w": "o",
+          "startSec": 87.08,
+          "endSec": 87.2,
+          "startFrame": 5225,
+          "endFrame": 5232
+        },
+        {
+          "w": "el",
+          "startSec": 87.28,
+          "endSec": 87.36,
+          "startFrame": 5237,
+          "endFrame": 5242
+        },
+        {
+          "w": "bosque",
+          "startSec": 87.44,
+          "endSec": 87.68,
+          "startFrame": 5246,
+          "endFrame": 5261
+        },
+        {
+          "w": "se",
+          "startSec": 87.76,
+          "endSec": 87.84,
+          "startFrame": 5266,
+          "endFrame": 5270
+        },
+        {
+          "w": "quedó",
+          "startSec": 87.893,
+          "endSec": 88.08,
+          "startFrame": 5274,
+          "endFrame": 5285
+        },
+        {
+          "w": "con",
+          "startSec": 88.12,
+          "endSec": 88.16,
+          "startFrame": 5287,
+          "endFrame": 5290
+        },
+        {
+          "w": "el",
+          "startSec": 88.24,
+          "endSec": 88.28,
+          "startFrame": 5294,
+          "endFrame": 5297
+        },
+        {
+          "w": "secreto?",
+          "startSec": 88.32,
+          "endSec": 89.04,
+          "startFrame": 5299,
+          "endFrame": 5342
+        }
+      ]
+    }
+  ]
+}
