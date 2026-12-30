@@ -134,10 +134,46 @@ import { ATRACO_AMBERES_CONFIG } from "./videos/54-atraco-amberes-2003/script";
 import { FugaAltiplanoVideo } from "./videos/55-fuga-el-chapo-2015/FugaAltiplanoVideo";
 import { CoverFrame as Tech55CoverFrame } from "./videos/55-fuga-el-chapo-2015/components/CoverFrame";
 import { FUGA_ALTIPLANO_CONFIG } from "./videos/55-fuga-el-chapo-2015/script";
+import { CamisetasMundialVideo } from "./videos/56-camisetas-mundial-86/CamisetasMundialVideo";
+import { CoverFrame as Tech56CoverFrame } from "./videos/56-camisetas-mundial-86/components/CoverFrame";
+import { CAMISETAS_MUNDIAL_CONFIG } from "./videos/56-camisetas-mundial-86/script";
+import { RayosNoVanEnLineaRectaVideo } from "./videos/49-rayos-no-van-en-linea-recta/RayosNoVanEnLineaRectaVideo";
+import { CoverFrame as Tech49RayosCoverFrame } from "./videos/49-rayos-no-van-en-linea-recta/components/CoverFrame";
+import { RAYOS_CONFIG } from "./videos/49-rayos-no-van-en-linea-recta/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech49RayosNoVanEnLineaRecta"
+        component={RayosNoVanEnLineaRectaVideo}
+        durationInFrames={RAYOS_CONFIG.totalFrames + RAYOS_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: RAYOS_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech49RayosCover"
+        component={Tech49RayosCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech56CamisetasMundial86"
+        component={CamisetasMundialVideo}
+        durationInFrames={CAMISETAS_MUNDIAL_CONFIG.totalFrames + CAMISETAS_MUNDIAL_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: CAMISETAS_MUNDIAL_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech56Cover"
+        component={Tech56CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech55FugaAltiplano2015"
         component={FugaAltiplanoVideo}

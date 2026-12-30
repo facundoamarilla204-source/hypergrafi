@@ -1,0 +1,1763 @@
+{
+  "totalDurationSec": 88.08,
+  "totalFrames": 5285,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.8,
+      "startFrame": 0,
+      "endFrame": 588,
+      "text": "¿Sabías que la camiseta más famosa y cara de la historia del fútbol se compró de apuro en un local de México… y se cosió a mano la noche anterior al partido?",
+      "words": [
+        {
+          "w": "¿Sabías",
+          "startSec": 0,
+          "endSec": 0.347,
+          "startFrame": 0,
+          "endFrame": 21
+        },
+        {
+          "w": "que",
+          "startSec": 0.4,
+          "endSec": 0.533,
+          "startFrame": 24,
+          "endFrame": 32
+        },
+        {
+          "w": "la",
+          "startSec": 0.56,
+          "endSec": 0.62,
+          "startFrame": 34,
+          "endFrame": 37
+        },
+        {
+          "w": "camiseta",
+          "startSec": 0.64,
+          "endSec": 1.12,
+          "startFrame": 38,
+          "endFrame": 67
+        },
+        {
+          "w": "más",
+          "startSec": 1.2,
+          "endSec": 1.52,
+          "startFrame": 72,
+          "endFrame": 91
+        },
+        {
+          "w": "famosa",
+          "startSec": 1.6,
+          "endSec": 2.08,
+          "startFrame": 96,
+          "endFrame": 125
+        },
+        {
+          "w": "y",
+          "startSec": 2.24,
+          "endSec": 2.32,
+          "startFrame": 134,
+          "endFrame": 139
+        },
+        {
+          "w": "cara",
+          "startSec": 2.4,
+          "endSec": 2.72,
+          "startFrame": 144,
+          "endFrame": 163
+        },
+        {
+          "w": "de",
+          "startSec": 2.76,
+          "endSec": 2.8,
+          "startFrame": 166,
+          "endFrame": 168
+        },
+        {
+          "w": "la",
+          "startSec": 2.88,
+          "endSec": 2.987,
+          "startFrame": 173,
+          "endFrame": 179
+        },
+        {
+          "w": "historia",
+          "startSec": 3.093,
+          "endSec": 3.28,
+          "startFrame": 186,
+          "endFrame": 197
+        },
+        {
+          "w": "del",
+          "startSec": 3.32,
+          "endSec": 3.36,
+          "startFrame": 199,
+          "endFrame": 202
+        },
+        {
+          "w": "fútbol",
+          "startSec": 3.52,
+          "endSec": 3.92,
+          "startFrame": 211,
+          "endFrame": 235
+        },
+        {
+          "w": "se",
+          "startSec": 4.16,
+          "endSec": 4.24,
+          "startFrame": 250,
+          "endFrame": 254
+        },
+        {
+          "w": "compró",
+          "startSec": 4.32,
+          "endSec": 4.6,
+          "startFrame": 259,
+          "endFrame": 276
+        },
+        {
+          "w": "de",
+          "startSec": 4.64,
+          "endSec": 4.72,
+          "startFrame": 278,
+          "endFrame": 283
+        },
+        {
+          "w": "apuro",
+          "startSec": 4.84,
+          "endSec": 5.12,
+          "startFrame": 290,
+          "endFrame": 307
+        },
+        {
+          "w": "en",
+          "startSec": 5.2,
+          "endSec": 5.28,
+          "startFrame": 312,
+          "endFrame": 317
+        },
+        {
+          "w": "un",
+          "startSec": 5.32,
+          "endSec": 5.36,
+          "startFrame": 319,
+          "endFrame": 322
+        },
+        {
+          "w": "local",
+          "startSec": 5.52,
+          "endSec": 5.68,
+          "startFrame": 331,
+          "endFrame": 341
+        },
+        {
+          "w": "de",
+          "startSec": 5.72,
+          "endSec": 5.76,
+          "startFrame": 343,
+          "endFrame": 346
+        },
+        {
+          "w": "México…",
+          "startSec": 5.84,
+          "endSec": 6.72,
+          "startFrame": 350,
+          "endFrame": 403
+        },
+        {
+          "w": "y",
+          "startSec": 6.76,
+          "endSec": 6.8,
+          "startFrame": 406,
+          "endFrame": 408
+        },
+        {
+          "w": "se",
+          "startSec": 6.88,
+          "endSec": 6.96,
+          "startFrame": 413,
+          "endFrame": 418
+        },
+        {
+          "w": "cosió",
+          "startSec": 7.04,
+          "endSec": 7.36,
+          "startFrame": 422,
+          "endFrame": 442
+        },
+        {
+          "w": "a",
+          "startSec": 7.44,
+          "endSec": 7.52,
+          "startFrame": 446,
+          "endFrame": 451
+        },
+        {
+          "w": "mano",
+          "startSec": 7.64,
+          "endSec": 7.8,
+          "startFrame": 458,
+          "endFrame": 468
+        },
+        {
+          "w": "la",
+          "startSec": 7.84,
+          "endSec": 8,
+          "startFrame": 470,
+          "endFrame": 480
+        },
+        {
+          "w": "noche",
+          "startSec": 8.08,
+          "endSec": 8.32,
+          "startFrame": 485,
+          "endFrame": 499
+        },
+        {
+          "w": "anterior",
+          "startSec": 8.4,
+          "endSec": 8.72,
+          "startFrame": 504,
+          "endFrame": 523
+        },
+        {
+          "w": "al",
+          "startSec": 8.76,
+          "endSec": 8.8,
+          "startFrame": 526,
+          "endFrame": 528
+        },
+        {
+          "w": "partido?",
+          "startSec": 8.88,
+          "endSec": 9.8,
+          "startFrame": 533,
+          "endFrame": 588
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 10.32,
+      "endSec": 23.36,
+      "startFrame": 619,
+      "endFrame": 1402,
+      "text": "Junio de 1986. A horas de los cuartos de final contra Inglaterra en el Estadio Azteca, la FIFA le ordenó a Argentina jugar con su camiseta alternativa azul, bajo el calor sofocante del mediodía.",
+      "words": [
+        {
+          "w": "Junio",
+          "startSec": 10.32,
+          "endSec": 10.64,
+          "startFrame": 619,
+          "endFrame": 638
+        },
+        {
+          "w": "de",
+          "startSec": 10.72,
+          "endSec": 10.8,
+          "startFrame": 643,
+          "endFrame": 648
+        },
+        {
+          "w": "1986.",
+          "startSec": 10.88,
+          "endSec": 13.2,
+          "startFrame": 653,
+          "endFrame": 792
+        },
+        {
+          "w": "A",
+          "startSec": 13.24,
+          "endSec": 13.28,
+          "startFrame": 794,
+          "endFrame": 797
+        },
+        {
+          "w": "horas",
+          "startSec": 13.36,
+          "endSec": 13.52,
+          "startFrame": 802,
+          "endFrame": 811
+        },
+        {
+          "w": "de",
+          "startSec": 13.6,
+          "endSec": 13.64,
+          "startFrame": 816,
+          "endFrame": 818
+        },
+        {
+          "w": "los",
+          "startSec": 13.68,
+          "endSec": 13.76,
+          "startFrame": 821,
+          "endFrame": 826
+        },
+        {
+          "w": "cuartos",
+          "startSec": 13.84,
+          "endSec": 14.08,
+          "startFrame": 830,
+          "endFrame": 845
+        },
+        {
+          "w": "de",
+          "startSec": 14.12,
+          "endSec": 14.16,
+          "startFrame": 847,
+          "endFrame": 850
+        },
+        {
+          "w": "final",
+          "startSec": 14.24,
+          "endSec": 14.48,
+          "startFrame": 854,
+          "endFrame": 869
+        },
+        {
+          "w": "contra",
+          "startSec": 14.56,
+          "endSec": 14.72,
+          "startFrame": 874,
+          "endFrame": 883
+        },
+        {
+          "w": "Inglaterra",
+          "startSec": 14.8,
+          "endSec": 15.28,
+          "startFrame": 888,
+          "endFrame": 917
+        },
+        {
+          "w": "en",
+          "startSec": 15.32,
+          "endSec": 15.36,
+          "startFrame": 919,
+          "endFrame": 922
+        },
+        {
+          "w": "el",
+          "startSec": 15.44,
+          "endSec": 15.48,
+          "startFrame": 926,
+          "endFrame": 929
+        },
+        {
+          "w": "Estadio",
+          "startSec": 15.52,
+          "endSec": 15.76,
+          "startFrame": 931,
+          "endFrame": 946
+        },
+        {
+          "w": "Azteca,",
+          "startSec": 15.84,
+          "endSec": 16.64,
+          "startFrame": 950,
+          "endFrame": 998
+        },
+        {
+          "w": "la",
+          "startSec": 16.68,
+          "endSec": 16.72,
+          "startFrame": 1001,
+          "endFrame": 1003
+        },
+        {
+          "w": "FIFA",
+          "startSec": 16.88,
+          "endSec": 17.12,
+          "startFrame": 1013,
+          "endFrame": 1027
+        },
+        {
+          "w": "le",
+          "startSec": 17.16,
+          "endSec": 17.2,
+          "startFrame": 1030,
+          "endFrame": 1032
+        },
+        {
+          "w": "ordenó",
+          "startSec": 17.28,
+          "endSec": 17.547,
+          "startFrame": 1037,
+          "endFrame": 1053
+        },
+        {
+          "w": "a",
+          "startSec": 17.573,
+          "endSec": 17.6,
+          "startFrame": 1054,
+          "endFrame": 1056
+        },
+        {
+          "w": "Argentina",
+          "startSec": 17.84,
+          "endSec": 18.08,
+          "startFrame": 1070,
+          "endFrame": 1085
+        },
+        {
+          "w": "jugar",
+          "startSec": 18.16,
+          "endSec": 18.4,
+          "startFrame": 1090,
+          "endFrame": 1104
+        },
+        {
+          "w": "con",
+          "startSec": 18.48,
+          "endSec": 18.56,
+          "startFrame": 1109,
+          "endFrame": 1114
+        },
+        {
+          "w": "su",
+          "startSec": 18.64,
+          "endSec": 18.72,
+          "startFrame": 1118,
+          "endFrame": 1123
+        },
+        {
+          "w": "camiseta",
+          "startSec": 18.8,
+          "endSec": 19.12,
+          "startFrame": 1128,
+          "endFrame": 1147
+        },
+        {
+          "w": "alternativa",
+          "startSec": 19.2,
+          "endSec": 19.76,
+          "startFrame": 1152,
+          "endFrame": 1186
+        },
+        {
+          "w": "azul,",
+          "startSec": 19.84,
+          "endSec": 20.56,
+          "startFrame": 1190,
+          "endFrame": 1234
+        },
+        {
+          "w": "bajo",
+          "startSec": 20.64,
+          "endSec": 20.8,
+          "startFrame": 1238,
+          "endFrame": 1248
+        },
+        {
+          "w": "el",
+          "startSec": 20.88,
+          "endSec": 20.96,
+          "startFrame": 1253,
+          "endFrame": 1258
+        },
+        {
+          "w": "calor",
+          "startSec": 21.04,
+          "endSec": 21.2,
+          "startFrame": 1262,
+          "endFrame": 1272
+        },
+        {
+          "w": "sofocante",
+          "startSec": 21.36,
+          "endSec": 22,
+          "startFrame": 1282,
+          "endFrame": 1320
+        },
+        {
+          "w": "del",
+          "startSec": 22.08,
+          "endSec": 22.16,
+          "startFrame": 1325,
+          "endFrame": 1330
+        },
+        {
+          "w": "mediodía.",
+          "startSec": 22.24,
+          "endSec": 23.36,
+          "startFrame": 1334,
+          "endFrame": 1402
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 23.44,
+      "endSec": 37.76,
+      "startFrame": 1406,
+      "endFrame": 2266,
+      "text": "El problema era grave: la marca oficial había hecho la titular con tela liviana y calada, pero la suplente azul era de algodón grueso y pesado. Tras usarla contra Uruguay, Carlos Bilardo se plantó: no salían a la cancha con eso.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 23.44,
+          "endSec": 23.52,
+          "startFrame": 1406,
+          "endFrame": 1411
+        },
+        {
+          "w": "problema",
+          "startSec": 23.6,
+          "endSec": 24.08,
+          "startFrame": 1416,
+          "endFrame": 1445
+        },
+        {
+          "w": "era",
+          "startSec": 24.2,
+          "endSec": 24.32,
+          "startFrame": 1452,
+          "endFrame": 1459
+        },
+        {
+          "w": "grave:",
+          "startSec": 24.48,
+          "endSec": 25.12,
+          "startFrame": 1469,
+          "endFrame": 1507
+        },
+        {
+          "w": "la",
+          "startSec": 25.16,
+          "endSec": 25.2,
+          "startFrame": 1510,
+          "endFrame": 1512
+        },
+        {
+          "w": "marca",
+          "startSec": 25.28,
+          "endSec": 25.44,
+          "startFrame": 1517,
+          "endFrame": 1526
+        },
+        {
+          "w": "oficial",
+          "startSec": 25.52,
+          "endSec": 26,
+          "startFrame": 1531,
+          "endFrame": 1560
+        },
+        {
+          "w": "había",
+          "startSec": 26.08,
+          "endSec": 26.24,
+          "startFrame": 1565,
+          "endFrame": 1574
+        },
+        {
+          "w": "hecho",
+          "startSec": 26.32,
+          "endSec": 26.48,
+          "startFrame": 1579,
+          "endFrame": 1589
+        },
+        {
+          "w": "la",
+          "startSec": 26.52,
+          "endSec": 26.56,
+          "startFrame": 1591,
+          "endFrame": 1594
+        },
+        {
+          "w": "titular",
+          "startSec": 26.64,
+          "endSec": 27.04,
+          "startFrame": 1598,
+          "endFrame": 1622
+        },
+        {
+          "w": "con",
+          "startSec": 27.12,
+          "endSec": 27.2,
+          "startFrame": 1627,
+          "endFrame": 1632
+        },
+        {
+          "w": "tela",
+          "startSec": 27.24,
+          "endSec": 27.44,
+          "startFrame": 1634,
+          "endFrame": 1646
+        },
+        {
+          "w": "liviana",
+          "startSec": 27.56,
+          "endSec": 27.92,
+          "startFrame": 1654,
+          "endFrame": 1675
+        },
+        {
+          "w": "y",
+          "startSec": 27.96,
+          "endSec": 28,
+          "startFrame": 1678,
+          "endFrame": 1680
+        },
+        {
+          "w": "calada,",
+          "startSec": 28.08,
+          "endSec": 28.8,
+          "startFrame": 1685,
+          "endFrame": 1728
+        },
+        {
+          "w": "pero",
+          "startSec": 28.88,
+          "endSec": 28.987,
+          "startFrame": 1733,
+          "endFrame": 1739
+        },
+        {
+          "w": "la",
+          "startSec": 29.013,
+          "endSec": 29.04,
+          "startFrame": 1741,
+          "endFrame": 1742
+        },
+        {
+          "w": "suplente",
+          "startSec": 29.12,
+          "endSec": 29.52,
+          "startFrame": 1747,
+          "endFrame": 1771
+        },
+        {
+          "w": "azul",
+          "startSec": 29.64,
+          "endSec": 30,
+          "startFrame": 1778,
+          "endFrame": 1800
+        },
+        {
+          "w": "era",
+          "startSec": 30.08,
+          "endSec": 30.16,
+          "startFrame": 1805,
+          "endFrame": 1810
+        },
+        {
+          "w": "de",
+          "startSec": 30.2,
+          "endSec": 30.24,
+          "startFrame": 1812,
+          "endFrame": 1814
+        },
+        {
+          "w": "algodón",
+          "startSec": 30.32,
+          "endSec": 30.64,
+          "startFrame": 1819,
+          "endFrame": 1838
+        },
+        {
+          "w": "grueso",
+          "startSec": 30.72,
+          "endSec": 31.2,
+          "startFrame": 1843,
+          "endFrame": 1872
+        },
+        {
+          "w": "y",
+          "startSec": 31.28,
+          "endSec": 31.36,
+          "startFrame": 1877,
+          "endFrame": 1882
+        },
+        {
+          "w": "pesado.",
+          "startSec": 31.52,
+          "endSec": 32.48,
+          "startFrame": 1891,
+          "endFrame": 1949
+        },
+        {
+          "w": "Tras",
+          "startSec": 32.56,
+          "endSec": 32.72,
+          "startFrame": 1954,
+          "endFrame": 1963
+        },
+        {
+          "w": "usarla",
+          "startSec": 32.76,
+          "endSec": 33.04,
+          "startFrame": 1966,
+          "endFrame": 1982
+        },
+        {
+          "w": "contra",
+          "startSec": 33.12,
+          "endSec": 33.28,
+          "startFrame": 1987,
+          "endFrame": 1997
+        },
+        {
+          "w": "Uruguay,",
+          "startSec": 33.36,
+          "endSec": 34,
+          "startFrame": 2002,
+          "endFrame": 2040
+        },
+        {
+          "w": "Carlos",
+          "startSec": 34.16,
+          "endSec": 34.32,
+          "startFrame": 2050,
+          "endFrame": 2059
+        },
+        {
+          "w": "Bilardo",
+          "startSec": 34.36,
+          "endSec": 34.72,
+          "startFrame": 2062,
+          "endFrame": 2083
+        },
+        {
+          "w": "se",
+          "startSec": 34.8,
+          "endSec": 34.88,
+          "startFrame": 2088,
+          "endFrame": 2093
+        },
+        {
+          "w": "plantó:",
+          "startSec": 35.04,
+          "endSec": 35.76,
+          "startFrame": 2102,
+          "endFrame": 2146
+        },
+        {
+          "w": "no",
+          "startSec": 35.84,
+          "endSec": 36,
+          "startFrame": 2150,
+          "endFrame": 2160
+        },
+        {
+          "w": "salían",
+          "startSec": 36.08,
+          "endSec": 36.32,
+          "startFrame": 2165,
+          "endFrame": 2179
+        },
+        {
+          "w": "a",
+          "startSec": 36.4,
+          "endSec": 36.453,
+          "startFrame": 2184,
+          "endFrame": 2187
+        },
+        {
+          "w": "la",
+          "startSec": 36.507,
+          "endSec": 36.56,
+          "startFrame": 2190,
+          "endFrame": 2194
+        },
+        {
+          "w": "cancha",
+          "startSec": 36.613,
+          "endSec": 36.8,
+          "startFrame": 2197,
+          "endFrame": 2208
+        },
+        {
+          "w": "con",
+          "startSec": 36.88,
+          "endSec": 36.96,
+          "startFrame": 2213,
+          "endFrame": 2218
+        },
+        {
+          "w": "eso.",
+          "startSec": 37.08,
+          "endSec": 37.76,
+          "startFrame": 2225,
+          "endFrame": 2266
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 37.8,
+      "endSec": 47.36,
+      "startFrame": 2268,
+      "endFrame": 2842,
+      "text": "Quedaban menos de cuarenta y ocho horas para enfrentar a Inglaterra y Argentina no tenía camisetas. ¿Cómo resolvieron el problema a contrarreloj en plena Ciudad de México?",
+      "words": [
+        {
+          "w": "Quedaban",
+          "startSec": 37.8,
+          "endSec": 38.16,
+          "startFrame": 2268,
+          "endFrame": 2290
+        },
+        {
+          "w": "menos",
+          "startSec": 38.24,
+          "endSec": 38.48,
+          "startFrame": 2294,
+          "endFrame": 2309
+        },
+        {
+          "w": "de",
+          "startSec": 38.56,
+          "endSec": 38.64,
+          "startFrame": 2314,
+          "endFrame": 2318
+        },
+        {
+          "w": "cuarenta",
+          "startSec": 38.68,
+          "endSec": 39,
+          "startFrame": 2321,
+          "endFrame": 2340
+        },
+        {
+          "w": "y",
+          "startSec": 39.04,
+          "endSec": 39.12,
+          "startFrame": 2342,
+          "endFrame": 2347
+        },
+        {
+          "w": "ocho",
+          "startSec": 39.2,
+          "endSec": 39.36,
+          "startFrame": 2352,
+          "endFrame": 2362
+        },
+        {
+          "w": "horas",
+          "startSec": 39.44,
+          "endSec": 39.6,
+          "startFrame": 2366,
+          "endFrame": 2376
+        },
+        {
+          "w": "para",
+          "startSec": 39.68,
+          "endSec": 39.76,
+          "startFrame": 2381,
+          "endFrame": 2386
+        },
+        {
+          "w": "enfrentar",
+          "startSec": 39.84,
+          "endSec": 40.187,
+          "startFrame": 2390,
+          "endFrame": 2411
+        },
+        {
+          "w": "a",
+          "startSec": 40.213,
+          "endSec": 40.24,
+          "startFrame": 2413,
+          "endFrame": 2414
+        },
+        {
+          "w": "Inglaterra",
+          "startSec": 40.32,
+          "endSec": 40.8,
+          "startFrame": 2419,
+          "endFrame": 2448
+        },
+        {
+          "w": "y",
+          "startSec": 40.96,
+          "endSec": 41,
+          "startFrame": 2458,
+          "endFrame": 2460
+        },
+        {
+          "w": "Argentina",
+          "startSec": 41.04,
+          "endSec": 41.6,
+          "startFrame": 2462,
+          "endFrame": 2496
+        },
+        {
+          "w": "no",
+          "startSec": 41.76,
+          "endSec": 41.92,
+          "startFrame": 2506,
+          "endFrame": 2515
+        },
+        {
+          "w": "tenía",
+          "startSec": 42,
+          "endSec": 42.32,
+          "startFrame": 2520,
+          "endFrame": 2539
+        },
+        {
+          "w": "camisetas.",
+          "startSec": 42.4,
+          "endSec": 43.32,
+          "startFrame": 2544,
+          "endFrame": 2599
+        },
+        {
+          "w": "¿Cómo",
+          "startSec": 43.68,
+          "endSec": 43.84,
+          "startFrame": 2621,
+          "endFrame": 2630
+        },
+        {
+          "w": "resolvieron",
+          "startSec": 43.92,
+          "endSec": 44.4,
+          "startFrame": 2635,
+          "endFrame": 2664
+        },
+        {
+          "w": "el",
+          "startSec": 44.44,
+          "endSec": 44.48,
+          "startFrame": 2666,
+          "endFrame": 2669
+        },
+        {
+          "w": "problema",
+          "startSec": 44.56,
+          "endSec": 44.96,
+          "startFrame": 2674,
+          "endFrame": 2698
+        },
+        {
+          "w": "a",
+          "startSec": 44.987,
+          "endSec": 45.013,
+          "startFrame": 2699,
+          "endFrame": 2701
+        },
+        {
+          "w": "contrarreloj",
+          "startSec": 45.04,
+          "endSec": 45.84,
+          "startFrame": 2702,
+          "endFrame": 2750
+        },
+        {
+          "w": "en",
+          "startSec": 45.96,
+          "endSec": 46.08,
+          "startFrame": 2758,
+          "endFrame": 2765
+        },
+        {
+          "w": "plena",
+          "startSec": 46.16,
+          "endSec": 46.4,
+          "startFrame": 2770,
+          "endFrame": 2784
+        },
+        {
+          "w": "Ciudad",
+          "startSec": 46.48,
+          "endSec": 46.8,
+          "startFrame": 2789,
+          "endFrame": 2808
+        },
+        {
+          "w": "de",
+          "startSec": 46.84,
+          "endSec": 46.88,
+          "startFrame": 2810,
+          "endFrame": 2813
+        },
+        {
+          "w": "México?",
+          "startSec": 46.96,
+          "endSec": 47.36,
+          "startFrame": 2818,
+          "endFrame": 2842
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 48.32,
+      "endSec": 62.16,
+      "startFrame": 2899,
+      "endFrame": 3730,
+      "text": "El dirigente Rubén Moschella y el utilero Tito Benrós salieron a recorrer decenas de tiendas deportivas hasta encontrar dos modelos azules lisos. Cuando los llevaron al hotel, Diego Maradona señaló uno y dijo: «Qué linda esa brillosa».",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 48.32,
+          "endSec": 48.4,
+          "startFrame": 2899,
+          "endFrame": 2904
+        },
+        {
+          "w": "dirigente",
+          "startSec": 48.48,
+          "endSec": 48.88,
+          "startFrame": 2909,
+          "endFrame": 2933
+        },
+        {
+          "w": "Rubén",
+          "startSec": 48.96,
+          "endSec": 49.2,
+          "startFrame": 2938,
+          "endFrame": 2952
+        },
+        {
+          "w": "Moschella",
+          "startSec": 49.32,
+          "endSec": 49.76,
+          "startFrame": 2959,
+          "endFrame": 2986
+        },
+        {
+          "w": "y",
+          "startSec": 49.84,
+          "endSec": 49.88,
+          "startFrame": 2990,
+          "endFrame": 2993
+        },
+        {
+          "w": "el",
+          "startSec": 49.92,
+          "endSec": 50,
+          "startFrame": 2995,
+          "endFrame": 3000
+        },
+        {
+          "w": "utilero",
+          "startSec": 50.12,
+          "endSec": 50.4,
+          "startFrame": 3007,
+          "endFrame": 3024
+        },
+        {
+          "w": "Tito",
+          "startSec": 50.56,
+          "endSec": 50.8,
+          "startFrame": 3034,
+          "endFrame": 3048
+        },
+        {
+          "w": "Benrós",
+          "startSec": 50.92,
+          "endSec": 51.28,
+          "startFrame": 3055,
+          "endFrame": 3077
+        },
+        {
+          "w": "salieron",
+          "startSec": 51.52,
+          "endSec": 51.92,
+          "startFrame": 3091,
+          "endFrame": 3115
+        },
+        {
+          "w": "a",
+          "startSec": 51.96,
+          "endSec": 52,
+          "startFrame": 3118,
+          "endFrame": 3120
+        },
+        {
+          "w": "recorrer",
+          "startSec": 52.08,
+          "endSec": 52.48,
+          "startFrame": 3125,
+          "endFrame": 3149
+        },
+        {
+          "w": "decenas",
+          "startSec": 52.64,
+          "endSec": 53.04,
+          "startFrame": 3158,
+          "endFrame": 3182
+        },
+        {
+          "w": "de",
+          "startSec": 53.08,
+          "endSec": 53.12,
+          "startFrame": 3185,
+          "endFrame": 3187
+        },
+        {
+          "w": "tiendas",
+          "startSec": 53.2,
+          "endSec": 53.44,
+          "startFrame": 3192,
+          "endFrame": 3206
+        },
+        {
+          "w": "deportivas",
+          "startSec": 53.52,
+          "endSec": 54.16,
+          "startFrame": 3211,
+          "endFrame": 3250
+        },
+        {
+          "w": "hasta",
+          "startSec": 54.2,
+          "endSec": 54.4,
+          "startFrame": 3252,
+          "endFrame": 3264
+        },
+        {
+          "w": "encontrar",
+          "startSec": 54.48,
+          "endSec": 54.96,
+          "startFrame": 3269,
+          "endFrame": 3298
+        },
+        {
+          "w": "dos",
+          "startSec": 55.08,
+          "endSec": 55.2,
+          "startFrame": 3305,
+          "endFrame": 3312
+        },
+        {
+          "w": "modelos",
+          "startSec": 55.28,
+          "endSec": 55.6,
+          "startFrame": 3317,
+          "endFrame": 3336
+        },
+        {
+          "w": "azules",
+          "startSec": 55.68,
+          "endSec": 56.08,
+          "startFrame": 3341,
+          "endFrame": 3365
+        },
+        {
+          "w": "lisos.",
+          "startSec": 56.2,
+          "endSec": 56.84,
+          "startFrame": 3372,
+          "endFrame": 3410
+        },
+        {
+          "w": "Cuando",
+          "startSec": 57.12,
+          "endSec": 57.28,
+          "startFrame": 3427,
+          "endFrame": 3437
+        },
+        {
+          "w": "los",
+          "startSec": 57.36,
+          "endSec": 57.44,
+          "startFrame": 3442,
+          "endFrame": 3446
+        },
+        {
+          "w": "llevaron",
+          "startSec": 57.48,
+          "endSec": 57.76,
+          "startFrame": 3449,
+          "endFrame": 3466
+        },
+        {
+          "w": "al",
+          "startSec": 57.8,
+          "endSec": 57.84,
+          "startFrame": 3468,
+          "endFrame": 3470
+        },
+        {
+          "w": "hotel,",
+          "startSec": 57.92,
+          "endSec": 58.48,
+          "startFrame": 3475,
+          "endFrame": 3509
+        },
+        {
+          "w": "Diego",
+          "startSec": 58.56,
+          "endSec": 58.72,
+          "startFrame": 3514,
+          "endFrame": 3523
+        },
+        {
+          "w": "Maradona",
+          "startSec": 58.8,
+          "endSec": 59.2,
+          "startFrame": 3528,
+          "endFrame": 3552
+        },
+        {
+          "w": "señaló",
+          "startSec": 59.28,
+          "endSec": 59.6,
+          "startFrame": 3557,
+          "endFrame": 3576
+        },
+        {
+          "w": "uno",
+          "startSec": 59.72,
+          "endSec": 59.84,
+          "startFrame": 3583,
+          "endFrame": 3590
+        },
+        {
+          "w": "y",
+          "startSec": 60,
+          "endSec": 60.04,
+          "startFrame": 3600,
+          "endFrame": 3602
+        },
+        {
+          "w": "dijo:",
+          "startSec": 60.08,
+          "endSec": 60.64,
+          "startFrame": 3605,
+          "endFrame": 3638
+        },
+        {
+          "w": "«Qué",
+          "startSec": 60.88,
+          "endSec": 61.04,
+          "startFrame": 3653,
+          "endFrame": 3662
+        },
+        {
+          "w": "linda",
+          "startSec": 61.12,
+          "endSec": 61.36,
+          "startFrame": 3667,
+          "endFrame": 3682
+        },
+        {
+          "w": "esa",
+          "startSec": 61.48,
+          "endSec": 61.6,
+          "startFrame": 3689,
+          "endFrame": 3696
+        },
+        {
+          "w": "brillosa».",
+          "startSec": 61.64,
+          "endSec": 62.16,
+          "startFrame": 3698,
+          "endFrame": 3730
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 62.88,
+      "endSec": 74.8,
+      "startFrame": 3773,
+      "endFrame": 4488,
+      "text": "No tenían escudos ni dorsales. Con ayuda del Club América consiguieron números plateados de fútbol americano y un escudo viejo de la AFA. Costureras del club los cosieron a mano durante toda la madrugada.",
+      "words": [
+        {
+          "w": "No",
+          "startSec": 62.88,
+          "endSec": 62.96,
+          "startFrame": 3773,
+          "endFrame": 3778
+        },
+        {
+          "w": "tenían",
+          "startSec": 63.04,
+          "endSec": 63.28,
+          "startFrame": 3782,
+          "endFrame": 3797
+        },
+        {
+          "w": "escudos",
+          "startSec": 63.4,
+          "endSec": 63.84,
+          "startFrame": 3804,
+          "endFrame": 3830
+        },
+        {
+          "w": "ni",
+          "startSec": 63.92,
+          "endSec": 64,
+          "startFrame": 3835,
+          "endFrame": 3840
+        },
+        {
+          "w": "dorsales.",
+          "startSec": 64.04,
+          "endSec": 64.88,
+          "startFrame": 3842,
+          "endFrame": 3893
+        },
+        {
+          "w": "Con",
+          "startSec": 65.12,
+          "endSec": 65.28,
+          "startFrame": 3907,
+          "endFrame": 3917
+        },
+        {
+          "w": "ayuda",
+          "startSec": 65.32,
+          "endSec": 65.52,
+          "startFrame": 3919,
+          "endFrame": 3931
+        },
+        {
+          "w": "del",
+          "startSec": 65.6,
+          "endSec": 65.68,
+          "startFrame": 3936,
+          "endFrame": 3941
+        },
+        {
+          "w": "Club",
+          "startSec": 65.76,
+          "endSec": 65.92,
+          "startFrame": 3946,
+          "endFrame": 3955
+        },
+        {
+          "w": "América",
+          "startSec": 66,
+          "endSec": 66.4,
+          "startFrame": 3960,
+          "endFrame": 3984
+        },
+        {
+          "w": "consiguieron",
+          "startSec": 66.48,
+          "endSec": 66.96,
+          "startFrame": 3989,
+          "endFrame": 4018
+        },
+        {
+          "w": "números",
+          "startSec": 67.04,
+          "endSec": 67.36,
+          "startFrame": 4022,
+          "endFrame": 4042
+        },
+        {
+          "w": "plateados",
+          "startSec": 67.44,
+          "endSec": 67.92,
+          "startFrame": 4046,
+          "endFrame": 4075
+        },
+        {
+          "w": "de",
+          "startSec": 67.96,
+          "endSec": 68,
+          "startFrame": 4078,
+          "endFrame": 4080
+        },
+        {
+          "w": "fútbol",
+          "startSec": 68.08,
+          "endSec": 68.32,
+          "startFrame": 4085,
+          "endFrame": 4099
+        },
+        {
+          "w": "americano",
+          "startSec": 68.4,
+          "endSec": 68.88,
+          "startFrame": 4104,
+          "endFrame": 4133
+        },
+        {
+          "w": "y",
+          "startSec": 69.04,
+          "endSec": 69.12,
+          "startFrame": 4142,
+          "endFrame": 4147
+        },
+        {
+          "w": "un",
+          "startSec": 69.16,
+          "endSec": 69.2,
+          "startFrame": 4150,
+          "endFrame": 4152
+        },
+        {
+          "w": "escudo",
+          "startSec": 69.28,
+          "endSec": 69.6,
+          "startFrame": 4157,
+          "endFrame": 4176
+        },
+        {
+          "w": "viejo",
+          "startSec": 69.68,
+          "endSec": 70,
+          "startFrame": 4181,
+          "endFrame": 4200
+        },
+        {
+          "w": "de",
+          "startSec": 70.08,
+          "endSec": 70.16,
+          "startFrame": 4205,
+          "endFrame": 4210
+        },
+        {
+          "w": "la",
+          "startSec": 70.2,
+          "endSec": 70.24,
+          "startFrame": 4212,
+          "endFrame": 4214
+        },
+        {
+          "w": "AFA.",
+          "startSec": 70.32,
+          "endSec": 70.64,
+          "startFrame": 4219,
+          "endFrame": 4238
+        },
+        {
+          "w": "Costureras",
+          "startSec": 71.2,
+          "endSec": 71.68,
+          "startFrame": 4272,
+          "endFrame": 4301
+        },
+        {
+          "w": "del",
+          "startSec": 71.76,
+          "endSec": 71.84,
+          "startFrame": 4306,
+          "endFrame": 4310
+        },
+        {
+          "w": "club",
+          "startSec": 71.92,
+          "endSec": 72.16,
+          "startFrame": 4315,
+          "endFrame": 4330
+        },
+        {
+          "w": "los",
+          "startSec": 72.24,
+          "endSec": 72.4,
+          "startFrame": 4334,
+          "endFrame": 4344
+        },
+        {
+          "w": "cosieron",
+          "startSec": 72.48,
+          "endSec": 72.8,
+          "startFrame": 4349,
+          "endFrame": 4368
+        },
+        {
+          "w": "a",
+          "startSec": 72.84,
+          "endSec": 72.88,
+          "startFrame": 4370,
+          "endFrame": 4373
+        },
+        {
+          "w": "mano",
+          "startSec": 72.96,
+          "endSec": 73.2,
+          "startFrame": 4378,
+          "endFrame": 4392
+        },
+        {
+          "w": "durante",
+          "startSec": 73.28,
+          "endSec": 73.6,
+          "startFrame": 4397,
+          "endFrame": 4416
+        },
+        {
+          "w": "toda",
+          "startSec": 73.84,
+          "endSec": 74.08,
+          "startFrame": 4430,
+          "endFrame": 4445
+        },
+        {
+          "w": "la",
+          "startSec": 74.12,
+          "endSec": 74.16,
+          "startFrame": 4447,
+          "endFrame": 4450
+        },
+        {
+          "w": "madrugada.",
+          "startSec": 74.24,
+          "endSec": 74.8,
+          "startFrame": 4454,
+          "endFrame": 4488
+        }
+      ]
+    },
+    {
+      "paragraph": 7,
+      "startSec": 75.44,
+      "endSec": 88.08,
+      "startFrame": 4526,
+      "endFrame": 5285,
+      "text": "Con esa camiseta improvisada Maradona marcó la Mano de Dios y el Gol del Siglo, y décadas después se subastó por más de nueve millones de dólares. ¿Sabías que esa reliquia nació de una emergencia nocturna?",
+      "words": [
+        {
+          "w": "Con",
+          "startSec": 75.44,
+          "endSec": 75.52,
+          "startFrame": 4526,
+          "endFrame": 4531
+        },
+        {
+          "w": "esa",
+          "startSec": 75.6,
+          "endSec": 75.68,
+          "startFrame": 4536,
+          "endFrame": 4541
+        },
+        {
+          "w": "camiseta",
+          "startSec": 75.76,
+          "endSec": 76.16,
+          "startFrame": 4546,
+          "endFrame": 4570
+        },
+        {
+          "w": "improvisada",
+          "startSec": 76.2,
+          "endSec": 76.8,
+          "startFrame": 4572,
+          "endFrame": 4608
+        },
+        {
+          "w": "Maradona",
+          "startSec": 76.96,
+          "endSec": 77.36,
+          "startFrame": 4618,
+          "endFrame": 4642
+        },
+        {
+          "w": "marcó",
+          "startSec": 77.44,
+          "endSec": 77.76,
+          "startFrame": 4646,
+          "endFrame": 4666
+        },
+        {
+          "w": "la",
+          "startSec": 77.84,
+          "endSec": 77.92,
+          "startFrame": 4670,
+          "endFrame": 4675
+        },
+        {
+          "w": "Mano",
+          "startSec": 78,
+          "endSec": 78.24,
+          "startFrame": 4680,
+          "endFrame": 4694
+        },
+        {
+          "w": "de",
+          "startSec": 78.32,
+          "endSec": 78.36,
+          "startFrame": 4699,
+          "endFrame": 4702
+        },
+        {
+          "w": "Dios",
+          "startSec": 78.4,
+          "endSec": 78.72,
+          "startFrame": 4704,
+          "endFrame": 4723
+        },
+        {
+          "w": "y",
+          "startSec": 78.88,
+          "endSec": 78.96,
+          "startFrame": 4733,
+          "endFrame": 4738
+        },
+        {
+          "w": "el",
+          "startSec": 79.04,
+          "endSec": 79.12,
+          "startFrame": 4742,
+          "endFrame": 4747
+        },
+        {
+          "w": "Gol",
+          "startSec": 79.2,
+          "endSec": 79.36,
+          "startFrame": 4752,
+          "endFrame": 4762
+        },
+        {
+          "w": "del",
+          "startSec": 79.44,
+          "endSec": 79.52,
+          "startFrame": 4766,
+          "endFrame": 4771
+        },
+        {
+          "w": "Siglo,",
+          "startSec": 79.6,
+          "endSec": 80.32,
+          "startFrame": 4776,
+          "endFrame": 4819
+        },
+        {
+          "w": "y",
+          "startSec": 80.36,
+          "endSec": 80.4,
+          "startFrame": 4822,
+          "endFrame": 4824
+        },
+        {
+          "w": "décadas",
+          "startSec": 80.48,
+          "endSec": 80.8,
+          "startFrame": 4829,
+          "endFrame": 4848
+        },
+        {
+          "w": "después",
+          "startSec": 80.88,
+          "endSec": 81.28,
+          "startFrame": 4853,
+          "endFrame": 4877
+        },
+        {
+          "w": "se",
+          "startSec": 81.44,
+          "endSec": 81.52,
+          "startFrame": 4886,
+          "endFrame": 4891
+        },
+        {
+          "w": "subastó",
+          "startSec": 81.6,
+          "endSec": 82,
+          "startFrame": 4896,
+          "endFrame": 4920
+        },
+        {
+          "w": "por",
+          "startSec": 82.08,
+          "endSec": 82.16,
+          "startFrame": 4925,
+          "endFrame": 4930
+        },
+        {
+          "w": "más",
+          "startSec": 82.24,
+          "endSec": 82.4,
+          "startFrame": 4934,
+          "endFrame": 4944
+        },
+        {
+          "w": "de",
+          "startSec": 82.48,
+          "endSec": 82.56,
+          "startFrame": 4949,
+          "endFrame": 4954
+        },
+        {
+          "w": "nueve",
+          "startSec": 82.64,
+          "endSec": 82.96,
+          "startFrame": 4958,
+          "endFrame": 4978
+        },
+        {
+          "w": "millones",
+          "startSec": 83.04,
+          "endSec": 83.44,
+          "startFrame": 4982,
+          "endFrame": 5006
+        },
+        {
+          "w": "de",
+          "startSec": 83.52,
+          "endSec": 83.6,
+          "startFrame": 5011,
+          "endFrame": 5016
+        },
+        {
+          "w": "dólares.",
+          "startSec": 83.64,
+          "endSec": 84.36,
+          "startFrame": 5018,
+          "endFrame": 5062
+        },
+        {
+          "w": "¿Sabías",
+          "startSec": 84.64,
+          "endSec": 85.04,
+          "startFrame": 5078,
+          "endFrame": 5102
+        },
+        {
+          "w": "que",
+          "startSec": 85.08,
+          "endSec": 85.12,
+          "startFrame": 5105,
+          "endFrame": 5107
+        },
+        {
+          "w": "esa",
+          "startSec": 85.2,
+          "endSec": 85.36,
+          "startFrame": 5112,
+          "endFrame": 5122
+        },
+        {
+          "w": "reliquia",
+          "startSec": 85.44,
+          "endSec": 85.92,
+          "startFrame": 5126,
+          "endFrame": 5155
+        },
+        {
+          "w": "nació",
+          "startSec": 86,
+          "endSec": 86.32,
+          "startFrame": 5160,
+          "endFrame": 5179
+        },
+        {
+          "w": "de",
+          "startSec": 86.36,
+          "endSec": 86.4,
+          "startFrame": 5182,
+          "endFrame": 5184
+        },
+        {
+          "w": "una",
+          "startSec": 86.48,
+          "endSec": 86.56,
+          "startFrame": 5189,
+          "endFrame": 5194
+        },
+        {
+          "w": "emergencia",
+          "startSec": 86.64,
+          "endSec": 87.12,
+          "startFrame": 5198,
+          "endFrame": 5227
+        },
+        {
+          "w": "nocturna?",
+          "startSec": 87.2,
+          "endSec": 88.08,
+          "startFrame": 5232,
+          "endFrame": 5285
+        }
+      ]
+    }
+  ]
+}

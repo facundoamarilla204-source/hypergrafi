@@ -31,6 +31,7 @@
 - [x] **Video 53:** Frank Abagnale Jr.: la verdadera estafa detrás de *Atrápame si puedes* (`Tech53FrankAbagnaleJr` / `Tech53Cover`).
 - [x] **Video 54:** El atraco de Amberes (2003): el sándwich que arruinó el golpe perfecto (`Tech54AtracoAmberes2003` / `Tech54Cover`).
 - [x] **Video 55:** La fuga de Joaquín «El Chapo» Guzmán del penal del Altiplano (2015) (`Tech55FugaAltiplano2015` / `Tech55Cover`).
+- [x] **Video 56:** Las camisetas compradas de urgencia en el Mundial 86 (`Tech56CamisetasMundial86` / `Tech56Cover`).
 
 ---
 
