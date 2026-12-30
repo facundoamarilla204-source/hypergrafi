@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Pixelated Football Demo</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #2f5b24;
+        overflow: hidden;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #2f5b24;
+      }
+      .clip {
+        position: absolute;
+        inset: 0;
+      }
+      #stage {
+        display: block;
+        width: 100%;
+        height: 100%;
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-width="1080"
+      data-height="1920"
+      data-duration="10"
+    >
+      <section id="match-scene" class="clip" data-start="0" data-duration="10" data-track-index="0">
+        <canvas id="stage" width="270" height="480" data-layout-allow-overflow></canvas>
+      </section>
+      <audio id="arcade-sfx" src="./sfx.wav" data-start="0" data-duration="10" data-volume="0.85"></audio>
+    </div>
+
+    <script>
+      (function () {
+        const W = 270;
+        const H = 480;
+        const canvas = document.getElementById("stage");
+        const ctx = canvas.getContext("2d", { alpha: false });
+        ctx.imageSmoothingEnabled = false;
+
+        // Deterministic PRNG (Mulberry32)
+        function mulberry32(seed) {
+          let a = seed >>> 0;
+          return function () {
+            a |= 0;
+            a = (a + 0x6d2b79f5) | 0;
+            let t = Math.imul(a ^ (a >>> 15), 1 | a);
+            t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+            return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+          };
+        }
+
+        const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+        const lerp = (a, b, t) => a + (b - a) * t;
+        const smoothstep = (a, b, x) => {
+          const t = clamp((x - a) / (b - a), 0, 1);
+          return t * t * (3 - 2 * t);
+        };
+        const easeOutBack = (t) => {
+          const c1 = 1.70158;
+          const c3 = c1 + 1;
+          return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+        };
+
+        // Isometric projection: world (wx, wy) in meters -> screen pixels
+        // Pitch: wx in [0..60] (length toward goal at wx=60), wy in [-22..22] (width)
+        const ISO_X = 6.2;
+        const ISO_Y = 3.55;
+        function isoProject(wx, wy, wz, camX, camY, zoom) {
+          const dx = wx - camX;
+          const dy = wy - camY;
+          const sx = W * 0.5 + (dx - dy) * ISO_X * zoom;
+          const sy = H * 0.52 + (dx + dy) * ISO_Y * zoom - wz * 6.5 * zoom;
+          return [sx, sy];
+        }
+
+        // Precompute deterministic grass tufts and crowd colors
+        const rng = mulberry32(20261229);
+        const tufts = [];
+        for (let i = 0; i < 240; i++) {
+          tufts.push({
+            wx: rng() * 64 - 2,
+            wy: rng() * 48 - 24,
+            shade: rng() > 0.5 ? "#508531" : "#78b54f",
+          });
+        }
+
+        const crowdColors = [
+          "#c9302c",
+          "#f0ad4e",
+          "#2b3a4a",
+          "#e6e6e6",
+          "#1f6f8b",
+          "#8c2d2d",
+          "#d9a441",
+          "#3c3c3c",
+        ];
+        const crowd = [];
+        for (let row = 0; row < 5; row++) {
+          for (let col = 0; col < 44; col++) {
+            crowd.push({
+              row,
+              col,
+              shirt: crowdColors[Math.floor(rng() * crowdColors.length)],
+              skin: rng() > 0.45 ? "#e0a97b" : "#8d5524",
+              phase: rng() * Math.PI * 2,
+            });
+          }
+        }
+
+        // Compact 5x7 pixel bitmap font for crisp arcade HUD
+        const FONT = {
+          A: ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
+          B: ["11110", "10001", "10001", "11110", "10001", "10001", "11110"],
+          C: ["01111", "10000", "10000", "10000", "10000", "10000", "01111"],
+          D: ["11110", "10001", "10001", "10001", "10001", "10001", "11110"],
+          E: ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
+          F: ["11111", "10000", "10000", "11110", "10000", "10000", "10000"],
+          G: ["01111", "10000", "10000", "10111", "10001", "10001", "01110"],
+          H: ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
+          I: ["11111", "00100", "00100", "00100", "00100", "00100", "11111"],
+          K: ["10001", "10010", "10100", "11000", "10100", "10010", "10001"],
+          L: ["10000", "10000", "10000", "10000", "10000", "10000", "11111"],
+          M: ["10001", "11011", "10101", "10101", "10001", "10001", "10001"],
+          N: ["10001", "11001", "10101", "10011", "10001", "10001", "10001"],
+          O: ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
+          P: ["11110", "10001", "10001", "11110", "10000", "10000", "10000"],
+          R: ["11110", "10001", "10001", "11110", "10100", "10010", "10001"],
+          S: ["01111", "10000", "10000", "01110", "00001", "00001", "11110"],
+          T: ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
+          U: ["10001", "10001", "10001", "10001", "10001", "10001", "01110"],
+          V: ["10001", "10001", "10001", "10001", "10001", "01010", "00100"],
+          W: ["10001", "10001", "10001", "10101", "10101", "11011", "10001"],
+          X: ["10001", "01010", "00100", "00100", "00100", "01010", "10001"],
+          Y: ["10001", "10001", "01010", "00100", "00100", "00100", "00100"],
+          "!": ["00100", "00100", "00100", "00100", "00100", "00000", "00100"],
+          "/": ["00001", "00010", "00010", "00100", "01000", "01000", "10000"],
+          " ": ["00000", "00000", "00000", "00000", "00000", "00000", "00000"],
+          "0": ["01110", "10011", "10101", "10101", "11001", "10001", "01110"],
+          "1": ["00100", "01100", "00100", "00100", "00100", "00100", "01110"],
+          "2": ["01110", "10001", "00001", "00110", "01000", "10000", "11111"],
+          "3": ["11110", "00001", "00001", "01110", "00001", "00001", "11110"],
+          "4": ["00010", "00110", "01010", "10010", "11111", "00010", "00010"],
+          "5": ["11111", "10000", "11110", "00001", "00001", "10001", "01110"],
+          "6": ["01110", "10000", "11110", "10001", "10001", "10001", "01110"],
+          "7": ["11111", "00001", "00010", "00100", "01000", "01000", "01000"],
+          "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
+          "9": ["01110", "10001", "10001", "01111", "00001", "00010", "01100"],
+        };
+
+        function drawPixelText(text, cx, cy, scale, opts) {
+          const {
+            topColor = "#ffffff",
+            bottomColor = topColor,
+            outline = "#111111",
+            shadow = null,
+            align = "center",
+            italic = false,
+          } = opts || {};
+          const chars = text.toUpperCase().split("");
+          const charW = 6 * scale;
+          const totalW = chars.length * charW - scale;
+          const totalH = 7 * scale;
+          let startX = align === "center" ? Math.round(cx - totalW / 2) : Math.round(cx);
+          const startY = Math.round(cy - totalH / 2);
+
+          const drawPass = (ox, oy, color, isGrad) => {
+            chars.forEach((ch, ci) => {
+              const glyph = FONT[ch] || FONT[" "];
+              for (let r = 0; r < 7; r++) {
+                const skew = italic ? Math.round((6 - r) * 0.28 * scale) : 0;
+                const rowColor = isGrad
+                  ? r < 3
+                    ? topColor
+                    : bottomColor
+                  : color;
+                ctx.fillStyle = rowColor;
+                for (let c = 0; c < 5; c++) {
+                  if (glyph[r][c] === "1") {
+                    ctx.fillRect(
+                      startX + ci * charW + c * scale + skew + ox,
+                      startY + r * scale + oy,
+                      scale,
+                      scale
+                    );
+                  }
+                }
+              }
+            });
+          };
+
+          if (shadow) {
+            drawPass(Math.max(1, Math.round(scale * 0.6)), Math.max(2, Math.round(scale * 0.8)), shadow, false);
+          }
+          if (outline) {
+            const o = Math.max(1, Math.round(scale * 0.35));
+            for (let dx = -o; dx <= o; dx++) {
+              for (let dy = -o; dy <= o; dy++) {
+                if (dx !== 0 || dy !== 0) drawPass(dx, dy, outline, false);
+              }
+            }
+          }
+          drawPass(0, 0, topColor, true);
+        }
+
+        function drawIsoPoly(pts, fill, stroke, lineW) {
+          ctx.beginPath();
+          for (let i = 0; i < pts.length; i++) {
+            const x = Math.round(pts[i][0]);
+            const y = Math.round(pts[i][1]);
+            if (i === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.closePath();
+          if (fill) {
+            ctx.fillStyle = fill;
+            ctx.fill();
+          }
+          if (stroke) {
+            ctx.strokeStyle = stroke;
+            ctx.lineWidth = lineW || 2;
+            ctx.stroke();
+          }
+        }
+
+        function drawIsoLine(p1, p2, color, width) {
+          ctx.strokeStyle = color;
+          ctx.lineWidth = width || 2;
+          ctx.beginPath();
+          ctx.moveTo(Math.round(p1[0]), Math.round(p1[1]));
+          ctx.lineTo(Math.round(p2[0]), Math.round(p2[1]));
+          ctx.stroke();
+        }
+
+        // Draw stadium stands & crowd along top edge (wy < -20)
+        function drawStands(camX, camY, zoom, t, celebrate) {
+          const P = (x, y, z) => isoProject(x, y, z || 0, camX, camY, zoom);
+          // Concrete apron & ad board along wy = -20
+          drawIsoPoly([P(-6, -24), P(66, -24), P(66, -20), P(-6, -20)], "#33472c");
+          drawIsoPoly([P(-6, -32, 3), P(66, -32, 3), P(66, -24, 0), P(-6, -24, 0)], "#23252c");
+
+          // Advertising board
+          drawIsoPoly([P(0, -20.5, 1.4), P(60, -20.5, 1.4), P(60, -20.5, 0), P(0, -20.5, 0)], "#1c3368", "#10192b", 1);
+          // Yellow stripes on ad board
+          for (let x = 2; x < 58; x += 6) {
+            drawIsoPoly(
+              [P(x, -20.4, 1.0), P(x + 3.2, -20.4, 1.0), P(x + 3.2, -20.4, 0.35), P(x, -20.4, 0.35)],
+              "#f5c43d"
+            );
+          }
+
+          // Pixel spectators in tiers
+          for (let i = 0; i < crowd.length; i++) {
+            const sp = crowd[i];
+            const wx = -2 + sp.col * 1.55;
+            const wy = -24.6 - sp.row * 1.45;
+            const hop = celebrate ? Math.abs(Math.sin(t * 14 + sp.phase)) * 0.7 : Math.sin(t * 3 + sp.phase) * 0.1;
+            const [sx, sy] = P(wx, wy, 0.4 + sp.row * 0.65 + hop);
+            if (sx < -8 || sx > W + 8 || sy < -8 || sy > H + 8) continue;
+            const s = Math.max(1, Math.round(zoom));
+            ctx.fillStyle = "#141414";
+            ctx.fillRect(Math.round(sx) - 2 * s, Math.round(sy) - 4 * s, 5 * s, 6 * s);
+            ctx.fillStyle = sp.shirt;
+            ctx.fillRect(Math.round(sx) - 1 * s, Math.round(sy) - 1 * s, 3 * s, 3 * s);
+            ctx.fillStyle = sp.skin;
+            ctx.fillRect(Math.round(sx) - 1 * s, Math.round(sy) - 3 * s, 3 * s, 2 * s);
+          }
+        }
+
+        // Draw isometric soccer pitch
+        function drawPitch(camX, camY, zoom) {
+          const P = (x, y) => isoProject(x, y, 0, camX, camY, zoom);
+
+          // Base dark surround
+          ctx.fillStyle = "#487b30";
+          ctx.fillRect(0, 0, W, H);
+
+          // Alternating mowed grass stripes along wx
+          const stripeW = 5;
+          for (let x = -10; x < 70; x += stripeW) {
+            const isLight = Math.floor((x + 10) / stripeW) % 2 === 0;
+            const col = isLight ? "#6cb044" : "#61a23c";
+            drawIsoPoly([P(x, -22), P(x + stripeW, -22), P(x + stripeW, 24), P(x, 24)], col);
+          }
+
+          // Subtle pixel grass tufts
+          for (let i = 0; i < tufts.length; i++) {
+            const tf = tufts[i];
+            const [sx, sy] = P(tf.wx, tf.wy);
+            if (sx < -4 || sx > W + 4 || sy < -4 || sy > H + 4) continue;
+            ctx.fillStyle = tf.shade;
+            ctx.fillRect(Math.round(sx), Math.round(sy), 2, 1);
+          }
+
+          // Crisp white pitch lines
+          const lw = Math.max(1.5, 1.8 * zoom);
+          const lineCol = "#eef7e8";
+          // Outer boundary
+          drawIsoLine(P(0, -18), P(56, -18), lineCol, lw);
+          drawIsoLine(P(0, 18), P(56, 18), lineCol, lw);
+          drawIsoLine(P(56, -18), P(56, 18), lineCol, lw);
+          // Halfway line
+          drawIsoLine(P(14, -18), P(14, 18), lineCol, lw);
+
+          // Center circle
+          ctx.strokeStyle = lineCol;
+          ctx.lineWidth = lw;
+          ctx.beginPath();
+          for (let a = 0; a <= 24; a++) {
+            const ang = (a / 24) * Math.PI * 2;
+            const [cx, cy] = P(14 + Math.cos(ang) * 7, Math.sin(ang) * 7);
+            if (a === 0) ctx.moveTo(cx, cy);
+            else ctx.lineTo(cx, cy);
+          }
+          ctx.stroke();
+
+          // Penalty box (wx 41..56, wy -11..11)
+          drawIsoLine(P(41, -11), P(56, -11), lineCol, lw);
+          drawIsoLine(P(41, 11), P(56, 11), lineCol, lw);
+          drawIsoLine(P(41, -11), P(41, 11), lineCol, lw);
+
+          // 6-yard box (wx 50.5..56, wy -5.5..5.5)
+          drawIsoLine(P(50.5, -5.5), P(56, -5.5), lineCol, lw);
+          drawIsoLine(P(50.5, 5.5), P(56, 5.5), lineCol, lw);
+          drawIsoLine(P(50.5, -5.5), P(50.5, 5.5), lineCol, lw);
+
+          // Penalty spot
+          const [psx, psy] = P(46.5, 0);
+          ctx.fillStyle = lineCol;
+          ctx.fillRect(Math.round(psx) - 1, Math.round(psy) - 1, 3, 2);
+        }
+
+        // Draw goalposts & isometric pixel net at wx = 56, wy in [-3.8 .. 3.8]
+        function drawGoal(camX, camY, zoom, netRipple) {
+          const P = (x, y, z) => isoProject(x, y, z || 0, camX, camY, zoom);
+          const gx = 56;
+          const gy1 = -3.8;
+          const gy2 = 3.8;
+          const depth = 2.4;
+          const gh = 2.8;
+
+          const ripple = Math.sin(netRipple * 22) * Math.exp(-netRipple * 3.5) * 0.65;
+
+          // Shadow under goal
+          drawIsoPoly([P(gx, gy1, 0), P(gx + depth, gy1, 0), P(gx + depth, gy2, 0), P(gx, gy2, 0)], "rgba(22,42,15,0.28)");
+
+          // Net mesh lines (back & roof & sides)
+          ctx.strokeStyle = "rgba(235, 245, 238, 0.72)";
+          ctx.lineWidth = 1;
+          for (let i = 0; i <= 10; i++) {
+            const fy = lerp(gy1, gy2, i / 10);
+            const rOff = i > 2 && i < 8 ? ripple : 0;
+            // Roof
+            drawIsoLine(P(gx, fy, gh), P(gx + depth + rOff, fy, gh - 0.35), "rgba(235,245,238,0.68)", 1);
+            // Back vertical
+            drawIsoLine(P(gx + depth + rOff, fy, gh - 0.35), P(gx + depth + rOff * 0.5, fy, 0), "rgba(235,245,238,0.68)", 1);
+          }
+          for (let j = 0; j <= 4; j++) {
+            const fz = lerp(0, gh - 0.35, j / 4);
+            const rOff = j > 0 && j < 4 ? ripple : 0;
+            drawIsoLine(P(gx + depth + rOff, gy1, fz), P(gx + depth + rOff, gy2, fz), "rgba(235,245,238,0.65)", 1);
+            const fx = lerp(gx, gx + depth, j / 4);
+            drawIsoLine(P(fx, gy1, gh - (j / 4) * 0.35), P(fx, gy2, gh - (j / 4) * 0.35), "rgba(235,245,238,0.65)", 1);
+          }
+          // Side nets
+          for (let s of [gy1, gy2]) {
+            for (let j = 1; j <= 3; j++) {
+              const fx = lerp(gx, gx + depth, j / 4);
+              drawIsoLine(P(fx, s, gh - (j / 4) * 0.35), P(fx, s, 0), "rgba(235,245,238,0.6)", 1);
+            }
+          }
+
+          // White solid goalposts + crossbar with dark outline
+          const postW = Math.max(2, Math.round(2.4 * zoom));
+          drawIsoLine(P(gx, gy1, 0), P(gx, gy1, gh), "#1a221c", postW + 2);
+          drawIsoLine(P(gx, gy2, 0), P(gx, gy2, gh), "#1a221c", postW + 2);
+          drawIsoLine(P(gx, gy1, gh), P(gx, gy2, gh), "#1a221c", postW + 2);
+
+          drawIsoLine(P(gx, gy1, 0), P(gx, gy1, gh), "#ffffff", postW);
+          drawIsoLine(P(gx, gy2, 0), P(gx, gy2, gh), "#ffffff", postW);
+          drawIsoLine(P(gx, gy1, gh), P(gx, gy2, gh), "#ffffff", postW);
+        }
+
+        // Detailed 2D Pixel-Art Player Sprite Renderer
+        function drawPlayer(p, camX, camY, zoom, t) {
+          const [sx, sy] = isoProject(p.wx, p.wy, p.wz || 0, camX, camY, zoom);
+          const x = Math.round(sx);
+          const y = Math.round(sy);
+          const s = Math.max(1, Math.round(zoom * 1.15));
+
+          // Ground shadow
+          const [shx, shy] = isoProject(p.wx, p.wy, 0, camX, camY, zoom);
+          ctx.fillStyle = "rgba(20, 42, 16, 0.42)";
+          ctx.fillRect(Math.round(shx) - 5 * s, Math.round(shy) - 1 * s, 10 * s, 3 * s);
+
+          const dir = p.facing >= 0 ? 1 : -1;
+          const phase = p.speed > 0.2 ? Math.floor(t * (7 + p.speed * 0.55) + (p.seed || 0)) % 4 : 0;
+
+          // Special diving goalkeeper pose
+          if (p.pose === "dive") {
+            const ox = x - 8 * s;
+            const oy = y - 5 * s;
+            // Outline
+            ctx.fillStyle = "#111111";
+            ctx.fillRect(ox - s, oy - s, 18 * s, 7 * s);
+            // Legs & boots
+            ctx.fillStyle = p.socks;
+            ctx.fillRect(ox, oy + s, 4 * s, 3 * s);
+            // Shorts
+            ctx.fillStyle = p.shorts;
+            ctx.fillRect(ox + 4 * s, oy + s, 3 * s, 4 * s);
+            // Torso
+            ctx.fillStyle = p.jersey;
+            ctx.fillRect(ox + 7 * s, oy, 6 * s, 5 * s);
+            // Head
+            ctx.fillStyle = p.skin;
+            ctx.fillRect(ox + 13 * s, oy, 3 * s, 3 * s);
+            ctx.fillStyle = p.hair;
+            ctx.fillRect(ox + 13 * s, oy, 3 * s, s);
+            // Extended gloves
+            ctx.fillStyle = "#f4f6f8";
+            ctx.fillRect(ox + 15 * s, oy + 2 * s, 3 * s, 2 * s);
+            return;
+          }
+
+          // Vertical bounce during sprint / celebration
+          const bounce = p.pose === "celebrate" ? -Math.abs(Math.round(Math.sin(t * 14) * 3)) : phase === 1 || phase === 3 ? -1 : 0;
+          const lean = p.pose === "barge" ? dir * 2 : p.pose === "dragback" ? -dir * 2 : 0;
+
+          const px = (rx, ry, rw, rh, col) => {
+            ctx.fillStyle = col;
+            const drawX = dir === 1 ? x + (rx + lean) * s : x - (rx + rw - lean) * s;
+            ctx.fillRect(drawX, y + (ry + bounce) * s, rw * s, rh * s);
+          };
+
+          // Leg strides for 4-frame run cycle
+          let lLegX = -3, lLegY = -5, rLegX = 1, rLegY = -5;
+          if (p.pose === "kick") {
+            lLegX = -3; lLegY = -5;
+            rLegX = 3; rLegY = -6;
+          } else if (p.pose === "dragback") {
+            lLegX = -4; lLegY = -5;
+            rLegX = 2; rLegY = -4;
+          } else if (p.speed > 0.2) {
+            if (phase === 0) { lLegX = -4; lLegY = -5; rLegX = 2; rLegY = -6; }
+            if (phase === 1) { lLegX = -2; lLegY = -5; rLegX = 0; rLegY = -5; }
+            if (phase === 2) { lLegX = 2; lLegY = -5; rLegX = -4; rLegY = -6; }
+            if (phase === 3) { lLegX = 0; lLegY = -5; rLegX = -2; rLegY = -5; }
+          }
+
+          // Black 1px pixel silhouette backing
+          px(-5, -19, 10, 15, "#111111");
+          px(lLegX - 1, lLegY - 1, 4, 6, "#111111");
+          px(rLegX - 1, rLegY - 1, 4, 6, "#111111");
+
+          // Legs (skin + socks + cleats)
+          px(lLegX, lLegY, 2, 2, p.skin);
+          px(lLegX, lLegY + 2, 2, 2, p.socks);
+          px(lLegX, lLegY + 4, 3, 1, "#181818");
+
+          px(rLegX, rLegY, 2, 2, p.skin);
+          px(rLegX, rLegY + 2, 2, 2, p.socks);
+          px(rLegX, rLegY + 4, 3, 1, "#181818");
+
+          // Shorts
+          px(-3, -9, 6, 4, p.shorts);
+          if (p.stripe) {
+            px(-3, -9, 1, 4, p.stripe);
+          }
+
+          // Torso / Jersey
+          px(-4, -15, 8, 6, p.jersey);
+          if (p.sleeves) {
+            px(-5, -14, 2, 3, p.sleeves);
+            px(3, -14, 2, 3, p.sleeves);
+          }
+          if (p.trim) {
+            px(-4, -15, 8, 1, p.trim);
+          }
+
+          // Arms
+          if (p.pose === "celebrate") {
+            px(-6, -18, 2, 5, p.skin);
+            px(4, -18, 2, 5, p.skin);
+          } else if (p.pose === "barge") {
+            px(-6, -13, 2, 3, p.skin);
+            px(4, -14, 3, 2, p.skin);
+          } else {
+            const armSwing = phase === 0 ? 1 : phase === 2 ? -1 : 0;
+            px(-5, -12 + armSwing, 2, 3, p.skin);
+            px(3, -12 - armSwing, 2, 3, p.skin);
+          }
+
+          // Head & Hair
+          px(-3, -20, 6, 5, "#111111");
+          px(-2, -19, 4, 4, p.skin);
+          px(-2, -20, 4, 2, p.hair);
+          // Eye pixel
+          px(1, -18, 1, 1, "#111111");
+        }
+
+        // Draw soccer ball with shadow & pixel trail
+        function drawBall(wx, wy, wz, trail, camX, camY, zoom) {
+          // Motion trail dots
+          for (let i = 0; i < trail.length; i++) {
+            const tr = trail[i];
+            const [tx, ty] = isoProject(tr[0], tr[1], tr[2], camX, camY, zoom);
+            ctx.fillStyle = `rgba(255, 255, 255, ${(i + 1) / (trail.length + 2) * 0.65})`;
+            const sz = i === trail.length - 1 ? 2 : 1;
+            ctx.fillRect(Math.round(tx), Math.round(ty), sz, sz);
+          }
+
+          // Ground shadow
+          const [shx, shy] = isoProject(wx, wy, 0, camX, camY, zoom);
+          ctx.fillStyle = "rgba(18, 36, 14, 0.45)";
+          ctx.fillRect(Math.round(shx) - 2, Math.round(shy) - 1, 5, 2);
+
+          // Ball sprite (5x5 chunky pixel soccer ball)
+          const [bx, by] = isoProject(wx, wy, wz, camX, camY, zoom);
+          const x = Math.round(bx);
+          const y = Math.round(by);
+          ctx.fillStyle = "#111111";
+          ctx.fillRect(x - 3, y - 3, 6, 6);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(x - 2, y - 2, 4, 4);
+          ctx.fillStyle = "#222222";
+          ctx.fillRect(x - 1, y - 1, 2, 1);
+          ctx.fillRect(x + 1, y, 1, 1);
+        }
+
+        // Draw dust / impact sparks
+        function drawDust(wx, wy, age, camX, camY, zoom, color) {
+          if (age < 0 || age > 0.5) return;
+          const [sx, sy] = isoProject(wx, wy, age * 1.4, camX, camY, zoom);
+          const alpha = 1 - age / 0.5;
+          ctx.fillStyle = color || `rgba(240, 248, 225, ${alpha.toFixed(2)})`;
+          const r = Math.max(1, Math.round((1 - age) * 4));
+          ctx.fillRect(Math.round(sx - r), Math.round(sy - r), r * 2, r * 2);
+        }
+
+        // Draw Top-Right "PIXEL FOOTBALL" badge
+        function drawLogoBadge() {
+          ctx.fillStyle = "rgba(15, 22, 18, 0.72)";
+          ctx.fillRect(W - 86, 16, 76, 22);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(W - 86, 16, 76, 22);
+          drawPixelText("PIXEL", W - 48, 23, 1, { topColor: "#ffffff", outline: "#111111" });
+          drawPixelText("FOOTBALL", W - 48, 32, 1, { topColor: "#ffdf45", bottomColor: "#f59e0b", outline: "#111111" });
+        }
+
+        // Draw STAMINA dual bars (matching reference video)
+        function drawStaminaHUD(staminaDef, staminaAtk, alpha) {
+          if (alpha <= 0.01) return;
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          const bx = 26;
+          const by = 48;
+          const bw = 186;
+          const bh = 40;
+
+          // Dark panel
+          ctx.fillStyle = "rgba(18, 22, 26, 0.88)";
+          ctx.fillRect(bx, by, bw, bh);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(bx, by, bw, bh);
+
+          drawPixelText("STAMINA", bx + 6, by + 6, 1, { align: "left", topColor: "#e6eef2", outline: "#111111" });
+
+          const drawBar = (yOff, pct, jerseyCol, fillCol, lowCol) => {
+            // Mini jersey icon
+            ctx.fillStyle = "#111111";
+            ctx.fillRect(bx + 6, by + yOff, 12, 10);
+            ctx.fillStyle = jerseyCol;
+            ctx.fillRect(bx + 7, by + yOff + 1, 10, 8);
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(bx + 10, by + yOff + 1, 4, 2);
+
+            // Segmented bar (6 segments)
+            const segX = bx + 22;
+            const segW = 24;
+            const totalW = 6 * (segW + 2) - 2;
+            const filledW = Math.round(totalW * clamp(pct, 0, 1));
+            for (let i = 0; i < 6; i++) {
+              const sx = segX + i * (segW + 2);
+              ctx.fillStyle = "#2b323a";
+              ctx.fillRect(sx, by + yOff + 1, segW, 8);
+              const segStart = i * (segW + 2);
+              const wFill = clamp(filledW - segStart, 0, segW);
+              if (wFill > 0) {
+                ctx.fillStyle = pct < 0.32 ? lowCol : fillCol;
+                ctx.fillRect(sx, by + yOff + 1, wFill, 8);
+                // Top pixel highlight
+                ctx.fillStyle = "rgba(255,255,255,0.3)";
+                ctx.fillRect(sx, by + yOff + 1, wFill, 2);
+              }
+              ctx.strokeStyle = "#111111";
+              ctx.lineWidth = 1;
+              ctx.strokeRect(sx, by + yOff + 1, segW, 8);
+            }
+          };
+
+          drawBar(13, staminaDef, "#1d2b30", "#45c4b0", "#f59e0b");
+          drawBar(26, staminaAtk, "#d62828", "#ef4444", "#f97316");
+          ctx.restore();
+        }
+
+        // Draw floating pixel Speedometer ("33 KM/H")
+        function drawSpeedometer(kmh, x, y, alpha) {
+          if (alpha <= 0.01) return;
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          const sx = Math.round(x);
+          const sy = Math.round(y);
+          drawPixelText(String(Math.round(kmh)), sx, sy, 3, {
+            topColor: "#fff8c2",
+            bottomColor: "#facc15",
+            outline: "#111111",
+            shadow: "#000000",
+            italic: true,
+          });
+          // Colored gauge bar underneath
+          const gw = 38;
+          const gx = sx - Math.round(gw / 2);
+          const gy = sy + 14;
+          ctx.fillStyle = "#111111";
+          ctx.fillRect(gx - 1, gy - 1, gw + 2, 6);
+          const cells = 6;
+          const active = Math.round(clamp((kmh - 10) / 26, 0, 1) * cells);
+          const cols = ["#22c55e", "#84cc16", "#eab308", "#f97316", "#ef4444", "#dc2626"];
+          for (let i = 0; i < cells; i++) {
+            ctx.fillStyle = i < active ? cols[i] : "#2b2b2b";
+            ctx.fillRect(gx + i * 6 + 1, gy, 5, 4);
+          }
+          drawPixelText("KM/H", sx, gy + 10, 1, { topColor: "#ffffff", outline: "#111111" });
+          ctx.restore();
+        }
+
+        // Draw big arcade callout ("SHOULDER!", "DRAG BACK!", "GOAL!")
+        function drawArcadeCallout(text, tLocal, duration, cy, baseScale) {
+          if (tLocal < 0 || tLocal > duration) return;
+          const enter = smoothstep(0, 0.22, tLocal);
+          const exit = 1 - smoothstep(duration - 0.2, duration, tLocal);
+          const pop = easeOutBack(enter);
+          const sc = Math.max(1, Math.round(baseScale * clamp(pop, 0.4, 1.15)));
+          ctx.save();
+          ctx.globalAlpha = clamp(exit, 0, 1);
+          drawPixelText(text, W * 0.5, cy, sc, {
+            topColor: "#ffffff",
+            bottomColor: "#facc15",
+            outline: "#111111",
+            shadow: "#0a0a0a",
+            italic: true,
+          });
+          ctx.restore();
+        }
+
+        // Compute world state at time t in [0..10]
+        function getMatchState(t) {
+          // Striker (#15 red/white) path
+          let atkX, atkY, atkPose = "run", atkFacing = 1, atkSpeed = 6;
+          // Defender (#10 black) path
+          let defX, defY, defPose = "run", defFacing = 1, defSpeed = 6;
+          // Ball path
+          let ballX, ballY, ballZ = 0;
+
+          if (t < 2.2) {
+            // Through ball & sprint
+            const p = t / 2.2;
+            atkX = lerp(12, 27, p);
+            atkY = lerp(-8, -3, p);
+            defX = lerp(16, 28, p);
+            defY = lerp(-2, -1.2, p);
+            ballX = lerp(15, 29, smoothstep(0, 1, p));
+            ballY = lerp(-5, -2.5, smoothstep(0, 1, p));
+            ballZ = Math.abs(Math.sin(p * Math.PI * 2)) * (1 - p) * 1.1;
+          } else if (t < 4.2) {
+            // Neck-and-neck sprint toward box
+            const p = (t - 2.2) / 2.0;
+            atkX = lerp(27, 40, p);
+            atkY = lerp(-3, -1.6, p);
+            defX = lerp(28, 40.2, p);
+            defY = lerp(-1.2, -0.3, p);
+            ballX = lerp(29, 41.2, p);
+            ballY = lerp(-2.5, -1.4, p);
+            ballZ = Math.abs(Math.sin(p * Math.PI * 3)) * 0.2;
+            atkSpeed = 10;
+            defSpeed = 10;
+          } else if (t < 5.6) {
+            // SHOULDER! clash
+            const p = (t - 4.2) / 1.4;
+            const bump = Math.sin(clamp(p * 2.5, 0, Math.PI)) * 0.8;
+            atkX = lerp(40, 46.5, p);
+            atkY = lerp(-1.6, -1.9, p) - bump * 0.5;
+            defX = lerp(40.2, 46.8, p);
+            defY = lerp(-0.3, 0.7, p) + bump * 1.1;
+            atkPose = p < 0.6 ? "barge" : "run";
+            defPose = p < 0.6 ? "barge" : "run";
+            ballX = atkX + 1.2;
+            ballY = atkY + 0.3;
+            atkSpeed = 9;
+            defSpeed = 8;
+          } else if (t < 7.0) {
+            // DRAG BACK! sharp cut inside
+            const p = (t - 5.6) / 1.4;
+            const cut = smoothstep(0.15, 0.7, p);
+            atkX = lerp(46.5, 45.2, Math.sin(p * Math.PI)) + p * 1.4;
+            atkY = lerp(-1.9, 1.8, cut);
+            atkPose = p < 0.55 ? "dragback" : "run";
+            atkFacing = p < 0.45 ? -1 : 1;
+            // Defender overshoots past!
+            defX = lerp(46.8, 51.8, smoothstep(0, 0.9, p));
+            defY = lerp(0.7, -3.2, smoothstep(0, 0.9, p));
+            defSpeed = (1 - p) * 7;
+            ballX = atkX + (p < 0.45 ? -0.9 : 1.1);
+            ballY = atkY + 0.2;
+            atkSpeed = 6;
+          } else {
+            // Shot & GOAL!
+            const p = clamp((t - 7.0) / 1.2, 0, 1);
+            const post = Math.max(0, t - 8.0);
+            atkX = lerp(47.9, 49.2, smoothstep(0, 0.3, p)) - post * 2.2;
+            atkY = lerp(1.8, 2.2, smoothstep(0, 0.3, p)) + post * 1.8;
+            atkPose = p < 0.28 ? "kick" : t > 7.75 ? "celebrate" : "run";
+            atkFacing = t > 8.0 ? -1 : 1;
+            atkSpeed = t > 8.0 ? 7 : 3;
+
+            defX = 51.8 - post * 0.4;
+            defY = -3.2 + post * 0.3;
+            defSpeed = 0;
+
+            // Ball rockets into the corner of the net
+            const shotP = clamp((t - 7.1) / 0.65, 0, 1);
+            if (shotP <= 1 && t < 7.75) {
+              ballX = lerp(48.8, 57.6, shotP);
+              ballY = lerp(2.0, -2.2, shotP);
+              ballZ = Math.sin(shotP * Math.PI) * 1.2;
+            } else {
+              // Bounces inside net
+              const settle = clamp((t - 7.75) / 0.5, 0, 1);
+              ballX = lerp(57.6, 56.9, settle);
+              ballY = lerp(-2.2, -1.9, settle);
+              ballZ = Math.abs(Math.sin(settle * Math.PI * 2)) * (1 - settle) * 0.4;
+            }
+          }
+
+          // Goalkeeper
+          let gkX = 54.5;
+          let gkY = lerp(-0.6, -2.4, smoothstep(7.05, 7.65, t));
+          let gkPose = t >= 7.15 && t < 8.5 ? "dive" : "run";
+
+          // Background teammates/opponents for pitch life
+          const extras = [
+            {
+              wx: lerp(9, 26, clamp(t / 8, 0, 1)),
+              wy: 5.5,
+              jersey: "#1d2b30", shorts: "#141e22", socks: "#1d2b30",
+              skin: "#9c6239", hair: "#151515", facing: 1, speed: t < 7.8 ? 4 : 0, seed: 1.3,
+            },
+            {
+              wx: lerp(18, 37, clamp(t / 8.5, 0, 1)),
+              wy: -10.5,
+              jersey: "#d62828", sleeves: "#ffffff", shorts: "#ffffff", socks: "#d62828",
+              skin: "#d99b6c", hair: "#2b1d12", facing: 1, speed: t < 7.8 ? 5 : 2, pose: t > 7.9 ? "celebrate" : "run", seed: 2.7,
+            },
+            {
+              wx: lerp(32, 43, clamp(t / 8, 0, 1)),
+              wy: 9.2,
+              jersey: "#1d2b30", shorts: "#141e22", socks: "#1d2b30",
+              skin: "#c68642", hair: "#1a1a1a", facing: 1, speed: t < 7.8 ? 4 : 0, seed: 4.1,
+            },
+          ];
+
+          const striker = {
+            wx: atkX, wy: atkY,
+            jersey: "#d62828", sleeves: "#ffffff", trim: "#ffffff", shorts: "#ffffff", socks: "#d62828",
+            skin: "#8d5524", hair: "#181210", facing: atkFacing, speed: atkSpeed, pose: atkPose, seed: 0,
+          };
+          const defender = {
+            wx: defX, wy: defY,
+            jersey: "#1a282c", trim: "#45c4b0", shorts: "#111a1d", socks: "#1a282c",
+            skin: "#d69e72", hair: "#241811", facing: defFacing, speed: defSpeed, pose: defPose, seed: 0.7,
+          };
+          const goalkeeper = {
+            wx: gkX, wy: gkY,
+            jersey: "#d8dde3", shorts: "#2b3036", socks: "#d8dde3",
+            skin: "#e0ac82", hair: "#2b1d12", facing: -1, speed: 0, pose: gkPose, seed: 3.1,
+          };
+
+          return { striker, defender, goalkeeper, extras, ball: [ballX, ballY, ballZ] };
+        }
+
+        // Main deterministic frame renderer
+        function renderFrame(t) {
+          // Replay spotlight window (8.5s -> 10.0s replays the 5.75s..6.55s Drag Back in slow-mo!)
+          const inSpotlight = t >= 8.5;
+          const simT = inSpotlight ? lerp(5.75, 6.55, (t - 8.5) / 1.5) : t;
+          const st = getMatchState(simT);
+
+          // Camera tracking & zoom
+          let camX = lerp(st.striker.wx, st.ball[0], 0.45);
+          let camY = lerp(st.striker.wy, st.ball[1], 0.45);
+          let zoom = 1.25;
+
+          if (simT >= 4.0 && simT < 7.0) {
+            zoom = lerp(1.25, 1.55, smoothstep(4.0, 5.2, simT));
+          } else if (simT >= 7.0) {
+            camX = lerp(camX, 53.2, smoothstep(7.0, 7.8, simT));
+            camY = lerp(camY, -0.5, smoothstep(7.0, 7.8, simT));
+            zoom = lerp(1.55, 1.28, smoothstep(7.0, 7.8, simT));
+          }
+          if (inSpotlight) {
+            camX = st.striker.wx;
+            camY = st.striker.wy;
+            zoom = 1.75;
+          }
+
+          // Impact micro camera shake on SHOULDER! & GOAL!
+          let shakeX = 0, shakeY = 0;
+          if (!inSpotlight && t >= 4.35 && t < 4.7) {
+            const amp = (1 - (t - 4.35) / 0.35) * 0.45;
+            shakeX = Math.sin(t * 75) * amp;
+            shakeY = Math.cos(t * 62) * amp;
+          }
+          if (!inSpotlight && t >= 7.72 && t < 8.05) {
+            const amp = (1 - (t - 7.72) / 0.33) * 0.5;
+            shakeX = Math.sin(t * 82) * amp;
+            shakeY = Math.cos(t * 68) * amp;
+          }
+          camX += shakeX;
+          camY += shakeY;
+
+          // 1. Pitch & Stands
+          drawPitch(camX, camY, zoom);
+          drawStands(camX, camY, zoom, simT, simT >= 7.75);
+
+          // 2. Dust & impact bursts
+          drawDust(40.5, -0.8, simT - 4.35, camX, camY, zoom, "rgba(255,245,160,0.85)");
+          drawDust(46.5, -1.6, simT - 5.75, camX, camY, zoom);
+          drawDust(48.2, -1.8, simT - 6.0, camX, camY, zoom);
+
+          // 3. Ball trail (deterministic lookback)
+          const trail = [];
+          for (let i = 4; i >= 1; i--) {
+            const bt = Math.max(0, simT - i * 0.045);
+            trail.push(getMatchState(bt).ball);
+          }
+
+          // 4. Depth-sort players, ball, and goal by isometric depth (wx + wy)
+          const entities = [
+            ...st.extras.map((p) => ({ depth: p.wx + p.wy, draw: () => drawPlayer(p, camX, camY, zoom, simT) })),
+            { depth: st.striker.wx + st.striker.wy, draw: () => drawPlayer(st.striker, camX, camY, zoom, simT) },
+            { depth: st.defender.wx + st.defender.wy, draw: () => drawPlayer(st.defender, camX, camY, zoom, simT) },
+            { depth: st.goalkeeper.wx + st.goalkeeper.wy, draw: () => drawPlayer(st.goalkeeper, camX, camY, zoom, simT) },
+            { depth: st.ball[0] + st.ball[1] + 0.1, draw: () => drawBall(st.ball[0], st.ball[1], st.ball[2], trail, camX, camY, zoom) },
+            { depth: 56 + 2.5, draw: () => drawGoal(camX, camY, zoom, Math.max(0, simT - 7.7)) },
+          ];
+          entities.sort((a, b) => a.depth - b.depth);
+          for (let i = 0; i < entities.length; i++) entities[i].draw();
+
+          // 5. Spotlight circular cutout zoom (8.5s - 10.0s, matching 00:22 of reference)
+          if (inSpotlight) {
+            const spP = smoothstep(8.5, 8.85, t);
+            const [cx, cy] = isoProject(st.striker.wx, st.striker.wy, 0.9, camX, camY, zoom);
+            const radius = Math.round(lerp(130, 68, spP));
+            // Pixelated circular ring highlight
+            ctx.save();
+            ctx.fillStyle = "rgba(8, 14, 10, 0.42)";
+            ctx.beginPath();
+            ctx.rect(0, 0, W, H);
+            ctx.arc(Math.round(cx), Math.round(cy), radius, 0, Math.PI * 2, true);
+            ctx.fill();
+
+            ctx.strokeStyle = "#111111";
+            ctx.lineWidth = 5;
+            ctx.beginPath();
+            ctx.arc(Math.round(cx), Math.round(cy), radius, 0, Math.PI * 2);
+            ctx.stroke();
+
+            ctx.strokeStyle = "#ffffff";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.arc(Math.round(cx), Math.round(cy), radius, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // 6. Arcade HUD Overlays (only outside spotlight)
+          if (!inSpotlight) {
+            // STAMINA bars from 2.2s to 7.1s
+            const stamAlpha = smoothstep(2.2, 2.5, t) * (1 - smoothstep(6.8, 7.1, t));
+            const stamDef = lerp(0.92, 0.24, clamp((t - 2.2) / 4.6, 0, 1));
+            const stamAtk = lerp(0.96, 0.56, clamp((t - 2.2) / 4.6, 0, 1));
+            drawStaminaHUD(stamDef, stamAtk, stamAlpha);
+
+            // Speedometer from 2.6s to 6.8s
+            const spdAlpha = smoothstep(2.6, 2.9, t) * (1 - smoothstep(6.5, 6.8, t));
+            const kmh = t < 5.6 ? lerp(29, 33, smoothstep(2.6, 4.1, t)) : lerp(33, 26, smoothstep(5.6, 6.1, t));
+            const [px, py] = isoProject(st.striker.wx, st.striker.wy, 3.8, camX, camY, zoom);
+            drawSpeedometer(kmh, clamp(px - 22, 48, W - 48), clamp(py - 20, 118, H - 90), spdAlpha);
+
+            // Arcade Popups
+            drawArcadeCallout("SHOULDER!", t - 4.35, 1.15, 148, 3);
+            drawArcadeCallout("DRAG BACK!", t - 5.75, 1.15, 148, 3);
+            drawArcadeCallout("GOAL!", t - 7.72, 1.1, 142, 6);
+          } else {
+            drawArcadeCallout("REPLAY!", t - 8.65, 1.25, 86, 4);
+          }
+
+          drawLogoBadge();
+        }
+
+        // Initial render at t=0
+        renderFrame(0);
+
+        // Register single deterministic GSAP timeline with HyperFrames
+        const state = { t: 0 };
+        const tl = gsap.timeline({ paused: true });
+        tl.to(
+          state,
+          {
+            t: 10,
+            duration: 10,
+            ease: "none",
+            onUpdate: function () {
+              renderFrame(state.t);
+            },
+          },
+          0
+        );
+        window.__timelines["main"] = tl;
+      })();
+    </script>
+  </body>
+</html>

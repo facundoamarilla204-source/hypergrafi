@@ -2,6 +2,8 @@ node_modules/
 **/node_modules/
 .remotion/
 **/.remotion/
+.hyperframes/
+**/.hyperframes/
 dist/
 build/
 .DS_Store

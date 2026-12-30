@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Arcade Football — Subtle Real Clip Edit</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #0d140c;
+        overflow: hidden;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0d140c;
+      }
+      .clip,
+      .stage-layer {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .pan-wrap {
+        position: absolute;
+        top: -30px;
+        left: 0;
+        width: 4018px;
+        height: 2260px;
+        transform-origin: 0 0;
+      }
+      .pan-wrap video {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        image-rendering: pixelated;
+      }
+      /* Very subtle CRT arcade scanlines + vignette */
+      #crt-overlay {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background:
+          repeating-linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.08) 0px,
+            rgba(0, 0, 0, 0.08) 2px,
+            transparent 2px,
+            transparent 6px
+          ),
+          radial-gradient(
+            ellipse at center,
+            transparent 58%,
+            rgba(0, 0, 0, 0.36) 100%
+          );
+      }
+      #hud-canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        pointer-events: none;
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-width="1080"
+      data-height="1920"
+      data-duration="12"
+    >
+      <!-- Main Play (0.0s - 9.8s) -->
+      <div id="main-stage" class="stage-layer">
+        <div id="main-pan" class="pan-wrap" data-layout-allow-overflow>
+          <video id="vid-main" src="./media/clip-arcade.mp4" data-start="0" data-duration="9.8" data-has-audio="true" data-volume="0.85" data-track-index="0" playsinline></video>
+        </div>
+      </div>
+
+      <!-- Slow-Mo Spotlight Replay (9.8s - 12.0s) -->
+      <div id="replay-stage" class="stage-layer">
+        <div id="replay-pan" class="pan-wrap" data-layout-allow-overflow>
+          <video id="vid-replay" src="./media/clip-replay.mp4" data-start="9.8" data-duration="2.2" data-track-index="0" muted playsinline></video>
+        </div>
+      </div>
+
+      <!-- Subtle Arcade Scanlines + Vignette -->
+      <div id="crt-overlay" class="clip" data-start="0" data-duration="12" data-track-index="1"></div>
+
+      <!-- Crisp 270x480 Pixel-Art Arcade HUD -->
+      <canvas id="hud-canvas" class="clip" width="270" height="480" data-start="0" data-duration="12" data-track-index="2" data-layout-allow-overflow></canvas>
+
+      <!-- Retro Arcade SFX Layer -->
+      <audio id="arcade-sfx" src="./media/arcade-sfx.wav" data-start="0" data-duration="12" data-volume="0.58"></audio>
+    </div>
+
+    <script>
+      (function () {
+        const W = 270;
+        const H = 480;
+        const canvas = document.getElementById("hud-canvas");
+        const ctx = canvas.getContext("2d");
+        ctx.imageSmoothingEnabled = false;
+
+        const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+        const lerp = (a, b, t) => a + (b - a) * t;
+        const smoothstep = (a, b, x) => {
+          const t = clamp((x - a) / (b - a), 0, 1);
+          return t * t * (3 - 2 * t);
+        };
+        const easeOutBack = (t) => {
+          const c1 = 1.70158;
+          const c3 = c1 + 1;
+          return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+        };
+
+        // 5x7 crisp pixel bitmap font
+        const FONT = {
+          A: ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
+          B: ["11110", "10001", "10001", "11110", "10001", "10001", "11110"],
+          C: ["01111", "10000", "10000", "10000", "10000", "10000", "01111"],
+          D: ["11110", "10001", "10001", "10001", "10001", "10001", "11110"],
+          E: ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
+          F: ["11111", "10000", "10000", "11110", "10000", "10000", "10000"],
+          G: ["01111", "10000", "10000", "10111", "10001", "10001", "01110"],
+          H: ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
+          I: ["11111", "00100", "00100", "00100", "00100", "00100", "11111"],
+          K: ["10001", "10010", "10100", "11000", "10100", "10010", "10001"],
+          L: ["10000", "10000", "10000", "10000", "10000", "10000", "11111"],
+          M: ["10001", "11011", "10101", "10101", "10001", "10001", "10001"],
+          N: ["10001", "11001", "10101", "10011", "10001", "10001", "10001"],
+          O: ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
+          P: ["11110", "10001", "10001", "11110", "10000", "10000", "10000"],
+          R: ["11110", "10001", "10001", "11110", "10100", "10010", "10001"],
+          S: ["01111", "10000", "10000", "01110", "00001", "00001", "11110"],
+          T: ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
+          U: ["10001", "10001", "10001", "10001", "10001", "10001", "01110"],
+          V: ["10001", "10001", "10001", "10001", "10001", "01010", "00100"],
+          W: ["10001", "10001", "10001", "10101", "10101", "11011", "10001"],
+          X: ["10001", "01010", "00100", "00100", "00100", "01010", "10001"],
+          Y: ["10001", "10001", "01010", "00100", "00100", "00100", "00100"],
+          "!": ["00100", "00100", "00100", "00100", "00100", "00000", "00100"],
+          "/": ["00001", "00010", "00010", "00100", "01000", "01000", "10000"],
+          " ": ["00000", "00000", "00000", "00000", "00000", "00000", "00000"],
+          "0": ["01110", "10011", "10101", "10101", "11001", "10001", "01110"],
+          "1": ["00100", "01100", "00100", "00100", "00100", "00100", "01110"],
+          "2": ["01110", "10001", "00001", "00110", "01000", "10000", "11111"],
+          "3": ["11110", "00001", "00001", "01110", "00001", "00001", "11110"],
+          "4": ["00010", "00110", "01010", "10010", "11111", "00010", "00010"],
+          "5": ["11111", "10000", "11110", "00001", "00001", "10001", "01110"],
+          "6": ["01110", "10000", "11110", "10001", "10001", "10001", "01110"],
+          "7": ["11111", "00001", "00010", "00100", "01000", "01000", "01000"],
+          "8": ["01110", "10001", "10001", "01110", "10001", "10001", "01110"],
+          "9": ["01110", "10001", "10001", "01111", "00001", "00010", "01100"],
+        };
+
+        function drawPixelText(text, cx, cy, scale, opts) {
+          const {
+            topColor = "#ffffff",
+            bottomColor = topColor,
+            outline = "#111111",
+            shadow = null,
+            align = "center",
+            italic = false,
+          } = opts || {};
+          const chars = text.toUpperCase().split("");
+          const charW = 6 * scale;
+          const totalW = chars.length * charW - scale;
+          const totalH = 7 * scale;
+          const startX = align === "center" ? Math.round(cx - totalW / 2) : Math.round(cx);
+          const startY = Math.round(cy - totalH / 2);
+
+          const drawPass = (ox, oy, color, isGrad) => {
+            chars.forEach((ch, ci) => {
+              const glyph = FONT[ch] || FONT[" "];
+              for (let r = 0; r < 7; r++) {
+                const skew = italic ? Math.round((6 - r) * 0.28 * scale) : 0;
+                ctx.fillStyle = isGrad ? (r < 3 ? topColor : bottomColor) : color;
+                for (let c = 0; c < 5; c++) {
+                  if (glyph[r][c] === "1") {
+                    ctx.fillRect(
+                      startX + ci * charW + c * scale + skew + ox,
+                      startY + r * scale + oy,
+                      scale,
+                      scale
+                    );
+                  }
+                }
+              }
+            });
+          };
+
+          if (shadow) {
+            drawPass(Math.max(1, Math.round(scale * 0.6)), Math.max(2, Math.round(scale * 0.8)), shadow, false);
+          }
+          if (outline) {
+            const o = Math.max(1, Math.round(scale * 0.35));
+            for (let dx = -o; dx <= o; dx++) {
+              for (let dy = -o; dy <= o; dy++) {
+                if (dx !== 0 || dy !== 0) drawPass(dx, dy, outline, false);
+              }
+            }
+          }
+          drawPass(0, 0, topColor, true);
+        }
+
+        function drawBadge() {
+          ctx.fillStyle = "rgba(12, 16, 20, 0.78)";
+          ctx.fillRect(W - 86, 16, 76, 22);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(W - 86, 16, 76, 22);
+          drawPixelText("ARCADE", W - 48, 23, 1, { topColor: "#ffffff", outline: "#111111" });
+          drawPixelText("FOOTBALL", W - 48, 32, 1, { topColor: "#ffdf45", bottomColor: "#f59e0b", outline: "#111111" });
+        }
+
+        function drawStaminaHUD(staminaDef, staminaAtk, alpha) {
+          if (alpha <= 0.01) return;
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          const bx = 18;
+          const by = 48;
+          const bw = 186;
+          const bh = 40;
+
+          ctx.fillStyle = "rgba(14, 18, 24, 0.86)";
+          ctx.fillRect(bx, by, bw, bh);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(bx, by, bw, bh);
+
+          drawPixelText("STAMINA", bx + 6, by + 6, 1, { align: "left", topColor: "#e6eef2", outline: "#111111" });
+
+          const drawBar = (yOff, pct, jerseyCol, stripeCol, fillCol) => {
+            ctx.fillStyle = "#111111";
+            ctx.fillRect(bx + 6, by + yOff, 12, 10);
+            ctx.fillStyle = jerseyCol;
+            ctx.fillRect(bx + 7, by + yOff + 1, 10, 8);
+            ctx.fillStyle = stripeCol;
+            ctx.fillRect(bx + 7, by + yOff + 4, 10, 2);
+
+            const segX = bx + 22;
+            const segW = 24;
+            const totalW = 6 * (segW + 2) - 2;
+            const filledW = Math.round(totalW * clamp(pct, 0, 1));
+            for (let i = 0; i < 6; i++) {
+              const sx = segX + i * (segW + 2);
+              ctx.fillStyle = "#262d36";
+              ctx.fillRect(sx, by + yOff + 1, segW, 8);
+              const segStart = i * (segW + 2);
+              const wFill = clamp(filledW - segStart, 0, segW);
+              if (wFill > 0) {
+                ctx.fillStyle = fillCol;
+                ctx.fillRect(sx, by + yOff + 1, wFill, 8);
+                ctx.fillStyle = "rgba(255,255,255,0.28)";
+                ctx.fillRect(sx, by + yOff + 1, wFill, 2);
+              }
+              ctx.strokeStyle = "#111111";
+              ctx.lineWidth = 1;
+              ctx.strokeRect(sx, by + yOff + 1, segW, 8);
+            }
+          };
+
+          // Boca blue/gold vs River white/red
+          drawBar(13, staminaDef, "#133a7c", "#facc15", "#3b82f6");
+          drawBar(26, staminaAtk, "#f4f4f4", "#dc2626", "#ef4444");
+          ctx.restore();
+        }
+
+        function drawPowerMeter(charge, alpha) {
+          if (alpha <= 0.01) return;
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          const bx = 26;
+          const by = 52;
+          const bw = 218;
+          const bh = 30;
+          ctx.fillStyle = "rgba(14, 18, 24, 0.88)";
+          ctx.fillRect(bx, by, bw, bh);
+          ctx.strokeStyle = "#111111";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(bx, by, bw, bh);
+
+          drawPixelText("SHOT POWER", bx + 8, by + 7, 1, { align: "left", topColor: "#fde047", outline: "#111111" });
+          if (charge >= 0.92) {
+            drawPixelText("MAX!", bx + bw - 26, by + 7, 1, { topColor: "#ef4444", outline: "#111111" });
+          }
+
+          const cells = 12;
+          const active = Math.round(clamp(charge, 0, 1) * cells);
+          for (let i = 0; i < cells; i++) {
+            const cx = bx + 8 + i * 17;
+            const col = i < 4 ? "#22c55e" : i < 8 ? "#facc15" : "#ef4444";
+            ctx.fillStyle = i < active ? col : "#262d36";
+            ctx.fillRect(cx, by + 14, 14, 10);
+            if (i < active) {
+              ctx.fillStyle = "rgba(255,255,255,0.32)";
+              ctx.fillRect(cx, by + 14, 14, 2);
+            }
+            ctx.strokeStyle = "#111111";
+            ctx.lineWidth = 1;
+            ctx.strokeRect(cx, by + 14, 14, 10);
+          }
+          ctx.restore();
+        }
+
+        function drawSpeedometer(kmh, x, y, alpha, isShot) {
+          if (alpha <= 0.01) return;
+          ctx.save();
+          ctx.globalAlpha = alpha;
+          const sx = Math.round(x);
+          const sy = Math.round(y);
+          drawPixelText(String(Math.round(kmh)), sx, sy, isShot ? 4 : 3, {
+            topColor: isShot ? "#ffffff" : "#fff8c2",
+            bottomColor: isShot ? "#ef4444" : "#facc15",
+            outline: "#111111",
+            shadow: "#000000",
+            italic: true,
+          });
+          const gw = 44;
+          const gx = sx - Math.round(gw / 2);
+          const gy = sy + (isShot ? 18 : 14);
+          ctx.fillStyle = "#111111";
+          ctx.fillRect(gx - 1, gy - 1, gw + 2, 6);
+          const cells = 7;
+          const norm = isShot ? clamp((kmh - 40) / 70, 0, 1) : clamp((kmh - 10) / 25, 0, 1);
+          const active = Math.round(norm * cells);
+          const cols = ["#22c55e", "#84cc16", "#eab308", "#f97316", "#ef4444", "#dc2626", "#b91c1c"];
+          for (let i = 0; i < cells; i++) {
+            ctx.fillStyle = i < active ? cols[i] : "#2b2b2b";
+            ctx.fillRect(gx + i * 6 + 1, gy, 5, 4);
+          }
+          drawPixelText("KM/H", sx, gy + 10, 1, { topColor: "#ffffff", outline: "#111111" });
+          ctx.restore();
+        }
+
+        function drawCallout(text, tLocal, duration, cy, baseScale, topCol, botCol) {
+          if (tLocal < 0 || tLocal > duration) return;
+          const enter = smoothstep(0, 0.2, tLocal);
+          const exit = 1 - smoothstep(duration - 0.22, duration, tLocal);
+          const pop = easeOutBack(enter);
+          const sc = Math.max(1, Math.round(baseScale * clamp(pop, 0.45, 1.15)));
+          ctx.save();
+          ctx.globalAlpha = clamp(exit, 0, 1);
+          drawPixelText(text, W * 0.5, cy, sc, {
+            topColor: topCol || "#ffffff",
+            bottomColor: botCol || "#facc15",
+            outline: "#111111",
+            shadow: "#000000",
+            italic: true,
+          });
+          ctx.restore();
+        }
+
+        function renderHUD(t) {
+          ctx.clearRect(0, 0, W, H);
+
+          // Spotlight circular ring during Replay (9.8s - 12.0s)
+          if (t >= 9.8) {
+            const p = smoothstep(9.8, 10.15, t);
+            const r = Math.round(lerp(135, 76, p));
+            const cx = Math.round(lerp(148, 128, clamp((t - 9.8) / 2.2, 0, 1)));
+            const cy = 225;
+
+            ctx.save();
+            ctx.fillStyle = "rgba(8, 12, 16, 0.46)";
+            ctx.beginPath();
+            ctx.rect(0, 0, W, H);
+            ctx.arc(cx, cy, r, 0, Math.PI * 2, true);
+            ctx.fill();
+
+            ctx.strokeStyle = "#111111";
+            ctx.lineWidth = 5;
+            ctx.beginPath();
+            ctx.arc(cx, cy, r, 0, Math.PI * 2);
+            ctx.stroke();
+
+            ctx.strokeStyle = "#ffffff";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.arc(cx, cy, r, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+
+            drawCallout("REPLAY!", t - 9.9, 2.0, 96, 4);
+            drawBadge();
+            return;
+          }
+
+          // Subtle white arcade flash on GOAL impact (7.32s)
+          if (t >= 7.32 && t < 7.58) {
+            const flash = (1 - (t - 7.32) / 0.26) * 0.32;
+            ctx.fillStyle = `rgba(255, 250, 210, ${flash.toFixed(2)})`;
+            ctx.fillRect(0, 0, W, H);
+          }
+
+          // 0.8s -> 5.2s: STAMINA bars
+          const stamAlpha = smoothstep(0.8, 1.15, t) * (1 - smoothstep(4.9, 5.25, t));
+          const stamDef = lerp(0.88, 0.36, clamp((t - 0.8) / 4.2, 0, 1));
+          const stamAtk = lerp(0.95, 0.68, clamp((t - 0.8) / 4.2, 0, 1));
+          drawStaminaHUD(stamDef, stamAtk, stamAlpha);
+
+          // 5.25s -> 7.15s: SHOT POWER charging meter
+          const powAlpha = smoothstep(5.25, 5.5, t) * (1 - smoothstep(6.95, 7.2, t));
+          const charge = smoothstep(5.35, 6.55, t);
+          drawPowerMeter(charge, powAlpha);
+
+          // Speedometer: dribble speed (2.4s-4.8s), then SHOT SPEED 104 KM/H (6.6s-7.45s)
+          if (t >= 2.4 && t < 4.9) {
+            const a = smoothstep(2.4, 2.7, t) * (1 - smoothstep(4.6, 4.9, t));
+            const spd = lerp(24, 30, smoothstep(2.4, 4.4, t));
+            drawSpeedometer(spd, 86, 162, a, false);
+          } else if (t >= 6.55 && t < 7.5) {
+            const a = smoothstep(6.55, 6.72, t) * (1 - smoothstep(7.25, 7.5, t));
+            const spd = lerp(78, 104, smoothstep(6.55, 6.95, t));
+            drawSpeedometer(spd, 135, 166, a, true);
+          }
+
+          // Arcade Callouts synced to exact play beats
+          drawCallout("LEFT FOOT!", t - 5.45, 1.0, 146, 3);
+          drawCallout("GOAL!", t - 7.35, 2.25, 138, 6);
+
+          drawBadge();
+        }
+
+        renderHUD(0);
+
+        // Single paused deterministic GSAP timeline
+        const tl = gsap.timeline({ paused: true });
+
+        // Camera pan & subtle punch-in across the 16:9 clip (100% cropping out clideo.com!)
+        tl.fromTo(
+          "#main-pan",
+          { x: -2320, y: 0, scale: 1.0 },
+          { x: -2160, y: 0, scale: 1.0, duration: 5.2, ease: "sine.inOut" },
+          0
+        );
+        // Slight punch-in as Quintero controls & sets up left foot
+        tl.to(
+          "#main-pan",
+          { x: -2130, y: -40, scale: 1.05, duration: 1.35, ease: "power1.out" },
+          5.2
+        );
+        // Fast whip-pan left tracking the missile into the top corner!
+        tl.to(
+          "#main-pan",
+          { x: -320, y: 0, scale: 1.0, duration: 0.80, ease: "power2.inOut" },
+          6.55
+        );
+        // Micro camera shake on crossbar/GOAL impact
+        tl.to("#main-pan", { x: -344, y: -14, duration: 0.06, ease: "none" }, 7.36);
+        tl.to("#main-pan", { x: -302, y: 12, duration: 0.06, ease: "none" }, 7.42);
+        tl.to("#main-pan", { x: -334, y: -8, duration: 0.06, ease: "none" }, 7.48);
+        // Smooth hold & drift on celebration
+        tl.to(
+          "#main-pan",
+          { x: -460, y: 0, scale: 1.0, duration: 2.26, ease: "sine.out" },
+          7.54
+        );
+
+        // Replay slow-mo pan (9.8s -> 12.0s)
+        tl.fromTo(
+          "#replay-pan",
+          { x: -2150, y: -25, scale: 1.06 },
+          { x: -460, y: 0, scale: 1.02, duration: 2.2, ease: "power1.inOut" },
+          9.8
+        );
+
+        // Drive pixel HUD canvas deterministically
+        const hudState = { t: 0 };
+        tl.to(
+          hudState,
+          {
+            t: 12,
+            duration: 12,
+            ease: "none",
+            onUpdate: function () {
+              renderHUD(hudState.t);
+            },
+          },
+          0
+        );
+
+        window.__timelines["main"] = tl;
+      })();
+    </script>
+  </body>
+</html>
