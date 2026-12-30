@@ -15,12 +15,20 @@
     "render:video4": "remotion render src/index.ts video4 renders/video4.mp4",
     "render:video5": "remotion render src/index.ts video5 renders/video5.mp4",
     "render:video6": "remotion render src/index.ts video6 renders/video6.mp4",
+    "render:video7": "remotion render src/index.ts video7 renders/video7.mp4",
+    "render:video8": "remotion render src/index.ts video8 renders/video8.mp4",
+    "render:video9": "remotion render src/index.ts video9 renders/video9.mp4",
+    "render:video10": "remotion render src/index.ts video10 renders/video10.mp4",
     "still:video1-thumb": "remotion still src/index.ts video1 renders/video1-thumb.png --frame=0",
     "still:video2-thumb": "remotion still src/index.ts video2 renders/video2-thumb.png --frame=0",
     "still:video3-thumb": "remotion still src/index.ts video3 renders/video3-thumb.png --frame=0",
     "still:video4-thumb": "remotion still src/index.ts video4 renders/video4-thumb.png --frame=0",
     "still:video5-thumb": "remotion still src/index.ts video5 renders/video5-thumb.png --frame=0",
-    "still:video6-thumb": "remotion still src/index.ts video6 renders/video6-thumb.png --frame=0"
+    "still:video6-thumb": "remotion still src/index.ts video6 renders/video6-thumb.png --frame=0",
+    "still:video7-thumb": "remotion still src/index.ts video7 renders/video7-thumb.png --frame=0",
+    "still:video8-thumb": "remotion still src/index.ts video8 renders/video8-thumb.png --frame=0",
+    "still:video9-thumb": "remotion still src/index.ts video9 renders/video9-thumb.png --frame=0",
+    "still:video10-thumb": "remotion still src/index.ts video10 renders/video10-thumb.png --frame=0"
   },
   "dependencies": {
     "@remotion/cli": "4.0.539",

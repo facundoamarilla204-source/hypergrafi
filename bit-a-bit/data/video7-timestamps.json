@@ -1,0 +1,1015 @@
+{
+  "totalDurationSec": 44.96,
+  "totalFrames": 2698,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 7.28,
+      "startFrame": 0,
+      "endFrame": 437,
+      "text": "¿Te cuesta entender dónde termina el frontend, dónde arranca el backend y qué hace la base de datos? Pensalo como un restaurante.",
+      "words": [
+        {
+          "w": "¿Te",
+          "startSec": 0,
+          "endSec": 0.08,
+          "startFrame": 0,
+          "endFrame": 5
+        },
+        {
+          "w": "cuesta",
+          "startSec": 0.16,
+          "endSec": 0.32,
+          "startFrame": 10,
+          "endFrame": 19
+        },
+        {
+          "w": "entender",
+          "startSec": 0.4,
+          "endSec": 0.8,
+          "startFrame": 24,
+          "endFrame": 48
+        },
+        {
+          "w": "dónde",
+          "startSec": 0.88,
+          "endSec": 1.12,
+          "startFrame": 53,
+          "endFrame": 67
+        },
+        {
+          "w": "termina",
+          "startSec": 1.2,
+          "endSec": 1.48,
+          "startFrame": 72,
+          "endFrame": 89
+        },
+        {
+          "w": "el",
+          "startSec": 1.52,
+          "endSec": 1.6,
+          "startFrame": 91,
+          "endFrame": 96
+        },
+        {
+          "w": "frontend,",
+          "startSec": 1.68,
+          "endSec": 2.4,
+          "startFrame": 101,
+          "endFrame": 144
+        },
+        {
+          "w": "dónde",
+          "startSec": 2.44,
+          "endSec": 2.64,
+          "startFrame": 146,
+          "endFrame": 158
+        },
+        {
+          "w": "arranca",
+          "startSec": 2.72,
+          "endSec": 2.96,
+          "startFrame": 163,
+          "endFrame": 178
+        },
+        {
+          "w": "el",
+          "startSec": 3,
+          "endSec": 3.04,
+          "startFrame": 180,
+          "endFrame": 182
+        },
+        {
+          "w": "backend",
+          "startSec": 3.12,
+          "endSec": 3.6,
+          "startFrame": 187,
+          "endFrame": 216
+        },
+        {
+          "w": "y",
+          "startSec": 3.68,
+          "endSec": 3.76,
+          "startFrame": 221,
+          "endFrame": 226
+        },
+        {
+          "w": "qué",
+          "startSec": 3.92,
+          "endSec": 4.08,
+          "startFrame": 235,
+          "endFrame": 245
+        },
+        {
+          "w": "hace",
+          "startSec": 4.12,
+          "endSec": 4.32,
+          "startFrame": 247,
+          "endFrame": 259
+        },
+        {
+          "w": "la",
+          "startSec": 4.36,
+          "endSec": 4.4,
+          "startFrame": 262,
+          "endFrame": 264
+        },
+        {
+          "w": "base",
+          "startSec": 4.48,
+          "endSec": 4.64,
+          "startFrame": 269,
+          "endFrame": 278
+        },
+        {
+          "w": "de",
+          "startSec": 4.72,
+          "endSec": 4.76,
+          "startFrame": 283,
+          "endFrame": 286
+        },
+        {
+          "w": "datos?",
+          "startSec": 4.8,
+          "endSec": 5.52,
+          "startFrame": 288,
+          "endFrame": 331
+        },
+        {
+          "w": "Pensalo",
+          "startSec": 5.84,
+          "endSec": 6.24,
+          "startFrame": 350,
+          "endFrame": 374
+        },
+        {
+          "w": "como",
+          "startSec": 6.36,
+          "endSec": 6.48,
+          "startFrame": 382,
+          "endFrame": 389
+        },
+        {
+          "w": "un",
+          "startSec": 6.52,
+          "endSec": 6.56,
+          "startFrame": 391,
+          "endFrame": 394
+        },
+        {
+          "w": "restaurante.",
+          "startSec": 6.64,
+          "endSec": 7.28,
+          "startFrame": 398,
+          "endFrame": 437
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 7.68,
+      "endSec": 17.6,
+      "startFrame": 461,
+      "endFrame": 1056,
+      "text": "El salón, las mesas y la carta son el frontend: todo lo que el usuario ve, toca y con lo que interactúa en su pantalla. Se encarga de que la experiencia sea clara y rápida.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 7.68,
+          "endSec": 7.84,
+          "startFrame": 461,
+          "endFrame": 470
+        },
+        {
+          "w": "salón,",
+          "startSec": 7.96,
+          "endSec": 8.48,
+          "startFrame": 478,
+          "endFrame": 509
+        },
+        {
+          "w": "las",
+          "startSec": 8.56,
+          "endSec": 8.64,
+          "startFrame": 514,
+          "endFrame": 518
+        },
+        {
+          "w": "mesas",
+          "startSec": 8.72,
+          "endSec": 9.12,
+          "startFrame": 523,
+          "endFrame": 547
+        },
+        {
+          "w": "y",
+          "startSec": 9.2,
+          "endSec": 9.24,
+          "startFrame": 552,
+          "endFrame": 554
+        },
+        {
+          "w": "la",
+          "startSec": 9.28,
+          "endSec": 9.36,
+          "startFrame": 557,
+          "endFrame": 562
+        },
+        {
+          "w": "carta",
+          "startSec": 9.44,
+          "endSec": 9.76,
+          "startFrame": 566,
+          "endFrame": 586
+        },
+        {
+          "w": "son",
+          "startSec": 9.92,
+          "endSec": 10.08,
+          "startFrame": 595,
+          "endFrame": 605
+        },
+        {
+          "w": "el",
+          "startSec": 10.12,
+          "endSec": 10.16,
+          "startFrame": 607,
+          "endFrame": 610
+        },
+        {
+          "w": "frontend:",
+          "startSec": 10.24,
+          "endSec": 11.12,
+          "startFrame": 614,
+          "endFrame": 667
+        },
+        {
+          "w": "todo",
+          "startSec": 11.24,
+          "endSec": 11.36,
+          "startFrame": 674,
+          "endFrame": 682
+        },
+        {
+          "w": "lo",
+          "startSec": 11.4,
+          "endSec": 11.44,
+          "startFrame": 684,
+          "endFrame": 686
+        },
+        {
+          "w": "que",
+          "startSec": 11.52,
+          "endSec": 11.547,
+          "startFrame": 691,
+          "endFrame": 693
+        },
+        {
+          "w": "el",
+          "startSec": 11.573,
+          "endSec": 11.6,
+          "startFrame": 694,
+          "endFrame": 696
+        },
+        {
+          "w": "usuario",
+          "startSec": 11.68,
+          "endSec": 12,
+          "startFrame": 701,
+          "endFrame": 720
+        },
+        {
+          "w": "ve,",
+          "startSec": 12.08,
+          "endSec": 12.48,
+          "startFrame": 725,
+          "endFrame": 749
+        },
+        {
+          "w": "toca",
+          "startSec": 12.56,
+          "endSec": 12.88,
+          "startFrame": 754,
+          "endFrame": 773
+        },
+        {
+          "w": "y",
+          "startSec": 13.04,
+          "endSec": 13.08,
+          "startFrame": 782,
+          "endFrame": 785
+        },
+        {
+          "w": "con",
+          "startSec": 13.12,
+          "endSec": 13.2,
+          "startFrame": 787,
+          "endFrame": 792
+        },
+        {
+          "w": "lo",
+          "startSec": 13.28,
+          "endSec": 13.32,
+          "startFrame": 797,
+          "endFrame": 799
+        },
+        {
+          "w": "que",
+          "startSec": 13.36,
+          "endSec": 13.4,
+          "startFrame": 802,
+          "endFrame": 804
+        },
+        {
+          "w": "interactúa",
+          "startSec": 13.44,
+          "endSec": 13.92,
+          "startFrame": 806,
+          "endFrame": 835
+        },
+        {
+          "w": "en",
+          "startSec": 13.96,
+          "endSec": 14,
+          "startFrame": 838,
+          "endFrame": 840
+        },
+        {
+          "w": "su",
+          "startSec": 14.04,
+          "endSec": 14.08,
+          "startFrame": 842,
+          "endFrame": 845
+        },
+        {
+          "w": "pantalla.",
+          "startSec": 14.16,
+          "endSec": 14.64,
+          "startFrame": 850,
+          "endFrame": 878
+        },
+        {
+          "w": "Se",
+          "startSec": 15.04,
+          "endSec": 15.12,
+          "startFrame": 902,
+          "endFrame": 907
+        },
+        {
+          "w": "encarga",
+          "startSec": 15.2,
+          "endSec": 15.44,
+          "startFrame": 912,
+          "endFrame": 926
+        },
+        {
+          "w": "de",
+          "startSec": 15.48,
+          "endSec": 15.52,
+          "startFrame": 929,
+          "endFrame": 931
+        },
+        {
+          "w": "que",
+          "startSec": 15.56,
+          "endSec": 15.6,
+          "startFrame": 934,
+          "endFrame": 936
+        },
+        {
+          "w": "la",
+          "startSec": 15.68,
+          "endSec": 15.72,
+          "startFrame": 941,
+          "endFrame": 943
+        },
+        {
+          "w": "experiencia",
+          "startSec": 15.76,
+          "endSec": 16.24,
+          "startFrame": 946,
+          "endFrame": 974
+        },
+        {
+          "w": "sea",
+          "startSec": 16.32,
+          "endSec": 16.48,
+          "startFrame": 979,
+          "endFrame": 989
+        },
+        {
+          "w": "clara",
+          "startSec": 16.56,
+          "endSec": 16.88,
+          "startFrame": 994,
+          "endFrame": 1013
+        },
+        {
+          "w": "y",
+          "startSec": 17.04,
+          "endSec": 17.08,
+          "startFrame": 1022,
+          "endFrame": 1025
+        },
+        {
+          "w": "rápida.",
+          "startSec": 17.12,
+          "endSec": 17.6,
+          "startFrame": 1027,
+          "endFrame": 1056
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 18.24,
+      "endSec": 27.36,
+      "startFrame": 1094,
+      "endFrame": 1642,
+      "text": "La cocina es el backend: acá pasan las reglas de negocio, los permisos y las validaciones. El cliente jamás entra a cocinar ni decide el precio desde la mesa.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 18.24,
+          "endSec": 18.28,
+          "startFrame": 1094,
+          "endFrame": 1097
+        },
+        {
+          "w": "cocina",
+          "startSec": 18.32,
+          "endSec": 18.88,
+          "startFrame": 1099,
+          "endFrame": 1133
+        },
+        {
+          "w": "es",
+          "startSec": 18.96,
+          "endSec": 19.04,
+          "startFrame": 1138,
+          "endFrame": 1142
+        },
+        {
+          "w": "el",
+          "startSec": 19.08,
+          "endSec": 19.12,
+          "startFrame": 1145,
+          "endFrame": 1147
+        },
+        {
+          "w": "backend:",
+          "startSec": 19.2,
+          "endSec": 20.08,
+          "startFrame": 1152,
+          "endFrame": 1205
+        },
+        {
+          "w": "acá",
+          "startSec": 20.16,
+          "endSec": 20.32,
+          "startFrame": 1210,
+          "endFrame": 1219
+        },
+        {
+          "w": "pasan",
+          "startSec": 20.4,
+          "endSec": 20.56,
+          "startFrame": 1224,
+          "endFrame": 1234
+        },
+        {
+          "w": "las",
+          "startSec": 20.64,
+          "endSec": 20.72,
+          "startFrame": 1238,
+          "endFrame": 1243
+        },
+        {
+          "w": "reglas",
+          "startSec": 20.8,
+          "endSec": 20.96,
+          "startFrame": 1248,
+          "endFrame": 1258
+        },
+        {
+          "w": "de",
+          "startSec": 21.04,
+          "endSec": 21.08,
+          "startFrame": 1262,
+          "endFrame": 1265
+        },
+        {
+          "w": "negocio,",
+          "startSec": 21.12,
+          "endSec": 21.76,
+          "startFrame": 1267,
+          "endFrame": 1306
+        },
+        {
+          "w": "los",
+          "startSec": 21.8,
+          "endSec": 21.84,
+          "startFrame": 1308,
+          "endFrame": 1310
+        },
+        {
+          "w": "permisos",
+          "startSec": 21.92,
+          "endSec": 22.48,
+          "startFrame": 1315,
+          "endFrame": 1349
+        },
+        {
+          "w": "y",
+          "startSec": 22.56,
+          "endSec": 22.64,
+          "startFrame": 1354,
+          "endFrame": 1358
+        },
+        {
+          "w": "las",
+          "startSec": 22.68,
+          "endSec": 22.72,
+          "startFrame": 1361,
+          "endFrame": 1363
+        },
+        {
+          "w": "validaciones.",
+          "startSec": 22.8,
+          "endSec": 23.6,
+          "startFrame": 1368,
+          "endFrame": 1416
+        },
+        {
+          "w": "El",
+          "startSec": 23.92,
+          "endSec": 24.08,
+          "startFrame": 1435,
+          "endFrame": 1445
+        },
+        {
+          "w": "cliente",
+          "startSec": 24.28,
+          "endSec": 24.48,
+          "startFrame": 1457,
+          "endFrame": 1469
+        },
+        {
+          "w": "jamás",
+          "startSec": 24.64,
+          "endSec": 24.96,
+          "startFrame": 1478,
+          "endFrame": 1498
+        },
+        {
+          "w": "entra",
+          "startSec": 25.04,
+          "endSec": 25.227,
+          "startFrame": 1502,
+          "endFrame": 1514
+        },
+        {
+          "w": "a",
+          "startSec": 25.253,
+          "endSec": 25.28,
+          "startFrame": 1515,
+          "endFrame": 1517
+        },
+        {
+          "w": "cocinar",
+          "startSec": 25.36,
+          "endSec": 25.76,
+          "startFrame": 1522,
+          "endFrame": 1546
+        },
+        {
+          "w": "ni",
+          "startSec": 25.84,
+          "endSec": 25.92,
+          "startFrame": 1550,
+          "endFrame": 1555
+        },
+        {
+          "w": "decide",
+          "startSec": 26,
+          "endSec": 26.24,
+          "startFrame": 1560,
+          "endFrame": 1574
+        },
+        {
+          "w": "el",
+          "startSec": 26.32,
+          "endSec": 26.4,
+          "startFrame": 1579,
+          "endFrame": 1584
+        },
+        {
+          "w": "precio",
+          "startSec": 26.56,
+          "endSec": 26.72,
+          "startFrame": 1594,
+          "endFrame": 1603
+        },
+        {
+          "w": "desde",
+          "startSec": 26.76,
+          "endSec": 26.88,
+          "startFrame": 1606,
+          "endFrame": 1613
+        },
+        {
+          "w": "la",
+          "startSec": 26.92,
+          "endSec": 26.96,
+          "startFrame": 1615,
+          "endFrame": 1618
+        },
+        {
+          "w": "mesa.",
+          "startSec": 27.04,
+          "endSec": 27.36,
+          "startFrame": 1622,
+          "endFrame": 1642
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 28,
+      "endSec": 37.52,
+      "startFrame": 1680,
+      "endFrame": 2251,
+      "text": "La despensa es la base de datos: guarda los registros de forma ordenada para que mañana sigan ahí. Y solo la cocina tiene la llave para buscar o modificar algo.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 28,
+          "endSec": 28.08,
+          "startFrame": 1680,
+          "endFrame": 1685
+        },
+        {
+          "w": "despensa",
+          "startSec": 28.2,
+          "endSec": 28.72,
+          "startFrame": 1692,
+          "endFrame": 1723
+        },
+        {
+          "w": "es",
+          "startSec": 28.8,
+          "endSec": 28.88,
+          "startFrame": 1728,
+          "endFrame": 1733
+        },
+        {
+          "w": "la",
+          "startSec": 28.92,
+          "endSec": 28.96,
+          "startFrame": 1735,
+          "endFrame": 1738
+        },
+        {
+          "w": "base",
+          "startSec": 29.04,
+          "endSec": 29.28,
+          "startFrame": 1742,
+          "endFrame": 1757
+        },
+        {
+          "w": "de",
+          "startSec": 29.32,
+          "endSec": 29.36,
+          "startFrame": 1759,
+          "endFrame": 1762
+        },
+        {
+          "w": "datos:",
+          "startSec": 29.44,
+          "endSec": 30.24,
+          "startFrame": 1766,
+          "endFrame": 1814
+        },
+        {
+          "w": "guarda",
+          "startSec": 30.36,
+          "endSec": 30.56,
+          "startFrame": 1822,
+          "endFrame": 1834
+        },
+        {
+          "w": "los",
+          "startSec": 30.6,
+          "endSec": 30.64,
+          "startFrame": 1836,
+          "endFrame": 1838
+        },
+        {
+          "w": "registros",
+          "startSec": 30.72,
+          "endSec": 31.12,
+          "startFrame": 1843,
+          "endFrame": 1867
+        },
+        {
+          "w": "de",
+          "startSec": 31.2,
+          "endSec": 31.28,
+          "startFrame": 1872,
+          "endFrame": 1877
+        },
+        {
+          "w": "forma",
+          "startSec": 31.4,
+          "endSec": 31.52,
+          "startFrame": 1884,
+          "endFrame": 1891
+        },
+        {
+          "w": "ordenada",
+          "startSec": 31.68,
+          "endSec": 32.08,
+          "startFrame": 1901,
+          "endFrame": 1925
+        },
+        {
+          "w": "para",
+          "startSec": 32.16,
+          "endSec": 32.24,
+          "startFrame": 1930,
+          "endFrame": 1934
+        },
+        {
+          "w": "que",
+          "startSec": 32.32,
+          "endSec": 32.4,
+          "startFrame": 1939,
+          "endFrame": 1944
+        },
+        {
+          "w": "mañana",
+          "startSec": 32.48,
+          "endSec": 32.8,
+          "startFrame": 1949,
+          "endFrame": 1968
+        },
+        {
+          "w": "sigan",
+          "startSec": 32.88,
+          "endSec": 33.12,
+          "startFrame": 1973,
+          "endFrame": 1987
+        },
+        {
+          "w": "ahí.",
+          "startSec": 33.2,
+          "endSec": 33.76,
+          "startFrame": 1992,
+          "endFrame": 2026
+        },
+        {
+          "w": "Y",
+          "startSec": 33.84,
+          "endSec": 33.92,
+          "startFrame": 2030,
+          "endFrame": 2035
+        },
+        {
+          "w": "solo",
+          "startSec": 34,
+          "endSec": 34.24,
+          "startFrame": 2040,
+          "endFrame": 2054
+        },
+        {
+          "w": "la",
+          "startSec": 34.28,
+          "endSec": 34.32,
+          "startFrame": 2057,
+          "endFrame": 2059
+        },
+        {
+          "w": "cocina",
+          "startSec": 34.4,
+          "endSec": 34.8,
+          "startFrame": 2064,
+          "endFrame": 2088
+        },
+        {
+          "w": "tiene",
+          "startSec": 34.84,
+          "endSec": 35.04,
+          "startFrame": 2090,
+          "endFrame": 2102
+        },
+        {
+          "w": "la",
+          "startSec": 35.08,
+          "endSec": 35.12,
+          "startFrame": 2105,
+          "endFrame": 2107
+        },
+        {
+          "w": "llave",
+          "startSec": 35.2,
+          "endSec": 35.44,
+          "startFrame": 2112,
+          "endFrame": 2126
+        },
+        {
+          "w": "para",
+          "startSec": 35.52,
+          "endSec": 35.6,
+          "startFrame": 2131,
+          "endFrame": 2136
+        },
+        {
+          "w": "buscar",
+          "startSec": 35.68,
+          "endSec": 36.08,
+          "startFrame": 2141,
+          "endFrame": 2165
+        },
+        {
+          "w": "o",
+          "startSec": 36.12,
+          "endSec": 36.16,
+          "startFrame": 2167,
+          "endFrame": 2170
+        },
+        {
+          "w": "modificar",
+          "startSec": 36.24,
+          "endSec": 36.72,
+          "startFrame": 2174,
+          "endFrame": 2203
+        },
+        {
+          "w": "algo.",
+          "startSec": 36.84,
+          "endSec": 37.52,
+          "startFrame": 2210,
+          "endFrame": 2251
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 37.64,
+      "endSec": 44.96,
+      "startFrame": 2258,
+      "endFrame": 2698,
+      "text": "Salón para mostrar, cocina para decidir y despensa para guardar. Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Salón",
+          "startSec": 37.64,
+          "endSec": 37.84,
+          "startFrame": 2258,
+          "endFrame": 2270
+        },
+        {
+          "w": "para",
+          "startSec": 37.92,
+          "endSec": 38,
+          "startFrame": 2275,
+          "endFrame": 2280
+        },
+        {
+          "w": "mostrar,",
+          "startSec": 38.08,
+          "endSec": 38.8,
+          "startFrame": 2285,
+          "endFrame": 2328
+        },
+        {
+          "w": "cocina",
+          "startSec": 38.92,
+          "endSec": 39.28,
+          "startFrame": 2335,
+          "endFrame": 2357
+        },
+        {
+          "w": "para",
+          "startSec": 39.36,
+          "endSec": 39.44,
+          "startFrame": 2362,
+          "endFrame": 2366
+        },
+        {
+          "w": "decidir",
+          "startSec": 39.56,
+          "endSec": 40.08,
+          "startFrame": 2374,
+          "endFrame": 2405
+        },
+        {
+          "w": "y",
+          "startSec": 40.16,
+          "endSec": 40.2,
+          "startFrame": 2410,
+          "endFrame": 2412
+        },
+        {
+          "w": "despensa",
+          "startSec": 40.24,
+          "endSec": 40.8,
+          "startFrame": 2414,
+          "endFrame": 2448
+        },
+        {
+          "w": "para",
+          "startSec": 40.88,
+          "endSec": 40.96,
+          "startFrame": 2453,
+          "endFrame": 2458
+        },
+        {
+          "w": "guardar.",
+          "startSec": 41.08,
+          "endSec": 41.84,
+          "startFrame": 2465,
+          "endFrame": 2510
+        },
+        {
+          "w": "Guardalo",
+          "startSec": 41.92,
+          "endSec": 42.24,
+          "startFrame": 2515,
+          "endFrame": 2534
+        },
+        {
+          "w": "para",
+          "startSec": 42.32,
+          "endSec": 42.4,
+          "startFrame": 2539,
+          "endFrame": 2544
+        },
+        {
+          "w": "cuando",
+          "startSec": 42.44,
+          "endSec": 42.56,
+          "startFrame": 2546,
+          "endFrame": 2554
+        },
+        {
+          "w": "te",
+          "startSec": 42.64,
+          "endSec": 42.72,
+          "startFrame": 2558,
+          "endFrame": 2563
+        },
+        {
+          "w": "toque",
+          "startSec": 42.8,
+          "endSec": 42.96,
+          "startFrame": 2568,
+          "endFrame": 2578
+        },
+        {
+          "w": "codear",
+          "startSec": 43.04,
+          "endSec": 43.44,
+          "startFrame": 2582,
+          "endFrame": 2606
+        },
+        {
+          "w": "y",
+          "startSec": 43.52,
+          "endSec": 43.6,
+          "startFrame": 2611,
+          "endFrame": 2616
+        },
+        {
+          "w": "seguime",
+          "startSec": 43.68,
+          "endSec": 44.08,
+          "startFrame": 2621,
+          "endFrame": 2645
+        },
+        {
+          "w": "para",
+          "startSec": 44.16,
+          "endSec": 44.24,
+          "startFrame": 2650,
+          "endFrame": 2654
+        },
+        {
+          "w": "más",
+          "startSec": 44.32,
+          "endSec": 44.4,
+          "startFrame": 2659,
+          "endFrame": 2664
+        },
+        {
+          "w": "código.",
+          "startSec": 44.48,
+          "endSec": 44.96,
+          "startFrame": 2669,
+          "endFrame": 2698
+        }
+      ]
+    }
+  ]
+}

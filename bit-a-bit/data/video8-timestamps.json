@@ -1,0 +1,910 @@
+{
+  "totalDurationSec": 39.6,
+  "totalFrames": 2376,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 7.64,
+      "startFrame": 0,
+      "endFrame": 458,
+      "text": "Si te explicaron una API como un cable mágico, te faltó lo más importante: es el mozo y el contrato de tu aplicación.",
+      "words": [
+        {
+          "w": "Si",
+          "startSec": 0,
+          "endSec": 0.06,
+          "startFrame": 0,
+          "endFrame": 4
+        },
+        {
+          "w": "te",
+          "startSec": 0.08,
+          "endSec": 0.18,
+          "startFrame": 5,
+          "endFrame": 11
+        },
+        {
+          "w": "explicaron",
+          "startSec": 0.2,
+          "endSec": 0.72,
+          "startFrame": 12,
+          "endFrame": 43
+        },
+        {
+          "w": "una",
+          "startSec": 0.8,
+          "endSec": 0.96,
+          "startFrame": 48,
+          "endFrame": 58
+        },
+        {
+          "w": "API",
+          "startSec": 1.04,
+          "endSec": 1.52,
+          "startFrame": 62,
+          "endFrame": 91
+        },
+        {
+          "w": "como",
+          "startSec": 1.64,
+          "endSec": 1.76,
+          "startFrame": 98,
+          "endFrame": 106
+        },
+        {
+          "w": "un",
+          "startSec": 1.8,
+          "endSec": 1.84,
+          "startFrame": 108,
+          "endFrame": 110
+        },
+        {
+          "w": "cable",
+          "startSec": 1.92,
+          "endSec": 2.16,
+          "startFrame": 115,
+          "endFrame": 130
+        },
+        {
+          "w": "mágico,",
+          "startSec": 2.24,
+          "endSec": 2.88,
+          "startFrame": 134,
+          "endFrame": 173
+        },
+        {
+          "w": "te",
+          "startSec": 2.96,
+          "endSec": 3.04,
+          "startFrame": 178,
+          "endFrame": 182
+        },
+        {
+          "w": "faltó",
+          "startSec": 3.08,
+          "endSec": 3.36,
+          "startFrame": 185,
+          "endFrame": 202
+        },
+        {
+          "w": "lo",
+          "startSec": 3.48,
+          "endSec": 3.6,
+          "startFrame": 209,
+          "endFrame": 216
+        },
+        {
+          "w": "más",
+          "startSec": 3.64,
+          "endSec": 3.84,
+          "startFrame": 218,
+          "endFrame": 230
+        },
+        {
+          "w": "importante:",
+          "startSec": 4,
+          "endSec": 4.96,
+          "startFrame": 240,
+          "endFrame": 298
+        },
+        {
+          "w": "es",
+          "startSec": 5.04,
+          "endSec": 5.12,
+          "startFrame": 302,
+          "endFrame": 307
+        },
+        {
+          "w": "el",
+          "startSec": 5.2,
+          "endSec": 5.28,
+          "startFrame": 312,
+          "endFrame": 317
+        },
+        {
+          "w": "mozo",
+          "startSec": 5.36,
+          "endSec": 5.76,
+          "startFrame": 322,
+          "endFrame": 346
+        },
+        {
+          "w": "y",
+          "startSec": 5.84,
+          "endSec": 5.92,
+          "startFrame": 350,
+          "endFrame": 355
+        },
+        {
+          "w": "el",
+          "startSec": 5.96,
+          "endSec": 6,
+          "startFrame": 358,
+          "endFrame": 360
+        },
+        {
+          "w": "contrato",
+          "startSec": 6.08,
+          "endSec": 6.56,
+          "startFrame": 365,
+          "endFrame": 394
+        },
+        {
+          "w": "de",
+          "startSec": 6.6,
+          "endSec": 6.64,
+          "startFrame": 396,
+          "endFrame": 398
+        },
+        {
+          "w": "tu",
+          "startSec": 6.72,
+          "endSec": 6.76,
+          "startFrame": 403,
+          "endFrame": 406
+        },
+        {
+          "w": "aplicación.",
+          "startSec": 6.8,
+          "endSec": 7.64,
+          "startFrame": 408,
+          "endFrame": 458
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 7.92,
+      "endSec": 17.84,
+      "startFrame": 475,
+      "endFrame": 1070,
+      "text": "Cuando tocás 'Ver mis pedidos', tu pantalla no entra a la base de datos. Le pasa un pedido formal a la API: qué querés, con qué permiso y en qué formato.",
+      "words": [
+        {
+          "w": "Cuando",
+          "startSec": 7.92,
+          "endSec": 8.08,
+          "startFrame": 475,
+          "endFrame": 485
+        },
+        {
+          "w": "tocás",
+          "startSec": 8.16,
+          "endSec": 8.48,
+          "startFrame": 490,
+          "endFrame": 509
+        },
+        {
+          "w": "'Ver",
+          "startSec": 8.64,
+          "endSec": 8.84,
+          "startFrame": 518,
+          "endFrame": 530
+        },
+        {
+          "w": "mis",
+          "startSec": 8.88,
+          "endSec": 9.04,
+          "startFrame": 533,
+          "endFrame": 542
+        },
+        {
+          "w": "pedidos',",
+          "startSec": 9.12,
+          "endSec": 9.76,
+          "startFrame": 547,
+          "endFrame": 586
+        },
+        {
+          "w": "tu",
+          "startSec": 9.84,
+          "endSec": 9.92,
+          "startFrame": 590,
+          "endFrame": 595
+        },
+        {
+          "w": "pantalla",
+          "startSec": 9.973,
+          "endSec": 10.4,
+          "startFrame": 598,
+          "endFrame": 624
+        },
+        {
+          "w": "no",
+          "startSec": 10.48,
+          "endSec": 10.64,
+          "startFrame": 629,
+          "endFrame": 638
+        },
+        {
+          "w": "entra",
+          "startSec": 10.76,
+          "endSec": 10.96,
+          "startFrame": 646,
+          "endFrame": 658
+        },
+        {
+          "w": "a",
+          "startSec": 11,
+          "endSec": 11.04,
+          "startFrame": 660,
+          "endFrame": 662
+        },
+        {
+          "w": "la",
+          "startSec": 11.08,
+          "endSec": 11.12,
+          "startFrame": 665,
+          "endFrame": 667
+        },
+        {
+          "w": "base",
+          "startSec": 11.2,
+          "endSec": 11.36,
+          "startFrame": 672,
+          "endFrame": 682
+        },
+        {
+          "w": "de",
+          "startSec": 11.44,
+          "endSec": 11.52,
+          "startFrame": 686,
+          "endFrame": 691
+        },
+        {
+          "w": "datos.",
+          "startSec": 11.72,
+          "endSec": 12.12,
+          "startFrame": 703,
+          "endFrame": 727
+        },
+        {
+          "w": "Le",
+          "startSec": 12.32,
+          "endSec": 12.4,
+          "startFrame": 739,
+          "endFrame": 744
+        },
+        {
+          "w": "pasa",
+          "startSec": 12.48,
+          "endSec": 12.64,
+          "startFrame": 749,
+          "endFrame": 758
+        },
+        {
+          "w": "un",
+          "startSec": 12.68,
+          "endSec": 12.72,
+          "startFrame": 761,
+          "endFrame": 763
+        },
+        {
+          "w": "pedido",
+          "startSec": 12.8,
+          "endSec": 13.12,
+          "startFrame": 768,
+          "endFrame": 787
+        },
+        {
+          "w": "formal",
+          "startSec": 13.2,
+          "endSec": 13.76,
+          "startFrame": 792,
+          "endFrame": 826
+        },
+        {
+          "w": "a",
+          "startSec": 13.8,
+          "endSec": 13.84,
+          "startFrame": 828,
+          "endFrame": 830
+        },
+        {
+          "w": "la",
+          "startSec": 13.92,
+          "endSec": 13.96,
+          "startFrame": 835,
+          "endFrame": 838
+        },
+        {
+          "w": "API:",
+          "startSec": 14,
+          "endSec": 14.8,
+          "startFrame": 840,
+          "endFrame": 888
+        },
+        {
+          "w": "qué",
+          "startSec": 14.84,
+          "endSec": 14.88,
+          "startFrame": 890,
+          "endFrame": 893
+        },
+        {
+          "w": "querés,",
+          "startSec": 14.96,
+          "endSec": 15.52,
+          "startFrame": 898,
+          "endFrame": 931
+        },
+        {
+          "w": "con",
+          "startSec": 15.6,
+          "endSec": 15.68,
+          "startFrame": 936,
+          "endFrame": 941
+        },
+        {
+          "w": "qué",
+          "startSec": 15.76,
+          "endSec": 15.84,
+          "startFrame": 946,
+          "endFrame": 950
+        },
+        {
+          "w": "permiso",
+          "startSec": 15.92,
+          "endSec": 16.4,
+          "startFrame": 955,
+          "endFrame": 984
+        },
+        {
+          "w": "y",
+          "startSec": 16.48,
+          "endSec": 16.56,
+          "startFrame": 989,
+          "endFrame": 994
+        },
+        {
+          "w": "en",
+          "startSec": 16.64,
+          "endSec": 16.72,
+          "startFrame": 998,
+          "endFrame": 1003
+        },
+        {
+          "w": "qué",
+          "startSec": 16.8,
+          "endSec": 16.88,
+          "startFrame": 1008,
+          "endFrame": 1013
+        },
+        {
+          "w": "formato.",
+          "startSec": 16.96,
+          "endSec": 17.84,
+          "startFrame": 1018,
+          "endFrame": 1070
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.88,
+      "endSec": 26.48,
+      "startFrame": 1073,
+      "endFrame": 1589,
+      "text": "La API revisa si tenés permiso, habla con la cocina y te trae la respuesta. Si pedís algo que no corresponde, te frena antes de tocar nada.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 17.88,
+          "endSec": 17.92,
+          "startFrame": 1073,
+          "endFrame": 1075
+        },
+        {
+          "w": "API",
+          "startSec": 18,
+          "endSec": 18.4,
+          "startFrame": 1080,
+          "endFrame": 1104
+        },
+        {
+          "w": "revisa",
+          "startSec": 18.48,
+          "endSec": 18.88,
+          "startFrame": 1109,
+          "endFrame": 1133
+        },
+        {
+          "w": "si",
+          "startSec": 18.96,
+          "endSec": 19.04,
+          "startFrame": 1138,
+          "endFrame": 1142
+        },
+        {
+          "w": "tenés",
+          "startSec": 19.12,
+          "endSec": 19.28,
+          "startFrame": 1147,
+          "endFrame": 1157
+        },
+        {
+          "w": "permiso,",
+          "startSec": 19.4,
+          "endSec": 20,
+          "startFrame": 1164,
+          "endFrame": 1200
+        },
+        {
+          "w": "habla",
+          "startSec": 20.08,
+          "endSec": 20.24,
+          "startFrame": 1205,
+          "endFrame": 1214
+        },
+        {
+          "w": "con",
+          "startSec": 20.32,
+          "endSec": 20.4,
+          "startFrame": 1219,
+          "endFrame": 1224
+        },
+        {
+          "w": "la",
+          "startSec": 20.44,
+          "endSec": 20.48,
+          "startFrame": 1226,
+          "endFrame": 1229
+        },
+        {
+          "w": "cocina",
+          "startSec": 20.56,
+          "endSec": 20.88,
+          "startFrame": 1234,
+          "endFrame": 1253
+        },
+        {
+          "w": "y",
+          "startSec": 21.04,
+          "endSec": 21.12,
+          "startFrame": 1262,
+          "endFrame": 1267
+        },
+        {
+          "w": "te",
+          "startSec": 21.2,
+          "endSec": 21.28,
+          "startFrame": 1272,
+          "endFrame": 1277
+        },
+        {
+          "w": "trae",
+          "startSec": 21.36,
+          "endSec": 21.52,
+          "startFrame": 1282,
+          "endFrame": 1291
+        },
+        {
+          "w": "la",
+          "startSec": 21.56,
+          "endSec": 21.6,
+          "startFrame": 1294,
+          "endFrame": 1296
+        },
+        {
+          "w": "respuesta.",
+          "startSec": 21.68,
+          "endSec": 22.64,
+          "startFrame": 1301,
+          "endFrame": 1358
+        },
+        {
+          "w": "Si",
+          "startSec": 22.68,
+          "endSec": 22.72,
+          "startFrame": 1361,
+          "endFrame": 1363
+        },
+        {
+          "w": "pedís",
+          "startSec": 22.8,
+          "endSec": 23.04,
+          "startFrame": 1368,
+          "endFrame": 1382
+        },
+        {
+          "w": "algo",
+          "startSec": 23.12,
+          "endSec": 23.2,
+          "startFrame": 1387,
+          "endFrame": 1392
+        },
+        {
+          "w": "que",
+          "startSec": 23.28,
+          "endSec": 23.44,
+          "startFrame": 1397,
+          "endFrame": 1406
+        },
+        {
+          "w": "no",
+          "startSec": 23.52,
+          "endSec": 23.6,
+          "startFrame": 1411,
+          "endFrame": 1416
+        },
+        {
+          "w": "corresponde,",
+          "startSec": 23.68,
+          "endSec": 24.4,
+          "startFrame": 1421,
+          "endFrame": 1464
+        },
+        {
+          "w": "te",
+          "startSec": 24.44,
+          "endSec": 24.48,
+          "startFrame": 1466,
+          "endFrame": 1469
+        },
+        {
+          "w": "frena",
+          "startSec": 24.64,
+          "endSec": 25.04,
+          "startFrame": 1478,
+          "endFrame": 1502
+        },
+        {
+          "w": "antes",
+          "startSec": 25.2,
+          "endSec": 25.36,
+          "startFrame": 1512,
+          "endFrame": 1522
+        },
+        {
+          "w": "de",
+          "startSec": 25.4,
+          "endSec": 25.44,
+          "startFrame": 1524,
+          "endFrame": 1526
+        },
+        {
+          "w": "tocar",
+          "startSec": 25.52,
+          "endSec": 25.76,
+          "startFrame": 1531,
+          "endFrame": 1546
+        },
+        {
+          "w": "nada.",
+          "startSec": 25.84,
+          "endSec": 26.48,
+          "startFrame": 1550,
+          "endFrame": 1589
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.52,
+      "endSec": 33.36,
+      "startFrame": 1591,
+      "endFrame": 2002,
+      "text": "Por eso podés cambiar el diseño de la app o el motor de base de datos sin romper todo, siempre que respetes ese contrato.",
+      "words": [
+        {
+          "w": "Por",
+          "startSec": 26.52,
+          "endSec": 26.56,
+          "startFrame": 1591,
+          "endFrame": 1594
+        },
+        {
+          "w": "eso",
+          "startSec": 26.64,
+          "endSec": 26.8,
+          "startFrame": 1598,
+          "endFrame": 1608
+        },
+        {
+          "w": "podés",
+          "startSec": 26.88,
+          "endSec": 27.12,
+          "startFrame": 1613,
+          "endFrame": 1627
+        },
+        {
+          "w": "cambiar",
+          "startSec": 27.16,
+          "endSec": 27.44,
+          "startFrame": 1630,
+          "endFrame": 1646
+        },
+        {
+          "w": "el",
+          "startSec": 27.48,
+          "endSec": 27.52,
+          "startFrame": 1649,
+          "endFrame": 1651
+        },
+        {
+          "w": "diseño",
+          "startSec": 27.6,
+          "endSec": 27.92,
+          "startFrame": 1656,
+          "endFrame": 1675
+        },
+        {
+          "w": "de",
+          "startSec": 27.96,
+          "endSec": 28,
+          "startFrame": 1678,
+          "endFrame": 1680
+        },
+        {
+          "w": "la",
+          "startSec": 28.08,
+          "endSec": 28.12,
+          "startFrame": 1685,
+          "endFrame": 1687
+        },
+        {
+          "w": "app",
+          "startSec": 28.16,
+          "endSec": 28.4,
+          "startFrame": 1690,
+          "endFrame": 1704
+        },
+        {
+          "w": "o",
+          "startSec": 28.44,
+          "endSec": 28.48,
+          "startFrame": 1706,
+          "endFrame": 1709
+        },
+        {
+          "w": "el",
+          "startSec": 28.52,
+          "endSec": 28.56,
+          "startFrame": 1711,
+          "endFrame": 1714
+        },
+        {
+          "w": "motor",
+          "startSec": 28.64,
+          "endSec": 28.88,
+          "startFrame": 1718,
+          "endFrame": 1733
+        },
+        {
+          "w": "de",
+          "startSec": 28.92,
+          "endSec": 28.96,
+          "startFrame": 1735,
+          "endFrame": 1738
+        },
+        {
+          "w": "base",
+          "startSec": 29.04,
+          "endSec": 29.2,
+          "startFrame": 1742,
+          "endFrame": 1752
+        },
+        {
+          "w": "de",
+          "startSec": 29.28,
+          "endSec": 29.36,
+          "startFrame": 1757,
+          "endFrame": 1762
+        },
+        {
+          "w": "datos",
+          "startSec": 29.6,
+          "endSec": 29.84,
+          "startFrame": 1776,
+          "endFrame": 1790
+        },
+        {
+          "w": "sin",
+          "startSec": 29.96,
+          "endSec": 30.08,
+          "startFrame": 1798,
+          "endFrame": 1805
+        },
+        {
+          "w": "romper",
+          "startSec": 30.16,
+          "endSec": 30.48,
+          "startFrame": 1810,
+          "endFrame": 1829
+        },
+        {
+          "w": "todo,",
+          "startSec": 30.6,
+          "endSec": 31.04,
+          "startFrame": 1836,
+          "endFrame": 1862
+        },
+        {
+          "w": "siempre",
+          "startSec": 31.12,
+          "endSec": 31.52,
+          "startFrame": 1867,
+          "endFrame": 1891
+        },
+        {
+          "w": "que",
+          "startSec": 31.56,
+          "endSec": 31.6,
+          "startFrame": 1894,
+          "endFrame": 1896
+        },
+        {
+          "w": "respetes",
+          "startSec": 31.68,
+          "endSec": 32.24,
+          "startFrame": 1901,
+          "endFrame": 1934
+        },
+        {
+          "w": "ese",
+          "startSec": 32.36,
+          "endSec": 32.48,
+          "startFrame": 1942,
+          "endFrame": 1949
+        },
+        {
+          "w": "contrato.",
+          "startSec": 32.6,
+          "endSec": 33.36,
+          "startFrame": 1956,
+          "endFrame": 2002
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 33.467,
+      "endSec": 39.6,
+      "startFrame": 2008,
+      "endFrame": 2376,
+      "text": "Pide, valida y responde con reglas. Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Pide,",
+          "startSec": 33.467,
+          "endSec": 33.92,
+          "startFrame": 2008,
+          "endFrame": 2035
+        },
+        {
+          "w": "valida",
+          "startSec": 34.12,
+          "endSec": 34.56,
+          "startFrame": 2047,
+          "endFrame": 2074
+        },
+        {
+          "w": "y",
+          "startSec": 34.6,
+          "endSec": 34.64,
+          "startFrame": 2076,
+          "endFrame": 2078
+        },
+        {
+          "w": "responde",
+          "startSec": 34.72,
+          "endSec": 35.2,
+          "startFrame": 2083,
+          "endFrame": 2112
+        },
+        {
+          "w": "con",
+          "startSec": 35.28,
+          "endSec": 35.36,
+          "startFrame": 2117,
+          "endFrame": 2122
+        },
+        {
+          "w": "reglas.",
+          "startSec": 35.48,
+          "endSec": 36.16,
+          "startFrame": 2129,
+          "endFrame": 2170
+        },
+        {
+          "w": "Guardalo",
+          "startSec": 36.28,
+          "endSec": 36.56,
+          "startFrame": 2177,
+          "endFrame": 2194
+        },
+        {
+          "w": "para",
+          "startSec": 36.64,
+          "endSec": 36.72,
+          "startFrame": 2198,
+          "endFrame": 2203
+        },
+        {
+          "w": "cuando",
+          "startSec": 36.76,
+          "endSec": 36.96,
+          "startFrame": 2206,
+          "endFrame": 2218
+        },
+        {
+          "w": "te",
+          "startSec": 37,
+          "endSec": 37.04,
+          "startFrame": 2220,
+          "endFrame": 2222
+        },
+        {
+          "w": "toque",
+          "startSec": 37.12,
+          "endSec": 37.28,
+          "startFrame": 2227,
+          "endFrame": 2237
+        },
+        {
+          "w": "codear",
+          "startSec": 37.36,
+          "endSec": 37.92,
+          "startFrame": 2242,
+          "endFrame": 2275
+        },
+        {
+          "w": "y",
+          "startSec": 37.96,
+          "endSec": 38,
+          "startFrame": 2278,
+          "endFrame": 2280
+        },
+        {
+          "w": "seguime",
+          "startSec": 38.08,
+          "endSec": 38.48,
+          "startFrame": 2285,
+          "endFrame": 2309
+        },
+        {
+          "w": "para",
+          "startSec": 38.6,
+          "endSec": 38.72,
+          "startFrame": 2316,
+          "endFrame": 2323
+        },
+        {
+          "w": "más",
+          "startSec": 38.76,
+          "endSec": 38.88,
+          "startFrame": 2326,
+          "endFrame": 2333
+        },
+        {
+          "w": "código.",
+          "startSec": 38.96,
+          "endSec": 39.6,
+          "startFrame": 2338,
+          "endFrame": 2376
+        }
+      ]
+    }
+  ]
+}

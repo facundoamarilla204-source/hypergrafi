@@ -1,0 +1,858 @@
+{
+  "totalDurationSec": 43.12,
+  "totalFrames": 2587,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.48,
+      "startFrame": 0,
+      "endFrame": 569,
+      "text": "¿Todavía te marea la diferencia entre clase y objeto en Java? La clase es el molde; el objeto es cada pieza real que creás con sus propios datos y acciones.",
+      "words": [
+        {
+          "w": "¿Todavía",
+          "startSec": 0,
+          "endSec": 0.32,
+          "startFrame": 0,
+          "endFrame": 19
+        },
+        {
+          "w": "te",
+          "startSec": 0.4,
+          "endSec": 0.52,
+          "startFrame": 24,
+          "endFrame": 31
+        },
+        {
+          "w": "marea",
+          "startSec": 0.56,
+          "endSec": 0.82,
+          "startFrame": 34,
+          "endFrame": 49
+        },
+        {
+          "w": "la",
+          "startSec": 0.88,
+          "endSec": 0.94,
+          "startFrame": 53,
+          "endFrame": 56
+        },
+        {
+          "w": "diferencia",
+          "startSec": 0.96,
+          "endSec": 1.44,
+          "startFrame": 58,
+          "endFrame": 86
+        },
+        {
+          "w": "entre",
+          "startSec": 1.56,
+          "endSec": 1.68,
+          "startFrame": 94,
+          "endFrame": 101
+        },
+        {
+          "w": "clase",
+          "startSec": 1.76,
+          "endSec": 2.16,
+          "startFrame": 106,
+          "endFrame": 130
+        },
+        {
+          "w": "y",
+          "startSec": 2.2,
+          "endSec": 2.24,
+          "startFrame": 132,
+          "endFrame": 134
+        },
+        {
+          "w": "objeto",
+          "startSec": 2.36,
+          "endSec": 2.64,
+          "startFrame": 142,
+          "endFrame": 158
+        },
+        {
+          "w": "en",
+          "startSec": 2.68,
+          "endSec": 2.72,
+          "startFrame": 161,
+          "endFrame": 163
+        },
+        {
+          "w": "Java?",
+          "startSec": 2.8,
+          "endSec": 3.2,
+          "startFrame": 168,
+          "endFrame": 192
+        },
+        {
+          "w": "La",
+          "startSec": 3.76,
+          "endSec": 3.84,
+          "startFrame": 226,
+          "endFrame": 230
+        },
+        {
+          "w": "clase",
+          "startSec": 3.92,
+          "endSec": 4.32,
+          "startFrame": 235,
+          "endFrame": 259
+        },
+        {
+          "w": "es",
+          "startSec": 4.4,
+          "endSec": 4.48,
+          "startFrame": 264,
+          "endFrame": 269
+        },
+        {
+          "w": "el",
+          "startSec": 4.52,
+          "endSec": 4.56,
+          "startFrame": 271,
+          "endFrame": 274
+        },
+        {
+          "w": "molde;",
+          "startSec": 4.64,
+          "endSec": 5.36,
+          "startFrame": 278,
+          "endFrame": 322
+        },
+        {
+          "w": "el",
+          "startSec": 5.4,
+          "endSec": 5.44,
+          "startFrame": 324,
+          "endFrame": 326
+        },
+        {
+          "w": "objeto",
+          "startSec": 5.52,
+          "endSec": 6,
+          "startFrame": 331,
+          "endFrame": 360
+        },
+        {
+          "w": "es",
+          "startSec": 6.08,
+          "endSec": 6.24,
+          "startFrame": 365,
+          "endFrame": 374
+        },
+        {
+          "w": "cada",
+          "startSec": 6.32,
+          "endSec": 6.48,
+          "startFrame": 379,
+          "endFrame": 389
+        },
+        {
+          "w": "pieza",
+          "startSec": 6.56,
+          "endSec": 6.8,
+          "startFrame": 394,
+          "endFrame": 408
+        },
+        {
+          "w": "real",
+          "startSec": 6.88,
+          "endSec": 7.12,
+          "startFrame": 413,
+          "endFrame": 427
+        },
+        {
+          "w": "que",
+          "startSec": 7.2,
+          "endSec": 7.28,
+          "startFrame": 432,
+          "endFrame": 437
+        },
+        {
+          "w": "creás",
+          "startSec": 7.36,
+          "endSec": 7.6,
+          "startFrame": 442,
+          "endFrame": 456
+        },
+        {
+          "w": "con",
+          "startSec": 7.64,
+          "endSec": 7.68,
+          "startFrame": 458,
+          "endFrame": 461
+        },
+        {
+          "w": "sus",
+          "startSec": 7.76,
+          "endSec": 8,
+          "startFrame": 466,
+          "endFrame": 480
+        },
+        {
+          "w": "propios",
+          "startSec": 8.08,
+          "endSec": 8.32,
+          "startFrame": 485,
+          "endFrame": 499
+        },
+        {
+          "w": "datos",
+          "startSec": 8.48,
+          "endSec": 8.64,
+          "startFrame": 509,
+          "endFrame": 518
+        },
+        {
+          "w": "y",
+          "startSec": 8.68,
+          "endSec": 8.72,
+          "startFrame": 521,
+          "endFrame": 523
+        },
+        {
+          "w": "acciones.",
+          "startSec": 9,
+          "endSec": 9.48,
+          "startFrame": 540,
+          "endFrame": 569
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.68,
+      "endSec": 21.36,
+      "startFrame": 581,
+      "endFrame": 1282,
+      "text": "Por ejemplo, nuestra clase Auto guarda velocidad y tiene el método acelerar. Cuando hacés new Auto dos veces, nacen dos objetos separados en memoria: si acelerás uno, el otro sigue en cero.",
+      "words": [
+        {
+          "w": "Por",
+          "startSec": 9.68,
+          "endSec": 9.76,
+          "startFrame": 581,
+          "endFrame": 586
+        },
+        {
+          "w": "ejemplo,",
+          "startSec": 9.84,
+          "endSec": 10.48,
+          "startFrame": 590,
+          "endFrame": 629
+        },
+        {
+          "w": "nuestra",
+          "startSec": 10.52,
+          "endSec": 10.72,
+          "startFrame": 631,
+          "endFrame": 643
+        },
+        {
+          "w": "clase",
+          "startSec": 10.8,
+          "endSec": 11.12,
+          "startFrame": 648,
+          "endFrame": 667
+        },
+        {
+          "w": "Auto",
+          "startSec": 11.2,
+          "endSec": 11.6,
+          "startFrame": 672,
+          "endFrame": 696
+        },
+        {
+          "w": "guarda",
+          "startSec": 11.68,
+          "endSec": 11.96,
+          "startFrame": 701,
+          "endFrame": 718
+        },
+        {
+          "w": "velocidad",
+          "startSec": 12,
+          "endSec": 12.64,
+          "startFrame": 720,
+          "endFrame": 758
+        },
+        {
+          "w": "y",
+          "startSec": 12.68,
+          "endSec": 12.72,
+          "startFrame": 761,
+          "endFrame": 763
+        },
+        {
+          "w": "tiene",
+          "startSec": 12.8,
+          "endSec": 12.96,
+          "startFrame": 768,
+          "endFrame": 778
+        },
+        {
+          "w": "el",
+          "startSec": 13,
+          "endSec": 13.04,
+          "startFrame": 780,
+          "endFrame": 782
+        },
+        {
+          "w": "método",
+          "startSec": 13.12,
+          "endSec": 13.44,
+          "startFrame": 787,
+          "endFrame": 806
+        },
+        {
+          "w": "acelerar.",
+          "startSec": 13.52,
+          "endSec": 14.28,
+          "startFrame": 811,
+          "endFrame": 857
+        },
+        {
+          "w": "Cuando",
+          "startSec": 14.48,
+          "endSec": 14.72,
+          "startFrame": 869,
+          "endFrame": 883
+        },
+        {
+          "w": "hacés",
+          "startSec": 14.773,
+          "endSec": 15.04,
+          "startFrame": 886,
+          "endFrame": 902
+        },
+        {
+          "w": "new",
+          "startSec": 15.2,
+          "endSec": 15.44,
+          "startFrame": 912,
+          "endFrame": 926
+        },
+        {
+          "w": "Auto",
+          "startSec": 15.52,
+          "endSec": 15.84,
+          "startFrame": 931,
+          "endFrame": 950
+        },
+        {
+          "w": "dos",
+          "startSec": 15.92,
+          "endSec": 16.08,
+          "startFrame": 955,
+          "endFrame": 965
+        },
+        {
+          "w": "veces,",
+          "startSec": 16.16,
+          "endSec": 16.72,
+          "startFrame": 970,
+          "endFrame": 1003
+        },
+        {
+          "w": "nacen",
+          "startSec": 16.76,
+          "endSec": 17.12,
+          "startFrame": 1006,
+          "endFrame": 1027
+        },
+        {
+          "w": "dos",
+          "startSec": 17.2,
+          "endSec": 17.36,
+          "startFrame": 1032,
+          "endFrame": 1042
+        },
+        {
+          "w": "objetos",
+          "startSec": 17.52,
+          "endSec": 17.76,
+          "startFrame": 1051,
+          "endFrame": 1066
+        },
+        {
+          "w": "separados",
+          "startSec": 17.84,
+          "endSec": 18.24,
+          "startFrame": 1070,
+          "endFrame": 1094
+        },
+        {
+          "w": "en",
+          "startSec": 18.28,
+          "endSec": 18.32,
+          "startFrame": 1097,
+          "endFrame": 1099
+        },
+        {
+          "w": "memoria:",
+          "startSec": 18.4,
+          "endSec": 19.12,
+          "startFrame": 1104,
+          "endFrame": 1147
+        },
+        {
+          "w": "si",
+          "startSec": 19.2,
+          "endSec": 19.24,
+          "startFrame": 1152,
+          "endFrame": 1154
+        },
+        {
+          "w": "acelerás",
+          "startSec": 19.28,
+          "endSec": 19.68,
+          "startFrame": 1157,
+          "endFrame": 1181
+        },
+        {
+          "w": "uno,",
+          "startSec": 19.76,
+          "endSec": 20.16,
+          "startFrame": 1186,
+          "endFrame": 1210
+        },
+        {
+          "w": "el",
+          "startSec": 20.24,
+          "endSec": 20.32,
+          "startFrame": 1214,
+          "endFrame": 1219
+        },
+        {
+          "w": "otro",
+          "startSec": 20.4,
+          "endSec": 20.56,
+          "startFrame": 1224,
+          "endFrame": 1234
+        },
+        {
+          "w": "sigue",
+          "startSec": 20.64,
+          "endSec": 20.88,
+          "startFrame": 1238,
+          "endFrame": 1253
+        },
+        {
+          "w": "en",
+          "startSec": 20.92,
+          "endSec": 20.96,
+          "startFrame": 1255,
+          "endFrame": 1258
+        },
+        {
+          "w": "cero.",
+          "startSec": 21.04,
+          "endSec": 21.36,
+          "startFrame": 1262,
+          "endFrame": 1282
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 21.92,
+      "endSec": 36.32,
+      "startFrame": 1315,
+      "endFrame": 2179,
+      "text": "Criterio senior: usá una clase cuando el estado cambia con el tiempo; si solo transportás datos fijos, elegí un record inmutable. Y ojo: dos iguales compara direcciones de memoria, no contenido; para contenido usá equals.",
+      "words": [
+        {
+          "w": "Criterio",
+          "startSec": 21.92,
+          "endSec": 22.32,
+          "startFrame": 1315,
+          "endFrame": 1339
+        },
+        {
+          "w": "senior:",
+          "startSec": 22.4,
+          "endSec": 23.2,
+          "startFrame": 1344,
+          "endFrame": 1392
+        },
+        {
+          "w": "usá",
+          "startSec": 23.28,
+          "endSec": 23.52,
+          "startFrame": 1397,
+          "endFrame": 1411
+        },
+        {
+          "w": "una",
+          "startSec": 23.6,
+          "endSec": 23.68,
+          "startFrame": 1416,
+          "endFrame": 1421
+        },
+        {
+          "w": "clase",
+          "startSec": 23.76,
+          "endSec": 24.08,
+          "startFrame": 1426,
+          "endFrame": 1445
+        },
+        {
+          "w": "cuando",
+          "startSec": 24.12,
+          "endSec": 24.32,
+          "startFrame": 1447,
+          "endFrame": 1459
+        },
+        {
+          "w": "el",
+          "startSec": 24.36,
+          "endSec": 24.4,
+          "startFrame": 1462,
+          "endFrame": 1464
+        },
+        {
+          "w": "estado",
+          "startSec": 24.6,
+          "endSec": 24.8,
+          "startFrame": 1476,
+          "endFrame": 1488
+        },
+        {
+          "w": "cambia",
+          "startSec": 24.88,
+          "endSec": 25.12,
+          "startFrame": 1493,
+          "endFrame": 1507
+        },
+        {
+          "w": "con",
+          "startSec": 25.2,
+          "endSec": 25.28,
+          "startFrame": 1512,
+          "endFrame": 1517
+        },
+        {
+          "w": "el",
+          "startSec": 25.36,
+          "endSec": 25.4,
+          "startFrame": 1522,
+          "endFrame": 1524
+        },
+        {
+          "w": "tiempo;",
+          "startSec": 25.44,
+          "endSec": 26.16,
+          "startFrame": 1526,
+          "endFrame": 1570
+        },
+        {
+          "w": "si",
+          "startSec": 26.24,
+          "endSec": 26.32,
+          "startFrame": 1574,
+          "endFrame": 1579
+        },
+        {
+          "w": "solo",
+          "startSec": 26.36,
+          "endSec": 26.48,
+          "startFrame": 1582,
+          "endFrame": 1589
+        },
+        {
+          "w": "transportás",
+          "startSec": 26.56,
+          "endSec": 27.04,
+          "startFrame": 1594,
+          "endFrame": 1622
+        },
+        {
+          "w": "datos",
+          "startSec": 27.12,
+          "endSec": 27.36,
+          "startFrame": 1627,
+          "endFrame": 1642
+        },
+        {
+          "w": "fijos,",
+          "startSec": 27.44,
+          "endSec": 27.92,
+          "startFrame": 1646,
+          "endFrame": 1675
+        },
+        {
+          "w": "elegí",
+          "startSec": 27.96,
+          "endSec": 28.24,
+          "startFrame": 1678,
+          "endFrame": 1694
+        },
+        {
+          "w": "un",
+          "startSec": 28.28,
+          "endSec": 28.32,
+          "startFrame": 1697,
+          "endFrame": 1699
+        },
+        {
+          "w": "record",
+          "startSec": 28.4,
+          "endSec": 28.72,
+          "startFrame": 1704,
+          "endFrame": 1723
+        },
+        {
+          "w": "inmutable.",
+          "startSec": 28.8,
+          "endSec": 29.76,
+          "startFrame": 1728,
+          "endFrame": 1786
+        },
+        {
+          "w": "Y",
+          "startSec": 29.8,
+          "endSec": 29.84,
+          "startFrame": 1788,
+          "endFrame": 1790
+        },
+        {
+          "w": "ojo:",
+          "startSec": 29.92,
+          "endSec": 30.56,
+          "startFrame": 1795,
+          "endFrame": 1834
+        },
+        {
+          "w": "dos",
+          "startSec": 30.64,
+          "endSec": 30.8,
+          "startFrame": 1838,
+          "endFrame": 1848
+        },
+        {
+          "w": "iguales",
+          "startSec": 30.88,
+          "endSec": 31.28,
+          "startFrame": 1853,
+          "endFrame": 1877
+        },
+        {
+          "w": "compara",
+          "startSec": 31.36,
+          "endSec": 31.68,
+          "startFrame": 1882,
+          "endFrame": 1901
+        },
+        {
+          "w": "direcciones",
+          "startSec": 31.8,
+          "endSec": 32.32,
+          "startFrame": 1908,
+          "endFrame": 1939
+        },
+        {
+          "w": "de",
+          "startSec": 32.36,
+          "endSec": 32.4,
+          "startFrame": 1942,
+          "endFrame": 1944
+        },
+        {
+          "w": "memoria,",
+          "startSec": 32.48,
+          "endSec": 33.04,
+          "startFrame": 1949,
+          "endFrame": 1982
+        },
+        {
+          "w": "no",
+          "startSec": 33.2,
+          "endSec": 33.28,
+          "startFrame": 1992,
+          "endFrame": 1997
+        },
+        {
+          "w": "contenido;",
+          "startSec": 33.36,
+          "endSec": 34.24,
+          "startFrame": 2002,
+          "endFrame": 2054
+        },
+        {
+          "w": "para",
+          "startSec": 34.32,
+          "endSec": 34.4,
+          "startFrame": 2059,
+          "endFrame": 2064
+        },
+        {
+          "w": "contenido",
+          "startSec": 34.48,
+          "endSec": 34.96,
+          "startFrame": 2069,
+          "endFrame": 2098
+        },
+        {
+          "w": "usá",
+          "startSec": 35.12,
+          "endSec": 35.36,
+          "startFrame": 2107,
+          "endFrame": 2122
+        },
+        {
+          "w": "equals.",
+          "startSec": 35.52,
+          "endSec": 36.32,
+          "startFrame": 2131,
+          "endFrame": 2179
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 36.64,
+      "endSec": 43.12,
+      "startFrame": 2198,
+      "endFrame": 2587,
+      "text": "Molde para definir, objeto para vivir en memoria. Guardalo para cuando te toque codear y seguime para más código.",
+      "words": [
+        {
+          "w": "Molde",
+          "startSec": 36.64,
+          "endSec": 36.88,
+          "startFrame": 2198,
+          "endFrame": 2213
+        },
+        {
+          "w": "para",
+          "startSec": 36.96,
+          "endSec": 37.04,
+          "startFrame": 2218,
+          "endFrame": 2222
+        },
+        {
+          "w": "definir,",
+          "startSec": 37.12,
+          "endSec": 37.84,
+          "startFrame": 2227,
+          "endFrame": 2270
+        },
+        {
+          "w": "objeto",
+          "startSec": 38,
+          "endSec": 38.4,
+          "startFrame": 2280,
+          "endFrame": 2304
+        },
+        {
+          "w": "para",
+          "startSec": 38.48,
+          "endSec": 38.56,
+          "startFrame": 2309,
+          "endFrame": 2314
+        },
+        {
+          "w": "vivir",
+          "startSec": 38.6,
+          "endSec": 38.88,
+          "startFrame": 2316,
+          "endFrame": 2333
+        },
+        {
+          "w": "en",
+          "startSec": 38.92,
+          "endSec": 38.96,
+          "startFrame": 2335,
+          "endFrame": 2338
+        },
+        {
+          "w": "memoria.",
+          "startSec": 39.04,
+          "endSec": 39.84,
+          "startFrame": 2342,
+          "endFrame": 2390
+        },
+        {
+          "w": "Guardalo",
+          "startSec": 39.92,
+          "endSec": 40.16,
+          "startFrame": 2395,
+          "endFrame": 2410
+        },
+        {
+          "w": "para",
+          "startSec": 40.24,
+          "endSec": 40.32,
+          "startFrame": 2414,
+          "endFrame": 2419
+        },
+        {
+          "w": "cuando",
+          "startSec": 40.4,
+          "endSec": 40.56,
+          "startFrame": 2424,
+          "endFrame": 2434
+        },
+        {
+          "w": "te",
+          "startSec": 40.6,
+          "endSec": 40.64,
+          "startFrame": 2436,
+          "endFrame": 2438
+        },
+        {
+          "w": "toque",
+          "startSec": 40.72,
+          "endSec": 40.96,
+          "startFrame": 2443,
+          "endFrame": 2458
+        },
+        {
+          "w": "codear",
+          "startSec": 41.08,
+          "endSec": 41.36,
+          "startFrame": 2465,
+          "endFrame": 2482
+        },
+        {
+          "w": "y",
+          "startSec": 41.44,
+          "endSec": 41.48,
+          "startFrame": 2486,
+          "endFrame": 2489
+        },
+        {
+          "w": "seguime",
+          "startSec": 41.52,
+          "endSec": 42,
+          "startFrame": 2491,
+          "endFrame": 2520
+        },
+        {
+          "w": "para",
+          "startSec": 42.08,
+          "endSec": 42.16,
+          "startFrame": 2525,
+          "endFrame": 2530
+        },
+        {
+          "w": "más",
+          "startSec": 42.24,
+          "endSec": 42.4,
+          "startFrame": 2534,
+          "endFrame": 2544
+        },
+        {
+          "w": "código.",
+          "startSec": 42.48,
+          "endSec": 43.12,
+          "startFrame": 2549,
+          "endFrame": 2587
+        }
+      ]
+    }
+  ]
+}

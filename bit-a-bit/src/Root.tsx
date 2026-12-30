@@ -22,10 +22,58 @@ import {
   VIDEO6_WEB_LOGIN_CONFIG,
   Video06WebLoginLayers,
 } from "./videos/Video06WebLoginLayers";
+import {
+  VIDEO7_RESTAURANT_ARCH_CONFIG,
+  Video07RestaurantArch,
+} from "./videos/Video07RestaurantArch";
+import {
+  VIDEO8_API_WAITER_CONFIG,
+  Video08ApiWaiter,
+} from "./videos/Video08ApiWaiter";
+import {
+  VIDEO9_COOKIES_TOKENS_CONFIG,
+  Video09CookiesTokens,
+} from "./videos/Video09CookiesTokens";
+import {
+  VIDEO10_JAVA_OBJECT_CONFIG,
+  Video10JavaObject,
+} from "./videos/Video10JavaObject";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id={VIDEO10_JAVA_OBJECT_CONFIG.id}
+        component={Video10JavaObject}
+        durationInFrames={VIDEO10_JAVA_OBJECT_CONFIG.totalFrames}
+        fps={VIDEO10_JAVA_OBJECT_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+      <Composition
+        id={VIDEO9_COOKIES_TOKENS_CONFIG.id}
+        component={Video09CookiesTokens}
+        durationInFrames={VIDEO9_COOKIES_TOKENS_CONFIG.totalFrames}
+        fps={VIDEO9_COOKIES_TOKENS_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+      <Composition
+        id={VIDEO8_API_WAITER_CONFIG.id}
+        component={Video08ApiWaiter}
+        durationInFrames={VIDEO8_API_WAITER_CONFIG.totalFrames}
+        fps={VIDEO8_API_WAITER_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+      <Composition
+        id={VIDEO7_RESTAURANT_ARCH_CONFIG.id}
+        component={Video07RestaurantArch}
+        durationInFrames={VIDEO7_RESTAURANT_ARCH_CONFIG.totalFrames}
+        fps={VIDEO7_RESTAURANT_ARCH_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
       <Composition
         id={VIDEO6_WEB_LOGIN_CONFIG.id}
         component={Video06WebLoginLayers}
