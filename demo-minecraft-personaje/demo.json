@@ -1,0 +1,5 @@
+{
+  "template": "personaje.html",
+  "duracion": 5.0,
+  "lines": ["bloques vivos", "¡acción!"]
+}

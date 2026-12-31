@@ -1,0 +1,1138 @@
+{
+  "fps": 60,
+  "totalDurationSec": 56.96,
+  "totalFrames": 3418,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 9.08,
+      "startFrame": 0,
+      "endFrame": 545,
+      "text": "En este pueblo de Roblox hay una sola regla: si la campana de la torre suena a las tres de la mañana… nunca mires hacia el puente.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "este",
+          "startSec": 0.16,
+          "endSec": 0.3,
+          "startFrame": 10,
+          "endFrame": 18
+        },
+        {
+          "w": "pueblo",
+          "startSec": 0.32,
+          "endSec": 0.72,
+          "startFrame": 19,
+          "endFrame": 43
+        },
+        {
+          "w": "de",
+          "startSec": 0.76,
+          "endSec": 0.8,
+          "startFrame": 46,
+          "endFrame": 48
+        },
+        {
+          "w": "Roblox",
+          "startSec": 0.88,
+          "endSec": 1.44,
+          "startFrame": 53,
+          "endFrame": 86
+        },
+        {
+          "w": "hay",
+          "startSec": 1.6,
+          "endSec": 1.76,
+          "startFrame": 96,
+          "endFrame": 106
+        },
+        {
+          "w": "una",
+          "startSec": 1.84,
+          "endSec": 2,
+          "startFrame": 110,
+          "endFrame": 120
+        },
+        {
+          "w": "sola",
+          "startSec": 2.16,
+          "endSec": 2.4,
+          "startFrame": 130,
+          "endFrame": 144
+        },
+        {
+          "w": "regla:",
+          "startSec": 2.48,
+          "endSec": 3.36,
+          "startFrame": 149,
+          "endFrame": 202
+        },
+        {
+          "w": "si",
+          "startSec": 3.44,
+          "endSec": 3.52,
+          "startFrame": 206,
+          "endFrame": 211
+        },
+        {
+          "w": "la",
+          "startSec": 3.56,
+          "endSec": 3.6,
+          "startFrame": 214,
+          "endFrame": 216
+        },
+        {
+          "w": "campana",
+          "startSec": 3.68,
+          "endSec": 4.04,
+          "startFrame": 221,
+          "endFrame": 242
+        },
+        {
+          "w": "de",
+          "startSec": 4.08,
+          "endSec": 4.12,
+          "startFrame": 245,
+          "endFrame": 247
+        },
+        {
+          "w": "la",
+          "startSec": 4.16,
+          "endSec": 4.24,
+          "startFrame": 250,
+          "endFrame": 254
+        },
+        {
+          "w": "torre",
+          "startSec": 4.32,
+          "endSec": 4.56,
+          "startFrame": 259,
+          "endFrame": 274
+        },
+        {
+          "w": "suena",
+          "startSec": 4.64,
+          "endSec": 4.96,
+          "startFrame": 278,
+          "endFrame": 298
+        },
+        {
+          "w": "a",
+          "startSec": 4.987,
+          "endSec": 5.013,
+          "startFrame": 299,
+          "endFrame": 301
+        },
+        {
+          "w": "las",
+          "startSec": 5.04,
+          "endSec": 5.2,
+          "startFrame": 302,
+          "endFrame": 312
+        },
+        {
+          "w": "tres",
+          "startSec": 5.28,
+          "endSec": 5.44,
+          "startFrame": 317,
+          "endFrame": 326
+        },
+        {
+          "w": "de",
+          "startSec": 5.52,
+          "endSec": 5.6,
+          "startFrame": 331,
+          "endFrame": 336
+        },
+        {
+          "w": "la",
+          "startSec": 5.64,
+          "endSec": 5.68,
+          "startFrame": 338,
+          "endFrame": 341
+        },
+        {
+          "w": "mañana…",
+          "startSec": 5.76,
+          "endSec": 6.24,
+          "startFrame": 346,
+          "endFrame": 374
+        },
+        {
+          "w": "nunca",
+          "startSec": 6.96,
+          "endSec": 7.36,
+          "startFrame": 418,
+          "endFrame": 442
+        },
+        {
+          "w": "mires",
+          "startSec": 7.68,
+          "endSec": 7.92,
+          "startFrame": 461,
+          "endFrame": 475
+        },
+        {
+          "w": "hacia",
+          "startSec": 7.96,
+          "endSec": 8.08,
+          "startFrame": 478,
+          "endFrame": 485
+        },
+        {
+          "w": "el",
+          "startSec": 8.16,
+          "endSec": 8.24,
+          "startFrame": 490,
+          "endFrame": 494
+        },
+        {
+          "w": "puente.",
+          "startSec": 8.28,
+          "endSec": 9.08,
+          "startFrame": 497,
+          "endFrame": 545
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.52,
+      "endSec": 20.96,
+      "startFrame": 571,
+      "endFrame": 1258,
+      "text": "El reloj lleva años frenado. Nadie sabe quién lo construyó, y de día parece un pueblo normal. Pero todas las noches, antes de dormir, todos cierran las puertas con llave.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 9.52,
+          "endSec": 9.68,
+          "startFrame": 571,
+          "endFrame": 581
+        },
+        {
+          "w": "reloj",
+          "startSec": 9.76,
+          "endSec": 10.16,
+          "startFrame": 586,
+          "endFrame": 610
+        },
+        {
+          "w": "lleva",
+          "startSec": 10.2,
+          "endSec": 10.56,
+          "startFrame": 612,
+          "endFrame": 634
+        },
+        {
+          "w": "años",
+          "startSec": 10.64,
+          "endSec": 10.96,
+          "startFrame": 638,
+          "endFrame": 658
+        },
+        {
+          "w": "frenado.",
+          "startSec": 11,
+          "endSec": 11.72,
+          "startFrame": 660,
+          "endFrame": 703
+        },
+        {
+          "w": "Nadie",
+          "startSec": 12,
+          "endSec": 12.24,
+          "startFrame": 720,
+          "endFrame": 734
+        },
+        {
+          "w": "sabe",
+          "startSec": 12.32,
+          "endSec": 12.48,
+          "startFrame": 739,
+          "endFrame": 749
+        },
+        {
+          "w": "quién",
+          "startSec": 12.52,
+          "endSec": 12.64,
+          "startFrame": 751,
+          "endFrame": 758
+        },
+        {
+          "w": "lo",
+          "startSec": 12.72,
+          "endSec": 12.8,
+          "startFrame": 763,
+          "endFrame": 768
+        },
+        {
+          "w": "construyó,",
+          "startSec": 12.88,
+          "endSec": 13.6,
+          "startFrame": 773,
+          "endFrame": 816
+        },
+        {
+          "w": "y",
+          "startSec": 13.72,
+          "endSec": 13.84,
+          "startFrame": 823,
+          "endFrame": 830
+        },
+        {
+          "w": "de",
+          "startSec": 13.92,
+          "endSec": 14,
+          "startFrame": 835,
+          "endFrame": 840
+        },
+        {
+          "w": "día",
+          "startSec": 14.08,
+          "endSec": 14.32,
+          "startFrame": 845,
+          "endFrame": 859
+        },
+        {
+          "w": "parece",
+          "startSec": 14.4,
+          "endSec": 14.72,
+          "startFrame": 864,
+          "endFrame": 883
+        },
+        {
+          "w": "un",
+          "startSec": 14.76,
+          "endSec": 14.8,
+          "startFrame": 886,
+          "endFrame": 888
+        },
+        {
+          "w": "pueblo",
+          "startSec": 14.88,
+          "endSec": 15.12,
+          "startFrame": 893,
+          "endFrame": 907
+        },
+        {
+          "w": "normal.",
+          "startSec": 15.32,
+          "endSec": 15.6,
+          "startFrame": 919,
+          "endFrame": 936
+        },
+        {
+          "w": "Pero",
+          "startSec": 16.16,
+          "endSec": 16.32,
+          "startFrame": 970,
+          "endFrame": 979
+        },
+        {
+          "w": "todas",
+          "startSec": 16.48,
+          "endSec": 16.72,
+          "startFrame": 989,
+          "endFrame": 1003
+        },
+        {
+          "w": "las",
+          "startSec": 16.8,
+          "endSec": 16.96,
+          "startFrame": 1008,
+          "endFrame": 1018
+        },
+        {
+          "w": "noches,",
+          "startSec": 17.04,
+          "endSec": 17.68,
+          "startFrame": 1022,
+          "endFrame": 1061
+        },
+        {
+          "w": "antes",
+          "startSec": 17.84,
+          "endSec": 18,
+          "startFrame": 1070,
+          "endFrame": 1080
+        },
+        {
+          "w": "de",
+          "startSec": 18.04,
+          "endSec": 18.08,
+          "startFrame": 1082,
+          "endFrame": 1085
+        },
+        {
+          "w": "dormir,",
+          "startSec": 18.12,
+          "endSec": 18.96,
+          "startFrame": 1087,
+          "endFrame": 1138
+        },
+        {
+          "w": "todos",
+          "startSec": 19.16,
+          "endSec": 19.36,
+          "startFrame": 1150,
+          "endFrame": 1162
+        },
+        {
+          "w": "cierran",
+          "startSec": 19.52,
+          "endSec": 19.84,
+          "startFrame": 1171,
+          "endFrame": 1190
+        },
+        {
+          "w": "las",
+          "startSec": 19.92,
+          "endSec": 20,
+          "startFrame": 1195,
+          "endFrame": 1200
+        },
+        {
+          "w": "puertas",
+          "startSec": 20.08,
+          "endSec": 20.4,
+          "startFrame": 1205,
+          "endFrame": 1224
+        },
+        {
+          "w": "con",
+          "startSec": 20.48,
+          "endSec": 20.56,
+          "startFrame": 1229,
+          "endFrame": 1234
+        },
+        {
+          "w": "llave.",
+          "startSec": 20.6,
+          "endSec": 20.96,
+          "startFrame": 1236,
+          "endFrame": 1258
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 21.84,
+      "endSec": 31.64,
+      "startFrame": 1310,
+      "endFrame": 1898,
+      "text": "Anoche, a las tres en punto, la campana sonó por primera vez en diez años. Todas las luces del pueblo se apagaron… menos la fogata del centro.",
+      "words": [
+        {
+          "w": "Anoche,",
+          "startSec": 21.84,
+          "endSec": 22.56,
+          "startFrame": 1310,
+          "endFrame": 1354
+        },
+        {
+          "w": "a",
+          "startSec": 22.6,
+          "endSec": 22.64,
+          "startFrame": 1356,
+          "endFrame": 1358
+        },
+        {
+          "w": "las",
+          "startSec": 22.72,
+          "endSec": 22.8,
+          "startFrame": 1363,
+          "endFrame": 1368
+        },
+        {
+          "w": "tres",
+          "startSec": 22.88,
+          "endSec": 23.04,
+          "startFrame": 1373,
+          "endFrame": 1382
+        },
+        {
+          "w": "en",
+          "startSec": 23.12,
+          "endSec": 23.2,
+          "startFrame": 1387,
+          "endFrame": 1392
+        },
+        {
+          "w": "punto,",
+          "startSec": 23.28,
+          "endSec": 23.92,
+          "startFrame": 1397,
+          "endFrame": 1435
+        },
+        {
+          "w": "la",
+          "startSec": 24,
+          "endSec": 24.08,
+          "startFrame": 1440,
+          "endFrame": 1445
+        },
+        {
+          "w": "campana",
+          "startSec": 24.16,
+          "endSec": 24.48,
+          "startFrame": 1450,
+          "endFrame": 1469
+        },
+        {
+          "w": "sonó",
+          "startSec": 24.56,
+          "endSec": 24.72,
+          "startFrame": 1474,
+          "endFrame": 1483
+        },
+        {
+          "w": "por",
+          "startSec": 24.84,
+          "endSec": 24.96,
+          "startFrame": 1490,
+          "endFrame": 1498
+        },
+        {
+          "w": "primera",
+          "startSec": 25.08,
+          "endSec": 25.36,
+          "startFrame": 1505,
+          "endFrame": 1522
+        },
+        {
+          "w": "vez",
+          "startSec": 25.48,
+          "endSec": 25.6,
+          "startFrame": 1529,
+          "endFrame": 1536
+        },
+        {
+          "w": "en",
+          "startSec": 25.68,
+          "endSec": 25.76,
+          "startFrame": 1541,
+          "endFrame": 1546
+        },
+        {
+          "w": "diez",
+          "startSec": 25.84,
+          "endSec": 26.08,
+          "startFrame": 1550,
+          "endFrame": 1565
+        },
+        {
+          "w": "años.",
+          "startSec": 26.16,
+          "endSec": 26.64,
+          "startFrame": 1570,
+          "endFrame": 1598
+        },
+        {
+          "w": "Todas",
+          "startSec": 27.28,
+          "endSec": 27.6,
+          "startFrame": 1637,
+          "endFrame": 1656
+        },
+        {
+          "w": "las",
+          "startSec": 27.68,
+          "endSec": 27.76,
+          "startFrame": 1661,
+          "endFrame": 1666
+        },
+        {
+          "w": "luces",
+          "startSec": 27.8,
+          "endSec": 28,
+          "startFrame": 1668,
+          "endFrame": 1680
+        },
+        {
+          "w": "del",
+          "startSec": 28.08,
+          "endSec": 28.16,
+          "startFrame": 1685,
+          "endFrame": 1690
+        },
+        {
+          "w": "pueblo",
+          "startSec": 28.24,
+          "endSec": 28.48,
+          "startFrame": 1694,
+          "endFrame": 1709
+        },
+        {
+          "w": "se",
+          "startSec": 28.52,
+          "endSec": 28.56,
+          "startFrame": 1711,
+          "endFrame": 1714
+        },
+        {
+          "w": "apagaron…",
+          "startSec": 28.64,
+          "endSec": 29.6,
+          "startFrame": 1718,
+          "endFrame": 1776
+        },
+        {
+          "w": "menos",
+          "startSec": 29.68,
+          "endSec": 30.08,
+          "startFrame": 1781,
+          "endFrame": 1805
+        },
+        {
+          "w": "la",
+          "startSec": 30.12,
+          "endSec": 30.16,
+          "startFrame": 1807,
+          "endFrame": 1810
+        },
+        {
+          "w": "fogata",
+          "startSec": 30.24,
+          "endSec": 30.56,
+          "startFrame": 1814,
+          "endFrame": 1834
+        },
+        {
+          "w": "del",
+          "startSec": 30.64,
+          "endSec": 30.72,
+          "startFrame": 1838,
+          "endFrame": 1843
+        },
+        {
+          "w": "centro.",
+          "startSec": 30.8,
+          "endSec": 31.64,
+          "startFrame": 1848,
+          "endFrame": 1898
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 32.08,
+      "endSec": 41.12,
+      "startFrame": 1925,
+      "endFrame": 2467,
+      "text": "Tomé mi espada y caminé hasta el puente. No había viento, no había ruidos… solo una sombra quieta parada al lado del fuego, mirándome fijo.",
+      "words": [
+        {
+          "w": "Tomé",
+          "startSec": 32.08,
+          "endSec": 32.24,
+          "startFrame": 1925,
+          "endFrame": 1934
+        },
+        {
+          "w": "mi",
+          "startSec": 32.32,
+          "endSec": 32.4,
+          "startFrame": 1939,
+          "endFrame": 1944
+        },
+        {
+          "w": "espada",
+          "startSec": 32.48,
+          "endSec": 32.8,
+          "startFrame": 1949,
+          "endFrame": 1968
+        },
+        {
+          "w": "y",
+          "startSec": 32.88,
+          "endSec": 32.96,
+          "startFrame": 1973,
+          "endFrame": 1978
+        },
+        {
+          "w": "caminé",
+          "startSec": 33,
+          "endSec": 33.36,
+          "startFrame": 1980,
+          "endFrame": 2002
+        },
+        {
+          "w": "hasta",
+          "startSec": 33.413,
+          "endSec": 33.52,
+          "startFrame": 2005,
+          "endFrame": 2011
+        },
+        {
+          "w": "el",
+          "startSec": 33.56,
+          "endSec": 33.6,
+          "startFrame": 2014,
+          "endFrame": 2016
+        },
+        {
+          "w": "puente.",
+          "startSec": 33.68,
+          "endSec": 34.08,
+          "startFrame": 2021,
+          "endFrame": 2045
+        },
+        {
+          "w": "No",
+          "startSec": 34.64,
+          "endSec": 34.72,
+          "startFrame": 2078,
+          "endFrame": 2083
+        },
+        {
+          "w": "había",
+          "startSec": 34.76,
+          "endSec": 34.88,
+          "startFrame": 2086,
+          "endFrame": 2093
+        },
+        {
+          "w": "viento,",
+          "startSec": 34.96,
+          "endSec": 35.68,
+          "startFrame": 2098,
+          "endFrame": 2141
+        },
+        {
+          "w": "no",
+          "startSec": 35.76,
+          "endSec": 35.8,
+          "startFrame": 2146,
+          "endFrame": 2148
+        },
+        {
+          "w": "había",
+          "startSec": 35.84,
+          "endSec": 36,
+          "startFrame": 2150,
+          "endFrame": 2160
+        },
+        {
+          "w": "ruidos…",
+          "startSec": 36.08,
+          "endSec": 37.12,
+          "startFrame": 2165,
+          "endFrame": 2227
+        },
+        {
+          "w": "solo",
+          "startSec": 37.2,
+          "endSec": 37.36,
+          "startFrame": 2232,
+          "endFrame": 2242
+        },
+        {
+          "w": "una",
+          "startSec": 37.48,
+          "endSec": 37.6,
+          "startFrame": 2249,
+          "endFrame": 2256
+        },
+        {
+          "w": "sombra",
+          "startSec": 37.68,
+          "endSec": 38.08,
+          "startFrame": 2261,
+          "endFrame": 2285
+        },
+        {
+          "w": "quieta",
+          "startSec": 38.16,
+          "endSec": 38.48,
+          "startFrame": 2290,
+          "endFrame": 2309
+        },
+        {
+          "w": "parada",
+          "startSec": 38.56,
+          "endSec": 38.88,
+          "startFrame": 2314,
+          "endFrame": 2333
+        },
+        {
+          "w": "al",
+          "startSec": 38.92,
+          "endSec": 38.96,
+          "startFrame": 2335,
+          "endFrame": 2338
+        },
+        {
+          "w": "lado",
+          "startSec": 39.04,
+          "endSec": 39.2,
+          "startFrame": 2342,
+          "endFrame": 2352
+        },
+        {
+          "w": "del",
+          "startSec": 39.28,
+          "endSec": 39.36,
+          "startFrame": 2357,
+          "endFrame": 2362
+        },
+        {
+          "w": "fuego,",
+          "startSec": 39.52,
+          "endSec": 40.08,
+          "startFrame": 2371,
+          "endFrame": 2405
+        },
+        {
+          "w": "mirándome",
+          "startSec": 40.16,
+          "endSec": 40.64,
+          "startFrame": 2410,
+          "endFrame": 2438
+        },
+        {
+          "w": "fijo.",
+          "startSec": 40.72,
+          "endSec": 41.12,
+          "startFrame": 2443,
+          "endFrame": 2467
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 42,
+      "endSec": 52.32,
+      "startFrame": 2520,
+      "endFrame": 3139,
+      "text": "Cuando estuve a un paso, la sombra levantó la mano y señaló detrás de mí. No estaba ahí para atacarme… estaba ahí para avisarme que el peligro no estaba en el puente.",
+      "words": [
+        {
+          "w": "Cuando",
+          "startSec": 42,
+          "endSec": 42.16,
+          "startFrame": 2520,
+          "endFrame": 2530
+        },
+        {
+          "w": "estuve",
+          "startSec": 42.24,
+          "endSec": 42.48,
+          "startFrame": 2534,
+          "endFrame": 2549
+        },
+        {
+          "w": "a",
+          "startSec": 42.507,
+          "endSec": 42.533,
+          "startFrame": 2550,
+          "endFrame": 2552
+        },
+        {
+          "w": "un",
+          "startSec": 42.56,
+          "endSec": 42.64,
+          "startFrame": 2554,
+          "endFrame": 2558
+        },
+        {
+          "w": "paso,",
+          "startSec": 42.72,
+          "endSec": 43.36,
+          "startFrame": 2563,
+          "endFrame": 2602
+        },
+        {
+          "w": "la",
+          "startSec": 43.4,
+          "endSec": 43.44,
+          "startFrame": 2604,
+          "endFrame": 2606
+        },
+        {
+          "w": "sombra",
+          "startSec": 43.52,
+          "endSec": 43.76,
+          "startFrame": 2611,
+          "endFrame": 2626
+        },
+        {
+          "w": "levantó",
+          "startSec": 43.92,
+          "endSec": 44.16,
+          "startFrame": 2635,
+          "endFrame": 2650
+        },
+        {
+          "w": "la",
+          "startSec": 44.24,
+          "endSec": 44.32,
+          "startFrame": 2654,
+          "endFrame": 2659
+        },
+        {
+          "w": "mano",
+          "startSec": 44.44,
+          "endSec": 44.64,
+          "startFrame": 2666,
+          "endFrame": 2678
+        },
+        {
+          "w": "y",
+          "startSec": 44.68,
+          "endSec": 44.72,
+          "startFrame": 2681,
+          "endFrame": 2683
+        },
+        {
+          "w": "señaló",
+          "startSec": 44.8,
+          "endSec": 45.12,
+          "startFrame": 2688,
+          "endFrame": 2707
+        },
+        {
+          "w": "detrás",
+          "startSec": 45.16,
+          "endSec": 45.44,
+          "startFrame": 2710,
+          "endFrame": 2726
+        },
+        {
+          "w": "de",
+          "startSec": 45.52,
+          "endSec": 45.56,
+          "startFrame": 2731,
+          "endFrame": 2734
+        },
+        {
+          "w": "mí.",
+          "startSec": 45.6,
+          "endSec": 46.16,
+          "startFrame": 2736,
+          "endFrame": 2770
+        },
+        {
+          "w": "No",
+          "startSec": 46.56,
+          "endSec": 46.64,
+          "startFrame": 2794,
+          "endFrame": 2798
+        },
+        {
+          "w": "estaba",
+          "startSec": 46.72,
+          "endSec": 46.96,
+          "startFrame": 2803,
+          "endFrame": 2818
+        },
+        {
+          "w": "ahí",
+          "startSec": 47,
+          "endSec": 47.12,
+          "startFrame": 2820,
+          "endFrame": 2827
+        },
+        {
+          "w": "para",
+          "startSec": 47.2,
+          "endSec": 47.28,
+          "startFrame": 2832,
+          "endFrame": 2837
+        },
+        {
+          "w": "atacarme…",
+          "startSec": 47.4,
+          "endSec": 48.32,
+          "startFrame": 2844,
+          "endFrame": 2899
+        },
+        {
+          "w": "estaba",
+          "startSec": 48.44,
+          "endSec": 48.72,
+          "startFrame": 2906,
+          "endFrame": 2923
+        },
+        {
+          "w": "ahí",
+          "startSec": 48.8,
+          "endSec": 48.96,
+          "startFrame": 2928,
+          "endFrame": 2938
+        },
+        {
+          "w": "para",
+          "startSec": 49.04,
+          "endSec": 49.12,
+          "startFrame": 2942,
+          "endFrame": 2947
+        },
+        {
+          "w": "avisarme",
+          "startSec": 49.28,
+          "endSec": 49.68,
+          "startFrame": 2957,
+          "endFrame": 2981
+        },
+        {
+          "w": "que",
+          "startSec": 49.72,
+          "endSec": 49.76,
+          "startFrame": 2983,
+          "endFrame": 2986
+        },
+        {
+          "w": "el",
+          "startSec": 49.84,
+          "endSec": 49.92,
+          "startFrame": 2990,
+          "endFrame": 2995
+        },
+        {
+          "w": "peligro",
+          "startSec": 50,
+          "endSec": 50.48,
+          "startFrame": 3000,
+          "endFrame": 3029
+        },
+        {
+          "w": "no",
+          "startSec": 50.56,
+          "endSec": 50.72,
+          "startFrame": 3034,
+          "endFrame": 3043
+        },
+        {
+          "w": "estaba",
+          "startSec": 50.84,
+          "endSec": 51.12,
+          "startFrame": 3050,
+          "endFrame": 3067
+        },
+        {
+          "w": "en",
+          "startSec": 51.16,
+          "endSec": 51.2,
+          "startFrame": 3070,
+          "endFrame": 3072
+        },
+        {
+          "w": "el",
+          "startSec": 51.28,
+          "endSec": 51.36,
+          "startFrame": 3077,
+          "endFrame": 3082
+        },
+        {
+          "w": "puente.",
+          "startSec": 51.4,
+          "endSec": 52.32,
+          "startFrame": 3084,
+          "endFrame": 3139
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 52.36,
+      "endSec": 56.96,
+      "startFrame": 3142,
+      "endFrame": 3418,
+      "text": "Porque cuando di la vuelta… todas las puertas del pueblo estaban abiertas.",
+      "words": [
+        {
+          "w": "Porque",
+          "startSec": 52.36,
+          "endSec": 52.56,
+          "startFrame": 3142,
+          "endFrame": 3154
+        },
+        {
+          "w": "cuando",
+          "startSec": 52.6,
+          "endSec": 52.8,
+          "startFrame": 3156,
+          "endFrame": 3168
+        },
+        {
+          "w": "di",
+          "startSec": 52.84,
+          "endSec": 52.88,
+          "startFrame": 3170,
+          "endFrame": 3173
+        },
+        {
+          "w": "la",
+          "startSec": 52.96,
+          "endSec": 53.04,
+          "startFrame": 3178,
+          "endFrame": 3182
+        },
+        {
+          "w": "vuelta…",
+          "startSec": 53.12,
+          "endSec": 54.08,
+          "startFrame": 3187,
+          "endFrame": 3245
+        },
+        {
+          "w": "todas",
+          "startSec": 54.16,
+          "endSec": 54.4,
+          "startFrame": 3250,
+          "endFrame": 3264
+        },
+        {
+          "w": "las",
+          "startSec": 54.48,
+          "endSec": 54.56,
+          "startFrame": 3269,
+          "endFrame": 3274
+        },
+        {
+          "w": "puertas",
+          "startSec": 54.64,
+          "endSec": 54.88,
+          "startFrame": 3278,
+          "endFrame": 3293
+        },
+        {
+          "w": "del",
+          "startSec": 54.96,
+          "endSec": 55.12,
+          "startFrame": 3298,
+          "endFrame": 3307
+        },
+        {
+          "w": "pueblo",
+          "startSec": 55.28,
+          "endSec": 55.6,
+          "startFrame": 3317,
+          "endFrame": 3336
+        },
+        {
+          "w": "estaban",
+          "startSec": 55.72,
+          "endSec": 56.08,
+          "startFrame": 3343,
+          "endFrame": 3365
+        },
+        {
+          "w": "abiertas.",
+          "startSec": 56.12,
+          "endSec": 56.96,
+          "startFrame": 3367,
+          "endFrame": 3418
+        }
+      ]
+    }
+  ]
+}

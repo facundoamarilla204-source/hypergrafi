@@ -1,0 +1,11 @@
+{
+  "lines": ["SI MIENTES,", "EL NÚMERO SUBE...", "¡ATRAPADO!"],
+  "board": ["REGLA:", "NO MENTIR"],
+  "question": "¡YO NO FUI!",
+  "hoodie": "#2f6bff",
+  "beanie": "#ffc928",
+  "hairNormal": "#3a2418",
+  "hairLie": "#ff2e43",
+  "startCount": 0,
+  "lieCount": 99
+}

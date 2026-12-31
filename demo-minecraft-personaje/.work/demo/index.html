@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Pixelify';font-weight:700;src:url(fonts/PixelifySans-700-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#86b3f5}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#86b3f5;font-family:'Pixelify',monospace}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+.cap{position:absolute;left:540px;top:300px;transform:translate(-50%,-50%);white-space:nowrap;font:700 88px/1 'Pixelify',monospace;color:#fff;
+  text-shadow:7px 7px 0 #2f2a25,0 0 22px rgba(20,30,50,.22);letter-spacing:.01em;opacity:0}
+.cap span{display:inline-block;will-change:transform}
+#cap2{font-size:138px;text-shadow:10px 10px 0 #2f2a25,0 0 26px rgba(20,30,50,.25)}
+.placa{position:absolute;left:0;top:0;white-space:nowrap;font:700 68px/1 'Pixelify',monospace;color:#fff;opacity:0;
+  background:rgba(17,15,22,.62);padding:2px 18px 8px;box-shadow:6px 6px 0 rgba(0,0,0,.3);text-shadow:4px 4px 0 #2f2a25}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.000" data-fps="30" data-width="1080" data-height="1920">
+<canvas id="c" width="1080" height="1920"></canvas>
+<div class="cap" id="cap1"></div>
+<div class="cap" id="cap2"></div>
+<script type="module">
+import * as THREE from "three";
+
+const SPEC = {"template": "personaje.html", "duracion": 5.0, "lines": ["bloques vivos", "¡acción!"]};
+const W = 1080, H = 1920, DUR = Number(document.getElementById('root').dataset.duration) || 5.0;
+const G0 = Number(SPEC.g0) || 0;
+
+// ------------------------------------------------------------ seeded random & math
+let seed = 42;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, x) => a + (b - a) * x;
+const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const easeIO = (x) => { x = clamp(x, 0, 1); return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
+const D2R = Math.PI / 180;
+function hash2(i, j, s) { let h = Math.imul(i | 0, 374761393) ^ Math.imul(j | 0, 668265263) ^ Math.imul(s | 0, 1442695041); h = Math.imul(h ^ (h >>> 13), 1274126177); h ^= h >>> 16; return (h >>> 0) / 4294967296; }
+function vnoise(x, y, s) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash2(xi, yi, s), b = hash2(xi + 1, yi, s), c = hash2(xi, yi + 1, s), d = hash2(xi + 1, yi + 1, s);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+
+// ------------------------------------------------------------ renderer / scene
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+const SKY_TOP = new THREE.Color(0x528cf0), SKY_HOR = new THREE.Color(0xc2dafc);
+scene.background = SKY_HOR.clone();
+scene.fog = new THREE.Fog(SKY_HOR.clone(), 80, 360);
+const camera = new THREE.PerspectiveCamera(42, W / H, 0.2, 1200);
+camera.setViewOffset(W, H, 0, SPEC.lift == null ? -40 : Math.round(Number(SPEC.lift) * H), W, H);
+const toScreen = (v) => { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H, p.z]; };
+
+const hemi = new THREE.HemisphereLight(0xf6f9ff, 0x869670, 2.0); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff1d8, 1.55);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 100 });
+sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03; sun.shadow.radius = 2.5;
+sun.position.set(-18, 36, 24); sun.target.position.set(0, 4.5, 0);
+scene.add(sun, sun.target);
+
+// ------------------------------------------------------------ 16x16 procedural pixel textures
+const C = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const pick = (arr, w) => { if (!w) return arr[Math.floor(rnd() * arr.length)]; let s = 0; for (const x of w) s += x; let r = rnd() * s; for (let i = 0; i < arr.length; i++) { r -= w[i]; if (r <= 0) return arr[i]; } return arr[arr.length - 1]; };
+const mul = (c, k) => [clamp(Math.round(c[0] * k), 0, 255), clamp(Math.round(c[1] * k), 0, 255), clamp(Math.round(c[2] * k), 0, 255)];
+function makeTex(draw, { mip = true, wrap = false, size = 16 } = {}) {
+  const cv = document.createElement('canvas'); cv.width = cv.height = size;
+  const ctx = cv.getContext('2d'); const img = ctx.createImageData(size, size);
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
+    const p = draw(x, y), k = (y * size + x) * 4;
+    img.data[k] = p[0]; img.data[k + 1] = p[1]; img.data[k + 2] = p[2]; img.data[k + 3] = p.length > 3 ? p[3] : 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  const t = new THREE.CanvasTexture(cv);
+  t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+  t.minFilter = mip ? THREE.LinearMipmapLinearFilter : THREE.NearestFilter; t.generateMipmaps = mip;
+  t.anisotropy = 8;
+  if (wrap) { t.wrapS = t.wrapT = THREE.RepeatWrapping; }
+  return t;
+}
+
+const GREENS = ['#5c9b3b', '#65a443', '#6fad4b', '#558f37', '#79b655', '#4c8631'].map(C), GW = [3, 3, 2, 2, 1, 1];
+const DIRT = ['#866043', '#7a573c', '#96704d', '#6b4a31', '#8d6849', '#5f432c'].map(C);
+const texGrassTop = makeTex(() => pick(GREENS, GW));
+const dripD = Array.from({ length: 16 }, () => 3 + (rnd() < .55 ? 1 : 0) + (rnd() < .22 ? 1 : 0));
+const texGrassSide = makeTex((x, y) => y < dripD[x] ? mul(pick(GREENS, GW), .92) : (rnd() < .05 ? C('#7d7a76') : pick(DIRT)));
+const texDirt = makeTex(() => rnd() < .04 ? C('#7d7a76') : pick(DIRT));
+const cobPts = Array.from({ length: 10 }, () => [rnd() * 16, rnd() * 16, .78 + rnd() * .4]);
+const texCobble = makeTex((x, y) => {
+  let d1 = 99, d2 = 99, k1 = 0;
+  for (let i = 0; i < cobPts.length; i++) for (let ox = -16; ox <= 16; ox += 16) for (let oy = -16; oy <= 16; oy += 16) {
+    const d = Math.hypot(x + .5 - cobPts[i][0] - ox, y + .5 - cobPts[i][1] - oy);
+    if (d < d1) { d2 = d1; d1 = d; k1 = i; } else if (d < d2) d2 = d;
+  }
+  if (d2 - d1 < 1.15) return mul(C('#4e4e4e'), .9 + rnd() * .2);
+  return mul(C('#8b8b8b'), cobPts[k1][2] * (.9 + rnd() * .2) * (d1 < 1.6 ? 1.08 : 1));
+});
+const barkTone = Array.from({ length: 16 }, () => pick(['#6a5032', '#5c4429', '#4d3820', '#76593a']));
+const texLogSide = makeTex((x, y) => rnd() < .16 ? mul(C(barkTone[x]), .72) : mul(C(barkTone[x]), .92 + rnd() * .16));
+const texLogTop = makeTex((x, y) => {
+  const d = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5));
+  if (d > 6.5) return mul(C(barkTone[(x + y) & 15]), .95);
+  return mul(C(Math.floor(d) % 2 ? '#b2915b' : '#987745'), .94 + rnd() * .1);
+});
+const LEAF = ['#3c7b28', '#468b2f', '#306b21', '#295d1b', '#549a3b'].map(C);
+const texLeaves = makeTex(() => rnd() < .13 ? [0, 0, 0, 0] : pick(LEAF), { mip: false });
+const texLeavesFar = makeTex(() => mul(pick(LEAF), .92));
+const texLantern = makeTex((x, y) => {
+  if (y < 3) return (x > 4 && x < 11) ? C('#3b3b44') : [0, 0, 0, 0];
+  if (x < 2 || x > 13) return [0, 0, 0, 0];
+  if (x < 4 || x > 11 || y < 5 || y > 13) return mul(C('#3d3d46'), .9 + rnd() * .2);
+  return pick(['#ffd66e', '#ffbe48', '#ffe7a0', '#ffc95a'].map(C));
+}, { mip: false });
+const texCrystal = makeTex((x, y) => {
+  const edge = x === 0 || x === 15 || y === 0 || y === 15;
+  if (edge) return C('#2288aa');
+  const diag = (x + y) % 5 === 0;
+  return diag ? C('#aaf8ff') : pick(['#3ad8f5', '#27bfe0', '#5be8ff', '#1ea3c9'].map(C));
+}, { mip: false });
+
+const tuftTex = makeTex(() => [0, 0, 0, 0], { mip: true });
+{
+  const cv = tuftTex.image, ctx = cv.getContext('2d'), img = ctx.getImageData(0, 0, 16, 16);
+  for (let x = 0; x < 16; x++) {
+    if (rnd() < .3) continue;
+    const h = 4 + Math.floor(rnd() * 10);
+    for (let k = 0; k < h; k++) { const y = 15 - k, c = mul(pick(GREENS, GW), .8 + .3 * (k / h)), q = (y * 16 + x) * 4; img.data[q] = c[0]; img.data[q + 1] = c[1]; img.data[q + 2] = c[2]; img.data[q + 3] = 255; }
+  }
+  ctx.putImageData(img, 0, 0); tuftTex.needsUpdate = true;
+}
+function flowerTex(petal, center) {
+  return makeTex((x, y) => {
+    const stem = (x === 7 || x === 8) && y >= 8;
+    const leaf = (y === 11 && (x === 5 || x === 6)) || (y === 12 && (x === 9 || x === 10));
+    if (y >= 3 && y <= 7 && x >= 5 && x <= 10 && !((y === 3 || y === 7) && (x === 5 || x === 10))) return (y === 5 && (x === 7 || x === 8)) ? C(center) : mul(C(petal), .85 + rnd() * .25);
+    if (stem || leaf) return mul(C('#3f8a2c'), .9 + rnd() * .2);
+    return [0, 0, 0, 0];
+  }, { mip: true });
+}
+const texPoppy = flowerTex('#d1202c', '#2b1b12'), texDand = flowerTex('#f2d22b', '#d48a10'), texBlue = flowerTex('#4b7bea', '#e8e2a0');
+
+// ------------------------------------------------------------ character pixel textures (original voxel explorer)
+const SKIN = ['#f2c29b', '#eab68d', '#f6caaa'].map(C);
+const HAIR = ['#3c2519', '#4b3021', '#2e1b12'].map(C);
+const TUNIC = ['#d94a38', '#c43b2c', '#e65b47'].map(C); // bold crimson explorer jacket
+const TEAL = ['#2a8a9e', '#227587', '#369cb2'].map(C);  // scarf / trim
+const PANTS = ['#344459', '#2b384a', '#3e5169'].map(C);
+const BOOTS = ['#4a3525', '#3b291c', '#59412e'].map(C);
+
+const texFace = makeTex((x, y) => {
+  // hair fringe at top
+  if (y < 4) return pick(HAIR);
+  if (y === 4 && (x < 3 || x > 12 || (x >= 5 && x <= 7))) return pick(HAIR);
+  if (y === 5 && (x < 2 || x > 13)) return pick(HAIR);
+  // eyebrows
+  if (y === 6 && ((x >= 3 && x <= 5) || (x >= 10 && x <= 12))) return C('#2c1a10');
+  // eyes (white sclera + dark cyan-blue iris)
+  if ((y === 8 || y === 9) && (x === 3 || x === 12)) return C('#ffffff');
+  if ((y === 8 || y === 9) && (x === 4 || x === 5 || x === 10 || x === 11)) return y === 8 && (x === 4 || x === 10) ? C('#1e3d59') : C('#152638');
+  // cheeks (warm blush)
+  if (y === 11 && (x === 3 || x === 12)) return C('#e8997e');
+  // friendly smile
+  if (y === 12 && x >= 6 && x <= 9) return C('#8c4a38');
+  if (y === 13 && (x === 7 || x === 8)) return C('#b86852');
+  return pick(SKIN);
+}, { mip: false });
+
+const texFaceBlink = makeTex((x, y) => {
+  if (y < 4) return pick(HAIR);
+  if (y === 4 && (x < 3 || x > 12 || (x >= 5 && x <= 7))) return pick(HAIR);
+  if (y === 5 && (x < 2 || x > 13)) return pick(HAIR);
+  if (y === 6 && ((x >= 3 && x <= 5) || (x >= 10 && x <= 12))) return C('#2c1a10');
+  if (y === 9 && ((x >= 3 && x <= 5) || (x >= 10 && x <= 12))) return C('#2c1a10');
+  if (y === 11 && (x === 3 || x === 12)) return C('#e8997e');
+  if (y === 12 && x >= 6 && x <= 9) return C('#8c4a38');
+  if (y === 13 && (x === 7 || x === 8)) return C('#b86852');
+  return pick(SKIN);
+}, { mip: false });
+
+const texHair = makeTex((x, y) => pick(HAIR), { mip: false });
+const texHeadSide = makeTex((x, y) => {
+  if (y < 6) return pick(HAIR);
+  if (y < 10 && x > 8) return pick(HAIR);
+  if (y === 9 && x === 6) return C('#d99f78'); // ear shade
+  return pick(SKIN);
+}, { mip: false });
+
+const texTorsoFront = makeTex((x, y) => {
+  // teal adventurer scarf/collar
+  if (y < 3) return pick(TEAL);
+  if (y === 3 && x >= 5 && x <= 10) return pick(TEAL);
+  // gold buckle & leather belt
+  if (y === 12 || y === 13) return (x >= 6 && x <= 9) ? C('#f2c14e') : C('#3f2a1d');
+  // center jacket placket
+  if (x === 7 || x === 8) return y % 3 === 0 ? C('#f2d06b') : C('#9e2b1f');
+  return pick(TUNIC);
+}, { mip: false });
+
+const texTorsoBack = makeTex((x, y) => {
+  if (y < 3) return pick(TEAL);
+  if (y === 12 || y === 13) return C('#3f2a1d');
+  return pick(TUNIC);
+}, { mip: false });
+
+const texSleeve = makeTex((x, y) => {
+  if (y < 9) return pick(TUNIC);
+  if (y === 9) return pick(TEAL); // cuff
+  return pick(SKIN);
+}, { mip: false });
+
+const texLeg = makeTex((x, y) => {
+  if (y < 11) return pick(PANTS);
+  if (y === 11) return C('#6b4f39'); // boot trim
+  return pick(BOOTS);
+}, { mip: false });
+
+const texCape = makeTex((x, y) => {
+  if (y === 14 || y === 15 || x === 0 || x === 15) return C('#f2c14e'); // gold trim
+  if ((x === 7 || x === 8) && y >= 5 && y <= 10) return C('#f7d87c'); // emblem
+  if (y === 7 && x >= 5 && x <= 10) return C('#f7d87c');
+  return pick(TEAL);
+}, { mip: false });
+
+const lam = (map, o = {}) => new THREE.MeshLambertMaterial({ map, ...o });
+const mGrassTop = lam(texGrassTop), mGrassSide = lam(texGrassSide), mDirt = lam(texDirt);
+const MAT_GRASS = [mGrassSide, mGrassSide, mGrassTop, mDirt, mGrassSide, mGrassSide];
+const MAT_DIRT = lam(texDirt);
+const mLogSide = lam(texLogSide), mLogTop = lam(texLogTop);
+const MAT_LOG = [mLogSide, mLogSide, mLogTop, mLogTop, mLogSide, mLogSide];
+const MAT_LEAF = lam(texLeaves, { alphaTest: .5 });
+const MAT_LEAF_FAR = lam(texLeavesFar);
+const MAT_COBBLE = lam(texCobble);
+const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), v4 = new THREE.Vector3(), s4 = new THREE.Vector3(), e4 = new THREE.Euler();
+const ZERO = new THREE.Matrix4().makeScale(0, 0, 0);
+
+function staticInst(geo, mat, list, { cast = true, receive = true } = {}) {
+  const im = new THREE.InstancedMesh(geo, mat, Math.max(1, list.length));
+  list.forEach(([x, y, z, s = 1, ry = 0], i) => { q4.setFromEuler(e4.set(0, ry, 0)); im.setMatrixAt(i, m4.compose(v4.set(x, y, z), q4, s4.set(s, s, s))); });
+  if (!list.length) im.setMatrixAt(0, ZERO);
+  im.castShadow = cast; im.receiveShadow = receive; scene.add(im); return im;
+}
+
+// ------------------------------------------------------------ sky dome
+const sky = new THREE.Mesh(new THREE.SphereGeometry(1000, 32, 16), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: { top: { value: SKY_TOP }, hor: { value: SKY_HOR } },
+  vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: 'uniform vec3 top; uniform vec3 hor; varying vec3 vP; void main(){ float h = normalize(vP).y; float k = smoothstep(-0.01, 0.55, h); gl_FragColor = vec4(mix(hor, top, pow(k, 0.75)), 1.0);\n#include <colorspace_fragment>\n}'
+}));
+sky.renderOrder = -10; scene.add(sky);
+
+// ------------------------------------------------------------ terrain: terraced grassy hilltop + cobble stage
+const Y0 = 3;
+const R = 32;
+function heightAt(i, j) {
+  if (i >= -6 && i <= 6 && j >= -4 && j <= 4) return 3;
+  const d = Math.hypot(i / 1.15, j / .95) + (vnoise(i * .31, j * .31, 3) - .5) * 2.0;
+  if (d < 7.5) return 3;
+  if (d < 10.2) return 2;
+  if (d < 13.0) return 1;
+  if (d > 15.0 && vnoise(i * .23 + 40, j * .23, 7) > .72) return 1;
+  return 0;
+}
+const HT = new Map();
+const hAt = (i, j) => { const k = i * 1000 + j; if (!HT.has(k)) HT.set(k, (Math.abs(i) > R || Math.abs(j) > R) ? 0 : heightAt(i, j)); return HT.get(k); };
+const grassCells = [], dirtCells = [], cobblePath = [];
+for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) {
+  const h = hAt(i, j); if (h < 1) continue;
+  const isPath = (h === 3 && i >= -3 && i <= 3 && j >= -1 && j <= 2);
+  if (isPath) cobblePath.push([i, h - .5, j]);
+  else grassCells.push([i, h - .5, j]);
+  const mn = Math.min(hAt(i + 1, j), hAt(i - 1, j), hAt(i, j + 1), hAt(i, j - 1));
+  for (let k = h - 1; k >= 1; k--) if (mn < k) dirtCells.push([i, k - .5, j]);
+}
+staticInst(boxGeo, MAT_GRASS, grassCells);
+staticInst(boxGeo, MAT_COBBLE, cobblePath);
+staticInst(boxGeo, MAT_DIRT, dirtCells);
+const farTex = texGrassTop.clone(); farTex.wrapS = farTex.wrapT = THREE.RepeatWrapping; farTex.repeat.set(2400, 2400); farTex.needsUpdate = true;
+const field = new THREE.Mesh(new THREE.PlaneGeometry(2400, 2400), lam(farTex));
+field.rotation.x = -Math.PI / 2; field.receiveShadow = true; scene.add(field);
+
+// ------------------------------------------------------------ trees + lantern post + glowing crystal
+const trunks = [], leaves = [], farTrunks = [], farLeaves = [];
+function oak(x, z, base, h, tl, ll) {
+  for (let k = 0; k < h; k++) tl.push([x, base + k + .5, z]);
+  const top = base + h, occ = new Set();
+  const put = (a, y, b) => { const key = a + ',' + y + ',' + b; if (occ.has(key)) return; occ.add(key); ll.push([a, y + .5, b]); };
+  for (let y = top - 2; y <= top - 1; y++) for (let a = -2; a <= 2; a++) for (let b = -2; b <= 2; b++) {
+    if (a === 0 && b === 0) continue;
+    if (Math.abs(a) === 2 && Math.abs(b) === 2 && rnd() < .6) continue;
+    put(x + a, y, z + b);
+  }
+  for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) { if (a === 0 && b === 0) continue; if (Math.abs(a) + Math.abs(b) === 2 && rnd() < .35) continue; put(x + a, top, z + b); }
+  put(x, top, z); put(x, top + 1, z); put(x + 1, top + 1, z); put(x - 1, top + 1, z); put(x, top + 1, z + 1); put(x, top + 1, z - 1);
+}
+oak(-6, -3, Y0, 4, trunks, leaves);
+oak(6, -4, hAt(6, -4), 5, trunks, leaves);
+for (let n = 0; n < 38; n++) {
+  const a = rnd() * Math.PI * 2, r = 36 + rnd() * 95;
+  oak(Math.round(Math.cos(a) * r), Math.round(Math.sin(a) * r), 0, 4 + Math.floor(rnd() * 3), farTrunks, farLeaves);
+}
+staticInst(boxGeo, MAT_LOG, trunks);
+staticInst(boxGeo, MAT_LEAF, leaves);
+staticInst(boxGeo, MAT_LOG, farTrunks, { cast: false });
+staticInst(boxGeo, MAT_LEAF_FAR, farLeaves, { cast: false });
+
+// wooden lantern post behind left of stage
+{
+  const postMat = lam(texLogSide);
+  const p1 = new THREE.Mesh(boxGeo, postMat); p1.scale.set(.28, 3.2, .28); p1.position.set(-3.4, Y0 + 1.6, -1.6); p1.castShadow = true; scene.add(p1);
+  const arm = new THREE.Mesh(boxGeo, postMat); arm.scale.set(1.1, .22, .22); arm.position.set(-2.95, Y0 + 3.1, -1.6); arm.castShadow = true; scene.add(arm);
+  const lMat = lam(texLantern, { alphaTest: .5, emissive: new THREE.Color(0xffc060), emissiveMap: texLantern, emissiveIntensity: 1.8 });
+  const lant = new THREE.Mesh(boxGeo, lMat); lant.scale.set(.42, .52, .42); lant.position.set(-2.55, Y0 + 2.75, -1.6); scene.add(lant);
+  const pl = new THREE.PointLight(0xffb454, 4.5, 9, 1.4); pl.position.set(-2.55, Y0 + 2.6, -1.6); scene.add(pl);
+}
+
+// glowing crystal pedestal on right
+const crystalMat = lam(texCrystal, { emissive: new THREE.Color(0x28d6f5), emissiveMap: texCrystal, emissiveIntensity: 0.7 });
+const crystalBlock = new THREE.Mesh(boxGeo, crystalMat);
+crystalBlock.scale.set(.68, .68, .68);
+crystalBlock.position.set(3.2, Y0 + 1.25, -1.4);
+crystalBlock.castShadow = true; scene.add(crystalBlock);
+{
+  const ped = new THREE.Mesh(boxGeo, MAT_COBBLE); ped.scale.set(.95, .75, .95); ped.position.set(3.2, Y0 + .375, -1.4); ped.castShadow = true; ped.receiveShadow = true; scene.add(ped);
+}
+const crystalLight = new THREE.PointLight(0x3ad8f5, 3.0, 9, 1.5);
+crystalLight.position.set(3.2, Y0 + 1.5, -1.4); scene.add(crystalLight);
+
+// grass tufts + flowers
+function crossGeo(sz) {
+  const g1 = new THREE.PlaneGeometry(sz, sz); g1.rotateY(Math.PI / 4); g1.translate(0, sz / 2, 0);
+  const g2 = new THREE.PlaneGeometry(sz, sz); g2.rotateY(-Math.PI / 4); g2.translate(0, sz / 2, 0);
+  const pos = [], uv = [], nor = [], idx = [];
+  [g1, g2].forEach((g, gi) => { const p = g.attributes.position.array, u = g.attributes.uv.array; for (let i = 0; i < p.length / 3; i++) { pos.push(p[i * 3], p[i * 3 + 1], p[i * 3 + 2]); uv.push(u[i * 2], u[i * 2 + 1]); nor.push(0, 1, 0); } g.index.array.forEach((x) => idx.push(x + gi * 4)); });
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3)); g.setIndex(idx);
+  return g;
+}
+const onStage = (x, z) => x > -3.8 && x < 3.8 && z > -2.2 && z < 2.6;
+const tufts = [];
+for (let i = -R; i <= R; i++) for (let j = -R; j <= R; j++) {
+  if (rnd() > .38) continue;
+  const x = i + (rnd() - .5) * .7, z = j + (rnd() - .5) * .7;
+  if (onStage(x, z)) continue;
+  tufts.push([x, hAt(i, j), z, .72 + rnd() * .42, rnd() * Math.PI]);
+}
+const crossG = crossGeo(1);
+staticInst(crossG, lam(tuftTex, { alphaTest: .35, side: THREE.DoubleSide }), tufts, { cast: false });
+const flowers = [[], [], []];
+for (let n = 0; n < 56; n++) {
+  const x = Math.round(-10 + rnd() * 20), z = Math.round(-6 + rnd() * 14);
+  if (onStage(x, z)) continue;
+  flowers[n % 3].push([x + (rnd() - .5) * .3, hAt(x, z), z + (rnd() - .5) * .3, .62 + rnd() * .18, rnd() * Math.PI]);
+}
+[texPoppy, texDand, texBlue].forEach((tx, k) => staticInst(crossG, lam(tx, { alphaTest: .35, side: THREE.DoubleSide }), flowers[k], { cast: false }));
+
+// ------------------------------------------------------------ clouds
+const CLOUD = 7, CY = 46, cloudCells = [];
+for (let a = -64; a <= 64; a++) for (let b = -64; b <= 64; b++) {
+  const n = vnoise(a * .2, b * .2, 21) * .75 + hash2(a, b, 5) * .25;
+  if (n > .64) cloudCells.push([a * CLOUD, CY, b * CLOUD]);
+}
+const cloudGeo = new THREE.BoxGeometry(CLOUD, 2.8, CLOUD);
+{ const cols = []; const shade = [.95, .95, 1, .86, .97, .93]; for (let f = 0; f < 6; f++) for (let v = 0; v < 4; v++) cols.push(shade[f], shade[f], shade[f]); cloudGeo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3)); }
+const clouds = new THREE.InstancedMesh(cloudGeo, new THREE.MeshBasicMaterial({ vertexColors: true, fog: false }), cloudCells.length);
+{
+  const white = new THREE.Color(1, 1, 1), cc = new THREE.Color();
+  cloudCells.forEach(([x, y, z], i) => {
+    clouds.setMatrixAt(i, m4.makeTranslation(x, y, z));
+    const f = smooth(220, 480, Math.hypot(x, z)) * .8;
+    clouds.setColorAt(i, cc.copy(white).lerp(SKY_HOR, f));
+  });
+}
+clouds.frustumCulled = false; scene.add(clouds);
+
+// ------------------------------------------------------------ ARTICULATED VOXEL CHARACTER
+// Proportions: total height ~2.65 blocks (scaled nicely to read heroically on the hilltop)
+const charRoot = new THREE.Group();
+scene.add(charRoot);
+
+const charBody = new THREE.Group(); // squash & stretch + bounce
+charRoot.add(charBody);
+
+// Legs (pivoted at hips y = 1.05)
+const matLeg = lam(texLeg);
+const leftLegPivot = new THREE.Group(); leftLegPivot.position.set(-0.22, 1.05, 0); charBody.add(leftLegPivot);
+const leftLegMesh = new THREE.Mesh(boxGeo, matLeg); leftLegMesh.scale.set(0.42, 1.05, 0.44); leftLegMesh.position.y = -0.525; leftLegMesh.castShadow = true; leftLegMesh.receiveShadow = true; leftLegPivot.add(leftLegMesh);
+
+const rightLegPivot = new THREE.Group(); rightLegPivot.position.set(0.22, 1.05, 0); charBody.add(rightLegPivot);
+const rightLegMesh = new THREE.Mesh(boxGeo, matLeg); rightLegMesh.scale.set(0.42, 1.05, 0.44); rightLegMesh.position.y = -0.525; rightLegMesh.castShadow = true; rightLegMesh.receiveShadow = true; rightLegPivot.add(rightLegMesh);
+
+// Torso (pivoted at waist y = 1.05 so it can lean forward/twist)
+const torsoPivot = new THREE.Group(); torsoPivot.position.set(0, 1.05, 0); charBody.add(torsoPivot);
+const matTorsoSide = lam(texTorsoBack);
+const matTorso = [matTorsoSide, matTorsoSide, matTorsoSide, matTorsoSide, lam(texTorsoFront), lam(texTorsoBack)];
+const torsoMesh = new THREE.Mesh(boxGeo, matTorso); torsoMesh.scale.set(0.88, 1.02, 0.48); torsoMesh.position.y = 0.51; torsoMesh.castShadow = true; torsoMesh.receiveShadow = true; torsoPivot.add(torsoMesh);
+
+// Cape (pivoted at upper back)
+const capePivot = new THREE.Group(); capePivot.position.set(0, 0.96, -0.25); torsoPivot.add(capePivot);
+const capeMesh = new THREE.Mesh(boxGeo, lam(texCape)); capeMesh.scale.set(0.82, 1.15, 0.06); capeMesh.position.set(0, -0.56, -0.04); capeMesh.castShadow = true; capePivot.add(capeMesh);
+
+// Head (pivoted at neck y = 1.02 inside torso)
+const headPivot = new THREE.Group(); headPivot.position.set(0, 1.02, 0); torsoPivot.add(headPivot);
+const mHeadSide = lam(texHeadSide), mHair = lam(texHair);
+const mFaceOpen = lam(texFace), mFaceClosed = lam(texFaceBlink);
+const headMats = [mHeadSide, mHeadSide, mHair, lam(makeTex(() => pick(SKIN))), mFaceOpen, mHair];
+const headMesh = new THREE.Mesh(boxGeo, headMats); headMesh.scale.set(0.84, 0.84, 0.84); headMesh.position.y = 0.42; headMesh.castShadow = true; headMesh.receiveShadow = true; headPivot.add(headMesh);
+// Explorer goggles / headband detail on forehead
+const bandMesh = new THREE.Mesh(boxGeo, new THREE.MeshLambertMaterial({ color: 0x2a8a9e }));
+bandMesh.scale.set(0.89, 0.14, 0.89); bandMesh.position.y = 0.68; headPivot.add(bandMesh);
+const lensMat = new THREE.MeshLambertMaterial({ color: 0x7ef2ff, emissive: new THREE.Color(0x28c8e8), emissiveIntensity: 0.4 });
+for (const gx of [-0.2, 0.2]) {
+  const frame = new THREE.Mesh(boxGeo, new THREE.MeshLambertMaterial({ color: 0x3b2c20 }));
+  frame.scale.set(0.28, 0.22, 0.10); frame.position.set(gx, 0.68, 0.45); headPivot.add(frame);
+  const lens = new THREE.Mesh(boxGeo, lensMat);
+  lens.scale.set(0.18, 0.14, 0.12); lens.position.set(gx, 0.68, 0.46); headPivot.add(lens);
+}
+
+// Arms (pivoted at shoulders y = 0.90 inside torso)
+const matArm = lam(texSleeve);
+const leftArmPivot = new THREE.Group(); leftArmPivot.position.set(-0.63, 0.90, 0); torsoPivot.add(leftArmPivot);
+const leftArmMesh = new THREE.Mesh(boxGeo, matArm); leftArmMesh.scale.set(0.36, 0.98, 0.38); leftArmMesh.position.y = -0.38; leftArmMesh.castShadow = true; leftArmPivot.add(leftArmMesh);
+
+const rightArmPivot = new THREE.Group(); rightArmPivot.position.set(0.63, 0.90, 0); torsoPivot.add(rightArmPivot);
+const rightArmMesh = new THREE.Mesh(boxGeo, matArm); rightArmMesh.scale.set(0.36, 0.98, 0.38); rightArmMesh.position.y = -0.38; rightArmMesh.castShadow = true; rightArmPivot.add(rightArmMesh);
+
+// Voxel Crystal Pickaxe held in right hand (pops in on the heroic jump!)
+const toolGroup = new THREE.Group();
+toolGroup.position.set(0, -0.78, 0.18);
+toolGroup.rotation.set(0.45, 0, 0);
+rightArmPivot.add(toolGroup);
+{
+  const handleMat = new THREE.MeshLambertMaterial({ color: 0x6b472a });
+  const handle = new THREE.Mesh(boxGeo, handleMat); handle.scale.set(0.12, 1.35, 0.12); handle.position.set(0, 0.45, 0.32); handle.rotation.x = Math.PI / 2 - 0.3; handle.castShadow = true; toolGroup.add(handle);
+  const headToolMat = lam(texCrystal, { emissive: new THREE.Color(0x3ad8f5), emissiveMap: texCrystal, emissiveIntensity: 1.1 });
+  const blade = new THREE.Mesh(boxGeo, headToolMat); blade.scale.set(0.14, 0.22, 0.95); blade.position.set(0, 0.65, 0.85); blade.castShadow = true; toolGroup.add(blade);
+  const tip1 = new THREE.Mesh(boxGeo, headToolMat); tip1.scale.set(0.12, 0.18, 0.26); tip1.position.set(0, 0.52, 1.28); tip1.rotation.x = 0.4; toolGroup.add(tip1);
+  const tip2 = new THREE.Mesh(boxGeo, headToolMat); tip2.scale.set(0.12, 0.18, 0.26); tip2.position.set(0, 0.52, 0.42); tip2.rotation.x = -0.4; toolGroup.add(tip2);
+}
+
+// ------------------------------------------------------------ Particles: impact dust + heroic cyan/gold sparks
+const NDUST = 32, dust = [];
+for (let i = 0; i < NDUST; i++) dust.push({ a: i / NDUST * Math.PI * 2 + (rnd() - .5) * .4, r0: .3 + rnd() * .3, v: 2.2 + rnd() * 2.8, u: .9 + rnd() * 1.9, s: .18 + rnd() * .16, life: .45 + rnd() * .3, spin: (rnd() - .5) * 8 });
+const dustMesh = new THREE.InstancedMesh(boxGeo, new THREE.MeshLambertMaterial({ color: 0xffffff }), NDUST);
+{ const cc = new THREE.Color(); dust.forEach((d, i) => dustMesh.setColorAt(i, cc.set(pick(['#e8e4dc', '#c9c4ba', '#f5f2eb', '#b5b0a6'])))); }
+dustMesh.frustumCulled = false; scene.add(dustMesh);
+
+const NSPARK = 28, sparks = [];
+for (let i = 0; i < NSPARK; i++) sparks.push({ a: rnd() * Math.PI * 2, r: .5 + rnd() * 1.5, ph: rnd() * 6.28, spd: 1.4 + rnd() * 1.6, s: .11 + rnd() * .11, col: i % 2 ? '#5cf0ff' : '#ffd85e' });
+const sparkMesh = new THREE.InstancedMesh(boxGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }), NSPARK);
+{ const cc = new THREE.Color(); sparks.forEach((p, i) => sparkMesh.setColorAt(i, cc.set(p.col))); }
+sparkMesh.frustumCulled = false; scene.add(sparkMesh);
+
+// ------------------------------------------------------------ Captions
+const cap1 = document.getElementById('cap1'), cap2 = document.getElementById('cap2');
+const CAP1 = SPEC.lines[0] || '';
+cap2.textContent = SPEC.lines[1] || '';
+const letters = [];
+{ let n = 0; for (const ch of CAP1) { const s = document.createElement('span'); s.textContent = ch === ' ' ? '\u00a0' : ch; cap1.appendChild(s); letters.push({ el: s, t0: .20 + n * .03 }); if (ch !== ' ') n++; } }
+const step = (x, q) => Math.round(x / q) * q;
+const ROTULOS = (SPEC.rotulos || []).map((r) => {
+  const el = document.createElement('div'); el.className = 'placa'; el.textContent = typeof r === 'object' ? r.texto : String(r);
+  document.getElementById('root').appendChild(el);
+  return { el, t0: Number(r.t) || 0, t1: r.hasta == null ? 1e9 : Number(r.hasta) };
+});
+function rotulos(tc) {
+  for (const { el, t0, t1 } of ROTULOS) {
+    const a = tc - t0, k = t0 <= 0 ? 1 : clamp(a / .1, 0, 1), o = a < 0 ? 0 : 1 - clamp((tc - t1) / .15, 0, 1);
+    el.style.opacity = o;
+    el.style.transform = `translate(${W / 2}px,${Math.round(.155 * H)}px) translate(-50%,-50%) scale(${step(lerp(1.3, 1, k), .02).toFixed(2)})`;
+  }
+}
+
+// ------------------------------------------------------------ Animation timeline (5.0s showcase)
+// 0.00 - 0.50: Drop-in from sky + squash landing at t=0.45
+// 0.50 - 1.55: Stand + friendly wave & head tilt + blink
+// 1.55 - 2.75: Brisk walk cycle across the hilltop (x: -1.3 -> +1.1, z: 0 -> 0.5 -> 0)
+// 2.75 - 3.65: Crouch anticipation -> heroic 360° spinning jump + crystal pickaxe equip + slam land at 3.55
+// 3.65 - 5.00: Victory pose raising glowing pickaxe + floating sparks + confident nod/blink
+const T_LAND1 = 0.45;
+const T_LAND2 = 3.55;
+
+function animateCharacter(t) {
+  // default pose
+  let px = -1.3, py = Y0, pz = 0.2;
+  let yaw = 0.15;
+  let sx = 1, sy = 1, sz = 1;
+  let torsoPitch = 0, torsoRoll = 0, torsoYaw = 0;
+  let headYaw = 0, headPitch = 0, headRoll = 0;
+  let lArmX = 0, lArmZ = 0.12, rArmX = 0, rArmZ = -0.12;
+  let lLegX = 0, rLegX = 0;
+  let capeX = 0.14;
+  let toolScale = 0;
+
+  // --- Phase 1: Drop-in (0.0 .. 0.65)
+  if (t < T_LAND1) {
+    const p = clamp(t / T_LAND1, 0, 1);
+    py = Y0 + 7.5 * (1 - p * p);
+    sy = lerp(1.18, 1.05, p); sx = sz = 1 / Math.sqrt(sy);
+    lArmX = -2.4; rArmX = -2.4; lArmZ = 0.45; rArmZ = -0.45;
+    lLegX = 0.35; rLegX = -0.35;
+    capeX = 1.25;
+  } else if (t < 0.78) {
+    // Landing squash & recovery
+    const v = t - T_LAND1;
+    const sq = 0.34 * Math.exp(-v * 11) * Math.cos(v * 24);
+    sy = 1 - sq; sx = sz = 1 + sq * 0.45;
+    torsoPitch = 0.28 * Math.exp(-v * 9);
+    lArmX = 0.4 * Math.exp(-v * 8); rArmX = 0.4 * Math.exp(-v * 8);
+    lArmZ = 0.35 * Math.exp(-v * 6) + 0.1; rArmZ = -0.35 * Math.exp(-v * 6) - 0.1;
+    capeX = 0.2 + 0.75 * Math.exp(-v * 8);
+  }
+
+  // --- Phase 2: Friendly Wave (0.72 .. 1.55)
+  const wIn = smooth(0.72, 0.92, t) * (1 - smooth(1.40, 1.58, t));
+  if (wIn > 0.001) {
+    const waveOsc = Math.sin((t - 0.85) * 20);
+    rArmX = lerp(rArmX, -2.55, wIn);
+    rArmZ = lerp(rArmZ, 0.55 + 0.30 * waveOsc, wIn);
+    lArmZ = lerp(lArmZ, 0.25, wIn);
+    headRoll = lerp(headRoll, 0.12 * Math.sin((t - 0.85) * 10), wIn);
+    headPitch = lerp(headPitch, -0.06, wIn);
+    torsoRoll = lerp(torsoRoll, -0.05, wIn);
+    py += 0.05 * Math.abs(Math.sin((t - 0.85) * 10)) * wIn;
+  }
+
+  // --- Phase 3: Walk Cycle across the stage (1.55 .. 2.78)
+  const walkP = clamp((t - 1.55) / 1.20, 0, 1);
+  if (t >= 1.55) {
+    const move = easeIO(walkP);
+    px = lerp(-1.3, 0.65, move);
+    pz = 0.2 + Math.sin(move * Math.PI) * 0.55;
+  }
+  const walkEnv = smooth(1.55, 1.72, t) * (1 - smooth(2.58, 2.76, t));
+  if (walkEnv > 0.001) {
+    const freq = 13.5;
+    const ph = (t - 1.55) * freq;
+    const stride = Math.sin(ph);
+    // face walking direction (+x slightly +z) then turn back toward camera
+    const targetYaw = lerp(1.15, 0.05, smooth(2.38, 2.75, t));
+    yaw = lerp(yaw, targetYaw, smooth(1.55, 1.74, t));
+    lLegX = stride * 0.85 * walkEnv;
+    rLegX = -stride * 0.85 * walkEnv;
+    lArmX = -stride * 0.72 * walkEnv;
+    rArmX = stride * 0.72 * walkEnv;
+    torsoPitch = 0.14 * walkEnv;
+    torsoYaw = -stride * 0.12 * walkEnv;
+    py += Math.abs(Math.sin(ph)) * 0.16 * walkEnv;
+    capeX = 0.22 + (0.38 + 0.14 * Math.sin(ph * 2)) * walkEnv;
+  } else if (t >= 2.76) {
+    yaw = 0.05;
+  }
+
+  // --- Phase 4: Anticipation Crouch -> 360° Spinning Jump + Tool Equip (2.72 .. 3.72)
+  if (t >= 2.72 && t < 2.95) {
+    const c = smooth(2.72, 2.93, t);
+    sy = 1 - 0.24 * c; sx = sz = 1 + 0.14 * c;
+    torsoPitch = 0.35 * c;
+    lArmX = 0.65 * c; rArmX = 0.65 * c;
+    headPitch = -0.18 * c;
+    capeX = 0.18 + 0.25 * c;
+  } else if (t >= 2.95 && t < T_LAND2) {
+    const j = (t - 2.95) / (T_LAND2 - 2.95); // 0..1
+    const arc = 4 * j * (1 - j);
+    py = Y0 + 1.85 * arc;
+    // 360° heroic spin
+    yaw = 0.05 + easeIO(j) * Math.PI * 2;
+    sy = 1 + 0.14 * Math.sin(j * Math.PI); sx = sz = 1 / Math.sqrt(sy);
+    rArmX = lerp(-0.5, -2.45, smooth(0.05, 0.45, j));
+    rArmZ = 0.45;
+    lArmX = -1.6 * Math.sin(j * Math.PI);
+    lArmZ = -0.45;
+    lLegX = 0.55 * arc; rLegX = -0.45 * arc;
+    capeX = 0.45 + 0.85 * arc;
+    toolScale = smooth(0.15, 0.42, j);
+  } else if (t >= T_LAND2) {
+    toolScale = 1.0;
+    const v = t - T_LAND2;
+    // Impact squash at T_LAND2
+    if (v < 0.38) {
+      const sq = 0.32 * Math.exp(-v * 11) * Math.cos(v * 25);
+      sy = 1 - sq; sx = sz = 1 + sq * 0.45;
+    }
+    // Heroic victory pose!
+    const poseIn = smooth(T_LAND2, T_LAND2 + 0.22, t);
+    const breath = Math.sin((t - T_LAND2) * 3.8);
+    yaw = lerp(0.05, -0.22, poseIn);
+    torsoPitch = lerp(0.25 * Math.exp(-v * 9), -0.06 + 0.03 * breath, poseIn);
+    torsoYaw = lerp(0, 0.18, poseIn);
+    // Right arm holds glowing crystal pickaxe high and clearly out to the side!
+    rArmX = lerp(-1.2, -2.25 + 0.06 * breath, poseIn);
+    rArmZ = lerp(0.2, 0.62, poseIn);
+    // Left arm confident out to the side
+    lArmX = lerp(0.3, 0.15, poseIn);
+    lArmZ = lerp(0.2, 0.35 + 0.04 * breath, poseIn);
+    // Stance
+    lLegX = lerp(0, -0.18, poseIn);
+    rLegX = lerp(0, 0.18, poseIn);
+    // Confident head nod at t=4.15..4.55
+    const nod = Math.sin(clamp((t - 4.10) / 0.40, 0, 1) * Math.PI) * 0.22;
+    headYaw = lerp(0, 0.20, poseIn);
+    headPitch = -0.06 + nod;
+    capeX = 0.22 + 0.16 * Math.sin(t * 4.5) + 0.55 * Math.exp(-v * 7);
+  }
+
+  // Natural blinks at t=1.12 and t=4.45
+  const blinking = (t > 1.10 && t < 1.22) || (t > 4.42 && t < 4.54);
+  headMats[4] = blinking ? mFaceClosed : mFaceOpen;
+
+  // Apply transforms
+  charRoot.position.set(px, py, pz);
+  charRoot.rotation.set(0, yaw, 0);
+  charBody.scale.set(sx, sy, sz);
+  torsoPivot.rotation.set(torsoPitch, torsoYaw, torsoRoll);
+  headPivot.rotation.set(headPitch, headYaw, headRoll);
+  leftArmPivot.rotation.set(lArmX, 0, lArmZ);
+  rightArmPivot.rotation.set(rArmX, 0, rArmZ);
+  leftLegPivot.rotation.set(lLegX, 0, 0);
+  rightLegPivot.rotation.set(rLegX, 0, 0);
+  capePivot.rotation.set(capeX, 0, 0);
+  toolGroup.visible = toolScale > 0.01;
+  toolGroup.scale.setScalar(Math.max(0.001, toolScale));
+
+  return { px, py, pz };
+}
+
+function renderAt(tc) {
+  tc = clamp(tc, 0, DUR);
+  const t = G0 + tc;
+
+  const { px, py, pz } = animateCharacter(t);
+
+  // Floating crystal block rotation & pulse
+  crystalBlock.rotation.set(t * 0.7, t * 1.3, 0);
+  crystalBlock.position.y = Y0 + 1.25 + 0.12 * Math.sin(t * 3.2);
+  const boost = smooth(T_LAND2 - 0.05, T_LAND2 + 0.2, t);
+  crystalLight.intensity = 2.8 + 2.5 * boost + 0.5 * Math.sin(t * 6);
+
+  // Impact dust bursts (landing 1 at -1.3, landing 2 at +0.65)
+  const useBurst2 = t >= T_LAND2;
+  const ad = useBurst2 ? (t - T_LAND2) : (t - T_LAND1);
+  const bx = useBurst2 ? 0.65 : -1.3, bz = useBurst2 ? 0.2 : 0.2;
+  dust.forEach((d, i) => {
+    if (ad < 0 || ad > d.life) { dustMesh.setMatrixAt(i, ZERO); return; }
+    const k = 5.5, hd = d.v * (1 - Math.exp(-k * ad)) / k;
+    const y = Y0 + 0.1 + d.u * ad - 3.2 * ad * ad;
+    const s = d.s * (1 - Math.pow(ad / d.life, 1.6)) * (useBurst2 ? 1.25 : 1.0);
+    q4.setFromEuler(e4.set(d.spin * ad, d.spin * ad * .7, 0));
+    dustMesh.setMatrixAt(i, m4.compose(v4.set(bx + Math.cos(d.a) * (hd + d.r0), Math.max(Y0 + 0.05, y), bz + Math.sin(d.a) * (hd + d.r0)), q4, s4.set(s, s, s)));
+  });
+  dustMesh.instanceMatrix.needsUpdate = true;
+
+  // Heroic crystal/gold sparks rising after T_LAND2
+  const spEnv = smooth(T_LAND2, T_LAND2 + 0.25, t);
+  sparks.forEach((p, i) => {
+    if (spEnv < 0.01) { sparkMesh.setMatrixAt(i, ZERO); return; }
+    const age = ((t - T_LAND2) * p.spd + p.ph) % 1.4;
+    const fade = Math.sin(clamp(age / 1.4, 0, 1) * Math.PI) * spEnv;
+    const ang = p.a + t * 1.2;
+    const sxp = px + Math.cos(ang) * p.r;
+    const szp = pz + Math.sin(ang) * p.r;
+    const syp = Y0 + 0.3 + age * 2.4;
+    const sc = p.s * fade;
+    q4.setFromEuler(e4.set(t * 2 + p.ph, t * 2.5, 0));
+    sparkMesh.setMatrixAt(i, m4.compose(v4.set(sxp, syp, szp), q4, s4.set(sc, sc, sc)));
+  });
+  sparkMesh.instanceMatrix.needsUpdate = true;
+
+  // Clouds drift
+  clouds.position.set(t * 1.8, 0, 0);
+
+  // Camera: close, dynamic hero framing that follows the character and orbits smoothly
+  const p = easeIO(t / DUR);
+  const az = lerp(-24, 20, p) * D2R;
+  const el = lerp(17, 10, easeIO(t / 4.2)) * D2R;
+  const dist = lerp(11.4, 9.4, p);
+  const lookX = lerp(-0.6, 0.45, smooth(1.4, 3.0, t));
+  const jumpLift = (t > 2.95 && t < T_LAND2) ? 1.15 * Math.sin(((t - 2.95) / (T_LAND2 - 2.95)) * Math.PI) : 0;
+  const lookY = Y0 + lerp(1.55, 1.50, p) + jumpLift;
+  const lookZ = 0.2;
+
+  const sh1 = t > T_LAND1 ? Math.exp(-(t - T_LAND1) * 14) * 0.16 : 0;
+  const sh2 = t > T_LAND2 ? Math.exp(-(t - T_LAND2) * 13) * 0.22 : 0;
+  const shake = sh1 + sh2;
+  const sx = shake * Math.sin(t * 73), sy = shake * Math.cos(t * 89);
+
+  camera.position.set(
+    lookX + dist * Math.cos(el) * Math.sin(az) + sx,
+    lookY + dist * Math.sin(el) + sy,
+    lookZ + dist * Math.cos(el) * Math.cos(az)
+  );
+  camera.lookAt(lookX + sx * 0.5, lookY + sy * 0.5, lookZ);
+  camera.updateMatrixWorld();
+  sky.position.copy(camera.position);
+  renderer.render(scene, camera);
+
+  // Captions
+  const out1 = 1 - smooth(3.38, 3.50, t);
+  cap1.style.opacity = out1;
+  cap1.style.transform = `translate(-50%,-50%) translateY(${(18 * smooth(3.38, 3.50, t)).toFixed(1)}px)`;
+  letters.forEach(({ el, t0 }) => {
+    const a = t - t0; let y, o = 1;
+    if (a < 0) { y = -70; o = 0; }
+    else if (a < .12) { const q = a / .12; y = -70 * (1 - q * q); }
+    else { const v = a - .12; y = v < .12 ? -14 * Math.sin(Math.PI * v / .12) : 0; }
+    el.style.opacity = o; el.style.transform = `translateY(${step(y, 6)}px)`;
+  });
+  const a2 = t - T_LAND2;
+  let s2 = 0;
+  if (a2 >= 0) s2 = a2 < .05 ? lerp(1.6, .86, a2 / .05) : a2 < .1 ? lerp(.86, 1.07, (a2 - .05) / .05) : a2 < .16 ? lerp(1.07, 1, (a2 - .1) / .06) : 1;
+  cap2.style.opacity = a2 >= 0 ? 1 : 0;
+  cap2.style.transform = `translate(-50%,-50%) scale(${(a2 >= 0 ? step(s2, .02) : 1.6).toFixed(2)})`;
+  rotulos(tc);
+}
+
+function cajaDe(nombre, x0, y0, z0, x1, y1, z1) {
+  let a = 1e9, b = 1e9, c = -1e9, d = -1e9;
+  for (let i = 0; i < 8; i++) {
+    const [x, y] = toScreen(v4.set(i & 1 ? x1 : x0, i & 2 ? y1 : y0, i & 4 ? z1 : z0));
+    a = Math.min(a, x); b = Math.min(b, y); c = Math.max(c, x); d = Math.max(d, y);
+  }
+  return { nombre, x0: a, y0: b, x1: c, y1: d };
+}
+window.__cajas = (tc) => {
+  renderAt(tc);
+  const p = charRoot.position;
+  return [cajaDe('personaje', p.x - 0.9, p.y, p.z - 0.6, p.x + 0.9, p.y + 3.0, p.z + 0.6)];
+};
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(window.__hfThreeTime || 0);
+</script>
+</div>
+</body></html>

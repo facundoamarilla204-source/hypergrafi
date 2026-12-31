@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Montserrat';font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#040812}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#040812}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="60" data-width="1080" data-height="1920">
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+const SPEC = __SPEC__;
+
+// ##################################################################################################
+// #  BLOX NOCTURNO — "3:00 AM: NO MIRES EL PUENTE" (Three.js 60 FPS determinístico)                #
+// ##################################################################################################
+const W = 1080, H = 1920;
+const D = Math.PI / 180, TAU = Math.PI * 2;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const easeOut = (x) => 1 - (1 - clamp(x)) ** 3;
+const wobble = (a, f = 22, d = 5.5) => a > 0 ? Math.exp(-d * a) * Math.sin(f * a) : 0;
+const rng = (seed) => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+function track(t, keys) {
+  const n = keys.length, arr = Array.isArray(keys[0][1]);
+  const V = (i) => arr ? keys[i][1] : [keys[i][1]];
+  let out;
+  if (t <= keys[0][0]) out = V(0); else if (t >= keys[n - 1][0]) out = V(n - 1);
+  else {
+    let i = 0; while (t > keys[i + 1][0]) i++;
+    const h = keys[i + 1][0] - keys[i][0], s = (t - keys[i][0]) / h, s2 = s * s, s3 = s2 * s;
+    const slope = (j, c) => j <= 0 || j >= n - 1 ? 0 : (V(j + 1)[c] - V(j - 1)[c]) / (keys[j + 1][0] - keys[j - 1][0]);
+    out = V(i).map((a, c) => (2 * s3 - 3 * s2 + 1) * a + (s3 - 2 * s2 + s) * h * slope(i, c) + (3 * s2 - 2 * s3) * V(i + 1)[c] + (s3 - s2) * h * slope(i + 1, c));
+  }
+  return arr ? out : out[0];
+}
+
+// ------------------------------------------------------------ stage & postprocessing (bloom + vignette)
+function makeStage({ sky = '#070f21', sunFrom = [-14, 34, -22], sun = 0.85, hemi = 0.55, ground = '#0d1526', shadow = [-28, 28, 34, -34], glow = 0.82, env = 0.22 } = {}) {
+  const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: false, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(sky);
+  scene.fog = new THREE.FogExp2(sky, 0.0155);
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(new RoomEnvironment(), 0.06).texture; scene.environmentIntensity = env;
+  const camera = new THREE.PerspectiveCamera(54, W / H, 0.15, 320);
+  const hemiL = new THREE.HemisphereLight(0x7fa2e8, new THREE.Color(ground), hemi); scene.add(hemiL);
+  const sunL = new THREE.DirectionalLight(0x9ec0ff, sun); sunL.castShadow = true; sunL.shadow.mapSize.set(2048, 2048);
+  const [l, r, tp, b] = shadow; Object.assign(sunL.shadow.camera, { left: l, right: r, top: tp, bottom: b, near: 1, far: 140 });
+  sunL.shadow.bias = -0.0006; sunL.shadow.normalBias = 0.05; sunL.shadow.radius = 4;
+  sunL.position.set(...sunFrom).multiplyScalar(1.3); scene.add(sunL, sunL.target);
+
+  const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 });
+  const mk = (k) => new THREE.WebGLRenderTarget(W / k, H / k, { type: THREE.HalfFloatType, depthBuffer: false });
+  const q = [mk(4), mk(4), mk(10), mk(10)];
+  const vs = 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0., 1.); }';
+  const pass = (fs, u) => new THREE.ShaderMaterial({ vertexShader: vs, fragmentShader: 'varying vec2 v; uniform sampler2D a, b, c; uniform vec2 d; uniform float k; uniform float fade;' + fs, uniforms: u, depthTest: false, depthWrite: false });
+  const U = () => ({ a: { value: null }, b: { value: null }, c: { value: null }, d: { value: new THREE.Vector2() }, k: { value: glow }, fade: { value: 1.0 } });
+  const bright = pass('void main(){ vec3 x = texture2D(a, v).rgb; float m = max(x.r, max(x.g, x.b)); gl_FragColor = vec4(min(x, vec3(5.0)) * smoothstep(0.92, 1.85, m), 1.); }', U());
+  const blur = pass('void main(){ vec3 s = vec3(0.); float w = 0.; for (int i = -6; i <= 6; i++) { float g = exp(-float(i * i) / 14.); s += texture2D(a, v + d * float(i)).rgb * g; w += g; } gl_FragColor = vec4(s / w, 1.); }', U());
+  const final = pass(`vec3 enc(vec3 x){ return mix(x * 12.92, 1.055 * pow(x, vec3(1. / 2.4)) - .055, step(.0031308, x)); }
+    void main(){ vec3 x = texture2D(a, v).rgb + (texture2D(b, v).rgb * .55 + texture2D(c, v).rgb * .85) * k;
+      x = mix(x, .82 + .18 * (1. - exp(-(x - .82) / .18 * .65)) , step(.82, x));
+      vec2 q = v - .5; x *= 1. - .42 * dot(q, q);
+      x *= fade;
+      gl_FragColor = vec4(enc(clamp(x, 0., 1.)), 1.); }`, U());
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), final); quad.frustumCulled = false;
+  const ps = new THREE.Scene(); ps.add(quad); const pc = new THREE.Camera();
+  const run = (m, to, a, b, c, dx = 0, dy = 0) => { quad.material = m; m.uniforms.a.value = a; m.uniforms.b.value = b; m.uniforms.c.value = c; m.uniforms.d.value.set(dx, dy); renderer.setRenderTarget(to); renderer.render(ps, pc); };
+  const render = (fade = 1.0) => {
+    final.uniforms.fade.value = fade;
+    renderer.setRenderTarget(rt); renderer.render(scene, camera);
+    run(bright, q[0], rt.texture);
+    run(blur, q[1], q[0].texture, null, null, 4 / W, 0); run(blur, q[0], q[1].texture, null, null, 0, 4 / H);
+    run(blur, q[3], q[0].texture, null, null, 10 / W, 0); run(blur, q[2], q[3].texture, null, null, 0, 10 / H);
+    run(blur, q[3], q[2].texture, null, null, 16 / W, 0); run(blur, q[2], q[3].texture, null, null, 0, 16 / H);
+    run(final, null, rt.texture, q[0].texture, q[2].texture);
+  };
+  return { renderer, scene, camera, sun: sunL, hemi: hemiL, render };
+}
+
+// ------------------------------------------------------------ shapes & materials
+const _made = new Map();
+const once = (key, fn) => { if (!_made.has(key)) _made.set(key, fn()); return _made.get(key); };
+function shaded(geo, k = 0.15) {
+  geo.computeBoundingBox(); const { min, max } = geo.boundingBox, p = geo.attributes.position, c = new Float32Array(p.count * 3);
+  for (let i = 0; i < p.count; i++) { const v = (p.getY(i) - min.y) / Math.max(1e-6, max.y - min.y), s = 1 - k * (1 - v) ** 1.5; c.set([s, s, s], i * 3); }
+  geo.setAttribute('color', new THREE.BufferAttribute(c, 3)); return geo;
+}
+function block(w, h, d, o = {}) {
+  return once('b' + [w, h, d] + JSON.stringify(o), () => {
+    const { r = 0.12, n = 4, prof = [[0, 0], [1, 0]], shade = 0.15, seg = 1, y0 = 0 } = o;
+    const R = Math.min(r, w / 2 - 0.002, h / 2 - 0.002, d / 2 - 0.002), lv = [];
+    const grow = (v) => { let i = 0; while (i < prof.length - 2 && v > prof[i + 1][0]) i++; const [a, x] = prof[i], [b, y] = prof[i + 1]; return lerp(x, y, clamp((v - a) / (b - a))); };
+    for (let i = 0; i <= n; i++) { const a = i / n * Math.PI / 2; lv.push([-h / 2 + R * (1 - Math.cos(a)), R * (1 - Math.sin(a)), grow(0)]); }
+    const vs = new Set(prof.map((p) => p[0])); for (let i = 1; i < seg; i++) vs.add(i / seg);
+    for (const v of [...vs].sort((a, b) => a - b)) if (v > 0.001 && v < 0.999) lv.push([lerp(-h / 2 + R, h / 2 - R, v), 0, grow(v)]);
+    for (let i = n; i >= 0; i--) { const a = i / n * Math.PI / 2; lv.push([h / 2 - R * (1 - Math.cos(a)), R * (1 - Math.sin(a)), grow(1)]); }
+    const m = 4 * (n + 1), pos = [], uv = [], idx = [];
+    for (const [y, ins, g] of lv) {
+      const X = (w + g) / 2 - ins, Z = (d + g) / 2 - ins, cr = Math.max(R - ins, 0.01);
+      for (let q = 0; q < 4; q++) for (let j = 0; j <= n; j++) {
+        const a = (q + j / n) * Math.PI / 2, sx = q === 0 || q === 3 ? 1 : -1, sz = q < 2 ? 1 : -1;
+        pos.push(sx * (X - cr) + cr * Math.cos(a), y + y0, sz * (Z - cr) + cr * Math.sin(a)); uv.push((q * (n + 1) + j) / m, (y + h / 2) / h);
+      }
+    }
+    for (let i = 0; i < lv.length - 1; i++) for (let j = 0; j < m; j++) { const a = i * m + j, b = i * m + (j + 1) % m; idx.push(a, a + m, b, b, a + m, b + m); }
+    const c0 = pos.length / 3; pos.push(0, -h / 2 + y0, 0, 0, h / 2 + y0, 0); uv.push(0.5, 0, 0.5, 1);
+    const top = (lv.length - 1) * m;
+    for (let j = 0; j < m; j++) { const k = (j + 1) % m; idx.push(c0, j, k, c0 + 1, top + k, top + j); }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+    geo.setIndex(idx); geo.computeVertexNormals(); return shaded(geo, shade);
+  });
+}
+const ball = (r, o = {}) => once('s' + r + JSON.stringify(o), () => shaded(new THREE.SphereGeometry(r, 24, 18), o.shade ?? 0.15));
+const tube = (r, h, o = {}) => once('t' + r + ',' + h + JSON.stringify(o), () => shaded(new THREE.CylinderGeometry(o.top ?? r, r, h, o.seg ?? 18), o.shade ?? 0.12));
+const lathe = (key, pts, seg = 44, shade = 0.15) => once('l' + key, () => shaded(new THREE.LatheGeometry(pts.map((p) => new THREE.Vector2(p[0], p[1])), seg), shade));
+const plastic = (color, o = {}) => once('m' + color + (o.map ? o.map.uuid : '') + (o.rough ?? '') + (o.metal ?? ''), () => new THREE.MeshStandardMaterial({ color, roughness: o.rough ?? 0.52, metalness: o.metal ?? 0, vertexColors: true, map: o.map || null }));
+const glowing = (color, k = 1) => new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(k) });
+function add(parent, geo, mat, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) {
+  const m = new THREE.Mesh(geo, typeof mat === 'string' ? plastic(mat) : mat);
+  m.position.set(x, y, z); m.rotation.set(rx * D, ry * D, rz * D); m.castShadow = m.receiveShadow = true; parent.add(m); return m;
+}
+const group = (parent, x = 0, y = 0, z = 0) => { const g = new THREE.Group(); g.position.set(x, y, z); if (parent) parent.add(g); return g; };
+function paint(w, h, draw) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; draw(cv.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+
+// Volumetric cone helper
+function makeVolumetricCone(parent, radiusBottom, height, color, opacity = 0.12) {
+  const geo = new THREE.ConeGeometry(radiusBottom, height, 28, 1, true);
+  geo.translate(0, -height / 2, 0);
+  const mat = new THREE.MeshBasicMaterial({
+    color: new THREE.Color(color),
+    transparent: true,
+    opacity,
+    side: THREE.DoubleSide,
+    depthWrite: false,
+    blending: THREE.AdditiveBlending,
+  });
+  const m = new THREE.Mesh(geo, mat);
+  parent.add(m);
+  return m;
+}
+
+// ------------------------------------------------------------ faces & characters (Roblox blocky + C-hands)
+const INK = '#15121a';
+const FACES = {
+  calm: { eyes: 'dot', brow: -2, lift: 2, mouth: 'line' },
+  focus: { eyes: 'dot', brow: 14, lift: -5, mouth: 'line', look: [0, 12] },
+  alert: { eyes: 'wide', brow: 10, lift: 10, mouth: 'line' },
+  shock: { eyes: 'wide', brow: -20, lift: 24, mouth: 'o' },
+  worry: { eyes: 'dot', brow: -18, lift: 14, mouth: 'wavy' },
+};
+function faceTexture(name, o = {}) {
+  return once('f' + name + JSON.stringify(o), () => paint(640, 360, (g) => {
+    const f = FACES[name] || FACES.calm;
+    const L = f.look || [0, 0], brow = o.brow || '#1c1824';
+    g.lineCap = g.lineJoin = 'round'; g.translate(320, 176); g.scale(1.08, 1.08); g.translate(-320, -176);
+    const line = (pts, w, c = INK) => { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); pts.forEach((p, i) => i ? (p.length > 2 ? g.quadraticCurveTo(...p) : g.lineTo(...p)) : g.moveTo(...p)); g.stroke(); };
+    const oval = (x, y, rx, ry, c, sw) => { g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, TAU); if (c) { g.fillStyle = c; g.fill(); } if (sw) { g.strokeStyle = INK; g.lineWidth = sw; g.stroke(); } };
+    for (const s of [-1, 1]) {
+      const x = 320 + s * 102 + L[0], y = 148 + L[1];
+      if (f.eyes === 'dot') { oval(x, y, 26, 40, INK); oval(x + 8, y - 15, 8, 12, '#fff'); }
+      if (f.eyes === 'wide') { oval(x, y, 46, 54, '#fff', 9); oval(x + 2, y + 3, 15, 19, INK); oval(x + 7, y - 4, 5, 7, '#fff'); }
+      const by = 78 - f.lift, a = Math.tan(f.brow * D) * 36;
+      line([[x - 38, by + s * a], [x, by - 10, x + 38, by - s * a]], 14, brow);
+    }
+    const mx = 320 + L[0] * 0.5, my = 258;
+    if (f.mouth === 'line') line([[mx - 32, my + 4], [mx + 32, my + 4]], 11);
+    if (f.mouth === 'wavy') line([[mx - 54, my + 8], [mx - 36, my - 16, mx - 18, my + 6], [mx, my + 26, mx + 18, my + 6], [mx + 36, my - 14, mx + 54, my + 8]], 11);
+    if (f.mouth === 'o') oval(mx, my + 6, 26, 38, '#5a0f18', 10);
+  }));
+}
+
+const HEAD = { r: 0.76, h: 1.26 };
+const legGeo = (w) => once('leg' + w, () => {
+  const g = block(w, 2, 0.94, { r: 0.12, seg: 14, y0: -1, shade: 0.2 }).clone(), p = g.attributes.position, si = [], sw = [];
+  for (let i = 0; i < p.count; i++) { const k = 1 - smooth(-1.32, -0.68, p.getY(i)); si.push(0, 1, 0, 0); sw.push(1 - k, k, 0, 0); }
+  g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(sw, 4)); return g;
+});
+const cHandGeo = () => once('chand', () => {
+  const g = new THREE.TorusGeometry(0.26, 0.11, 10, 22, Math.PI * 1.45);
+  g.rotateY(Math.PI / 2); g.rotateZ(-Math.PI * 0.22);
+  return shaded(g, 0.14);
+});
+
+// Protagonista: Blox Nocturno (gorra azul hacia atrás, auriculares negros, buzo negro con detalles azules, espada cian)
+function makeBloxNocturno({ withSword = true } = {}) {
+  const K = { root: group(null) };
+  const skin = '#f2c197';
+  const hoodieBlack = plastic('#141824', { rough: 0.58 });
+  const accentBlue = plastic('#1b7cff', { rough: 0.35 });
+  const capBlue = plastic('#1668eb', { rough: 0.45 });
+  const hpBlack = plastic('#0e1017', { rough: 0.35, metal: 0.2 });
+  const cyanLed = glowing('#00eaff', 1.7);
+
+  K.squash = group(K.root); K.tilt = group(K.squash, 0, 2, 0); K.trunk = group(K.tilt);
+  // Buzo negro con detalles azules
+  add(K.trunk, block(2, 2, 1, { r: 0.13, y0: 1, seg: 4, prof: [[0, 0.1], [0.1, 0.13], [0.15, 0.01], [1, 0]] }), hoodieBlack);
+  add(K.trunk, block(1.28, 0.58, 0.12, { r: 0.06, prof: [[0, 0.1], [1, -0.14]] }), hoodieBlack, 0, 0.6, 0.53);
+  // Capucha atrás + collar
+  add(K.trunk, once('hood', () => { const g = new THREE.TorusGeometry(0.66, 0.2, 12, 40); g.rotateX(Math.PI / 2); g.scale(1, 0.8, 0.86); return shaded(g, 0.2); }), hoodieBlack, 0, 2.0, -0.04, -7);
+  add(K.trunk, ball(0.5), hoodieBlack, 0, 1.92, -0.6).scale.set(1.35, 0.85, 0.7);
+  // Detalles azules en pecho, cierre, cordones y costados
+  add(K.trunk, block(0.11, 1.88, 0.05, { r: 0.01 }), accentBlue, 0, 1.0, 0.51);
+  for (const x of [-1, 1]) {
+    add(K.trunk, tube(0.045, 0.62), '#38c8ff', x * 0.3, 1.5, 0.53);
+    add(K.trunk, ball(0.075), '#38c8ff', x * 0.3, 1.17, 0.55);
+    // Franjas azules en hombros/costados
+    add(K.trunk, block(0.14, 1.6, 0.24, { r: 0.03 }), accentBlue, x * 0.98, 1.05, 0);
+  }
+  // Emblema sutil azul en el pecho
+  add(K.trunk, block(0.36, 0.22, 0.04, { r: 0.03 }), cyanLed, 0.45, 1.48, 0.52);
+
+  // Cabeza cilíndrica Roblox
+  K.neck = group(K.trunk, 0, 1.98, 0); K.head = group(K.neck, 0, 0.63, 0);
+  const b = 0.2, hh = HEAD.h / 2, pr = [[0, -hh]];
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.sin(a), -hh + b - b * Math.cos(a)]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.cos(a), hh - b + b * Math.sin(a)]); }
+  pr.push([0, hh]);
+  add(K.head, lathe('head', pr, 48, 0.12), skin);
+  K.faceMat = new THREE.MeshStandardMaterial({ map: faceTexture('calm'), transparent: true, depthWrite: false, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+  const fm = new THREE.Mesh(once('facegeo', () => new THREE.CylinderGeometry(HEAD.r + 0.005, HEAD.r + 0.005, 0.92, 30, 1, true, -62 * D, 124 * D)), K.faceMat);
+  fm.position.y = -0.03; fm.receiveShadow = true; K.head.add(fm);
+
+  // Gorra AZUL hacia atrás (domo sobre la cabeza + visera saliendo por atrás en -z)
+  const capDom = new THREE.SphereGeometry(HEAD.r + 0.075, 28, 16, 0, TAU, 0, Math.PI * 0.54);
+  const capMesh = new THREE.Mesh(shaded(capDom, 0.18), capBlue);
+  capMesh.position.set(0, 0.18, 0); capMesh.castShadow = true; K.head.add(capMesh);
+  // Borde inferior de la gorra
+  add(K.head, tube(HEAD.r + 0.08, 0.18, { seg: 28 }), '#104db8', 0, 0.22, 0);
+  // Botoncito superior de la gorra
+  add(K.head, ball(0.09), '#38a8ff', 0, 0.99, 0);
+  // Visera hacia atrás (-z)
+  add(K.head, block(1.18, 0.09, 0.72, { r: 0.04 }), capBlue, 0, 0.24, -0.82, 8, 0, 0);
+  // Parche frontal oscuro en la gorra
+  add(K.head, block(0.55, 0.28, 0.08, { r: 0.03 }), '#0d1a38', 0, 0.45, HEAD.r + 0.04);
+
+  // Auriculares NEGROS (vincha sobre la gorra + copas laterales con anillo LED azul)
+  const bandGeo = once('hpband', () => new THREE.TorusGeometry(HEAD.r + 0.17, 0.085, 12, 32, Math.PI));
+  const band = new THREE.Mesh(shaded(bandGeo, 0.15), hpBlack);
+  band.position.set(0, 0.16, 0); band.castShadow = true; K.head.add(band);
+  for (const s of [-1, 1]) {
+    add(K.head, tube(0.32, 0.22, { seg: 20 }), hpBlack, s * (HEAD.r + 0.12), 0.02, 0, 0, 0, 90);
+    add(K.head, tube(0.24, 0.25, { seg: 20 }), '#252b3b', s * (HEAD.r + 0.08), 0.02, 0, 0, 0, 90);
+    // Anillo azul brillante en cada auricular
+    const ring = new THREE.Mesh(once('hpring', () => new THREE.TorusGeometry(0.22, 0.032, 10, 24)), cyanLed);
+    ring.position.set(s * (HEAD.r + 0.23), 0.02, 0); ring.rotation.y = Math.PI / 2;
+    K.head.add(ring);
+  }
+
+  // Brazos + C-hands
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const sh = group(K.trunk, x * 1.48, 1.88, 0);
+    const armM = new THREE.SkinnedMesh(legGeo(0.92), hoodieBlack);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); armM.add(b0); armM.bind(new THREE.Skeleton([b0, b1]));
+    armM.castShadow = armM.receiveShadow = true; sh.add(armM);
+    // Banda azul en la manga
+    const cuff = add(b1, block(0.96, 0.18, 0.98, { r: 0.04 }), accentBlue, 0, -0.78, 0);
+    cuff.castShadow = false;
+    const hand = add(b1, cHandGeo(), skin, 0, -1.04, 0.02);
+    hand.castShadow = true;
+    K['arm' + side] = sh; K['el' + side] = b1; K['hand' + side] = b1;
+  }
+
+  // Espada de energía AZUL CIAN BRILLANTE en la mano derecha
+  if (withSword) {
+    K.swordGroup = group(K.handR, 0, -1.06, 0.18);
+    K.swordGroup.rotation.x = 72 * D;
+    // Empuñadura metálica oscura
+    add(K.swordGroup, tube(0.09, 0.65, { seg: 12 }), plastic('#1f2636', { rough: 0.3, metal: 0.7 }), 0, -0.1, 0);
+    add(K.swordGroup, block(0.68, 0.15, 0.22, { r: 0.04 }), plastic('#1466d6', { rough: 0.25, metal: 0.6 }), 0, 0.24, 0);
+    // Hoja de energía cian (escala en Y controlable para el encendido)
+    K.bladePivot = group(K.swordGroup, 0, 0.32, 0);
+    const bladeOuter = new THREE.Mesh(
+      block(0.24, 2.75, 0.08, { r: 0.03, y0: 1.38 }),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color('#00eaff').multiplyScalar(2.4), transparent: true, opacity: 0.92 })
+    );
+    const bladeCore = new THREE.Mesh(
+      block(0.11, 2.68, 0.1, { r: 0.02, y0: 1.36 }),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color('#e6ffff').multiplyScalar(3.2) })
+    );
+    K.bladePivot.add(bladeOuter, bladeCore);
+    // Luz puntual cian en la espada (ilumina el rostro del protagonista y el suelo)
+    K.swordLight = new THREE.PointLight(0x00eaff, 0, 12, 1.5);
+    K.swordLight.position.set(0, 1.4, 0.25);
+    K.bladePivot.add(K.swordLight);
+    K.bladePivot.scale.set(1, 0.001, 1);
+  }
+
+  // Piernas + zapatillas negras/azules
+  const pantMat = plastic('#192133', { rough: 0.65 });
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const hip = group(K.squash, x * 0.49, 2, 0);
+    const legM = new THREE.SkinnedMesh(legGeo(0.95), pantMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); legM.add(b0); legM.bind(new THREE.Skeleton([b0, b1]));
+    legM.castShadow = legM.receiveShadow = true; hip.add(legM);
+    add(b1, block(1.0, 0.36, 1.16, { r: 0.1 }), '#0f131d', 0, -0.82, 0.1);
+    add(b1, block(1.02, 0.12, 1.18, { r: 0.04 }), accentBlue, 0, -0.94, 0.1);
+    K['leg' + side] = hip; K['kn' + side] = b1;
+  }
+  return K;
+}
+
+// Antagonista: Silueta oscura estilo Roblox con ojos blancos brillantes
+function makeShadowFigure() {
+  const K = { root: group(null) };
+  const voidMat = new THREE.MeshStandardMaterial({ color: '#04050a', roughness: 0.92, metalness: 0.05 });
+  const eyeMat = glowing('#ffffff', 2.8);
+
+  K.squash = group(K.root); K.tilt = group(K.squash, 0, 2, 0); K.trunk = group(K.tilt);
+  add(K.trunk, block(2.05, 2.15, 1.02, { r: 0.12, y0: 1.05 }), voidMat);
+  K.neck = group(K.trunk, 0, 2.1, 0); K.head = group(K.neck, 0, 0.64, 0);
+  const b = 0.2, hh = HEAD.h / 2, pr = [[0, -hh]];
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.sin(a), -hh + b - b * Math.cos(a)]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.cos(a), hh - b + b * Math.sin(a)]); }
+  pr.push([0, hh]);
+  add(K.head, lathe('head', pr, 48, 0.12), voidMat);
+
+  // Dos ojos blancos brillantes intensos
+  for (const s of [-1, 1]) {
+    const eye = new THREE.Mesh(ball(0.115), eyeMat);
+    eye.position.set(s * 0.26, 0.06, HEAD.r - 0.02);
+    eye.scale.set(1.15, 0.72, 0.5);
+    K.head.add(eye);
+  }
+  K.eyeLight = new THREE.PointLight(0xd8ecff, 1.8, 7, 1.8);
+  K.eyeLight.position.set(0, 0.1, 1.2);
+  K.head.add(K.eyeLight);
+
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const sh = group(K.trunk, x * 1.5, 1.98, 0);
+    const armM = new THREE.SkinnedMesh(legGeo(0.92), voidMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); armM.add(b0); armM.bind(new THREE.Skeleton([b0, b1]));
+    armM.castShadow = true; sh.add(armM);
+    add(b1, cHandGeo(), voidMat, 0, -1.04, 0.02);
+    K['arm' + side] = sh; K['el' + side] = b1;
+  }
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const hip = group(K.squash, x * 0.49, 2, 0);
+    const legM = new THREE.SkinnedMesh(legGeo(0.95), voidMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); legM.add(b0); legM.bind(new THREE.Skeleton([b0, b1]));
+    legM.castShadow = true; hip.add(legM);
+    K['leg' + side] = hip; K['kn' + side] = b1;
+  }
+  return K;
+}
+
+function pose(K, o = {}) {
+  K.root.position.set(o.x || 0, o.y || 0, o.z || 0);
+  K.root.rotation.y = (o.yaw || 0) * D;
+  const sq = o.squash || 0; K.squash.scale.set(1 + sq * 0.45, 1 - sq, 1 + sq * 0.45);
+  K.tilt.rotation.set((o.lean || 0) * D, (o.twist || 0) * D, (o.side || 0) * D);
+  const h = o.head || [0, 0, 0]; K.neck.rotation.set(h[0] * D, h[1] * D, (h[2] || 0) * D);
+  const lim = (a, b, v, s, k) => { a.rotation.set(-v[0] * D, (v[3] || 0) * s * D, v[1] * s * D); b.rotation.x = k * (v[2] || 0) * D; };
+  lim(K.armL, K.elL, o.armL || [0, 6, 8], -1, -1); lim(K.armR, K.elR, o.armR || [0, 6, 8], 1, -1);
+  lim(K.legL, K.knL, o.legL || [0, 0, 0], -1, 1); lim(K.legR, K.knR, o.legR || [0, 0, 0], 1, 1);
+  if (o.face && K.faceMat) K.faceMat.map = faceTexture(o.face);
+}
+const POSES = {
+  walk: (p, str = 1) => {
+    const s = Math.sin(p);
+    return {
+      legL: [s * 28 * str, 0, Math.max(0, -s) * 26 * str],
+      legR: [-s * 28 * str, 0, Math.max(0, s) * 26 * str],
+      armL: [-s * 22 * str, 6, 12],
+      armR: [s * 22 * str, 6, 12],
+      lean: 4 * str,
+      y: Math.abs(Math.cos(p)) * 0.14 * str,
+    };
+  },
+};
+
+// ------------------------------------------------------------ textures procedurales
+const stonePathTex = paint(512, 512, (g, w, h) => {
+  g.fillStyle = '#252d3d'; g.fillRect(0, 0, w, h);
+  const r = rng(42);
+  for (let y = 0; y < 8; y++) {
+    for (let x = 0; x < 8; x++) {
+      const ox = (y % 2) * 32;
+      const shade = 52 + Math.floor(r() * 24);
+      g.fillStyle = `rgb(${shade}, ${shade + 8}, ${shade + 22})`;
+      g.fillRect((x * 64 + ox) % w + 3, y * 64 + 3, 58, 58);
+    }
+  }
+});
+stonePathTex.wrapS = stonePathTex.wrapT = THREE.RepeatWrapping; stonePathTex.repeat.set(2, 12);
+
+const clockFaceTex = paint(512, 512, (g, w, h) => {
+  g.fillStyle = '#e8e2d0'; g.beginPath(); g.arc(256, 256, 246, 0, TAU); g.fill();
+  g.strokeStyle = '#1d2230'; g.lineWidth = 18; g.stroke();
+  g.strokeStyle = '#2a3245'; g.lineWidth = 5; g.beginPath(); g.arc(256, 256, 218, 0, TAU); g.stroke();
+  g.fillStyle = '#161a26'; g.font = 'bold 44px serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  const nums = ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * TAU - Math.PI / 2;
+    g.fillText(nums[i], 256 + Math.cos(a) * 176, 256 + Math.sin(a) * 176);
+  }
+});
+
+// ------------------------------------------------------------ STAGE & WORLD BUILD
+const stage = makeStage({ sky: '#060c1a', sunFrom: [-16, 36, -28], sun: 0.72, hemi: 0.52, ground: '#0b1222', glow: 0.88, env: 0.22 });
+const { scene, camera, sun, hemi } = stage;
+
+const world = group(scene);
+const reflScene = group(scene); // Escena dedicada para el reflejo en el río (5B)
+reflScene.visible = false;
+
+// --- CIELO NOCTURNO: Luna llena + halo volumétrico + estrellas ---
+const moonGroup = group(world, -16, 34, -68);
+add(moonGroup, ball(6.2, { shade: 0 }), glowing('#dceaff', 2.0));
+const moonHalo = new THREE.Mesh(ball(9.5, { shade: 0 }), new THREE.MeshBasicMaterial({ color: '#4d7ad6', transparent: true, opacity: 0.16, depthWrite: false, blending: THREE.AdditiveBlending }));
+moonGroup.add(moonHalo);
+
+const starR = rng(901);
+const starMat = glowing('#cfe2ff', 1.4);
+for (let i = 0; i < 110; i++) {
+  const sx = (starR() - 0.5) * 150, sy = 18 + starR() * 55, sz = -45 - starR() * 65;
+  const sm = new THREE.Mesh(ball(0.14 + starR() * 0.18, { shade: 0 }), starMat);
+  sm.position.set(sx, sy, sz); world.add(sm);
+}
+
+// --- TERRENO + RÍO + SENDERO DE PIEDRA ---
+const grassMat = plastic('#0e1a26', { rough: 0.92 });
+// Orilla sur (pueblo y plaza: z de +32 a -8)
+add(world, block(90, 2, 42, { r: 0.05 }), grassMat, 0, -1, 13);
+// Orilla norte (bosque y torre del reloj: z de -20 a -72)
+add(world, block(90, 2, 54, { r: 0.05 }), grassMat, 0, -1, -47);
+// Lecho del río (z de -8 a -20)
+add(world, block(90, 1, 14, { r: 0.02 }), plastic('#050a14', { rough: 0.95 }), 0, -2.4, -14);
+// Superficie del río nocturno
+const riverMat = new THREE.MeshStandardMaterial({ color: '#0a1c38', roughness: 0.12, metalness: 0.65, transparent: true, opacity: 0.88 });
+const riverMesh = add(world, new THREE.PlaneGeometry(90, 12.6, 24, 8), riverMat, 0, -0.55, -14, -90, 0, 0);
+riverMesh.castShadow = false;
+
+// Sendero de piedra blocky (desde el pueblo hasta el puente y del puente a la torre)
+const pathMat = plastic('#3c465a', { rough: 0.82, map: stonePathTex });
+add(world, block(5.4, 0.16, 30, { r: 0.04 }), pathMat, 0, 0.04, 7);
+// Plaza circular/octogonal alrededor de la fogata
+add(world, tube(6.6, 0.18, { seg: 16 }), plastic('#353f52', { rough: 0.85 }), 0, 0.05, -2.2);
+// Sendero del otro lado del puente
+add(world, block(5.0, 0.16, 14, { r: 0.04 }), pathMat, 0, 0.04, -27);
+
+// --- PUENTE DE MADERA SOBRE EL RÍO (z = -8 a z = -20) ---
+const bridgeG = group(world, 0, 0, 0);
+const woodDark = plastic('#3a271c', { rough: 0.86 });
+const woodPlank = plastic('#4d3424', { rough: 0.82 });
+for (let i = 0; i < 15; i++) {
+  const pz = -8.4 - i * 0.82;
+  const archY = Math.sin((i / 14) * Math.PI) * 0.55;
+  add(bridgeG, block(4.8, 0.24, 0.72, { r: 0.04 }), i % 2 === 0 ? woodPlank : woodDark, 0, 0.18 + archY, pz);
+}
+// Postes y barandas del puente
+for (const side of [-1, 1]) {
+  for (let i = 0; i < 5; i++) {
+    const pz = -8.4 - i * 2.9;
+    const archY = Math.sin((i / 4) * Math.PI) * 0.55;
+    add(bridgeG, block(0.32, 2.2, 0.32, { r: 0.04 }), woodDark, side * 2.35, 1.0 + archY, pz);
+    add(bridgeG, block(0.42, 0.18, 0.42, { r: 0.04 }), '#2b1d14', side * 2.35, 2.15 + archY, pz);
+  }
+  add(bridgeG, block(0.22, 0.22, 12.2, { r: 0.04 }), woodPlank, side * 2.35, 1.75, -14.2);
+  add(bridgeG, block(0.18, 0.18, 12.2, { r: 0.04 }), woodDark, side * 2.35, 1.05, -14.2);
+}
+
+// --- FOGATA CENTRAL EN LA PLAZA (x = 0, z = -2.2) ---
+const fireG = group(world, 0, 0.14, -2.2);
+for (let i = 0; i < 10; i++) {
+  const a = (i / 10) * TAU;
+  add(fireG, block(0.65, 0.45, 0.55, { r: 0.12 }), '#444d5e', Math.cos(a) * 1.15, 0.22, Math.sin(a) * 1.15, 0, -a / D, 0);
+}
+// Troncos cruzados
+for (let i = 0; i < 4; i++) {
+  add(fireG, tube(0.18, 1.7, { seg: 8 }), '#2e1d12', 0, 0.26, 0, 82, i * 45, 0);
+}
+const flames = [];
+const flameColors = ['#ff6a00', '#ff9e1b', '#ffd54f'];
+for (let i = 0; i < 5; i++) {
+  const fm = new THREE.Mesh(
+    block(0.58 - i * 0.07, 1.1 + (i % 2) * 0.35, 0.58 - i * 0.07, { r: 0.08 }),
+    glowing(flameColors[i % 3], 2.2)
+  );
+  fm.position.set((i - 2) * 0.18, 0.65 + (i % 2) * 0.2, ((i * 3) % 5 - 2) * 0.14);
+  fireG.add(fm); flames.push(fm);
+}
+const sparks = [];
+const sparkMat = glowing('#ffae33', 2.4);
+for (let i = 0; i < 14; i++) {
+  const sp = new THREE.Mesh(block(0.09, 0.09, 0.09, { r: 0.01 }), sparkMat);
+  fireG.add(sp); sparks.push({ m: sp, seed: i * 1.37 });
+}
+const fireLight = new THREE.PointLight(0xff7b22, 16, 20, 1.4);
+fireLight.position.set(0, 1.6, 0);
+fireG.add(fireLight);
+
+// --- ANTORCHAS EN EL PUEBLO Y PUENTE ---
+const torches = [];
+function makeTorch(x, y, z) {
+  const g = group(world, x, y, z);
+  add(g, block(0.22, 2.4, 0.22, { r: 0.03 }), '#2e2016', 0, 1.2, 0);
+  add(g, block(0.36, 0.24, 0.36, { r: 0.04 }), '#1e2430', 0, 2.42, 0);
+  const fl = new THREE.Mesh(block(0.28, 0.42, 0.28, { r: 0.05 }), glowing('#ff9422', 2.3));
+  fl.position.set(0, 2.7, 0); g.add(fl);
+  const lt = new THREE.PointLight(0xff8a24, 6.5, 11, 1.6);
+  lt.position.set(0, 2.9, 0); g.add(lt);
+  torches.push({ fl, lt, baseInt: 6.5, seed: x * 1.7 + z * 0.9 });
+}
+makeTorch(-3.6, 0, 12); makeTorch(3.6, 0, 12);
+makeTorch(-3.6, 0, 5); makeTorch(3.6, 0, 5);
+makeTorch(-2.5, 0.2, -8.2); makeTorch(2.5, 0.2, -8.2);
+makeTorch(-2.5, 0.2, -20.0); makeTorch(2.5, 0.2, -20.0);
+
+// --- CASAS ESTILO ROBLOX CON VENTANAS APAGABLES, PUERTAS ARTICULADAS Y OJOS BRILLANTES ---
+const houseWindows = []; // { warmMat, eyesGroup, shutOffAt }
+const houseDoors = [];   // { pivot, side, doorEyes }
+function makeHouse(x, z, rotY, shutOrder) {
+  const g = group(world, x, 0, z);
+  g.rotation.y = rotY * D;
+  const wallMat = plastic(shutOrder % 2 === 0 ? '#2b3345' : '#313a4d', { rough: 0.85 });
+  const trimMat = plastic('#1e2433', { rough: 0.8 });
+  const roofMat = plastic('#171e2e', { rough: 0.78 });
+
+  // Cuerpo de la casa
+  add(g, block(7.2, 6.6, 6.8, { r: 0.08 }), wallMat, 0, 3.3, 0);
+  // Base de piedra
+  add(g, block(7.5, 0.9, 7.1, { r: 0.06 }), '#222938', 0, 0.45, 0);
+  // Pilares esquineros
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+    add(g, block(0.55, 6.7, 0.55, { r: 0.04 }), trimMat, sx * 3.55, 3.35, sz * 3.35);
+  }
+  // Techo escalonado estilo Roblox
+  add(g, block(8.0, 0.8, 7.6, { r: 0.06 }), roofMat, 0, 7.0, 0);
+  add(g, block(6.4, 1.0, 6.8, { r: 0.06 }), roofMat, 0, 7.9, 0);
+  add(g, block(4.4, 1.0, 6.4, { r: 0.06 }), roofMat, 0, 8.85, 0);
+  add(g, block(2.2, 0.8, 6.2, { r: 0.06 }), roofMat, 0, 9.65, 0);
+
+  // Puerta frontal articulada (pivote en la bisagra izquierda)
+  // Interior oscuro detrás de la puerta
+  add(g, block(1.75, 3.05, 0.2, { r: 0.02 }), '#030408', 0, 1.65, 3.34);
+  const doorPivot = group(g, -0.88, 1.65, 3.45);
+  add(doorPivot, block(1.76, 3.05, 0.18, { r: 0.03 }), '#3d281a', 0.88, 0, 0);
+  add(doorPivot, ball(0.11), '#c9a24b', 1.48, -0.1, 0.12);
+  // Ojos en el umbral oscuro (visibles cuando se abren las puertas en Escena 6)
+  const doorEyes = group(g, 0, 2.05, 3.38);
+  const dEyeMat = glowing('#ffffff', 2.8);
+  for (const s of [-1, 1]) {
+    const e = new THREE.Mesh(ball(0.11), dEyeMat);
+    e.position.set(s * 0.24, 0, 0.06); e.scale.set(1.2, 0.68, 0.4);
+    doorEyes.add(e);
+  }
+  doorEyes.visible = false;
+  houseDoors.push({ pivot: doorPivot, doorEyes, order: shutOrder });
+
+  // 3 ventanas por casa (2 abajo flanqueando la puerta, 1 arriba central)
+  const winPos = [[-2.15, 2.4, 3.42], [2.15, 2.4, 3.42], [0, 5.1, 3.42]];
+  winPos.forEach(([wx, wy, wz], wi) => {
+    // Marco
+    add(g, block(1.55, 1.45, 0.16, { r: 0.03 }), '#1a1f2d', wx, wy, wz);
+    // Panel luminoso cálido (se apaga en Escena 2)
+    const warmMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#ff9d3b').multiplyScalar(1.45) });
+    const pane = new THREE.Mesh(block(1.22, 1.12, 0.08, { r: 0.02 }), warmMat);
+    pane.position.set(wx, wy, wz + 0.04); g.add(pane);
+    // Interior negro detrás
+    add(g, block(1.22, 1.12, 0.06, { r: 0.02 }), '#04050a', wx, wy, wz + 0.01);
+    // Cruz del marco
+    add(g, block(1.26, 0.1, 0.14, { r: 0.01 }), '#141824', wx, wy, wz + 0.08);
+    add(g, block(0.1, 1.16, 0.14, { r: 0.01 }), '#141824', wx, wy, wz + 0.08);
+
+    // Par de ojos blancos brillantes dentro de la ventana (Escenas 5C y 6)
+    const eyesG = group(g, wx, wy + 0.04, wz + 0.12);
+    const eMat = glowing('#ffffff', 2.8);
+    for (const s of [-1, 1]) {
+      const e = new THREE.Mesh(ball(0.105), eMat);
+      e.position.set(s * 0.22, 0, 0); e.scale.set(1.2, 0.68, 0.4);
+      eyesG.add(e);
+    }
+    eyesG.visible = false;
+    houseWindows.push({
+      pane, warmMat, eyesG,
+      shutOffAt: 11.4 + shutOrder * 1.65 + wi * 0.55,
+      eyesOnAt5c: 49.55 + (shutOrder * 3 + wi) * 0.14,
+      eyesOnAt6: 53.3 + (shutOrder * 3 + wi) * 0.11,
+    });
+  });
+}
+
+// Fila izquierda y derecha de casas mirando hacia la calle central
+makeHouse(-8.6, 13.5, 90, 0);
+makeHouse(8.6, 13.5, -90, 1);
+makeHouse(-8.6, 5.2, 90, 2);
+makeHouse(8.6, 5.2, -90, 3);
+makeHouse(-9.2, -3.4, 72, 4);
+makeHouse(9.2, -3.4, -72, 5);
+
+// --- TORRE DEL RELOJ AL FONDO (x = 0, z = -34) ---
+const towerG = group(world, 0, 0, -34);
+const towerStone = plastic('#2c3547', { rough: 0.84 });
+const towerTrim = plastic('#1c2230', { rough: 0.8 });
+// Base y cuerpo principal
+add(towerG, block(7.6, 5.0, 7.6, { r: 0.08 }), '#232b3b', 0, 2.5, 0);
+add(towerG, block(6.2, 14.0, 6.2, { r: 0.08 }), towerStone, 0, 12.0, 0);
+for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+  add(towerG, block(0.7, 19.2, 0.7, { r: 0.05 }), towerTrim, sx * 3.05, 9.6, sz * 3.05);
+}
+// Campanario abierto (pilares + campana metálica)
+add(towerG, block(6.8, 0.7, 6.8, { r: 0.06 }), towerTrim, 0, 19.3, 0);
+for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+  add(towerG, block(0.65, 4.2, 0.65, { r: 0.04 }), towerTrim, sx * 2.4, 21.6, sz * 2.4);
+}
+const bellPivot = group(towerG, 0, 23.2, 0);
+add(bellPivot, tube(1.15, 1.85, { top: 0.45, seg: 20 }), plastic('#8f7a44', { rough: 0.35, metal: 0.75 }), 0, -1.0, 0);
+add(bellPivot, ball(0.28), plastic('#6b5a30', { rough: 0.4, metal: 0.8 }), 0, -1.95, 0);
+// Techo puntiagudo escalonado
+add(towerG, block(7.2, 0.9, 7.2, { r: 0.06 }), '#141a28', 0, 24.0, 0);
+add(towerG, block(5.4, 1.6, 5.4, { r: 0.06 }), '#141a28', 0, 25.2, 0);
+add(towerG, block(3.4, 1.8, 3.4, { r: 0.06 }), '#141a28', 0, 26.8, 0);
+add(towerG, block(1.4, 2.2, 1.4, { r: 0.06 }), '#141a28', 0, 28.7, 0);
+add(towerG, tube(0.14, 2.2, { top: 0.02, seg: 8 }), '#6c7a96', 0, 30.8, 0);
+
+// Esfera gigante del reloj mirando hacia +z (y = 15.2, z = 3.24)
+const clockDial = new THREE.Mesh(
+  new THREE.CircleGeometry(2.35, 36),
+  new THREE.MeshStandardMaterial({ map: clockFaceTex, emissive: '#ffcf86', emissiveMap: clockFaceTex, emissiveIntensity: 0.55, roughness: 0.4 })
+);
+clockDial.position.set(0, 15.2, 3.24);
+towerG.add(clockDial);
+// Aro metálico del reloj
+const clockRim = new THREE.Mesh(new THREE.TorusGeometry(2.42, 0.18, 12, 36), plastic('#151924', { rough: 0.4, metal: 0.5 }));
+clockRim.position.set(0, 15.2, 3.24); towerG.add(clockRim);
+// Agujas marcando las 3:00 (minutero en las 12 = 0°, horario en las 3 = -90°)
+const clockCenter = group(towerG, 0, 15.2, 3.36);
+const minuteHand = group(clockCenter);
+add(minuteHand, block(0.16, 1.75, 0.08, { r: 0.02, y0: 0.8 }), '#10131c', 0, 0, 0);
+const hourHand = group(clockCenter);
+add(hourHand, block(0.22, 1.25, 0.08, { r: 0.02, y0: 0.55 }), '#10131c', 0, 0, 0.04);
+hourHand.rotation.z = -90 * D;
+add(clockCenter, ball(0.22), '#c49b40', 0, 0, 0.08);
+const clockLight = new THREE.PointLight(0xffcb82, 5.5, 16, 1.5);
+clockLight.position.set(0, 15.2, 5.5); towerG.add(clockLight);
+
+// Onda de choque sutil en la neblina al sonar la campana (t = 24.85s)
+const bellWaveMat = new THREE.MeshBasicMaterial({ color: '#78b4ff', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending });
+const bellWave = new THREE.Mesh(new THREE.RingGeometry(1.2, 1.85, 48), bellWaveMat);
+bellWave.position.set(0, 21.8, -30.5);
+world.add(bellWave);
+
+// Luz volumétrica de la luna cayendo sobre la plaza y torre
+const moonBeam = makeVolumetricCone(world, 11, 42, '#4e78c8', 0.055);
+moonBeam.position.set(-6, 36, -24); moonBeam.rotation.z = -14 * D;
+
+// --- PINOS CUADRADOS ESTILO ROBLOX ---
+function makePine(x, z, scale = 1.0) {
+  const g = group(world, x, 0, z);
+  g.scale.setScalar(scale);
+  add(g, block(0.85, 2.8, 0.85, { r: 0.05 }), '#2b1e16', 0, 1.4, 0);
+  add(g, block(3.8, 2.2, 3.8, { r: 0.08 }), '#102521', 0, 3.5, 0);
+  add(g, block(2.9, 2.1, 2.9, { r: 0.08 }), '#132d27', 0, 5.4, 0);
+  add(g, block(1.9, 1.9, 1.9, { r: 0.08 }), '#17362e', 0, 7.2, 0);
+  add(g, block(0.9, 1.2, 0.9, { r: 0.06 }), '#1c3e35', 0, 8.6, 0);
+}
+const pineCoords = [
+  [-15, 16, 1.15], [15, 15, 1.05], [-16, 6, 1.25], [16, 7, 1.1],
+  [-15, -5, 1.1], [15, -5, 1.2], [-7.5, -22.5, 1.2], [7.5, -22.5, 1.15],
+  [-12.5, -24, 1.35], [12.5, -24, 1.3], [-5.5, -27, 1.1], [5.5, -27, 1.15],
+  [-11, -31, 1.4], [11, -31, 1.35], [-16, -28, 1.5], [16, -28, 1.45],
+  [-9, -38, 1.45], [9, -38, 1.4], [-17, -38, 1.6], [17, -38, 1.55],
+];
+for (const [px, pz, ps] of pineCoords) makePine(px, pz, ps);
+
+// --- PERSONAJES EN EL MUNDO ---
+const hero = makeBloxNocturno({ withSword: true });
+world.add(hero.root);
+
+const shadowFig = makeShadowFigure();
+world.add(shadowFig.root);
+
+// --- ESCENA 5B DEDICADA: REFLEJO EN EL RÍO (Misma gorra azul + brillo cian + casas atrás) ---
+const reflWaterLight = new THREE.PointLight(0x4698ff, 3.0, 18, 1.5);
+reflWaterLight.position.set(0, 6, 2); reflScene.add(reflWaterLight);
+const reflHero = makeBloxNocturno({ withSword: true });
+reflHero.bladePivot.scale.set(1, 1, 1);
+reflHero.swordLight.intensity = 7.5;
+reflScene.add(reflHero.root);
+// Silueta oscura de casas detrás del protagonista en el reflejo con ojos encendiéndose
+const reflHouse = group(reflScene, 0, 0, -9);
+add(reflHouse, block(18, 9, 3, { r: 0.08 }), '#0a1224', 0, 4.5, 0);
+for (let i = -2; i <= 2; i++) {
+  for (const s of [-1, 1]) {
+    const e = new THREE.Mesh(ball(0.14), glowing('#ffffff', 2.6));
+    e.position.set(i * 3.4 + s * 0.25, 4.2 + (Math.abs(i) % 2) * 1.4, 1.6);
+    e.scale.set(1.2, 0.7, 0.4);
+    reflHouse.add(e);
+  }
+}
+// Ondas translúcidas de agua frente a la cámara del reflejo
+const rippleBars = [];
+const rippleMat = new THREE.MeshBasicMaterial({ color: '#1b3f73', transparent: true, opacity: 0.22, depthWrite: false });
+for (let i = 0; i < 16; i++) {
+  const rb = new THREE.Mesh(new THREE.PlaneGeometry(14, 0.14), rippleMat);
+  rb.position.set(0, 0.6 + i * 0.45, 3.2);
+  reflScene.add(rb); rippleBars.push(rb);
+}
+
+// ------------------------------------------------------------ RENDER DETERMINÍSTICO POR FRAME
+const SC = SPEC.scenes;
+
+function animateFireAndTorches(t, blackoutK) {
+  // Fogata siempre encendida ("menos la fogata del centro")
+  const flicker = 1 + 0.18 * Math.sin(t * 17.3) + 0.12 * Math.cos(t * 29.1);
+  fireLight.intensity = 15 * flicker;
+  flames.forEach((fm, i) => {
+    const s = 0.82 + 0.28 * Math.sin(t * (14 + i * 3.1) + i * 1.7);
+    fm.scale.set(1, s, 1);
+    fm.position.y = 0.55 + s * 0.28;
+  });
+  sparks.forEach((sp) => {
+    const cycle = (t * 0.55 + sp.seed) % 1;
+    sp.m.position.set(
+      Math.sin(t * 3.2 + sp.seed * 5) * (0.35 + cycle * 0.6),
+      0.7 + cycle * 3.6,
+      Math.cos(t * 2.8 + sp.seed * 4) * (0.35 + cycle * 0.5)
+    );
+    const sc = Math.sin(cycle * Math.PI);
+    sp.m.scale.setScalar(Math.max(0.01, sc));
+  });
+
+  // Antorchas titilan con el viento y se apagan con blackoutK en Escena 3
+  const torchOn = 1 - blackoutK;
+  torches.forEach((tr) => {
+    const flk = 0.82 + 0.22 * Math.sin(t * 19 + tr.seed) + 0.1 * Math.cos(t * 31 + tr.seed);
+    tr.lt.intensity = tr.baseInt * flk * torchOn;
+    tr.fl.visible = torchOn > 0.08;
+    tr.fl.scale.set(1, flk * torchOn, 1);
+  });
+}
+
+function renderAt(t) {
+  t = clamp(t, 0, Number(SPEC.duracion || 60));
+
+  // Corte brusco a negro al cierre (57.6s -> 60.0s)
+  if (t >= SC.blackoutStart) {
+    world.visible = false;
+    reflScene.visible = false;
+    scene.background.set('#000000');
+    stage.render(0.0);
+    return;
+  }
+
+  const inS1 = t < SC.s2Start;
+  const inS2 = t >= SC.s2Start && t < SC.s3aStart;
+  const inS3a = t >= SC.s3aStart && t < SC.s3bStart;
+  const inS3b = t >= SC.s3bStart && t < SC.s4Start;
+  const inS4 = t >= SC.s4Start && t < SC.s5aStart;
+  const inS5a = t >= SC.s5aStart && t < SC.s5bStart;
+  const inS5b = t >= SC.s5bStart && t < SC.s5cStart;
+  const inS5c = t >= SC.s5cStart && t < SC.s6Start;
+  const inS6 = t >= SC.s6Start;
+
+  world.visible = !inS5b;
+  reflScene.visible = inS5b;
+  scene.background.set('#060c1a');
+  scene.fog.color.set('#060c1a');
+
+  // Apagón del pueblo en Escena 3B (t = 28.2 -> 30.0)
+  const townBlackout = smooth(28.2, 29.8, t);
+  animateFireAndTorches(t, townBlackout);
+
+  // Ventanas de casas: se apagan una por una en Escena 2, luego muestran ojos en 5C y 6
+  houseWindows.forEach((hw) => {
+    let warmOn = 1;
+    if (t >= SC.s2Start) {
+      warmOn = 1 - smooth(hw.shutOffAt, hw.shutOffAt + 0.18, t);
+    }
+    if (t >= SC.s3bStart) warmOn = 0;
+    hw.pane.visible = warmOn > 0.05;
+    hw.warmMat.color.set('#ff9d3b').multiplyScalar(1.45 * warmOn);
+
+    const showEyes = (inS5c && t >= hw.eyesOnAt5c) || (inS6 && t >= hw.eyesOnAt6);
+    hw.eyesG.visible = showEyes;
+  });
+
+  // Puertas de casas: cerradas normalmente, se cierran con golpe al final de Escena 2, y TODAS ABIERTAS en Escena 6!
+  houseDoors.forEach((hd) => {
+    if (inS2) {
+      // Están ligeramente entreabiertas y se cierran de golpe en t = 20.1 -> 20.9
+      const closeK = smooth(19.8 + hd.order * 0.12, 20.4 + hd.order * 0.12, t);
+      hd.pivot.rotation.y = lerp(-35 * D, 0, easeOut(closeK));
+      hd.doorEyes.visible = false;
+    } else if (inS6) {
+      // Todas las puertas del pueblo abiertas de par en par!
+      const openK = smooth(SC.s6Start, SC.s6Start + 0.85, t);
+      hd.pivot.rotation.y = lerp(0, -108 * D, easeOut(openK));
+      hd.doorEyes.visible = t >= SC.s6Start + 0.6;
+    } else {
+      hd.pivot.rotation.y = 0;
+      hd.doorEyes.visible = false;
+    }
+  });
+
+  // Campana de la torre y onda en la neblina (suena a las 24.85s)
+  const bellAge = t - 24.85;
+  bellPivot.rotation.z = bellAge > 0 ? Math.exp(-bellAge * 0.85) * Math.sin(bellAge * 7.5) * 32 * D : 0;
+  if (bellAge > 0 && bellAge < 3.0) {
+    const wk = bellAge / 3.0;
+    bellWave.scale.setScalar(1 + wk * 14);
+    bellWaveMat.opacity = (1 - wk) * (1 - wk) * 0.55;
+  } else {
+    bellWaveMat.opacity = 0;
+  }
+  // Reloj marcando las 3:00 (con ligero tick a las 24.80s)
+  minuteHand.rotation.z = lerp(6 * D, 0, smooth(24.2, 24.85, t));
+  hourHand.rotation.z = -90 * D;
+  clockLight.intensity = lerp(5.5, 0.9, townBlackout);
+
+  // Espada del protagonista: apagada hasta t = 32.9s, luego se enciende con brillo cian
+  const swordOn = smooth(32.9, 33.45, t);
+  hero.bladePivot.scale.set(1, Math.max(0.001, swordOn), 1);
+  hero.swordLight.intensity = swordOn * (9.5 + 1.5 * Math.sin(t * 28));
+
+  // ==================== CÁMARAS Y ACTUACIÓN POR ESCENA ====================
+  if (inS1) {
+    // ESCENA 1 (0.0 -> 9.9): Plano general de la torre del reloj bajo la luna llena, descendiendo lento hacia la plaza con fogata y puente
+    const lt = t - SC.s1Start;
+    scene.fog.density = 0.0135;
+    hemi.intensity = 0.55; sun.intensity = 0.72;
+    hero.root.visible = false;
+    shadowFig.root.visible = true;
+    pose(shadowFig, { x: 0, z: -20.5, yaw: 0, armL: [0, 4, 4], armR: [0, 4, 4] });
+
+    const cam = track(lt, [
+      [0.0, [2.5, 25.5, 8.0, 0.0, 17.5, -34.0]],
+      [4.5, [1.2, 13.5, 11.5, 0.0, 6.0, -18.0]],
+      [9.9, [0.4, 5.8, 12.0, 0.0, 2.2, -12.0]],
+    ]);
+    camera.fov = 54; camera.updateProjectionMatrix();
+    camera.position.set(cam[0], cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS2) {
+    // ESCENA 2 (9.9 -> 22.0): Calles de piedra vacías, ventanas apagándose una por una, antorchas titilando
+    const lt = t - SC.s2Start;
+    scene.fog.density = 0.016;
+    hemi.intensity = 0.45; sun.intensity = 0.55;
+    hero.root.visible = false;
+    shadowFig.root.visible = false;
+
+    const cam = track(lt, [
+      [0.0, [-1.4, 3.8, 18.5, 0.0, 3.8, 4.0]],
+      [6.0, [1.2, 3.6, 12.5, -1.5, 3.6, 2.0]],
+      [12.1, [-0.6, 3.3, 6.8, 0.0, 3.2, -6.0]],
+    ]);
+    const windSway = 0.04 * Math.sin(t * 1.8);
+    camera.fov = 52; camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + windSway, cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS3a) {
+    // ESCENA 3A (22.0 -> 26.8): Primer plano de las agujas marcando las 3:00 + campanada con onda en neblina + shake
+    const lt = t - SC.s3aStart;
+    scene.fog.density = 0.012;
+    hemi.intensity = 0.48; sun.intensity = 0.65;
+    hero.root.visible = false;
+    shadowFig.root.visible = false;
+
+    const bellShake = 0.22 * wobble(t - 24.85, 42, 3.8);
+    const cam = track(lt, [
+      [0.0, [0.4, 15.2, -24.0, 0.0, 15.3, -30.8]],
+      [2.8, [0.0, 15.3, -25.4, 0.0, 15.3, -30.8]],
+      [4.8, [0.0, 16.5, -21.5, 0.0, 18.0, -30.8]],
+    ]);
+    camera.fov = lerp(42, 48, smooth(24.85, 26.8, t));
+    camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + bellShake, cam[1] + bellShake * 0.7, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS3b) {
+    // ESCENA 3B (26.8 -> 32.5): Protagonista en el camino de piedra con auriculares, se apagan las luces menos la fogata, gira hacia la torre
+    const lt = t - SC.s3bStart;
+    scene.fog.density = lerp(0.016, 0.022, townBlackout);
+    hemi.intensity = lerp(0.45, 0.24, townBlackout);
+    sun.intensity = lerp(0.55, 0.35, townBlackout);
+    hero.root.visible = true;
+    shadowFig.root.visible = false;
+
+    const turnK = smooth(28.5, 30.8, t);
+    pose(hero, {
+      x: 0.4, z: 4.5,
+      yaw: lerp(15, 175, turnK),
+      head: [-10 * turnK, lerp(0, 12, turnK), 0],
+      armL: [6, 8, 12], armR: [6, 8, 12],
+      face: t > 28.8 ? 'alert' : 'calm',
+    });
+
+    const cam = track(lt, [
+      [0.0, [2.2, 4.4, 9.2, 0.4, 3.8, 4.5]],
+      [3.0, [1.8, 4.5, 8.2, 0.2, 4.2, 1.0]],
+      [5.7, [1.4, 4.6, 7.6, 0.0, 5.2, -14.0]],
+    ]);
+    camera.fov = 50; camera.updateProjectionMatrix();
+    camera.position.set(cam[0], cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS4) {
+    // ESCENA 4 (32.5 -> 42.2): Protagonista activa espada azul cian (ilumina su rostro) y avanza despacio hacia el puente -> aparece silueta negra con ojos brillantes
+    const lt = t - SC.s4Start;
+    scene.fog.density = 0.02;
+    hemi.intensity = 0.24; sun.intensity = 0.32;
+    hero.root.visible = true;
+    shadowFig.root.visible = true;
+
+    // Silueta parada inmóvil al final del puente de madera (z = -19.8)
+    pose(shadowFig, { x: 0.0, z: -19.8, yaw: 0, armL: [0, 4, 4], armR: [0, 4, 4], head: [0, 0, 0] });
+
+    if (t < 35.8) {
+      // Primer plano / medio frontal mientras enciende la espada cian
+      pose(hero, {
+        x: 0.0, z: -4.2, yaw: 180,
+        armR: [lerp(12, 62, swordOn), 16, lerp(10, 26, swordOn)],
+        armL: [10, 10, 14],
+        head: [-4, 0, 0],
+        face: 'focus',
+      });
+      const igniteShake = 0.05 * wobble(t - 32.95, 34, 4.5);
+      const cam = track(lt, [
+        [0.0, [-3.0, 4.4, -10.8, 0.2, 3.5, -4.2]],
+        [3.3, [-2.5, 4.2, -9.8, 0.2, 3.4, -4.2]],
+      ]);
+      camera.fov = 50; camera.updateProjectionMatrix();
+      camera.position.set(cam[0] + igniteShake, cam[1], cam[2]);
+      camera.lookAt(cam[3], cam[4], cam[5]);
+    } else {
+      // Avanza despacio sobre el puente hacia la silueta oscura
+      const walkK = smooth(35.8, 42.2, t);
+      const hz = lerp(-6.5, -13.5, walkK);
+      const wp = POSES.walk((t - 35.8) * 4.2, 0.75);
+      pose(hero, {
+        ...wp,
+        x: 0.0, z: hz, y: wp.y + 0.48, yaw: 180,
+        armR: [54, 14, 22],
+        face: 'focus',
+      });
+      // Cámara over-the-shoulder avanzando hacia el puente y revelando la silueta entre los pinos
+      const shake = 0.028 * Math.sin(t * 24);
+      camera.fov = lerp(52, 44, walkK); camera.updateProjectionMatrix();
+      camera.position.set(1.55 + shake, 4.8 + shake * 0.5, hz + 4.8);
+      camera.lookAt(0.0, 3.8, -19.8);
+    }
+
+  } else if (inS5a) {
+    // ESCENA 5A (42.2 -> 46.8): Acercamiento rápido a la silueta; levanta una mano y señala hacia atrás del protagonista
+    const lt = t - SC.s5aStart;
+    scene.fog.density = 0.022;
+    hemi.intensity = 0.22; sun.intensity = 0.28;
+    hero.root.visible = true;
+    shadowFig.root.visible = true;
+
+    pose(hero, { x: 0.0, z: -14.2, y: 0.55, yaw: 180, armR: [52, 14, 20], face: 'alert' });
+    // La silueta levanta lentamente el brazo derecho señalando directo por encima del hombro del protagonista hacia el pueblo
+    const pointK = smooth(44.2, 45.8, t);
+    pose(shadowFig, {
+      x: 0.0, z: -19.8, yaw: 0,
+      armR: [lerp(0, 88, easeOut(pointK)), 6, lerp(6, 4, pointK)],
+      armL: [0, 4, 4],
+      head: [lerp(0, -6, pointK), 0, 0],
+    });
+
+    const cam = track(lt, [
+      [0.0, [1.2, 4.6, -12.0, 0.0, 4.2, -19.8]],
+      [2.2, [0.4, 4.5, -15.4, 0.0, 4.3, -19.8]],
+      [4.6, [-0.3, 4.4, -16.4, 0.1, 4.35, -19.8]],
+    ]);
+    const tensShake = smooth(44.0, 46.8, t) * 0.055 * Math.sin(t * 36);
+    camera.fov = lerp(48, 38, smooth(42.2, 46.5, t));
+    camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + tensShake, cam[1] + tensShake * 0.6, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS5b) {
+    // ESCENA 5B (46.8 -> 49.4): Corte al reflejo en el río (misma gorra azul + espada cian + ojos atrás)
+    const lt = t - SC.s5bStart;
+    scene.background.set('#050e1f');
+    scene.fog.color.set('#050e1f');
+    scene.fog.density = 0.025;
+    hemi.intensity = 0.45; sun.intensity = 0.35;
+
+    // Protagonista visto de frente/tres cuartos como reflejo tembloroso en el agua
+    pose(reflHero, {
+      x: 0, y: 0, z: 0, yaw: 12,
+      armR: [55, 14, 24],
+      head: [4, -10, 0],
+      face: 'shock',
+    });
+    rippleBars.forEach((rb, i) => {
+      rb.position.x = Math.sin(t * 4.5 + i * 1.1) * 0.8;
+      rb.position.y = 0.4 + ((i * 0.45 + lt * 0.6) % 7.2);
+    });
+    const waterWobble = 0.08 * Math.sin(t * 14);
+    camera.fov = 44; camera.updateProjectionMatrix();
+    camera.position.set(0.3 + waterWobble, 3.8 + waterWobble * 0.4, lerp(6.8, 5.4, lt / 2.6));
+    camera.lookAt(0, 3.9, -1.0);
+
+  } else if (inS5c) {
+    // ESCENA 5C (49.4 -> 52.95): Plano de las ventanas del pueblo con pares de ojos brillantes encendiéndose
+    const lt = t - SC.s5cStart;
+    scene.fog.density = 0.024;
+    hemi.intensity = 0.18; sun.intensity = 0.25;
+    hero.root.visible = false;
+    shadowFig.root.visible = false;
+
+    const cam = track(lt, [
+      [0.0, [2.2, 4.4, 1.0, -8.5, 4.2, 5.2]],
+      [1.8, [-1.5, 4.5, 7.5, 8.5, 4.2, 5.2]],
+      [3.55, [0.0, 4.2, 10.5, -8.5, 3.8, 13.5]],
+    ]);
+    const shake = 0.04 * Math.sin(t * 32);
+    camera.fov = 46; camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + shake, cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS6) {
+    // ESCENA 6 (52.95 -> 57.6): Protagonista da la vuelta -> TODAS las puertas abiertas y ventanas llenas de ojos encendiéndose a la vez!
+    const lt = t - SC.s6Start;
+    scene.fog.density = 0.023;
+    hemi.intensity = 0.16; sun.intensity = 0.22;
+    hero.root.visible = true;
+    shadowFig.root.visible = false;
+
+    // Protagonista de espaldas mirando hacia la calle del pueblo (yaw = 0 mira hacia +z)
+    pose(hero, {
+      x: 0.0, z: -3.2, yaw: 0,
+      armR: [42, 16, 18], armL: [14, 14, 18],
+      head: [-4, 0, 0],
+      face: 'shock',
+    });
+
+    const cam = track(lt, [
+      [0.0, [1.8, 4.5, -6.4, 0.0, 3.6, 12.0]],
+      [2.5, [0.8, 4.2, -4.0, 0.0, 3.5, 13.5]],
+      [4.65, [0.0, 3.9, 1.2, 0.0, 3.3, 14.5]],
+    ]);
+    const climaxShake = smooth(54.5, 57.5, t) * 0.11 * Math.sin(t * 48);
+    camera.fov = lerp(54, 42, smooth(53.0, 57.5, t));
+    camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + climaxShake, cam[1] + climaxShake * 0.7, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+  }
+
+  camera.updateMatrixWorld();
+  stage.render(1.0);
+}
+
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(window.__hfThreeTime || 0);
+</script>
+</div>
+</body></html>

@@ -140,10 +140,108 @@ import { CAMISETAS_MUNDIAL_CONFIG } from "./videos/56-camisetas-mundial-86/scrip
 import { RayosNoVanEnLineaRectaVideo } from "./videos/49-rayos-no-van-en-linea-recta/RayosNoVanEnLineaRectaVideo";
 import { CoverFrame as Tech49RayosCoverFrame } from "./videos/49-rayos-no-van-en-linea-recta/components/CoverFrame";
 import { RAYOS_CONFIG } from "./videos/49-rayos-no-van-en-linea-recta/script";
+import { ComoFuncionaWD40TornilloVideo } from "./videos/50-como-funciona-wd40-tornillo/ComoFuncionaWD40TornilloVideo";
+import { CoverFrame as Tech50WD40CoverFrame } from "./videos/50-como-funciona-wd40-tornillo/components/CoverFrame";
+import { WD40_CONFIG } from "./videos/50-como-funciona-wd40-tornillo/script";
+import { CerebroParadaColectivoVideo } from "./videos/51-cerebro-parada-colectivo/CerebroParadaColectivoVideo";
+import { CoverFrame as Tech51CerebroCoverFrame } from "./videos/51-cerebro-parada-colectivo/components/CoverFrame";
+import { COLECTIVO_CONFIG } from "./videos/51-cerebro-parada-colectivo/script";
+import { ComoFuncionaDetectorMentirasVideo } from "./videos/52-como-funciona-detector-mentiras/ComoFuncionaDetectorMentirasVideo";
+import { CoverFrame as Tech52PoligrafoCoverFrame } from "./videos/52-como-funciona-detector-mentiras/components/CoverFrame";
+import { POLIGRAFO_CONFIG } from "./videos/52-como-funciona-detector-mentiras/script";
+import { NoPodesDoblarPapel7VecesVideo } from "./videos/53-no-podes-doblar-papel-7-veces/NoPodesDoblarPapel7VecesVideo";
+import { CoverFrame as Tech53PapelCoverFrame } from "./videos/53-no-podes-doblar-papel-7-veces/components/CoverFrame";
+import { PAPEL_CONFIG } from "./videos/53-no-podes-doblar-papel-7-veces/script";
+import { CableCargadorOriginalVsGenericoVideo } from "./videos/54-cable-cargador-original-vs-generico/CableCargadorOriginalVsGenericoVideo";
+import { CoverFrame as Tech54CableCoverFrame } from "./videos/54-cable-cargador-original-vs-generico/components/CoverFrame";
+import { CABLE_CONFIG } from "./videos/54-cable-cargador-original-vs-generico/script";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Tech54CableCargadorOriginalVsGenerico"
+        component={CableCargadorOriginalVsGenericoVideo}
+        durationInFrames={
+          CABLE_CONFIG.totalFrames + CABLE_CONFIG.defaultCoverFrames
+        }
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: CABLE_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech54CableCover"
+        component={Tech54CableCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech53NoPodesDoblarPapel7Veces"
+        component={NoPodesDoblarPapel7VecesVideo}
+        durationInFrames={
+          PAPEL_CONFIG.totalFrames + PAPEL_CONFIG.defaultCoverFrames
+        }
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: PAPEL_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech53PapelCover"
+        component={Tech53PapelCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech52ComoFuncionaDetectorMentiras"
+        component={ComoFuncionaDetectorMentirasVideo}
+        durationInFrames={
+          POLIGRAFO_CONFIG.totalFrames + POLIGRAFO_CONFIG.defaultCoverFrames
+        }
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: POLIGRAFO_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech52PoligrafoCover"
+        component={Tech52PoligrafoCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech51CerebroParadaColectivo"
+        component={CerebroParadaColectivoVideo}
+        durationInFrames={
+          COLECTIVO_CONFIG.totalFrames + COLECTIVO_CONFIG.defaultCoverFrames
+        }
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: COLECTIVO_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech51CerebroCover"
+        component={Tech51CerebroCoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
+      <Composition
+        id="Tech50ComoFuncionaWD40Tornillo"
+        component={ComoFuncionaWD40TornilloVideo}
+        durationInFrames={WD40_CONFIG.totalFrames + WD40_CONFIG.defaultCoverFrames}
+        fps={BLUEPRINT_VIDEO.fps}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+        defaultProps={{ coverFrames: WD40_CONFIG.defaultCoverFrames }}
+      />
+      <Still
+        id="Tech50WD40Cover"
+        component={Tech50WD40CoverFrame}
+        width={BLUEPRINT_VIDEO.width}
+        height={BLUEPRINT_VIDEO.height}
+      />
       <Composition
         id="Tech49RayosNoVanEnLineaRecta"
         component={RayosNoVanEnLineaRectaVideo}

@@ -1,0 +1,1033 @@
+{
+  "fps": 60,
+  "totalDurationSec": 52.08,
+  "totalFrames": 3125,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 7.28,
+      "startFrame": 0,
+      "endFrame": 437,
+      "text": "Parte dos. Cuando di la vuelta, todas las puertas estaban abiertas… y la campana contó hasta tres.",
+      "words": [
+        {
+          "w": "Parte",
+          "startSec": 0,
+          "endSec": 0.32,
+          "startFrame": 0,
+          "endFrame": 19
+        },
+        {
+          "w": "dos.",
+          "startSec": 0.36,
+          "endSec": 0.8,
+          "startFrame": 22,
+          "endFrame": 48
+        },
+        {
+          "w": "Cuando",
+          "startSec": 1.68,
+          "endSec": 1.92,
+          "startFrame": 101,
+          "endFrame": 115
+        },
+        {
+          "w": "di",
+          "startSec": 1.96,
+          "endSec": 2,
+          "startFrame": 118,
+          "endFrame": 120
+        },
+        {
+          "w": "la",
+          "startSec": 2.08,
+          "endSec": 2.16,
+          "startFrame": 125,
+          "endFrame": 130
+        },
+        {
+          "w": "vuelta,",
+          "startSec": 2.2,
+          "endSec": 2.8,
+          "startFrame": 132,
+          "endFrame": 168
+        },
+        {
+          "w": "todas",
+          "startSec": 2.92,
+          "endSec": 3.2,
+          "startFrame": 175,
+          "endFrame": 192
+        },
+        {
+          "w": "las",
+          "startSec": 3.28,
+          "endSec": 3.36,
+          "startFrame": 197,
+          "endFrame": 202
+        },
+        {
+          "w": "puertas",
+          "startSec": 3.44,
+          "endSec": 3.76,
+          "startFrame": 206,
+          "endFrame": 226
+        },
+        {
+          "w": "estaban",
+          "startSec": 3.84,
+          "endSec": 4.16,
+          "startFrame": 230,
+          "endFrame": 250
+        },
+        {
+          "w": "abiertas…",
+          "startSec": 4.2,
+          "endSec": 5.36,
+          "startFrame": 252,
+          "endFrame": 322
+        },
+        {
+          "w": "y",
+          "startSec": 5.4,
+          "endSec": 5.44,
+          "startFrame": 324,
+          "endFrame": 326
+        },
+        {
+          "w": "la",
+          "startSec": 5.52,
+          "endSec": 5.56,
+          "startFrame": 331,
+          "endFrame": 334
+        },
+        {
+          "w": "campana",
+          "startSec": 5.6,
+          "endSec": 6.08,
+          "startFrame": 336,
+          "endFrame": 365
+        },
+        {
+          "w": "contó",
+          "startSec": 6.16,
+          "endSec": 6.56,
+          "startFrame": 370,
+          "endFrame": 394
+        },
+        {
+          "w": "hasta",
+          "startSec": 6.64,
+          "endSec": 6.8,
+          "startFrame": 398,
+          "endFrame": 408
+        },
+        {
+          "w": "tres.",
+          "startSec": 6.88,
+          "endSec": 7.28,
+          "startFrame": 413,
+          "endFrame": 437
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 8,
+      "endSec": 16.24,
+      "startFrame": 480,
+      "endFrame": 974,
+      "text": "El reloj marcaba las tres y uno. Los ojos de las ventanas no parpadeaban y el río empezó a congelarse alrededor del puente.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 8,
+          "endSec": 8.08,
+          "startFrame": 480,
+          "endFrame": 485
+        },
+        {
+          "w": "reloj",
+          "startSec": 8.16,
+          "endSec": 8.56,
+          "startFrame": 490,
+          "endFrame": 514
+        },
+        {
+          "w": "marcaba",
+          "startSec": 8.64,
+          "endSec": 9.04,
+          "startFrame": 518,
+          "endFrame": 542
+        },
+        {
+          "w": "las",
+          "startSec": 9.16,
+          "endSec": 9.28,
+          "startFrame": 550,
+          "endFrame": 557
+        },
+        {
+          "w": "tres",
+          "startSec": 9.36,
+          "endSec": 9.68,
+          "startFrame": 562,
+          "endFrame": 581
+        },
+        {
+          "w": "y",
+          "startSec": 9.84,
+          "endSec": 9.92,
+          "startFrame": 590,
+          "endFrame": 595
+        },
+        {
+          "w": "uno.",
+          "startSec": 10,
+          "endSec": 10.32,
+          "startFrame": 600,
+          "endFrame": 619
+        },
+        {
+          "w": "Los",
+          "startSec": 10.96,
+          "endSec": 11.12,
+          "startFrame": 658,
+          "endFrame": 667
+        },
+        {
+          "w": "ojos",
+          "startSec": 11.16,
+          "endSec": 11.36,
+          "startFrame": 670,
+          "endFrame": 682
+        },
+        {
+          "w": "de",
+          "startSec": 11.4,
+          "endSec": 11.44,
+          "startFrame": 684,
+          "endFrame": 686
+        },
+        {
+          "w": "las",
+          "startSec": 11.48,
+          "endSec": 11.52,
+          "startFrame": 689,
+          "endFrame": 691
+        },
+        {
+          "w": "ventanas",
+          "startSec": 11.6,
+          "endSec": 12.08,
+          "startFrame": 696,
+          "endFrame": 725
+        },
+        {
+          "w": "no",
+          "startSec": 12.16,
+          "endSec": 12.24,
+          "startFrame": 730,
+          "endFrame": 734
+        },
+        {
+          "w": "parpadeaban",
+          "startSec": 12.32,
+          "endSec": 12.96,
+          "startFrame": 739,
+          "endFrame": 778
+        },
+        {
+          "w": "y",
+          "startSec": 13.36,
+          "endSec": 13.44,
+          "startFrame": 802,
+          "endFrame": 806
+        },
+        {
+          "w": "el",
+          "startSec": 13.48,
+          "endSec": 13.52,
+          "startFrame": 809,
+          "endFrame": 811
+        },
+        {
+          "w": "río",
+          "startSec": 13.6,
+          "endSec": 13.92,
+          "startFrame": 816,
+          "endFrame": 835
+        },
+        {
+          "w": "empezó",
+          "startSec": 14.08,
+          "endSec": 14.427,
+          "startFrame": 845,
+          "endFrame": 866
+        },
+        {
+          "w": "a",
+          "startSec": 14.453,
+          "endSec": 14.48,
+          "startFrame": 867,
+          "endFrame": 869
+        },
+        {
+          "w": "congelarse",
+          "startSec": 14.56,
+          "endSec": 15.12,
+          "startFrame": 874,
+          "endFrame": 907
+        },
+        {
+          "w": "alrededor",
+          "startSec": 15.2,
+          "endSec": 15.6,
+          "startFrame": 912,
+          "endFrame": 936
+        },
+        {
+          "w": "del",
+          "startSec": 15.68,
+          "endSec": 15.76,
+          "startFrame": 941,
+          "endFrame": 946
+        },
+        {
+          "w": "puente.",
+          "startSec": 15.84,
+          "endSec": 16.24,
+          "startFrame": 950,
+          "endFrame": 974
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 17.12,
+      "endSec": 24.88,
+      "startFrame": 1027,
+      "endFrame": 1493,
+      "text": "Corrí hacia la casa más cercana con la espada encendida. Empujé la puerta de madera, entré de golpe y puse la tranca justo cuando el viento golpeó.",
+      "words": [
+        {
+          "w": "Corrí",
+          "startSec": 17.12,
+          "endSec": 17.44,
+          "startFrame": 1027,
+          "endFrame": 1046
+        },
+        {
+          "w": "hacia",
+          "startSec": 17.493,
+          "endSec": 17.6,
+          "startFrame": 1050,
+          "endFrame": 1056
+        },
+        {
+          "w": "la",
+          "startSec": 17.68,
+          "endSec": 17.76,
+          "startFrame": 1061,
+          "endFrame": 1066
+        },
+        {
+          "w": "casa",
+          "startSec": 17.8,
+          "endSec": 18,
+          "startFrame": 1068,
+          "endFrame": 1080
+        },
+        {
+          "w": "más",
+          "startSec": 18.08,
+          "endSec": 18.24,
+          "startFrame": 1085,
+          "endFrame": 1094
+        },
+        {
+          "w": "cercana",
+          "startSec": 18.32,
+          "endSec": 18.64,
+          "startFrame": 1099,
+          "endFrame": 1118
+        },
+        {
+          "w": "con",
+          "startSec": 18.72,
+          "endSec": 18.8,
+          "startFrame": 1123,
+          "endFrame": 1128
+        },
+        {
+          "w": "la",
+          "startSec": 18.827,
+          "endSec": 18.853,
+          "startFrame": 1130,
+          "endFrame": 1131
+        },
+        {
+          "w": "espada",
+          "startSec": 18.88,
+          "endSec": 19.12,
+          "startFrame": 1133,
+          "endFrame": 1147
+        },
+        {
+          "w": "encendida.",
+          "startSec": 19.2,
+          "endSec": 19.76,
+          "startFrame": 1152,
+          "endFrame": 1186
+        },
+        {
+          "w": "Empujé",
+          "startSec": 20.16,
+          "endSec": 20.52,
+          "startFrame": 1210,
+          "endFrame": 1231
+        },
+        {
+          "w": "la",
+          "startSec": 20.56,
+          "endSec": 20.64,
+          "startFrame": 1234,
+          "endFrame": 1238
+        },
+        {
+          "w": "puerta",
+          "startSec": 20.68,
+          "endSec": 20.88,
+          "startFrame": 1241,
+          "endFrame": 1253
+        },
+        {
+          "w": "de",
+          "startSec": 20.96,
+          "endSec": 21,
+          "startFrame": 1258,
+          "endFrame": 1260
+        },
+        {
+          "w": "madera,",
+          "startSec": 21.04,
+          "endSec": 21.6,
+          "startFrame": 1262,
+          "endFrame": 1296
+        },
+        {
+          "w": "entré",
+          "startSec": 21.68,
+          "endSec": 22,
+          "startFrame": 1301,
+          "endFrame": 1320
+        },
+        {
+          "w": "de",
+          "startSec": 22.04,
+          "endSec": 22.08,
+          "startFrame": 1322,
+          "endFrame": 1325
+        },
+        {
+          "w": "golpe",
+          "startSec": 22.16,
+          "endSec": 22.48,
+          "startFrame": 1330,
+          "endFrame": 1349
+        },
+        {
+          "w": "y",
+          "startSec": 22.56,
+          "endSec": 22.64,
+          "startFrame": 1354,
+          "endFrame": 1358
+        },
+        {
+          "w": "puse",
+          "startSec": 22.68,
+          "endSec": 22.88,
+          "startFrame": 1361,
+          "endFrame": 1373
+        },
+        {
+          "w": "la",
+          "startSec": 22.92,
+          "endSec": 22.96,
+          "startFrame": 1375,
+          "endFrame": 1378
+        },
+        {
+          "w": "tranca",
+          "startSec": 23.04,
+          "endSec": 23.36,
+          "startFrame": 1382,
+          "endFrame": 1402
+        },
+        {
+          "w": "justo",
+          "startSec": 23.44,
+          "endSec": 23.8,
+          "startFrame": 1406,
+          "endFrame": 1428
+        },
+        {
+          "w": "cuando",
+          "startSec": 23.84,
+          "endSec": 24,
+          "startFrame": 1430,
+          "endFrame": 1440
+        },
+        {
+          "w": "el",
+          "startSec": 24.08,
+          "endSec": 24.12,
+          "startFrame": 1445,
+          "endFrame": 1447
+        },
+        {
+          "w": "viento",
+          "startSec": 24.16,
+          "endSec": 24.4,
+          "startFrame": 1450,
+          "endFrame": 1464
+        },
+        {
+          "w": "golpeó.",
+          "startSec": 24.48,
+          "endSec": 24.88,
+          "startFrame": 1469,
+          "endFrame": 1493
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 25.52,
+      "endSec": 35.04,
+      "startFrame": 1531,
+      "endFrame": 2102,
+      "text": "Adentro estaba oscuro, pero en la mesa había una linterna apagada y tres siluetas sentadas. No me atacaron… me señalaron la llave sobre la mesa.",
+      "words": [
+        {
+          "w": "Adentro",
+          "startSec": 25.52,
+          "endSec": 25.92,
+          "startFrame": 1531,
+          "endFrame": 1555
+        },
+        {
+          "w": "estaba",
+          "startSec": 26,
+          "endSec": 26.16,
+          "startFrame": 1560,
+          "endFrame": 1570
+        },
+        {
+          "w": "oscuro,",
+          "startSec": 26.24,
+          "endSec": 27.04,
+          "startFrame": 1574,
+          "endFrame": 1622
+        },
+        {
+          "w": "pero",
+          "startSec": 27.12,
+          "endSec": 27.227,
+          "startFrame": 1627,
+          "endFrame": 1634
+        },
+        {
+          "w": "en",
+          "startSec": 27.253,
+          "endSec": 27.28,
+          "startFrame": 1635,
+          "endFrame": 1637
+        },
+        {
+          "w": "la",
+          "startSec": 27.32,
+          "endSec": 27.36,
+          "startFrame": 1639,
+          "endFrame": 1642
+        },
+        {
+          "w": "mesa",
+          "startSec": 27.44,
+          "endSec": 27.76,
+          "startFrame": 1646,
+          "endFrame": 1666
+        },
+        {
+          "w": "había",
+          "startSec": 27.92,
+          "endSec": 28.16,
+          "startFrame": 1675,
+          "endFrame": 1690
+        },
+        {
+          "w": "una",
+          "startSec": 28.24,
+          "endSec": 28.32,
+          "startFrame": 1694,
+          "endFrame": 1699
+        },
+        {
+          "w": "linterna",
+          "startSec": 28.44,
+          "endSec": 28.8,
+          "startFrame": 1706,
+          "endFrame": 1728
+        },
+        {
+          "w": "apagada",
+          "startSec": 28.88,
+          "endSec": 29.28,
+          "startFrame": 1733,
+          "endFrame": 1757
+        },
+        {
+          "w": "y",
+          "startSec": 29.44,
+          "endSec": 29.52,
+          "startFrame": 1766,
+          "endFrame": 1771
+        },
+        {
+          "w": "tres",
+          "startSec": 29.6,
+          "endSec": 29.84,
+          "startFrame": 1776,
+          "endFrame": 1790
+        },
+        {
+          "w": "siluetas",
+          "startSec": 29.96,
+          "endSec": 30.32,
+          "startFrame": 1798,
+          "endFrame": 1819
+        },
+        {
+          "w": "sentadas.",
+          "startSec": 30.4,
+          "endSec": 31.04,
+          "startFrame": 1824,
+          "endFrame": 1862
+        },
+        {
+          "w": "No",
+          "startSec": 31.84,
+          "endSec": 31.92,
+          "startFrame": 1910,
+          "endFrame": 1915
+        },
+        {
+          "w": "me",
+          "startSec": 32,
+          "endSec": 32.04,
+          "startFrame": 1920,
+          "endFrame": 1922
+        },
+        {
+          "w": "atacaron…",
+          "startSec": 32.08,
+          "endSec": 33.2,
+          "startFrame": 1925,
+          "endFrame": 1992
+        },
+        {
+          "w": "me",
+          "startSec": 33.24,
+          "endSec": 33.28,
+          "startFrame": 1994,
+          "endFrame": 1997
+        },
+        {
+          "w": "señalaron",
+          "startSec": 33.36,
+          "endSec": 33.84,
+          "startFrame": 2002,
+          "endFrame": 2030
+        },
+        {
+          "w": "la",
+          "startSec": 33.88,
+          "endSec": 33.92,
+          "startFrame": 2033,
+          "endFrame": 2035
+        },
+        {
+          "w": "llave",
+          "startSec": 34,
+          "endSec": 34.24,
+          "startFrame": 2040,
+          "endFrame": 2054
+        },
+        {
+          "w": "sobre",
+          "startSec": 34.32,
+          "endSec": 34.48,
+          "startFrame": 2059,
+          "endFrame": 2069
+        },
+        {
+          "w": "la",
+          "startSec": 34.56,
+          "endSec": 34.64,
+          "startFrame": 2074,
+          "endFrame": 2078
+        },
+        {
+          "w": "mesa.",
+          "startSec": 34.76,
+          "endSec": 35.04,
+          "startFrame": 2086,
+          "endFrame": 2102
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 35.68,
+      "endSec": 43.68,
+      "startFrame": 2141,
+      "endFrame": 2621,
+      "text": "Me dijeron que la sombra del puente no era el enemigo. Era el último guardia que quedaba… intentando que el contador no llegara a cero.",
+      "words": [
+        {
+          "w": "Me",
+          "startSec": 35.68,
+          "endSec": 35.76,
+          "startFrame": 2141,
+          "endFrame": 2146
+        },
+        {
+          "w": "dijeron",
+          "startSec": 35.8,
+          "endSec": 36.08,
+          "startFrame": 2148,
+          "endFrame": 2165
+        },
+        {
+          "w": "que",
+          "startSec": 36.12,
+          "endSec": 36.16,
+          "startFrame": 2167,
+          "endFrame": 2170
+        },
+        {
+          "w": "la",
+          "startSec": 36.24,
+          "endSec": 36.32,
+          "startFrame": 2174,
+          "endFrame": 2179
+        },
+        {
+          "w": "sombra",
+          "startSec": 36.4,
+          "endSec": 36.64,
+          "startFrame": 2184,
+          "endFrame": 2198
+        },
+        {
+          "w": "del",
+          "startSec": 36.72,
+          "endSec": 36.8,
+          "startFrame": 2203,
+          "endFrame": 2208
+        },
+        {
+          "w": "puente",
+          "startSec": 36.88,
+          "endSec": 37.2,
+          "startFrame": 2213,
+          "endFrame": 2232
+        },
+        {
+          "w": "no",
+          "startSec": 37.36,
+          "endSec": 37.52,
+          "startFrame": 2242,
+          "endFrame": 2251
+        },
+        {
+          "w": "era",
+          "startSec": 37.6,
+          "endSec": 37.76,
+          "startFrame": 2256,
+          "endFrame": 2266
+        },
+        {
+          "w": "el",
+          "startSec": 37.8,
+          "endSec": 37.84,
+          "startFrame": 2268,
+          "endFrame": 2270
+        },
+        {
+          "w": "enemigo.",
+          "startSec": 37.88,
+          "endSec": 38.4,
+          "startFrame": 2273,
+          "endFrame": 2304
+        },
+        {
+          "w": "Era",
+          "startSec": 38.96,
+          "endSec": 39.12,
+          "startFrame": 2338,
+          "endFrame": 2347
+        },
+        {
+          "w": "el",
+          "startSec": 39.16,
+          "endSec": 39.2,
+          "startFrame": 2350,
+          "endFrame": 2352
+        },
+        {
+          "w": "último",
+          "startSec": 39.28,
+          "endSec": 39.6,
+          "startFrame": 2357,
+          "endFrame": 2376
+        },
+        {
+          "w": "guardia",
+          "startSec": 39.68,
+          "endSec": 40,
+          "startFrame": 2381,
+          "endFrame": 2400
+        },
+        {
+          "w": "que",
+          "startSec": 40.08,
+          "endSec": 40.16,
+          "startFrame": 2405,
+          "endFrame": 2410
+        },
+        {
+          "w": "quedaba…",
+          "startSec": 40.2,
+          "endSec": 41.12,
+          "startFrame": 2412,
+          "endFrame": 2467
+        },
+        {
+          "w": "intentando",
+          "startSec": 41.2,
+          "endSec": 41.76,
+          "startFrame": 2472,
+          "endFrame": 2506
+        },
+        {
+          "w": "que",
+          "startSec": 41.84,
+          "endSec": 41.92,
+          "startFrame": 2510,
+          "endFrame": 2515
+        },
+        {
+          "w": "el",
+          "startSec": 41.96,
+          "endSec": 42,
+          "startFrame": 2518,
+          "endFrame": 2520
+        },
+        {
+          "w": "contador",
+          "startSec": 42.08,
+          "endSec": 42.48,
+          "startFrame": 2525,
+          "endFrame": 2549
+        },
+        {
+          "w": "no",
+          "startSec": 42.64,
+          "endSec": 42.72,
+          "startFrame": 2558,
+          "endFrame": 2563
+        },
+        {
+          "w": "llegara",
+          "startSec": 42.8,
+          "endSec": 43.12,
+          "startFrame": 2568,
+          "endFrame": 2587
+        },
+        {
+          "w": "a",
+          "startSec": 43.2,
+          "endSec": 43.24,
+          "startFrame": 2592,
+          "endFrame": 2594
+        },
+        {
+          "w": "cero.",
+          "startSec": 43.28,
+          "endSec": 43.68,
+          "startFrame": 2597,
+          "endFrame": 2621
+        }
+      ]
+    },
+    {
+      "paragraph": 6,
+      "startSec": 44.4,
+      "endSec": 52.08,
+      "startFrame": 2664,
+      "endFrame": 3125,
+      "text": "Pero cuando miré por la ventana, la sombra había caído de rodillas… y el reloj cambió a las tres y tres.",
+      "words": [
+        {
+          "w": "Pero",
+          "startSec": 44.4,
+          "endSec": 44.56,
+          "startFrame": 2664,
+          "endFrame": 2674
+        },
+        {
+          "w": "cuando",
+          "startSec": 44.64,
+          "endSec": 44.8,
+          "startFrame": 2678,
+          "endFrame": 2688
+        },
+        {
+          "w": "miré",
+          "startSec": 44.88,
+          "endSec": 45.12,
+          "startFrame": 2693,
+          "endFrame": 2707
+        },
+        {
+          "w": "por",
+          "startSec": 45.16,
+          "endSec": 45.2,
+          "startFrame": 2710,
+          "endFrame": 2712
+        },
+        {
+          "w": "la",
+          "startSec": 45.28,
+          "endSec": 45.32,
+          "startFrame": 2717,
+          "endFrame": 2719
+        },
+        {
+          "w": "ventana,",
+          "startSec": 45.36,
+          "endSec": 46.32,
+          "startFrame": 2722,
+          "endFrame": 2779
+        },
+        {
+          "w": "la",
+          "startSec": 46.36,
+          "endSec": 46.4,
+          "startFrame": 2782,
+          "endFrame": 2784
+        },
+        {
+          "w": "sombra",
+          "startSec": 46.56,
+          "endSec": 46.88,
+          "startFrame": 2794,
+          "endFrame": 2813
+        },
+        {
+          "w": "había",
+          "startSec": 46.92,
+          "endSec": 47.12,
+          "startFrame": 2815,
+          "endFrame": 2827
+        },
+        {
+          "w": "caído",
+          "startSec": 47.2,
+          "endSec": 47.52,
+          "startFrame": 2832,
+          "endFrame": 2851
+        },
+        {
+          "w": "de",
+          "startSec": 47.6,
+          "endSec": 47.64,
+          "startFrame": 2856,
+          "endFrame": 2858
+        },
+        {
+          "w": "rodillas…",
+          "startSec": 47.68,
+          "endSec": 48.88,
+          "startFrame": 2861,
+          "endFrame": 2933
+        },
+        {
+          "w": "y",
+          "startSec": 48.96,
+          "endSec": 49,
+          "startFrame": 2938,
+          "endFrame": 2940
+        },
+        {
+          "w": "el",
+          "startSec": 49.04,
+          "endSec": 49.08,
+          "startFrame": 2942,
+          "endFrame": 2945
+        },
+        {
+          "w": "reloj",
+          "startSec": 49.12,
+          "endSec": 49.6,
+          "startFrame": 2947,
+          "endFrame": 2976
+        },
+        {
+          "w": "cambió",
+          "startSec": 49.92,
+          "endSec": 50.24,
+          "startFrame": 2995,
+          "endFrame": 3014
+        },
+        {
+          "w": "a",
+          "startSec": 50.28,
+          "endSec": 50.32,
+          "startFrame": 3017,
+          "endFrame": 3019
+        },
+        {
+          "w": "las",
+          "startSec": 50.4,
+          "endSec": 50.56,
+          "startFrame": 3024,
+          "endFrame": 3034
+        },
+        {
+          "w": "tres",
+          "startSec": 50.72,
+          "endSec": 51.04,
+          "startFrame": 3043,
+          "endFrame": 3062
+        },
+        {
+          "w": "y",
+          "startSec": 51.28,
+          "endSec": 51.36,
+          "startFrame": 3077,
+          "endFrame": 3082
+        },
+        {
+          "w": "tres.",
+          "startSec": 51.44,
+          "endSec": 52.08,
+          "startFrame": 3086,
+          "endFrame": 3125
+        }
+      ]
+    }
+  ]
+}

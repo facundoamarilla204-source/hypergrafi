@@ -1,0 +1,19 @@
+{
+  "slug": "parte2-301am",
+  "title": "Blox Nocturno — Parte 2: 3:01 AM",
+  "template": "scene.html",
+  "fps": 60,
+  "duracion": 58.0,
+  "voOffsetSec": 1.4,
+  "scenes": {
+    "s1aStart": 0.0,
+    "s1bStart": 6.95,
+    "s2Start": 9.1,
+    "s3Start": 18.2,
+    "s4Start": 26.7,
+    "s5aStart": 36.8,
+    "s5bStart": 39.6,
+    "s6Start": 45.5,
+    "blackoutStart": 55.2
+  }
+}

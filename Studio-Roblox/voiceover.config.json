@@ -1,0 +1,11 @@
+{
+  "tts": {
+    "provider": "elevenlabs-cli",
+    "voiceId": "htFfPSZGJwjBv1CL0aMD",
+    "model": "eleven_v4_turbo",
+    "languageCode": "es",
+    "speed": 1.05,
+    "fps": 30,
+    "outputDir": "public/audio"
+  }
+}

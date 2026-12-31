@@ -1,0 +1,17 @@
+{
+  "slug": "el-piso-13",
+  "title": "El Piso 13 No Existe",
+  "template": "scene.html",
+  "fps": 60,
+  "duracion": 49.0,
+  "voOffsetSec": 0.6,
+  "scenes": {
+    "s1Start": 0.0,
+    "s2Start": 9.5,
+    "s3Start": 19.3,
+    "s4Start": 26.7,
+    "s5aStart": 36.3,
+    "s5bStart": 39.2,
+    "blackoutStart": 48.2
+  }
+}

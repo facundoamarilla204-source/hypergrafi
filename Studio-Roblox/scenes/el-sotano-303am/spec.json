@@ -1,0 +1,18 @@
+{
+  "slug": "el-sotano-303am",
+  "title": "Blox Nocturno — El Sótano (3:03 AM)",
+  "template": "scene.html",
+  "fps": 60,
+  "duracion": 38.5,
+  "voOffsetSec": 0.6,
+  "scenes": {
+    "s1Start": 0.0,
+    "s2aStart": 6.3,
+    "s2bStart": 9.6,
+    "s3Start": 14.35,
+    "s4Start": 21.05,
+    "s5Start": 27.0,
+    "powerOutAt": 28.05,
+    "blackoutStart": 36.2
+  }
+}

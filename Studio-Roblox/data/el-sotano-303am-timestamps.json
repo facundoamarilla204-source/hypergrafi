@@ -1,0 +1,799 @@
+{
+  "fps": 60,
+  "totalDurationSec": 35.12,
+  "totalFrames": 2107,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 5.6,
+      "startFrame": 0,
+      "endFrame": 336,
+      "text": "El reloj cambió a las tres y tres, y la sombra cayó de rodillas mientras el hielo cubría el vidrio.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "reloj",
+          "startSec": 0.16,
+          "endSec": 0.4,
+          "startFrame": 10,
+          "endFrame": 24
+        },
+        {
+          "w": "cambió",
+          "startSec": 0.56,
+          "endSec": 0.84,
+          "startFrame": 34,
+          "endFrame": 50
+        },
+        {
+          "w": "a",
+          "startSec": 0.88,
+          "endSec": 0.92,
+          "startFrame": 53,
+          "endFrame": 55
+        },
+        {
+          "w": "las",
+          "startSec": 0.96,
+          "endSec": 1.093,
+          "startFrame": 58,
+          "endFrame": 66
+        },
+        {
+          "w": "tres",
+          "startSec": 1.12,
+          "endSec": 1.2,
+          "startFrame": 67,
+          "endFrame": 72
+        },
+        {
+          "w": "y",
+          "startSec": 1.2,
+          "endSec": 1.2,
+          "startFrame": 72,
+          "endFrame": 72
+        },
+        {
+          "w": "tres,",
+          "startSec": 1.2,
+          "endSec": 1.44,
+          "startFrame": 72,
+          "endFrame": 86
+        },
+        {
+          "w": "y",
+          "startSec": 1.52,
+          "endSec": 1.6,
+          "startFrame": 91,
+          "endFrame": 96
+        },
+        {
+          "w": "la",
+          "startSec": 1.68,
+          "endSec": 1.88,
+          "startFrame": 101,
+          "endFrame": 113
+        },
+        {
+          "w": "sombra",
+          "startSec": 2.56,
+          "endSec": 2.853,
+          "startFrame": 154,
+          "endFrame": 171
+        },
+        {
+          "w": "cayó",
+          "startSec": 2.907,
+          "endSec": 3.12,
+          "startFrame": 174,
+          "endFrame": 187
+        },
+        {
+          "w": "de",
+          "startSec": 3.2,
+          "endSec": 3.28,
+          "startFrame": 192,
+          "endFrame": 197
+        },
+        {
+          "w": "rodillas",
+          "startSec": 3.36,
+          "endSec": 3.744,
+          "startFrame": 202,
+          "endFrame": 225
+        },
+        {
+          "w": "mientras",
+          "startSec": 3.808,
+          "endSec": 4.309,
+          "startFrame": 228,
+          "endFrame": 259
+        },
+        {
+          "w": "el",
+          "startSec": 4.331,
+          "endSec": 4.377,
+          "startFrame": 260,
+          "endFrame": 263
+        },
+        {
+          "w": "hielo",
+          "startSec": 4.4,
+          "endSec": 4.68,
+          "startFrame": 264,
+          "endFrame": 281
+        },
+        {
+          "w": "cubría",
+          "startSec": 4.72,
+          "endSec": 5.08,
+          "startFrame": 283,
+          "endFrame": 305
+        },
+        {
+          "w": "el",
+          "startSec": 5.12,
+          "endSec": 5.227,
+          "startFrame": 307,
+          "endFrame": 314
+        },
+        {
+          "w": "vidrio.",
+          "startSec": 5.28,
+          "endSec": 5.6,
+          "startFrame": 317,
+          "endFrame": 336
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 5.653,
+      "endSec": 13.68,
+      "startFrame": 339,
+      "endFrame": 821,
+      "text": "La llave encajó en una trampilla oculta bajo la alfombra. Bajamos a un sótano húmedo donde no había leña, sino un tablero eléctrico.",
+      "words": [
+        {
+          "w": "La",
+          "startSec": 5.653,
+          "endSec": 5.76,
+          "startFrame": 339,
+          "endFrame": 346
+        },
+        {
+          "w": "llave",
+          "startSec": 6.4,
+          "endSec": 6.62,
+          "startFrame": 384,
+          "endFrame": 397
+        },
+        {
+          "w": "encajó",
+          "startSec": 6.64,
+          "endSec": 6.8,
+          "startFrame": 398,
+          "endFrame": 408
+        },
+        {
+          "w": "en",
+          "startSec": 6.88,
+          "endSec": 6.96,
+          "startFrame": 413,
+          "endFrame": 418
+        },
+        {
+          "w": "una",
+          "startSec": 7,
+          "endSec": 7.2,
+          "startFrame": 420,
+          "endFrame": 432
+        },
+        {
+          "w": "trampilla",
+          "startSec": 7.24,
+          "endSec": 7.6,
+          "startFrame": 434,
+          "endFrame": 456
+        },
+        {
+          "w": "oculta",
+          "startSec": 7.653,
+          "endSec": 7.92,
+          "startFrame": 459,
+          "endFrame": 475
+        },
+        {
+          "w": "bajo",
+          "startSec": 8.08,
+          "endSec": 8.28,
+          "startFrame": 485,
+          "endFrame": 497
+        },
+        {
+          "w": "la",
+          "startSec": 8.34,
+          "endSec": 8.44,
+          "startFrame": 500,
+          "endFrame": 506
+        },
+        {
+          "w": "alfombra.",
+          "startSec": 8.48,
+          "endSec": 8.92,
+          "startFrame": 509,
+          "endFrame": 535
+        },
+        {
+          "w": "Bajamos",
+          "startSec": 8.96,
+          "endSec": 9.84,
+          "startFrame": 538,
+          "endFrame": 590
+        },
+        {
+          "w": "a",
+          "startSec": 9.92,
+          "endSec": 9.96,
+          "startFrame": 595,
+          "endFrame": 598
+        },
+        {
+          "w": "un",
+          "startSec": 10,
+          "endSec": 10.12,
+          "startFrame": 600,
+          "endFrame": 607
+        },
+        {
+          "w": "sótano",
+          "startSec": 10.18,
+          "endSec": 10.4,
+          "startFrame": 611,
+          "endFrame": 624
+        },
+        {
+          "w": "húmedo",
+          "startSec": 10.48,
+          "endSec": 10.88,
+          "startFrame": 629,
+          "endFrame": 653
+        },
+        {
+          "w": "donde",
+          "startSec": 10.92,
+          "endSec": 11.2,
+          "startFrame": 655,
+          "endFrame": 672
+        },
+        {
+          "w": "no",
+          "startSec": 11.28,
+          "endSec": 11.413,
+          "startFrame": 677,
+          "endFrame": 685
+        },
+        {
+          "w": "había",
+          "startSec": 11.467,
+          "endSec": 11.72,
+          "startFrame": 688,
+          "endFrame": 703
+        },
+        {
+          "w": "leña,",
+          "startSec": 11.76,
+          "endSec": 12,
+          "startFrame": 706,
+          "endFrame": 720
+        },
+        {
+          "w": "sino",
+          "startSec": 12.08,
+          "endSec": 12.36,
+          "startFrame": 725,
+          "endFrame": 742
+        },
+        {
+          "w": "un",
+          "startSec": 12.48,
+          "endSec": 12.76,
+          "startFrame": 749,
+          "endFrame": 766
+        },
+        {
+          "w": "tablero",
+          "startSec": 12.8,
+          "endSec": 13.2,
+          "startFrame": 768,
+          "endFrame": 792
+        },
+        {
+          "w": "eléctrico.",
+          "startSec": 13.227,
+          "endSec": 13.68,
+          "startFrame": 794,
+          "endFrame": 821
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 13.76,
+      "endSec": 20.4,
+      "startFrame": 826,
+      "endFrame": 1224,
+      "text": "En el centro parpadeaba un interruptor con mi propio nombre de usuario y un contador que bajaba de tres a cero.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 13.76,
+          "endSec": 13.9,
+          "startFrame": 826,
+          "endFrame": 834
+        },
+        {
+          "w": "el",
+          "startSec": 13.96,
+          "endSec": 14.08,
+          "startFrame": 838,
+          "endFrame": 845
+        },
+        {
+          "w": "centro",
+          "startSec": 14.36,
+          "endSec": 14.88,
+          "startFrame": 862,
+          "endFrame": 893
+        },
+        {
+          "w": "parpadeaba",
+          "startSec": 15,
+          "endSec": 15.44,
+          "startFrame": 900,
+          "endFrame": 926
+        },
+        {
+          "w": "un",
+          "startSec": 15.56,
+          "endSec": 15.64,
+          "startFrame": 934,
+          "endFrame": 938
+        },
+        {
+          "w": "interruptor",
+          "startSec": 15.68,
+          "endSec": 16.178,
+          "startFrame": 941,
+          "endFrame": 971
+        },
+        {
+          "w": "con",
+          "startSec": 16.222,
+          "endSec": 16.356,
+          "startFrame": 973,
+          "endFrame": 981
+        },
+        {
+          "w": "mi",
+          "startSec": 16.4,
+          "endSec": 16.48,
+          "startFrame": 984,
+          "endFrame": 989
+        },
+        {
+          "w": "propio",
+          "startSec": 16.56,
+          "endSec": 16.96,
+          "startFrame": 994,
+          "endFrame": 1018
+        },
+        {
+          "w": "nombre",
+          "startSec": 17.08,
+          "endSec": 17.36,
+          "startFrame": 1025,
+          "endFrame": 1042
+        },
+        {
+          "w": "de",
+          "startSec": 17.52,
+          "endSec": 17.573,
+          "startFrame": 1051,
+          "endFrame": 1054
+        },
+        {
+          "w": "usuario",
+          "startSec": 17.6,
+          "endSec": 18.04,
+          "startFrame": 1056,
+          "endFrame": 1082
+        },
+        {
+          "w": "y",
+          "startSec": 18.08,
+          "endSec": 18.12,
+          "startFrame": 1085,
+          "endFrame": 1087
+        },
+        {
+          "w": "un",
+          "startSec": 18.16,
+          "endSec": 18.24,
+          "startFrame": 1090,
+          "endFrame": 1094
+        },
+        {
+          "w": "contador",
+          "startSec": 18.28,
+          "endSec": 18.7,
+          "startFrame": 1097,
+          "endFrame": 1122
+        },
+        {
+          "w": "que",
+          "startSec": 18.76,
+          "endSec": 18.94,
+          "startFrame": 1126,
+          "endFrame": 1136
+        },
+        {
+          "w": "bajaba",
+          "startSec": 19,
+          "endSec": 19.2,
+          "startFrame": 1140,
+          "endFrame": 1152
+        },
+        {
+          "w": "de",
+          "startSec": 19.28,
+          "endSec": 19.4,
+          "startFrame": 1157,
+          "endFrame": 1164
+        },
+        {
+          "w": "tres",
+          "startSec": 19.44,
+          "endSec": 19.64,
+          "startFrame": 1166,
+          "endFrame": 1178
+        },
+        {
+          "w": "a",
+          "startSec": 19.66,
+          "endSec": 19.68,
+          "startFrame": 1180,
+          "endFrame": 1181
+        },
+        {
+          "w": "cero.",
+          "startSec": 19.84,
+          "endSec": 20.4,
+          "startFrame": 1190,
+          "endFrame": 1224
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 20.48,
+      "endSec": 26.34,
+      "startFrame": 1229,
+      "endFrame": 1580,
+      "text": "Uno de los vecinos intentó tocarlo y la espada azul me vibró en la mano como si advirtiera una descarga.",
+      "words": [
+        {
+          "w": "Uno",
+          "startSec": 20.48,
+          "endSec": 20.72,
+          "startFrame": 1229,
+          "endFrame": 1243
+        },
+        {
+          "w": "de",
+          "startSec": 20.76,
+          "endSec": 20.88,
+          "startFrame": 1246,
+          "endFrame": 1253
+        },
+        {
+          "w": "los",
+          "startSec": 21.44,
+          "endSec": 21.6,
+          "startFrame": 1286,
+          "endFrame": 1296
+        },
+        {
+          "w": "vecinos",
+          "startSec": 21.64,
+          "endSec": 21.84,
+          "startFrame": 1298,
+          "endFrame": 1310
+        },
+        {
+          "w": "intentó",
+          "startSec": 21.893,
+          "endSec": 22.4,
+          "startFrame": 1314,
+          "endFrame": 1344
+        },
+        {
+          "w": "tocarlo",
+          "startSec": 22.427,
+          "endSec": 22.76,
+          "startFrame": 1346,
+          "endFrame": 1366
+        },
+        {
+          "w": "y",
+          "startSec": 22.8,
+          "endSec": 22.84,
+          "startFrame": 1368,
+          "endFrame": 1370
+        },
+        {
+          "w": "la",
+          "startSec": 22.88,
+          "endSec": 23.04,
+          "startFrame": 1373,
+          "endFrame": 1382
+        },
+        {
+          "w": "espada",
+          "startSec": 23.12,
+          "endSec": 23.52,
+          "startFrame": 1387,
+          "endFrame": 1411
+        },
+        {
+          "w": "azul",
+          "startSec": 23.6,
+          "endSec": 23.733,
+          "startFrame": 1416,
+          "endFrame": 1424
+        },
+        {
+          "w": "me",
+          "startSec": 23.787,
+          "endSec": 23.92,
+          "startFrame": 1427,
+          "endFrame": 1435
+        },
+        {
+          "w": "vibró",
+          "startSec": 23.96,
+          "endSec": 24.22,
+          "startFrame": 1438,
+          "endFrame": 1453
+        },
+        {
+          "w": "en",
+          "startSec": 24.24,
+          "endSec": 24.44,
+          "startFrame": 1454,
+          "endFrame": 1466
+        },
+        {
+          "w": "la",
+          "startSec": 24.48,
+          "endSec": 24.56,
+          "startFrame": 1469,
+          "endFrame": 1474
+        },
+        {
+          "w": "mano",
+          "startSec": 24.64,
+          "endSec": 24.8,
+          "startFrame": 1478,
+          "endFrame": 1488
+        },
+        {
+          "w": "como",
+          "startSec": 24.82,
+          "endSec": 24.987,
+          "startFrame": 1489,
+          "endFrame": 1499
+        },
+        {
+          "w": "si",
+          "startSec": 25.04,
+          "endSec": 25.2,
+          "startFrame": 1502,
+          "endFrame": 1512
+        },
+        {
+          "w": "advirtiera",
+          "startSec": 25.24,
+          "endSec": 25.6,
+          "startFrame": 1514,
+          "endFrame": 1536
+        },
+        {
+          "w": "una",
+          "startSec": 25.68,
+          "endSec": 25.88,
+          "startFrame": 1541,
+          "endFrame": 1553
+        },
+        {
+          "w": "descarga.",
+          "startSec": 25.92,
+          "endSec": 26.34,
+          "startFrame": 1555,
+          "endFrame": 1580
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 26.37,
+      "endSec": 35.12,
+      "startFrame": 1582,
+      "endFrame": 2107,
+      "text": "De golpe se apagó la linterna y tres golpes secos sacudieron la puerta del sótano… mientras algo raspaba la madera desde adentro.",
+      "words": [
+        {
+          "w": "De",
+          "startSec": 26.37,
+          "endSec": 26.46,
+          "startFrame": 1582,
+          "endFrame": 1588
+        },
+        {
+          "w": "golpe",
+          "startSec": 26.52,
+          "endSec": 27.32,
+          "startFrame": 1591,
+          "endFrame": 1639
+        },
+        {
+          "w": "se",
+          "startSec": 27.36,
+          "endSec": 27.44,
+          "startFrame": 1642,
+          "endFrame": 1646
+        },
+        {
+          "w": "apagó",
+          "startSec": 27.48,
+          "endSec": 27.72,
+          "startFrame": 1649,
+          "endFrame": 1663
+        },
+        {
+          "w": "la",
+          "startSec": 27.76,
+          "endSec": 27.82,
+          "startFrame": 1666,
+          "endFrame": 1669
+        },
+        {
+          "w": "linterna",
+          "startSec": 27.84,
+          "endSec": 28.22,
+          "startFrame": 1670,
+          "endFrame": 1693
+        },
+        {
+          "w": "y",
+          "startSec": 28.28,
+          "endSec": 28.34,
+          "startFrame": 1697,
+          "endFrame": 1700
+        },
+        {
+          "w": "tres",
+          "startSec": 28.4,
+          "endSec": 28.8,
+          "startFrame": 1704,
+          "endFrame": 1728
+        },
+        {
+          "w": "golpes",
+          "startSec": 28.84,
+          "endSec": 29.28,
+          "startFrame": 1730,
+          "endFrame": 1757
+        },
+        {
+          "w": "secos",
+          "startSec": 29.36,
+          "endSec": 29.6,
+          "startFrame": 1762,
+          "endFrame": 1776
+        },
+        {
+          "w": "sacudieron",
+          "startSec": 29.68,
+          "endSec": 30.24,
+          "startFrame": 1781,
+          "endFrame": 1814
+        },
+        {
+          "w": "la",
+          "startSec": 30.32,
+          "endSec": 30.432,
+          "startFrame": 1819,
+          "endFrame": 1826
+        },
+        {
+          "w": "puerta",
+          "startSec": 30.464,
+          "endSec": 30.64,
+          "startFrame": 1828,
+          "endFrame": 1838
+        },
+        {
+          "w": "del",
+          "startSec": 30.72,
+          "endSec": 30.86,
+          "startFrame": 1843,
+          "endFrame": 1852
+        },
+        {
+          "w": "sótano…",
+          "startSec": 30.92,
+          "endSec": 31.2,
+          "startFrame": 1855,
+          "endFrame": 1872
+        },
+        {
+          "w": "mientras",
+          "startSec": 31.28,
+          "endSec": 32.32,
+          "startFrame": 1877,
+          "endFrame": 1939
+        },
+        {
+          "w": "algo",
+          "startSec": 32.377,
+          "endSec": 32.549,
+          "startFrame": 1943,
+          "endFrame": 1953
+        },
+        {
+          "w": "raspaba",
+          "startSec": 32.549,
+          "endSec": 32.93,
+          "startFrame": 1953,
+          "endFrame": 1976
+        },
+        {
+          "w": "la",
+          "startSec": 32.96,
+          "endSec": 33.12,
+          "startFrame": 1978,
+          "endFrame": 1987
+        },
+        {
+          "w": "madera",
+          "startSec": 33.2,
+          "endSec": 34.08,
+          "startFrame": 1992,
+          "endFrame": 2045
+        },
+        {
+          "w": "desde",
+          "startSec": 34.16,
+          "endSec": 34.32,
+          "startFrame": 2050,
+          "endFrame": 2059
+        },
+        {
+          "w": "adentro.",
+          "startSec": 34.4,
+          "endSec": 35.12,
+          "startFrame": 2064,
+          "endFrame": 2107
+        }
+      ]
+    }
+  ]
+}

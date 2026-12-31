@@ -1,0 +1,20 @@
+{
+  "slug": "no-mires-el-puente",
+  "title": "Blox Nocturno — 3:00 AM No Mires El Puente",
+  "template": "scene.html",
+  "fps": 60,
+  "duracion": 60.0,
+  "voOffsetSec": 0.6,
+  "scenes": {
+    "s1Start": 0.0,
+    "s2Start": 9.9,
+    "s3aStart": 22.0,
+    "s3bStart": 26.8,
+    "s4Start": 32.5,
+    "s5aStart": 42.2,
+    "s5bStart": 46.8,
+    "s5cStart": 49.4,
+    "s6Start": 52.95,
+    "blackoutStart": 57.6
+  }
+}

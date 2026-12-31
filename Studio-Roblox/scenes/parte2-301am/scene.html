@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Montserrat';font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#040812}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#040812}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="60" data-width="1080" data-height="1920">
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+const SPEC = __SPEC__;
+
+// ##################################################################################################
+// #  BLOX NOCTURNO — PARTE 2: "3:01 AM" (Three.js 60 FPS determinístico)                           #
+// ##################################################################################################
+const W = 1080, H = 1920;
+const D = Math.PI / 180, TAU = Math.PI * 2;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+const easeOut = (x) => 1 - (1 - clamp(x)) ** 3;
+const wobble = (a, f = 22, d = 5.5) => a > 0 ? Math.exp(-d * a) * Math.sin(f * a) : 0;
+const rng = (seed) => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+function track(t, keys) {
+  const n = keys.length, arr = Array.isArray(keys[0][1]);
+  const V = (i) => arr ? keys[i][1] : [keys[i][1]];
+  let out;
+  if (t <= keys[0][0]) out = V(0); else if (t >= keys[n - 1][0]) out = V(n - 1);
+  else {
+    let i = 0; while (t > keys[i + 1][0]) i++;
+    const h = keys[i + 1][0] - keys[i][0], s = (t - keys[i][0]) / h, s2 = s * s, s3 = s2 * s;
+    const slope = (j, c) => j <= 0 || j >= n - 1 ? 0 : (V(j + 1)[c] - V(j - 1)[c]) / (keys[j + 1][0] - keys[j - 1][0]);
+    out = V(i).map((a, c) => (2 * s3 - 3 * s2 + 1) * a + (s3 - 2 * s2 + s) * h * slope(i, c) + (3 * s2 - 2 * s3) * V(i + 1)[c] + (s3 - s2) * h * slope(i + 1, c));
+  }
+  return arr ? out : out[0];
+}
+
+// ------------------------------------------------------------ stage & postprocessing (bloom + vignette)
+function makeStage({ sky = '#060c1a', sunFrom = [-14, 34, -22], sun = 0.72, hemi = 0.48, ground = '#0b1222', shadow = [-28, 28, 34, -34], glow = 0.88, env = 0.22 } = {}) {
+  const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: false, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(sky);
+  scene.fog = new THREE.FogExp2(sky, 0.016);
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(new RoomEnvironment(), 0.06).texture; scene.environmentIntensity = env;
+  const camera = new THREE.PerspectiveCamera(54, W / H, 0.15, 320);
+  const hemiL = new THREE.HemisphereLight(0x7fa2e8, new THREE.Color(ground), hemi); scene.add(hemiL);
+  const sunL = new THREE.DirectionalLight(0x9ec0ff, sun); sunL.castShadow = true; sunL.shadow.mapSize.set(2048, 2048);
+  const [l, r, tp, b] = shadow; Object.assign(sunL.shadow.camera, { left: l, right: r, top: tp, bottom: b, near: 1, far: 140 });
+  sunL.shadow.bias = -0.0006; sunL.shadow.normalBias = 0.05; sunL.shadow.radius = 4;
+  sunL.position.set(...sunFrom).multiplyScalar(1.3); scene.add(sunL, sunL.target);
+
+  const rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 });
+  const mk = (k) => new THREE.WebGLRenderTarget(W / k, H / k, { type: THREE.HalfFloatType, depthBuffer: false });
+  const q = [mk(4), mk(4), mk(10), mk(10)];
+  const vs = 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0., 1.); }';
+  const pass = (fs, u) => new THREE.ShaderMaterial({ vertexShader: vs, fragmentShader: 'varying vec2 v; uniform sampler2D a, b, c; uniform vec2 d; uniform float k; uniform float fade;' + fs, uniforms: u, depthTest: false, depthWrite: false });
+  const U = () => ({ a: { value: null }, b: { value: null }, c: { value: null }, d: { value: new THREE.Vector2() }, k: { value: glow }, fade: { value: 1.0 } });
+  const bright = pass('void main(){ vec3 x = texture2D(a, v).rgb; float m = max(x.r, max(x.g, x.b)); gl_FragColor = vec4(min(x, vec3(5.0)) * smoothstep(0.92, 1.85, m), 1.); }', U());
+  const blur = pass('void main(){ vec3 s = vec3(0.); float w = 0.; for (int i = -6; i <= 6; i++) { float g = exp(-float(i * i) / 14.); s += texture2D(a, v + d * float(i)).rgb * g; w += g; } gl_FragColor = vec4(s / w, 1.); }', U());
+  const final = pass(`vec3 enc(vec3 x){ return mix(x * 12.92, 1.055 * pow(x, vec3(1. / 2.4)) - .055, step(.0031308, x)); }
+    void main(){ vec3 x = texture2D(a, v).rgb + (texture2D(b, v).rgb * .55 + texture2D(c, v).rgb * .85) * k;
+      x = mix(x, .82 + .18 * (1. - exp(-(x - .82) / .18 * .65)) , step(.82, x));
+      vec2 q = v - .5; x *= 1. - .42 * dot(q, q);
+      x *= fade;
+      gl_FragColor = vec4(enc(clamp(x, 0., 1.)), 1.); }`, U());
+  const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), final); quad.frustumCulled = false;
+  const ps = new THREE.Scene(); ps.add(quad); const pc = new THREE.Camera();
+  const run = (m, to, a, b, c, dx = 0, dy = 0) => { quad.material = m; m.uniforms.a.value = a; m.uniforms.b.value = b; m.uniforms.c.value = c; m.uniforms.d.value.set(dx, dy); renderer.setRenderTarget(to); renderer.render(ps, pc); };
+  const render = (fade = 1.0) => {
+    final.uniforms.fade.value = fade;
+    renderer.setRenderTarget(rt); renderer.render(scene, camera);
+    run(bright, q[0], rt.texture);
+    run(blur, q[1], q[0].texture, null, null, 4 / W, 0); run(blur, q[0], q[1].texture, null, null, 0, 4 / H);
+    run(blur, q[3], q[0].texture, null, null, 10 / W, 0); run(blur, q[2], q[3].texture, null, null, 0, 10 / H);
+    run(blur, q[3], q[2].texture, null, null, 16 / W, 0); run(blur, q[2], q[3].texture, null, null, 0, 16 / H);
+    run(final, null, rt.texture, q[0].texture, q[2].texture);
+  };
+  return { renderer, scene, camera, sun: sunL, hemi: hemiL, render };
+}
+
+// ------------------------------------------------------------ shapes & materials
+const _made = new Map();
+const once = (key, fn) => { if (!_made.has(key)) _made.set(key, fn()); return _made.get(key); };
+function shaded(geo, k = 0.15) {
+  geo.computeBoundingBox(); const { min, max } = geo.boundingBox, p = geo.attributes.position, c = new Float32Array(p.count * 3);
+  for (let i = 0; i < p.count; i++) { const v = (p.getY(i) - min.y) / Math.max(1e-6, max.y - min.y), s = 1 - k * (1 - v) ** 1.5; c.set([s, s, s], i * 3); }
+  geo.setAttribute('color', new THREE.BufferAttribute(c, 3)); return geo;
+}
+function block(w, h, d, o = {}) {
+  return once('b' + [w, h, d] + JSON.stringify(o), () => {
+    const { r = 0.12, n = 4, prof = [[0, 0], [1, 0]], shade = 0.15, seg = 1, y0 = 0 } = o;
+    const R = Math.min(r, w / 2 - 0.002, h / 2 - 0.002, d / 2 - 0.002), lv = [];
+    const grow = (v) => { let i = 0; while (i < prof.length - 2 && v > prof[i + 1][0]) i++; const [a, x] = prof[i], [b, y] = prof[i + 1]; return lerp(x, y, clamp((v - a) / (b - a))); };
+    for (let i = 0; i <= n; i++) { const a = i / n * Math.PI / 2; lv.push([-h / 2 + R * (1 - Math.cos(a)), R * (1 - Math.sin(a)), grow(0)]); }
+    const vs = new Set(prof.map((p) => p[0])); for (let i = 1; i < seg; i++) vs.add(i / seg);
+    for (const v of [...vs].sort((a, b) => a - b)) if (v > 0.001 && v < 0.999) lv.push([lerp(-h / 2 + R, h / 2 - R, v), 0, grow(v)]);
+    for (let i = n; i >= 0; i--) { const a = i / n * Math.PI / 2; lv.push([h / 2 - R * (1 - Math.cos(a)), R * (1 - Math.sin(a)), grow(1)]); }
+    const m = 4 * (n + 1), pos = [], uv = [], idx = [];
+    for (const [y, ins, g] of lv) {
+      const X = (w + g) / 2 - ins, Z = (d + g) / 2 - ins, cr = Math.max(R - ins, 0.01);
+      for (let q = 0; q < 4; q++) for (let j = 0; j <= n; j++) {
+        const a = (q + j / n) * Math.PI / 2, sx = q === 0 || q === 3 ? 1 : -1, sz = q < 2 ? 1 : -1;
+        pos.push(sx * (X - cr) + cr * Math.cos(a), y + y0, sz * (Z - cr) + cr * Math.sin(a)); uv.push((q * (n + 1) + j) / m, (y + h / 2) / h);
+      }
+    }
+    for (let i = 0; i < lv.length - 1; i++) for (let j = 0; j < m; j++) { const a = i * m + j, b = i * m + (j + 1) % m; idx.push(a, a + m, b, b, a + m, b + m); }
+    const c0 = pos.length / 3; pos.push(0, -h / 2 + y0, 0, 0, h / 2 + y0, 0); uv.push(0.5, 0, 0.5, 1);
+    const top = (lv.length - 1) * m;
+    for (let j = 0; j < m; j++) { const k = (j + 1) % m; idx.push(c0, j, k, c0 + 1, top + k, top + j); }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+    geo.setIndex(idx); geo.computeVertexNormals(); return shaded(geo, shade);
+  });
+}
+const ball = (r, o = {}) => once('s' + r + JSON.stringify(o), () => shaded(new THREE.SphereGeometry(r, 24, 18), o.shade ?? 0.15));
+const tube = (r, h, o = {}) => once('t' + r + ',' + h + JSON.stringify(o), () => shaded(new THREE.CylinderGeometry(o.top ?? r, r, h, o.seg ?? 18), o.shade ?? 0.12));
+const lathe = (key, pts, seg = 44, shade = 0.15) => once('l' + key, () => shaded(new THREE.LatheGeometry(pts.map((p) => new THREE.Vector2(p[0], p[1])), seg), shade));
+const plastic = (color, o = {}) => once('m' + color + (o.map ? o.map.uuid : '') + (o.rough ?? '') + (o.metal ?? ''), () => new THREE.MeshStandardMaterial({ color, roughness: o.rough ?? 0.52, metalness: o.metal ?? 0, vertexColors: true, map: o.map || null }));
+const glowing = (color, k = 1) => new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(k) });
+function add(parent, geo, mat, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) {
+  const m = new THREE.Mesh(geo, typeof mat === 'string' ? plastic(mat) : mat);
+  m.position.set(x, y, z); m.rotation.set(rx * D, ry * D, rz * D); m.castShadow = m.receiveShadow = true; parent.add(m); return m;
+}
+const group = (parent, x = 0, y = 0, z = 0) => { const g = new THREE.Group(); g.position.set(x, y, z); if (parent) parent.add(g); return g; };
+function paint(w, h, draw) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; draw(cv.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+
+// ------------------------------------------------------------ faces & characters
+const INK = '#15121a';
+const FACES = {
+  calm: { eyes: 'dot', brow: -2, lift: 2, mouth: 'line' },
+  focus: { eyes: 'dot', brow: 14, lift: -5, mouth: 'line' },
+  tense: { eyes: 'wide', brow: 14, lift: 4, mouth: 'wavy' },
+  shock: { eyes: 'wide', brow: -20, lift: 24, mouth: 'o' },
+  grey: { eyes: 'dot', brow: -8, lift: 6, mouth: 'line' },
+};
+function faceTexture(name, o = {}) {
+  return once('f' + name + JSON.stringify(o), () => paint(640, 360, (g) => {
+    const f = FACES[name] || FACES.calm;
+    const brow = o.brow || '#1c1824';
+    g.lineCap = g.lineJoin = 'round'; g.translate(320, 176); g.scale(1.08, 1.08); g.translate(-320, -176);
+    const line = (pts, w, c = INK) => { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); pts.forEach((p, i) => i ? (p.length > 2 ? g.quadraticCurveTo(...p) : g.lineTo(...p)) : g.moveTo(...p)); g.stroke(); };
+    const oval = (x, y, rx, ry, c, sw) => { g.beginPath(); g.ellipse(x, y, rx, ry, 0, 0, TAU); if (c) { g.fillStyle = c; g.fill(); } if (sw) { g.strokeStyle = INK; g.lineWidth = sw; g.stroke(); } };
+    for (const s of [-1, 1]) {
+      const x = 320 + s * 102, y = 148;
+      if (f.eyes === 'dot') { oval(x, y, 26, 40, INK); oval(x + 8, y - 15, 8, 12, '#fff'); }
+      if (f.eyes === 'wide') { oval(x, y, 46, 54, '#fff', 9); oval(x + 2, y + 3, 15, 19, INK); oval(x + 7, y - 4, 5, 7, '#fff'); }
+      const by = 78 - f.lift, a = Math.tan(f.brow * D) * 36;
+      line([[x - 38, by + s * a], [x, by - 10, x + 38, by - s * a]], 14, brow);
+    }
+    const mx = 320, my = 258;
+    if (f.mouth === 'line') line([[mx - 32, my + 4], [mx + 32, my + 4]], 11);
+    if (f.mouth === 'wavy') line([[mx - 54, my + 8], [mx - 36, my - 16, mx - 18, my + 6], [mx, my + 26, mx + 18, my + 6], [mx + 36, my - 14, mx + 54, my + 8]], 11);
+    if (f.mouth === 'o') oval(mx, my + 6, 26, 38, '#5a0f18', 10);
+  }));
+}
+
+const HEAD = { r: 0.76, h: 1.26 };
+const legGeo = (w) => once('leg' + w, () => {
+  const g = block(w, 2, 0.94, { r: 0.12, seg: 14, y0: -1, shade: 0.2 }).clone(), p = g.attributes.position, si = [], sw = [];
+  for (let i = 0; i < p.count; i++) { const k = 1 - smooth(-1.32, -0.68, p.getY(i)); si.push(0, 1, 0, 0); sw.push(1 - k, k, 0, 0); }
+  g.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(si, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(sw, 4)); return g;
+});
+const cHandGeo = () => once('chand', () => {
+  const g = new THREE.TorusGeometry(0.26, 0.11, 10, 22, Math.PI * 1.45);
+  g.rotateY(Math.PI / 2); g.rotateZ(-Math.PI * 0.22);
+  return shaded(g, 0.14);
+});
+
+// Protagonista: Blox Nocturno (mismo look exacto de Parte 1)
+function makeBloxNocturno({ withSword = true } = {}) {
+  const K = { root: group(null) };
+  const skin = '#f2c197';
+  const hoodieBlack = plastic('#141824', { rough: 0.58 });
+  const accentBlue = plastic('#1b7cff', { rough: 0.35 });
+  const capBlue = plastic('#1668eb', { rough: 0.45 });
+  const hpBlack = plastic('#0e1017', { rough: 0.35, metal: 0.2 });
+  const cyanLed = glowing('#00eaff', 1.7);
+
+  K.squash = group(K.root); K.tilt = group(K.squash, 0, 2, 0); K.trunk = group(K.tilt);
+  add(K.trunk, block(2, 2, 1, { r: 0.13, y0: 1, seg: 4, prof: [[0, 0.1], [0.1, 0.13], [0.15, 0.01], [1, 0]] }), hoodieBlack);
+  add(K.trunk, block(1.28, 0.58, 0.12, { r: 0.06, prof: [[0, 0.1], [1, -0.14]] }), hoodieBlack, 0, 0.6, 0.53);
+  add(K.trunk, once('hood', () => { const g = new THREE.TorusGeometry(0.66, 0.2, 12, 40); g.rotateX(Math.PI / 2); g.scale(1, 0.8, 0.86); return shaded(g, 0.2); }), hoodieBlack, 0, 2.0, -0.04, -7);
+  add(K.trunk, ball(0.5), hoodieBlack, 0, 1.92, -0.6).scale.set(1.35, 0.85, 0.7);
+  add(K.trunk, block(0.11, 1.88, 0.05, { r: 0.01 }), accentBlue, 0, 1.0, 0.51);
+  for (const x of [-1, 1]) {
+    add(K.trunk, tube(0.045, 0.62), '#38c8ff', x * 0.3, 1.5, 0.53);
+    add(K.trunk, ball(0.075), '#38c8ff', x * 0.3, 1.17, 0.55);
+    add(K.trunk, block(0.14, 1.6, 0.24, { r: 0.03 }), accentBlue, x * 0.98, 1.05, 0);
+  }
+  add(K.trunk, block(0.36, 0.22, 0.04, { r: 0.03 }), cyanLed, 0.45, 1.48, 0.52);
+
+  K.neck = group(K.trunk, 0, 1.98, 0); K.head = group(K.neck, 0, 0.63, 0);
+  const b = 0.2, hh = HEAD.h / 2, pr = [[0, -hh]];
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.sin(a), -hh + b - b * Math.cos(a)]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.cos(a), hh - b + b * Math.sin(a)]); }
+  pr.push([0, hh]);
+  add(K.head, lathe('head', pr, 48, 0.12), skin);
+  K.faceMat = new THREE.MeshStandardMaterial({ map: faceTexture('tense'), transparent: true, depthWrite: false, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+  const fm = new THREE.Mesh(once('facegeo', () => new THREE.CylinderGeometry(HEAD.r + 0.005, HEAD.r + 0.005, 0.92, 30, 1, true, -62 * D, 124 * D)), K.faceMat);
+  fm.position.y = -0.03; fm.receiveShadow = true; K.head.add(fm);
+
+  const capDom = new THREE.SphereGeometry(HEAD.r + 0.075, 28, 16, 0, TAU, 0, Math.PI * 0.54);
+  const capMesh = new THREE.Mesh(shaded(capDom, 0.18), capBlue);
+  capMesh.position.set(0, 0.18, 0); capMesh.castShadow = true; K.head.add(capMesh);
+  add(K.head, tube(HEAD.r + 0.08, 0.18, { seg: 28 }), '#104db8', 0, 0.22, 0);
+  add(K.head, ball(0.09), '#38a8ff', 0, 0.99, 0);
+  add(K.head, block(1.18, 0.09, 0.72, { r: 0.04 }), capBlue, 0, 0.24, -0.82, 8, 0, 0);
+  add(K.head, block(0.55, 0.28, 0.08, { r: 0.03 }), '#0d1a38', 0, 0.45, HEAD.r + 0.04);
+
+  const bandGeo = once('hpband', () => new THREE.TorusGeometry(HEAD.r + 0.17, 0.085, 12, 32, Math.PI));
+  const band = new THREE.Mesh(shaded(bandGeo, 0.15), hpBlack);
+  band.position.set(0, 0.16, 0); band.castShadow = true; K.head.add(band);
+  for (const s of [-1, 1]) {
+    add(K.head, tube(0.32, 0.22, { seg: 20 }), hpBlack, s * (HEAD.r + 0.12), 0.02, 0, 0, 0, 90);
+    add(K.head, tube(0.24, 0.25, { seg: 20 }), '#252b3b', s * (HEAD.r + 0.08), 0.02, 0, 0, 0, 90);
+    const ring = new THREE.Mesh(once('hpring', () => new THREE.TorusGeometry(0.22, 0.032, 10, 24)), cyanLed);
+    ring.position.set(s * (HEAD.r + 0.23), 0.02, 0); ring.rotation.y = Math.PI / 2;
+    K.head.add(ring);
+  }
+
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const sh = group(K.trunk, x * 1.48, 1.88, 0);
+    const armM = new THREE.SkinnedMesh(legGeo(0.92), hoodieBlack);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); armM.add(b0); armM.bind(new THREE.Skeleton([b0, b1]));
+    armM.castShadow = armM.receiveShadow = true; sh.add(armM);
+    add(b1, block(0.96, 0.18, 0.98, { r: 0.04 }), accentBlue, 0, -0.78, 0).castShadow = false;
+    add(b1, cHandGeo(), skin, 0, -1.04, 0.02).castShadow = true;
+    K['arm' + side] = sh; K['el' + side] = b1; K['hand' + side] = b1;
+  }
+
+  if (withSword) {
+    K.swordGroup = group(K.handR, 0, -1.06, 0.18);
+    K.swordGroup.rotation.x = 72 * D;
+    add(K.swordGroup, tube(0.09, 0.65, { seg: 12 }), plastic('#1f2636', { rough: 0.3, metal: 0.7 }), 0, -0.1, 0);
+    add(K.swordGroup, block(0.68, 0.15, 0.22, { r: 0.04 }), plastic('#1466d6', { rough: 0.25, metal: 0.6 }), 0, 0.24, 0);
+    K.bladePivot = group(K.swordGroup, 0, 0.32, 0);
+    K.bladePivot.add(
+      new THREE.Mesh(block(0.24, 2.75, 0.08, { r: 0.03, y0: 1.38 }), new THREE.MeshBasicMaterial({ color: new THREE.Color('#00eaff').multiplyScalar(2.4), transparent: true, opacity: 0.92 })),
+      new THREE.Mesh(block(0.11, 2.68, 0.1, { r: 0.02, y0: 1.36 }), new THREE.MeshBasicMaterial({ color: new THREE.Color('#e6ffff').multiplyScalar(3.2) }))
+    );
+    K.swordLight = new THREE.PointLight(0x00eaff, 10, 14, 1.45);
+    K.swordLight.position.set(0, 1.4, 0.25);
+    K.bladePivot.add(K.swordLight);
+  }
+
+  const pantMat = plastic('#192133', { rough: 0.65 });
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const hip = group(K.squash, x * 0.49, 2, 0);
+    const legM = new THREE.SkinnedMesh(legGeo(0.95), pantMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); legM.add(b0); legM.bind(new THREE.Skeleton([b0, b1]));
+    legM.castShadow = legM.receiveShadow = true; hip.add(legM);
+    add(b1, block(1.0, 0.36, 1.16, { r: 0.1 }), '#0f131d', 0, -0.82, 0.1);
+    add(b1, block(1.02, 0.12, 1.18, { r: 0.04 }), accentBlue, 0, -0.94, 0.1);
+    K['leg' + side] = hip; K['kn' + side] = b1;
+  }
+  return K;
+}
+
+// La Sombra del Puente (silueta oscura con ojos blancos brillantes, ahora protectora/agotada)
+function makeShadowFigure() {
+  const K = { root: group(null) };
+  const voidMat = new THREE.MeshStandardMaterial({ color: '#04050a', roughness: 0.92, metalness: 0.05 });
+  K.eyeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#ffffff').multiplyScalar(2.8) });
+
+  K.squash = group(K.root); K.tilt = group(K.squash, 0, 2, 0); K.trunk = group(K.tilt);
+  add(K.trunk, block(2.05, 2.15, 1.02, { r: 0.12, y0: 1.05 }), voidMat);
+  K.neck = group(K.trunk, 0, 2.1, 0); K.head = group(K.neck, 0, 0.64, 0);
+  const b = 0.2, hh = HEAD.h / 2, pr = [[0, -hh]];
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.sin(a), -hh + b - b * Math.cos(a)]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.cos(a), hh - b + b * Math.sin(a)]); }
+  pr.push([0, hh]);
+  add(K.head, lathe('head', pr, 48, 0.12), voidMat);
+
+  for (const s of [-1, 1]) {
+    const eye = new THREE.Mesh(ball(0.115), K.eyeMat);
+    eye.position.set(s * 0.26, 0.06, HEAD.r - 0.02);
+    eye.scale.set(1.15, 0.72, 0.5);
+    K.head.add(eye);
+  }
+  K.eyeLight = new THREE.PointLight(0xd8ecff, 1.8, 7, 1.8);
+  K.eyeLight.position.set(0, 0.1, 1.2);
+  K.head.add(K.eyeLight);
+
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const sh = group(K.trunk, x * 1.5, 1.98, 0);
+    const armM = new THREE.SkinnedMesh(legGeo(0.92), voidMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); armM.add(b0); armM.bind(new THREE.Skeleton([b0, b1]));
+    armM.castShadow = true; sh.add(armM);
+    add(b1, cHandGeo(), voidMat, 0, -1.04, 0.02);
+    K['arm' + side] = sh; K['el' + side] = b1;
+  }
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const hip = group(K.squash, x * 0.49, 2, 0);
+    const legM = new THREE.SkinnedMesh(legGeo(0.95), voidMat);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); legM.add(b0); legM.bind(new THREE.Skeleton([b0, b1]));
+    legM.castShadow = true; hip.add(legM);
+    K['leg' + side] = hip; K['kn' + side] = b1;
+  }
+  return K;
+}
+
+// Personajes del Refugio: avatares blocky apagados/grisáceos sin actitud hostil
+function makeGreyVillager(shade = '#5e6675') {
+  const K = { root: group(null) };
+  const skinGrey = plastic('#8b929e', { rough: 0.72 });
+  const clothGrey = plastic(shade, { rough: 0.8 });
+  const pantGrey = plastic('#3c424f', { rough: 0.85 });
+
+  K.squash = group(K.root); K.tilt = group(K.squash, 0, 2, 0); K.trunk = group(K.tilt);
+  add(K.trunk, block(1.96, 2.0, 0.98, { r: 0.12, y0: 1.0 }), clothGrey);
+  K.neck = group(K.trunk, 0, 1.98, 0); K.head = group(K.neck, 0, 0.62, 0);
+  const b = 0.2, hh = HEAD.h / 2, pr = [[0, -hh]];
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.sin(a), -hh + b - b * Math.cos(a)]); }
+  for (let i = 0; i <= 6; i++) { const a = i / 6 * Math.PI / 2; pr.push([HEAD.r - b + b * Math.cos(a), hh - b + b * Math.sin(a)]); }
+  pr.push([0, hh]);
+  add(K.head, lathe('head', pr, 48, 0.12), skinGrey);
+  K.faceMat = new THREE.MeshStandardMaterial({ map: faceTexture('grey', { brow: '#3a3f4a' }), transparent: true, depthWrite: false, roughness: 0.7, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
+  const fm = new THREE.Mesh(once('facegeo', () => new THREE.CylinderGeometry(HEAD.r + 0.005, HEAD.r + 0.005, 0.92, 30, 1, true, -62 * D, 124 * D)), K.faceMat);
+  fm.position.y = -0.03; K.head.add(fm);
+
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const sh = group(K.trunk, x * 1.46, 1.88, 0);
+    const armM = new THREE.SkinnedMesh(legGeo(0.9), clothGrey);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); armM.add(b0); armM.bind(new THREE.Skeleton([b0, b1]));
+    sh.add(armM); add(b1, cHandGeo(), skinGrey, 0, -1.04, 0.02);
+    K['arm' + side] = sh; K['el' + side] = b1;
+  }
+  for (const [side, x] of [['L', -1], ['R', 1]]) {
+    const hip = group(K.squash, x * 0.49, 2, 0);
+    const legM = new THREE.SkinnedMesh(legGeo(0.92), pantGrey);
+    const b0 = new THREE.Bone(), b1 = new THREE.Bone(); b1.position.y = -1; b0.add(b1); legM.add(b0); legM.bind(new THREE.Skeleton([b0, b1]));
+    hip.add(legM);
+    K['leg' + side] = hip; K['kn' + side] = b1;
+  }
+  return K;
+}
+
+function pose(K, o = {}) {
+  K.root.position.set(o.x || 0, o.y || 0, o.z || 0);
+  K.root.rotation.y = (o.yaw || 0) * D;
+  const sq = o.squash || 0; K.squash.scale.set(1 + sq * 0.45, 1 - sq, 1 + sq * 0.45);
+  K.tilt.rotation.set((o.lean || 0) * D, (o.twist || 0) * D, (o.side || 0) * D);
+  const h = o.head || [0, 0, 0]; K.neck.rotation.set(h[0] * D, h[1] * D, (h[2] || 0) * D);
+  const lim = (a, b, v, s, k) => { a.rotation.set(-v[0] * D, (v[3] || 0) * s * D, v[1] * s * D); b.rotation.x = k * (v[2] || 0) * D; };
+  lim(K.armL, K.elL, o.armL || [0, 6, 8], -1, -1); lim(K.armR, K.elR, o.armR || [0, 6, 8], 1, -1);
+  lim(K.legL, K.knL, o.legL || [0, 0, 0], -1, 1); lim(K.legR, K.knR, o.legR || [0, 0, 0], 1, 1);
+  if (o.face && K.faceMat) K.faceMat.map = faceTexture(o.face);
+}
+const POSES = {
+  run: (p) => {
+    const s = Math.sin(p);
+    return {
+      legL: [s * 44, 0, Math.max(0, -s) * 48],
+      legR: [-s * 44, 0, Math.max(0, s) * 48],
+      armL: [-s * 38, 10, 28],
+      armR: [54 + s * 10, 14, 22],
+      lean: 12,
+      y: Math.abs(Math.cos(p)) * 0.28,
+    };
+  },
+};
+
+// ------------------------------------------------------------ textures procedurales
+const stonePathTex = paint(512, 512, (g, w, h) => {
+  g.fillStyle = '#252d3d'; g.fillRect(0, 0, w, h);
+  const r = rng(42);
+  for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) {
+    const ox = (y % 2) * 32, shade = 50 + Math.floor(r() * 22);
+    g.fillStyle = `rgb(${shade}, ${shade + 8}, ${shade + 22})`;
+    g.fillRect((x * 64 + ox) % w + 3, y * 64 + 3, 58, 58);
+  }
+});
+stonePathTex.wrapS = stonePathTex.wrapT = THREE.RepeatWrapping; stonePathTex.repeat.set(2, 12);
+
+const clockFaceTex = paint(512, 512, (g) => {
+  g.fillStyle = '#e8e2d0'; g.beginPath(); g.arc(256, 256, 246, 0, TAU); g.fill();
+  g.strokeStyle = '#1d2230'; g.lineWidth = 18; g.stroke();
+  g.strokeStyle = '#2a3245'; g.lineWidth = 5; g.beginPath(); g.arc(256, 256, 218, 0, TAU); g.stroke();
+  g.fillStyle = '#161a26'; g.font = 'bold 44px serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  const nums = ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * TAU - Math.PI / 2;
+    g.fillText(nums[i], 256 + Math.cos(a) * 176, 256 + Math.sin(a) * 176);
+  }
+});
+
+function makeDigitalDisplayTex(label, color = '#00eaff') {
+  return paint(512, 200, (g) => {
+    g.fillStyle = '#070b14'; g.fillRect(0, 0, 512, 200);
+    g.strokeStyle = color; g.lineWidth = 10; g.strokeRect(10, 10, 492, 180);
+    g.fillStyle = color; g.font = '800 124px Montserrat, sans-serif';
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(label, 256, 108);
+  });
+}
+const tex301 = makeDigitalDisplayTex('3:01', '#00eaff');
+const tex303 = makeDigitalDisplayTex('3:03', '#ff2a3c');
+
+// ------------------------------------------------------------ STAGE & TWO WORLDS (EXTERIOR PUEBLO + INTERIOR CABAÑA)
+const stage = makeStage({ sky: '#050b18', sunFrom: [-16, 36, -28], sun: 0.65, hemi: 0.42, ground: '#0a1220', glow: 0.9, env: 0.22 });
+const { scene, camera, sun, hemi } = stage;
+
+const exterior = group(scene);
+const cabin = group(scene);
+cabin.visible = false;
+
+// ==================== EXTERIOR: MISMO PUEBLO NOCTURNO + ESCARCHA + NEBLINA ====================
+const moonGroup = group(exterior, -16, 34, -68);
+add(moonGroup, ball(6.0, { shade: 0 }), glowing('#cfe4ff', 1.9));
+
+// Terreno, río y escarcha azul cian que se expande sobre el río y puente
+const grassMat = plastic('#0d1824', { rough: 0.92 });
+add(exterior, block(90, 2, 42, { r: 0.05 }), grassMat, 0, -1, 13);
+add(exterior, block(90, 2, 54, { r: 0.05 }), grassMat, 0, -1, -47);
+add(exterior, block(90, 1, 14, { r: 0.02 }), plastic('#040912', { rough: 0.95 }), 0, -2.4, -14);
+const riverMesh = add(exterior, new THREE.PlaneGeometry(90, 12.6, 20, 6), new THREE.MeshStandardMaterial({ color: '#091b36', roughness: 0.14, metalness: 0.65 }), 0, -0.55, -14, -90, 0, 0);
+riverMesh.castShadow = false;
+
+// Escarcha azul cian sobre el río y puente (escala progresiva en Escena 2)
+const frostMat = new THREE.MeshStandardMaterial({ color: '#4eeeff', emissive: '#00a8cc', emissiveIntensity: 0.75, roughness: 0.22, metalness: 0.3, transparent: true, opacity: 0.85 });
+const frostRiver = new THREE.Mesh(block(42, 0.18, 12.4, { r: 0.04 }), frostMat);
+frostRiver.position.set(0, -0.46, -14); exterior.add(frostRiver);
+const frostBridgePatches = [];
+for (let i = 0; i < 10; i++) {
+  const fp = new THREE.Mesh(block(4.9, 0.08, 1.15, { r: 0.02 }), frostMat);
+  fp.position.set(0, 0.35 + Math.sin((i / 9) * Math.PI) * 0.52, -8.8 - i * 1.2);
+  exterior.add(fp); frostBridgePatches.push(fp);
+}
+
+// Sendero de piedra y plaza
+const pathMat = plastic('#394356', { rough: 0.82, map: stonePathTex });
+add(exterior, block(5.4, 0.16, 30, { r: 0.04 }), pathMat, 0, 0.04, 7);
+add(exterior, tube(6.6, 0.18, { seg: 16 }), plastic('#333d4f', { rough: 0.85 }), 0, 0.05, -2.2);
+add(exterior, block(5.0, 0.16, 14, { r: 0.04 }), pathMat, 0, 0.04, -27);
+
+// Puente de madera
+const woodDark = plastic('#3a271c', { rough: 0.86 }), woodPlank = plastic('#4d3424', { rough: 0.82 });
+for (let i = 0; i < 15; i++) {
+  const pz = -8.4 - i * 0.82, archY = Math.sin((i / 14) * Math.PI) * 0.55;
+  add(exterior, block(4.8, 0.24, 0.72, { r: 0.04 }), i % 2 === 0 ? woodPlank : woodDark, 0, 0.18 + archY, pz);
+}
+for (const side of [-1, 1]) {
+  for (let i = 0; i < 5; i++) {
+    const pz = -8.4 - i * 2.9, archY = Math.sin((i / 4) * Math.PI) * 0.55;
+    add(exterior, block(0.32, 2.2, 0.32, { r: 0.04 }), woodDark, side * 2.35, 1.0 + archY, pz);
+  }
+  add(exterior, block(0.22, 0.22, 12.2, { r: 0.04 }), woodPlank, side * 2.35, 1.75, -14.2);
+}
+
+// Fogata debilitándose en la plaza
+const fireG = group(exterior, 0, 0.14, -2.2);
+for (let i = 0; i < 10; i++) {
+  const a = (i / 10) * TAU;
+  add(fireG, block(0.65, 0.45, 0.55, { r: 0.12 }), '#444d5e', Math.cos(a) * 1.15, 0.22, Math.sin(a) * 1.15, 0, -a / D, 0);
+}
+for (let i = 0; i < 4; i++) add(fireG, tube(0.18, 1.7, { seg: 8 }), '#2e1d12', 0, 0.26, 0, 82, i * 45, 0);
+const fireFlames = [];
+for (let i = 0; i < 4; i++) {
+  const fm = new THREE.Mesh(block(0.45, 0.85, 0.45, { r: 0.06 }), glowing(i % 2 ? '#ff8c1a' : '#ff5500', 1.8));
+  fm.position.set((i - 1.5) * 0.16, 0.5, 0); fireG.add(fm); fireFlames.push(fm);
+}
+const fireLight = new THREE.PointLight(0xff7722, 10, 16, 1.5);
+fireLight.position.set(0, 1.4, 0); fireG.add(fireLight);
+
+// Casas abiertas con ojos brillantes mirando fijo (continuidad directa de Parte 1)
+function makeOpenHouse(x, z, rotY, isRefuge = false) {
+  const g = group(exterior, x, 0, z);
+  g.rotation.y = rotY * D;
+  add(g, block(7.2, 6.6, 6.8, { r: 0.08 }), isRefuge ? '#3c2c22' : '#2a3244', 0, 3.3, 0);
+  add(g, block(8.0, 0.8, 7.6, { r: 0.06 }), '#171e2e', 0, 7.0, 0);
+  add(g, block(5.8, 1.2, 6.8, { r: 0.06 }), '#171e2e', 0, 8.0, 0);
+  add(g, block(3.2, 1.2, 6.4, { r: 0.06 }), '#171e2e', 0, 9.1, 0);
+
+  // Puerta abierta (o articulada para la cabaña refugio en Escena 3)
+  add(g, block(1.75, 3.05, 0.2, { r: 0.02 }), '#030408', 0, 1.65, 3.34);
+  const doorPivot = group(g, -0.88, 1.65, 3.45);
+  add(doorPivot, block(1.76, 3.05, 0.18, { r: 0.03 }), '#462f20', 0.88, 0, 0);
+  doorPivot.rotation.y = isRefuge ? -22 * D : -106 * D;
+
+  if (!isRefuge) {
+    // Ojos fijos sin parpadear en el umbral y ventanas
+    const eMat = glowing('#ffffff', 2.8);
+    for (const [wx, wy] of [[-2.15, 2.4], [2.15, 2.4], [0, 5.1], [0, 2.0]]) {
+      if (wy > 2.1) {
+        add(g, block(1.5, 1.4, 0.16, { r: 0.03 }), '#141824', wx, wy, 3.42);
+        add(g, block(1.2, 1.1, 0.06, { r: 0.02 }), '#030408', wx, wy, 3.46);
+      }
+      for (const s of [-1, 1]) {
+        const e = new THREE.Mesh(ball(0.105), eMat);
+        e.position.set(wx + s * 0.22, wy + 0.02, 3.55); e.scale.set(1.2, 0.68, 0.4);
+        g.add(e);
+      }
+    }
+  }
+  return { g, doorPivot };
+}
+makeOpenHouse(-8.6, 13.5, 90);
+makeOpenHouse(8.6, 13.5, -90);
+const refugeHouse = makeOpenHouse(-8.6, 5.2, 90, true); // Cabaña refugio a la izquierda
+makeOpenHouse(8.6, 5.2, -90);
+makeOpenHouse(-9.2, -3.4, 72);
+makeOpenHouse(9.2, -3.4, -72);
+
+// Torre del Reloj al fondo (z = -34) con esfera derecha + display luminoso 3:01 -> 3:03
+const towerG = group(exterior, 0, 0, -34);
+add(towerG, block(7.6, 5.0, 7.6, { r: 0.08 }), '#232b3b', 0, 2.5, 0);
+add(towerG, block(6.2, 14.0, 6.2, { r: 0.08 }), '#2c3547', 0, 12.0, 0);
+add(towerG, block(6.8, 0.7, 6.8, { r: 0.06 }), '#1c2230', 0, 19.3, 0);
+for (const sx of [-1, 1]) for (const sz of [-1, 1]) add(towerG, block(0.65, 4.2, 0.65, { r: 0.04 }), '#1c2230', sx * 2.4, 21.6, sz * 2.4);
+const bellPivot = group(towerG, 0, 23.2, 0);
+add(bellPivot, tube(1.15, 1.85, { top: 0.45, seg: 20 }), plastic('#8f7a44', { rough: 0.35, metal: 0.75 }), 0, -1.0, 0);
+add(towerG, block(7.2, 0.9, 7.2, { r: 0.06 }), '#141a28', 0, 24.0, 0);
+add(towerG, block(5.0, 2.0, 5.0, { r: 0.06 }), '#141a28', 0, 25.4, 0);
+add(towerG, block(2.6, 2.4, 2.6, { r: 0.06 }), '#141a28', 0, 27.6, 0);
+
+const clockDial = new THREE.Mesh(
+  new THREE.CircleGeometry(2.35, 36),
+  new THREE.MeshStandardMaterial({ map: clockFaceTex, emissive: '#ffcf86', emissiveMap: clockFaceTex, emissiveIntensity: 0.5, roughness: 0.4 })
+);
+clockDial.position.set(0, 15.2, 3.24); towerG.add(clockDial);
+const clockCenter = group(towerG, 0, 15.2, 3.34);
+const minuteHand = group(clockCenter);
+add(minuteHand, block(0.16, 1.75, 0.08, { r: 0.02, y0: 0.8 }), '#10131c', 0, 0, 0);
+const hourHand = group(clockCenter);
+add(hourHand, block(0.22, 1.25, 0.08, { r: 0.02, y0: 0.55 }), '#10131c', 0, 0, 0.04);
+hourHand.rotation.z = -90 * D;
+
+// Display digital luminoso debajo de la esfera (marca 3:01 y cambia a 3:03 en Escena 6!)
+const displayMat = new THREE.MeshBasicMaterial({ map: tex301 });
+const clockDisplay = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 1.7), displayMat);
+clockDisplay.position.set(0, 10.6, 3.24); towerG.add(clockDisplay);
+
+// Onda de la tercera campanada
+const bellWaveMat = new THREE.MeshBasicMaterial({ color: '#ff4455', transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending });
+const bellWave = new THREE.Mesh(new THREE.RingGeometry(1.2, 1.9, 48), bellWaveMat);
+bellWave.position.set(0, 21.8, -30.5); exterior.add(bellWave);
+
+// Oleada de neblina densa avanzando desde la torre hacia el puente (Escenas 5B y 6)
+const mistWalls = [];
+const mistMat = new THREE.MeshBasicMaterial({ color: '#245880', transparent: true, opacity: 0.0, depthWrite: false });
+for (let i = 0; i < 6; i++) {
+  const mw = new THREE.Mesh(new THREE.SphereGeometry(4.5 + i * 0.8, 16, 12), mistMat);
+  mw.scale.set(2.2, 1.1, 0.8);
+  mw.position.set((i - 2.5) * 2.4, 2.2 + (i % 2) * 0.8, -30);
+  exterior.add(mw); mistWalls.push(mw);
+}
+
+// Pinos cuadrados
+function makePine(x, z, sc = 1.1) {
+  const g = group(exterior, x, 0, z); g.scale.setScalar(sc);
+  add(g, block(0.85, 2.8, 0.85, { r: 0.05 }), '#2b1e16', 0, 1.4, 0);
+  add(g, block(3.8, 2.2, 3.8, { r: 0.08 }), '#102521', 0, 3.5, 0);
+  add(g, block(2.8, 2.1, 2.8, { r: 0.08 }), '#132d27', 0, 5.4, 0);
+  add(g, block(1.7, 1.8, 1.7, { r: 0.08 }), '#183830', 0, 7.1, 0);
+}
+for (const [px, pz, ps] of [[-15, 14, 1.2], [15, 14, 1.15], [-15, -5, 1.2], [15, -5, 1.25], [-7.5, -23, 1.25], [7.5, -23, 1.2], [-12, -28, 1.4], [12, -28, 1.4], [-9, -37, 1.5], [9, -37, 1.5]]) makePine(px, pz, ps);
+
+// Marco de ventana de cabaña en primer plano para Escena 6 (mirada por la ventana)
+const winFrameOverlay = group(exterior, 0, 0, 0);
+const wfMat = plastic('#231710', { rough: 0.9 });
+add(winFrameOverlay, block(6.0, 0.45, 0.25, { r: 0.02 }), wfMat, 0, 2.2, 0);
+add(winFrameOverlay, block(6.0, 0.45, 0.25, { r: 0.02 }), wfMat, 0, -2.2, 0);
+add(winFrameOverlay, block(0.45, 4.8, 0.25, { r: 0.02 }), wfMat, -2.0, 0, 0);
+add(winFrameOverlay, block(0.45, 4.8, 0.25, { r: 0.02 }), wfMat, 2.0, 0, 0);
+add(winFrameOverlay, block(0.14, 4.4, 0.14, { r: 0.01 }), wfMat, 0, 0, 0);
+add(winFrameOverlay, block(4.0, 0.14, 0.14, { r: 0.01 }), wfMat, 0, 0, 0);
+winFrameOverlay.visible = false;
+
+const heroExt = makeBloxNocturno({ withSword: true });
+exterior.add(heroExt.root);
+const shadowExt = makeShadowFigure();
+exterior.add(shadowExt.root);
+
+// ==================== INTERIOR DE CABAÑA DE MADERA (ESCENAS 3B, 4, 5A) ====================
+const cabWoodWall = plastic('#342318', { rough: 0.88 });
+const cabWoodFloor = plastic('#261a12', { rough: 0.9 });
+add(cabin, block(16, 0.5, 16, { r: 0.04 }), cabWoodFloor, 0, -0.25, 0);
+add(cabin, block(16, 0.5, 16, { r: 0.04 }), '#1e140e', 0, 8.2, 0);
+add(cabin, block(16, 8.4, 0.5, { r: 0.04 }), cabWoodWall, 0, 4.0, -7.8); // Pared fondo
+add(cabin, block(0.5, 8.4, 16, { r: 0.04 }), cabWoodWall, -7.8, 4.0, 0); // Pared izq
+add(cabin, block(0.5, 8.4, 16, { r: 0.04 }), cabWoodWall, 7.8, 4.0, 0);  // Pared der
+add(cabin, block(16, 8.4, 0.5, { r: 0.04 }), cabWoodWall, 0, 4.0, 7.8);  // Pared puerta
+
+// Puerta de madera interior + TRANCA articulada (Escena 3)
+const cabDoor = group(cabin, 0, 2.2, 7.45);
+add(cabDoor, block(2.6, 4.4, 0.25, { r: 0.04 }), '#472f20', 0, 0, 0);
+add(cabDoor, block(0.32, 0.5, 0.35, { r: 0.03 }), '#1c202a', -1.45, 0.1, -0.18);
+add(cabDoor, block(0.32, 0.5, 0.35, { r: 0.03 }), '#1c202a', 1.45, 0.1, -0.18);
+const doorCrossbar = group(cabDoor, -1.45, 0.1, -0.26);
+add(doorCrossbar, block(3.1, 0.28, 0.22, { r: 0.03 }), '#5e3d28', 1.45, 0, 0);
+
+// Ventana interior hacia la plaza (en pared fondo -z)
+add(cabin, block(3.4, 2.8, 0.2, { r: 0.03 }), '#141a28', 0, 4.6, -7.45);
+add(cabin, new THREE.PlaneGeometry(3.0, 2.4), glowing('#17325c', 0.9), 0, 4.6, -7.32);
+
+// Mesa de madera en el centro de la cabaña
+const tableG = group(cabin, 0, 0, -1.2);
+add(tableG, block(5.4, 0.28, 3.2, { r: 0.05 }), '#452e1f', 0, 2.15, 0);
+for (const sx of [-2.3, 2.3]) for (const sz of [-1.25, 1.25]) add(tableG, block(0.3, 2.1, 0.3, { r: 0.03 }), '#2e1e14', sx, 1.05, sz);
+
+// Linterna apagada sobre la mesa
+const lanternG = group(tableG, -1.2, 2.29, 0.35);
+add(lanternG, tube(0.28, 0.16, { seg: 12 }), '#202632', 0, 0.08, 0);
+add(lanternG, tube(0.22, 0.55, { seg: 12 }), plastic('#4a5568', { rough: 0.3 }), 0, 0.42, 0);
+add(lanternG, tube(0.3, 0.14, { seg: 12 }), '#202632', 0, 0.72, 0);
+
+// LLAVE BRILLANTE sobre la mesa (Escenas 4 y 5A)
+const keyG = group(tableG, 0.55, 2.34, 0.25);
+const keyMat = new THREE.MeshStandardMaterial({ color: '#ffd866', emissive: '#ffaa00', emissiveIntensity: 1.4, metalness: 0.85, roughness: 0.2 });
+const keyRing = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.06, 10, 24), keyMat);
+keyRing.rotation.x = Math.PI / 2; keyRing.position.set(-0.35, 0, 0); keyG.add(keyRing);
+add(keyG, block(0.75, 0.08, 0.1, { r: 0.02 }), keyMat, 0.15, 0, 0);
+add(keyG, block(0.1, 0.08, 0.22, { r: 0.01 }), keyMat, 0.32, 0, 0.12);
+add(keyG, block(0.1, 0.08, 0.18, { r: 0.01 }), keyMat, 0.48, 0, 0.1);
+const keyLight = new THREE.PointLight(0xffcb47, 3.2, 5.5, 1.8);
+keyLight.position.set(0, 0.45, 0); keyG.add(keyLight);
+
+// Luz naranja tenue en la cabaña
+const cabinWarmLight = new THREE.PointLight(0xff8c3a, 3.6, 14, 1.6);
+cabinWarmLight.position.set(-4.5, 4.8, -4.5); cabin.add(cabinWarmLight);
+
+// Tres personajes blocky apagados/grisáceos sentados alrededor de la mesa
+const v1 = makeGreyVillager('#5b6370'); // izquierda
+const v2 = makeGreyVillager('#505864'); // fondo centro
+const v3 = makeGreyVillager('#636b78'); // derecha
+cabin.add(v1.root, v2.root, v3.root);
+
+const heroCab = makeBloxNocturno({ withSword: true });
+cabin.add(heroCab.root);
+
+// ------------------------------------------------------------ RENDER DETERMINÍSTICO POR FRAME
+const SC = SPEC.scenes;
+
+function renderAt(t) {
+  t = clamp(t, 0, Number(SPEC.duracion || 58));
+
+  if (t >= SC.blackoutStart) {
+    exterior.visible = false;
+    cabin.visible = false;
+    scene.background.set('#000000');
+    stage.render(0.0);
+    return;
+  }
+
+  const inS1a = t < SC.s1bStart;
+  const inS1b = t >= SC.s1bStart && t < SC.s2Start;
+  const inS2 = t >= SC.s2Start && t < SC.s3Start;
+  const inS3 = t >= SC.s3Start && t < SC.s4Start;
+  const inS4 = t >= SC.s4Start && t < SC.s5aStart;
+  const inS5a = t >= SC.s5aStart && t < SC.s5bStart;
+  const inS5b = t >= SC.s5bStart && t < SC.s6Start;
+  const inS6 = t >= SC.s6Start;
+
+  const useCabin = (inS3 && t >= 22.8) || inS4 || inS5a;
+  exterior.visible = !useCabin;
+  cabin.visible = useCabin;
+  winFrameOverlay.visible = inS6;
+
+  // Fogata debilitándose progresivamente
+  const fireFade = lerp(1.0, 0.25, smooth(10, 52, t));
+  fireLight.intensity = 10 * fireFade * (0.85 + 0.2 * Math.sin(t * 21));
+  fireFlames.forEach((fm, i) => fm.scale.set(fireFade, fireFade * (0.75 + 0.3 * Math.sin(t * 16 + i)), fireFade));
+
+  // Escarcha azul cian congelando el río y puente en Escena 2 (14.4s -> 18.2s)
+  const frostK = smooth(14.2, 18.0, t);
+  frostRiver.visible = frostK > 0.02;
+  frostRiver.scale.set(Math.max(0.01, frostK), 1, Math.max(0.01, frostK));
+  frostBridgePatches.forEach((fp, i) => {
+    const pk = smooth(14.6 + i * 0.24, 15.2 + i * 0.24, t);
+    fp.visible = pk > 0.02;
+    fp.scale.setScalar(Math.max(0.01, pk));
+  });
+
+  // Reloj: 3:01 hasta 50.8s, luego cambia a 3:03!
+  const is303 = t >= 50.8;
+  displayMat.map = is303 ? tex303 : tex301;
+  minuteHand.rotation.z = is303 ? -18 * D : -6 * D;
+  hourHand.rotation.z = -90 * D;
+
+  // Tercera campanada en 6.95s
+  const bellAge = t - 6.95;
+  bellPivot.rotation.z = bellAge > 0 ? Math.exp(-bellAge * 0.85) * Math.sin(bellAge * 7.5) * 32 * D : 0;
+  if (bellAge > 0 && bellAge < 2.5) {
+    const wk = bellAge / 2.5;
+    bellWave.scale.setScalar(1 + wk * 15);
+    bellWaveMat.opacity = (1 - wk) * (1 - wk) * 0.6;
+  } else {
+    bellWaveMat.opacity = 0;
+  }
+
+  // Oleada de neblina desde la torre (Escenas 5B y 6)
+  const mistK = smooth(39.6, 52.0, t);
+  mistMat.opacity = mistK * 0.24;
+  mistWalls.forEach((mw, i) => {
+    mw.position.z = lerp(-31, -18.5, mistK) + Math.sin(t * 2 + i) * 0.6;
+  });
+
+  // ==================== CÁMARAS Y ACTUACIÓN ====================
+  if (inS1a) {
+    // ESCENA 1A (0.0 -> 6.95): Empalma con puertas abiertas + ventanas llenas de ojos brillantes
+    const lt = t - SC.s1aStart;
+    scene.background.set('#050b18'); scene.fog.color.set('#050b18'); scene.fog.density = 0.022;
+    heroExt.root.visible = true; shadowExt.root.visible = false;
+    pose(heroExt, { x: 0, z: -2.8, yaw: 0, armR: [50, 14, 22], face: 'tense' });
+    const cam = track(lt, [
+      [0.0, [1.5, 4.4, -6.2, 0.0, 3.8, 12.0]],
+      [6.95, [-0.6, 4.0, 0.8, 0.0, 3.6, 13.5]],
+    ]);
+    const sh = 0.035 * Math.sin(t * 32);
+    camera.fov = 52; camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + sh, cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS1b) {
+    // ESCENA 1B (6.95 -> 9.1): Tercera campanada + cámara rápida hacia el rostro tenso del protagonista
+    const lt = t - SC.s1bStart;
+    heroExt.root.visible = true; shadowExt.root.visible = false;
+    pose(heroExt, { x: 0, z: -2.8, yaw: 0, armR: [58, 14, 24], head: [-4, 0, 0], face: 'shock' });
+    const bellShake = 0.22 * wobble(lt, 45, 4.2);
+    const cam = track(lt, [
+      [0.0, [1.8, 4.5, 3.8, 0.0, 4.2, -2.8]],
+      [2.15, [0.8, 4.5, 1.4, 0.0, 4.4, -2.8]],
+    ]);
+    camera.fov = lerp(52, 42, easeOut(lt / 2.15)); camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + bellShake, cam[1] + bellShake * 0.6, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS2) {
+    // ESCENA 2 (9.1 -> 18.2): Protagonista corriendo por el sendero de piedra mientras la escarcha cubre el río y puente
+    const lt = t - SC.s2Start;
+    scene.fog.density = 0.017;
+    heroExt.root.visible = true; shadowExt.root.visible = true;
+    pose(shadowExt, { x: 0, z: -19.5, yaw: 0, armL: [18, 16, 18], armR: [18, 16, 18] });
+
+    const runK = smooth(9.1, 18.2, t);
+    const hz = lerp(-5.5, 9.5, runK);
+    pose(heroExt, { ...POSES.run(t * 11.5), x: 0.2, z: hz, yaw: 0, face: 'tense' });
+
+    const cam = track(lt, [
+      [0.0, [7.8, 12.0, -14.0, 0.0, 2.5, -14.0]],  // Cenital/lateral mostrando torre 3:01, puente congelándose y héroe
+      [4.5, [6.2, 8.8, -1.0, 0.0, 2.8, -5.0]],
+      [9.1, [5.4, 6.2, 10.5, -1.0, 3.0, 6.5]],
+    ]);
+    const runShake = 0.06 * Math.sin(t * 28);
+    camera.fov = 52; camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + runShake, cam[1] + runShake * 0.5, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS3 && !useCabin) {
+    // ESCENA 3A (18.2 -> 22.8): Corriendo hacia la cabaña más cercana y empujando la puerta de madera
+    const lt = t - SC.s3Start;
+    heroExt.root.visible = true; shadowExt.root.visible = false;
+    const rushK = smooth(18.2, 22.6, t);
+    const hx = lerp(0.5, -4.8, rushK);
+    pose(heroExt, { ...POSES.run(t * 12), x: hx, z: 5.2, yaw: -90, face: 'tense' });
+    refugeHouse.doorPivot.rotation.y = lerp(-22 * D, -105 * D, smooth(21.4, 22.5, t));
+
+    const sh = 0.075 * Math.sin(t * 32);
+    camera.fov = 56; camera.updateProjectionMatrix();
+    camera.position.set(hx + 3.6 + sh, 4.4 + sh * 0.5, 6.2);
+    camera.lookAt(-6.2, 3.2, 5.2);
+
+  } else if (inS3 && useCabin) {
+    // ESCENA 3B (22.8 -> 26.7): Dentro de la cabaña cerrando la puerta y bajando la tranca justo cuando golpea el viento
+    const lt = t - 22.8;
+    scene.background.set('#050810'); scene.fog.color.set('#050810'); scene.fog.density = 0.025;
+    heroCab.root.visible = true;
+    pose(heroCab, { x: 0.4, z: 5.2, yaw: 0, armL: [68, 12, 22], armR: [58, 14, 22], face: 'tense' });
+    // Tranca baja en 24.0s -> 24.5s
+    const barK = smooth(23.9, 24.45, t);
+    doorCrossbar.rotation.z = lerp(42 * D, 0, easeOut(barK));
+    // Golpe del viento en 25.4s!
+    const windHit = 0.28 * wobble(t - 25.35, 48, 5.0);
+    camera.fov = 54; camera.updateProjectionMatrix();
+    camera.position.set(-1.6 + windHit, 4.1 + windHit * 0.6, 2.2);
+    camera.lookAt(0.0, 2.8, 7.4);
+
+  } else if (inS4) {
+    // ESCENA 4 (26.7 -> 36.8): Interior oscuro iluminado por la espada cian; 3 figuras grisáceas sentadas señalan la llave
+    const lt = t - SC.s4Start;
+    scene.background.set('#050810'); scene.fog.color.set('#050810'); scene.fog.density = 0.022;
+    doorCrossbar.rotation.z = 0;
+    heroCab.root.visible = true;
+    pose(heroCab, { x: 0.0, z: 3.4, yaw: 180, armR: [58, 12, 22], armL: [10, 8, 12], face: 'tense' });
+
+    const pointK = smooth(34.2, 35.4, t);
+    // 3 figuras blocky grisáceas sentadas alrededor de la mesa (sin actitud hostil)
+    pose(v1, { x: -3.2, y: -0.5, z: -1.2, yaw: 90, legL: [85, 0, 85], legR: [85, 0, 85], armR: [lerp(18, 62, pointK), 8, 16], armL: [14, 6, 18] });
+    pose(v2, { x: 0.0, y: -0.5, z: -3.3, yaw: 0, legL: [85, 0, 85], legR: [85, 0, 85], armR: [lerp(16, 66, pointK), 6, 14], armL: [16, 6, 18] });
+    pose(v3, { x: 3.2, y: -0.5, z: -1.2, yaw: -90, legL: [85, 0, 85], legR: [85, 0, 85], armL: [lerp(18, 62, pointK), 8, 16], armR: [14, 6, 18] });
+
+    const cam = track(lt, [
+      [0.0, [2.4, 4.6, 5.2, 0.0, 2.8, -1.6]],
+      [5.0, [1.8, 4.2, 3.8, 0.0, 2.7, -1.6]],
+      [10.1, [0.9, 3.9, 2.6, 0.5, 2.4, -1.0]],
+    ]);
+    camera.fov = 50; camera.updateProjectionMatrix();
+    camera.position.set(cam[0], cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS5a) {
+    // ESCENA 5A (36.8 -> 39.6): Primer plano de la llave brillante sobre la mesa
+    const lt = t - SC.s5aStart;
+    scene.background.set('#050810'); scene.fog.color.set('#050810'); scene.fog.density = 0.018;
+    heroCab.root.visible = false;
+    keyG.rotation.y = Math.sin(t * 1.6) * 0.12;
+    const cam = track(lt, [
+      [0.0, [1.6, 3.5, 0.6, 0.55, 2.34, -0.95]],
+      [2.8, [1.1, 3.1, 0.0, 0.55, 2.34, -0.95]],
+    ]);
+    camera.fov = 40; camera.updateProjectionMatrix();
+    camera.position.set(cam[0], cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS5b) {
+    // ESCENA 5B (39.6 -> 45.5): Corte a La Sombra del Puente enfrentando la neblina que avanza desde la torre
+    const lt = t - SC.s5bStart;
+    scene.background.set('#050b18'); scene.fog.color.set('#050b18'); scene.fog.density = 0.02;
+    heroExt.root.visible = false; shadowExt.root.visible = true;
+    // Postura protectora/agotada mirando hacia la torre (-z, yaw = 180), brazos levantados conteniendo la neblina
+    const sway = Math.sin(t * 4.5) * 4;
+    pose(shadowExt, {
+      x: 0.0, z: -18.5, yaw: 180,
+      lean: 10 + sway * 0.4,
+      armL: [68, 22, 24], armR: [68, 22, 24],
+      legL: [14, 0, 12], legR: [-14, 0, 8],
+    });
+    const cam = track(lt, [
+      [0.0, [3.2, 4.4, -12.8, 0.0, 4.5, -24.0]],
+      [5.9, [2.2, 4.2, -14.2, 0.0, 5.2, -28.0]],
+    ]);
+    const sh = 0.045 * Math.sin(t * 34);
+    camera.fov = 50; camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + sh, cam[1], cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+
+  } else if (inS6) {
+    // ESCENA 6 (45.5 -> 55.2): Mirada por la ventana: la sombra cae de rodillas y el reloj cambia a 3:03!
+    const lt = t - SC.s6Start;
+    scene.background.set('#050b18'); scene.fog.color.set('#050b18'); scene.fog.density = 0.017;
+    heroExt.root.visible = false; shadowExt.root.visible = true;
+
+    // La sombra cae de rodillas entre 47.4s y 49.4s
+    const kneelK = smooth(47.4, 49.4, t);
+    pose(shadowExt, {
+      x: 0.0, y: lerp(0, -1.15, kneelK), z: -18.5, yaw: 180,
+      lean: lerp(10, 32, kneelK),
+      head: [lerp(0, 22, kneelK), 0, 0],
+      armL: [lerp(66, 18, kneelK), 14, 30], armR: [lerp(66, 18, kneelK), 14, 30],
+      legL: [lerp(12, 85, kneelK), 0, lerp(10, 95, kneelK)],
+      legR: [lerp(-12, 85, kneelK), 0, lerp(8, 95, kneelK)],
+    });
+    shadowExt.eyeMat.color.set('#ffffff').multiplyScalar(lerp(2.8, 0.9, kneelK));
+
+    // Cámara mirando por la ventana hacia el puente y luego zoom tenso hacia la torre con 3:03
+    const cam = track(lt, [
+      [0.0, [0.0, 4.8, -6.5, 0.0, 3.2, -19.0]],
+      [4.5, [0.0, 4.8, -6.8, 0.0, 3.0, -19.0]],
+      [6.2, [0.0, 6.2, -9.5, 0.0, 11.2, -31.0]],
+      [9.7, [0.0, 8.8, -14.5, 0.0, 11.8, -31.0]],
+    ]);
+    // Colocar marco de ventana justo delante de la cámara durante los primeros segundos (y desaparece al hacer zoom al reloj)
+    winFrameOverlay.visible = t < 50.6;
+    winFrameOverlay.position.set(cam[0], cam[1] - 0.1, cam[2] - 2.3);
+
+    const endShake = smooth(50.6, 55.0, t) * 0.12 * Math.sin(t * 48);
+    camera.fov = lerp(52, 34, smooth(50.4, 55.0, t));
+    camera.updateProjectionMatrix();
+    camera.position.set(cam[0] + endShake, cam[1] + endShake * 0.6, cam[2]);
+    camera.lookAt(cam[3], cam[4], cam[5]);
+  }
+
+  camera.updateMatrixWorld();
+  stage.render(1.0);
+}
+
+window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
+renderAt(window.__hfThreeTime || 0);
+</script>
+</div>
+</body></html>

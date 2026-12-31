@@ -1,0 +1,911 @@
+{
+  "fps": 60,
+  "totalDurationSec": 44.72,
+  "totalFrames": 2683,
+  "paragraphs": [
+    {
+      "paragraph": 1,
+      "startSec": 0,
+      "endSec": 8.8,
+      "startFrame": 0,
+      "endFrame": 528,
+      "text": "En este edificio de Roblox, el ascensor tiene quince pisos... pero si alguna vez frena en el piso trece, por nada del mundo salgas.",
+      "words": [
+        {
+          "w": "En",
+          "startSec": 0,
+          "endSec": 0.12,
+          "startFrame": 0,
+          "endFrame": 7
+        },
+        {
+          "w": "este",
+          "startSec": 0.16,
+          "endSec": 0.3,
+          "startFrame": 10,
+          "endFrame": 18
+        },
+        {
+          "w": "edificio",
+          "startSec": 0.32,
+          "endSec": 0.8,
+          "startFrame": 19,
+          "endFrame": 48
+        },
+        {
+          "w": "de",
+          "startSec": 0.84,
+          "endSec": 0.88,
+          "startFrame": 50,
+          "endFrame": 53
+        },
+        {
+          "w": "Roblox,",
+          "startSec": 0.96,
+          "endSec": 1.6,
+          "startFrame": 58,
+          "endFrame": 96
+        },
+        {
+          "w": "el",
+          "startSec": 1.68,
+          "endSec": 1.76,
+          "startFrame": 101,
+          "endFrame": 106
+        },
+        {
+          "w": "ascensor",
+          "startSec": 1.84,
+          "endSec": 2.16,
+          "startFrame": 110,
+          "endFrame": 130
+        },
+        {
+          "w": "tiene",
+          "startSec": 2.24,
+          "endSec": 2.48,
+          "startFrame": 134,
+          "endFrame": 149
+        },
+        {
+          "w": "quince",
+          "startSec": 2.64,
+          "endSec": 2.96,
+          "startFrame": 158,
+          "endFrame": 178
+        },
+        {
+          "w": "pisos...",
+          "startSec": 3.12,
+          "endSec": 4.16,
+          "startFrame": 187,
+          "endFrame": 250
+        },
+        {
+          "w": "pero",
+          "startSec": 4.24,
+          "endSec": 4.36,
+          "startFrame": 254,
+          "endFrame": 262
+        },
+        {
+          "w": "si",
+          "startSec": 4.4,
+          "endSec": 4.48,
+          "startFrame": 264,
+          "endFrame": 269
+        },
+        {
+          "w": "alguna",
+          "startSec": 4.56,
+          "endSec": 4.8,
+          "startFrame": 274,
+          "endFrame": 288
+        },
+        {
+          "w": "vez",
+          "startSec": 4.88,
+          "endSec": 5.04,
+          "startFrame": 293,
+          "endFrame": 302
+        },
+        {
+          "w": "frena",
+          "startSec": 5.08,
+          "endSec": 5.36,
+          "startFrame": 305,
+          "endFrame": 322
+        },
+        {
+          "w": "en",
+          "startSec": 5.4,
+          "endSec": 5.44,
+          "startFrame": 324,
+          "endFrame": 326
+        },
+        {
+          "w": "el",
+          "startSec": 5.52,
+          "endSec": 5.56,
+          "startFrame": 331,
+          "endFrame": 334
+        },
+        {
+          "w": "piso",
+          "startSec": 5.6,
+          "endSec": 5.84,
+          "startFrame": 336,
+          "endFrame": 350
+        },
+        {
+          "w": "trece,",
+          "startSec": 5.92,
+          "endSec": 6.64,
+          "startFrame": 355,
+          "endFrame": 398
+        },
+        {
+          "w": "por",
+          "startSec": 6.72,
+          "endSec": 6.8,
+          "startFrame": 403,
+          "endFrame": 408
+        },
+        {
+          "w": "nada",
+          "startSec": 7.04,
+          "endSec": 7.36,
+          "startFrame": 422,
+          "endFrame": 442
+        },
+        {
+          "w": "del",
+          "startSec": 7.52,
+          "endSec": 7.68,
+          "startFrame": 451,
+          "endFrame": 461
+        },
+        {
+          "w": "mundo",
+          "startSec": 7.76,
+          "endSec": 8,
+          "startFrame": 466,
+          "endFrame": 480
+        },
+        {
+          "w": "salgas.",
+          "startSec": 8.08,
+          "endSec": 8.8,
+          "startFrame": 485,
+          "endFrame": 528
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "startSec": 9.04,
+      "endSec": 18.16,
+      "startFrame": 542,
+      "endFrame": 1090,
+      "text": "El edificio no tiene piso trece. No está en los planos y nadie vive ahí. Pero exactamente a las tres de la mañana, el botón aparece solo.",
+      "words": [
+        {
+          "w": "El",
+          "startSec": 9.04,
+          "endSec": 9.12,
+          "startFrame": 542,
+          "endFrame": 547
+        },
+        {
+          "w": "edificio",
+          "startSec": 9.16,
+          "endSec": 9.6,
+          "startFrame": 550,
+          "endFrame": 576
+        },
+        {
+          "w": "no",
+          "startSec": 9.76,
+          "endSec": 9.84,
+          "startFrame": 586,
+          "endFrame": 590
+        },
+        {
+          "w": "tiene",
+          "startSec": 10,
+          "endSec": 10.24,
+          "startFrame": 600,
+          "endFrame": 614
+        },
+        {
+          "w": "piso",
+          "startSec": 10.32,
+          "endSec": 10.48,
+          "startFrame": 619,
+          "endFrame": 629
+        },
+        {
+          "w": "trece.",
+          "startSec": 10.56,
+          "endSec": 11.28,
+          "startFrame": 634,
+          "endFrame": 677
+        },
+        {
+          "w": "No",
+          "startSec": 11.32,
+          "endSec": 11.36,
+          "startFrame": 679,
+          "endFrame": 682
+        },
+        {
+          "w": "está",
+          "startSec": 11.44,
+          "endSec": 11.6,
+          "startFrame": 686,
+          "endFrame": 696
+        },
+        {
+          "w": "en",
+          "startSec": 11.627,
+          "endSec": 11.653,
+          "startFrame": 698,
+          "endFrame": 699
+        },
+        {
+          "w": "los",
+          "startSec": 11.68,
+          "endSec": 11.76,
+          "startFrame": 701,
+          "endFrame": 706
+        },
+        {
+          "w": "planos",
+          "startSec": 11.84,
+          "endSec": 12.24,
+          "startFrame": 710,
+          "endFrame": 734
+        },
+        {
+          "w": "y",
+          "startSec": 12.4,
+          "endSec": 12.48,
+          "startFrame": 744,
+          "endFrame": 749
+        },
+        {
+          "w": "nadie",
+          "startSec": 12.64,
+          "endSec": 12.96,
+          "startFrame": 758,
+          "endFrame": 778
+        },
+        {
+          "w": "vive",
+          "startSec": 13.04,
+          "endSec": 13.2,
+          "startFrame": 782,
+          "endFrame": 792
+        },
+        {
+          "w": "ahí.",
+          "startSec": 13.28,
+          "endSec": 13.72,
+          "startFrame": 797,
+          "endFrame": 823
+        },
+        {
+          "w": "Pero",
+          "startSec": 14,
+          "endSec": 14.16,
+          "startFrame": 840,
+          "endFrame": 850
+        },
+        {
+          "w": "exactamente",
+          "startSec": 14.4,
+          "endSec": 15.04,
+          "startFrame": 864,
+          "endFrame": 902
+        },
+        {
+          "w": "a",
+          "startSec": 15.067,
+          "endSec": 15.093,
+          "startFrame": 904,
+          "endFrame": 906
+        },
+        {
+          "w": "las",
+          "startSec": 15.12,
+          "endSec": 15.28,
+          "startFrame": 907,
+          "endFrame": 917
+        },
+        {
+          "w": "tres",
+          "startSec": 15.36,
+          "endSec": 15.52,
+          "startFrame": 922,
+          "endFrame": 931
+        },
+        {
+          "w": "de",
+          "startSec": 15.56,
+          "endSec": 15.6,
+          "startFrame": 934,
+          "endFrame": 936
+        },
+        {
+          "w": "la",
+          "startSec": 15.68,
+          "endSec": 15.76,
+          "startFrame": 941,
+          "endFrame": 946
+        },
+        {
+          "w": "mañana,",
+          "startSec": 15.84,
+          "endSec": 16.56,
+          "startFrame": 950,
+          "endFrame": 994
+        },
+        {
+          "w": "el",
+          "startSec": 16.64,
+          "endSec": 16.72,
+          "startFrame": 998,
+          "endFrame": 1003
+        },
+        {
+          "w": "botón",
+          "startSec": 16.84,
+          "endSec": 17.12,
+          "startFrame": 1010,
+          "endFrame": 1027
+        },
+        {
+          "w": "aparece",
+          "startSec": 17.28,
+          "endSec": 17.68,
+          "startFrame": 1037,
+          "endFrame": 1061
+        },
+        {
+          "w": "solo.",
+          "startSec": 17.84,
+          "endSec": 18.16,
+          "startFrame": 1070,
+          "endFrame": 1090
+        }
+      ]
+    },
+    {
+      "paragraph": 3,
+      "startSec": 19.12,
+      "endSec": 25.76,
+      "startFrame": 1147,
+      "endFrame": 1546,
+      "text": "Lucas volvió tarde y entró mirando el teléfono. Cuando escuchó el sonido del ascensor, dio un paso afuera sin levantar la vista.",
+      "words": [
+        {
+          "w": "Lucas",
+          "startSec": 19.12,
+          "endSec": 19.44,
+          "startFrame": 1147,
+          "endFrame": 1166
+        },
+        {
+          "w": "volvió",
+          "startSec": 19.52,
+          "endSec": 19.76,
+          "startFrame": 1171,
+          "endFrame": 1186
+        },
+        {
+          "w": "tarde",
+          "startSec": 19.84,
+          "endSec": 20.16,
+          "startFrame": 1190,
+          "endFrame": 1210
+        },
+        {
+          "w": "y",
+          "startSec": 20.2,
+          "endSec": 20.24,
+          "startFrame": 1212,
+          "endFrame": 1214
+        },
+        {
+          "w": "entró",
+          "startSec": 20.32,
+          "endSec": 20.56,
+          "startFrame": 1219,
+          "endFrame": 1234
+        },
+        {
+          "w": "mirando",
+          "startSec": 20.64,
+          "endSec": 20.88,
+          "startFrame": 1238,
+          "endFrame": 1253
+        },
+        {
+          "w": "el",
+          "startSec": 20.92,
+          "endSec": 20.96,
+          "startFrame": 1255,
+          "endFrame": 1258
+        },
+        {
+          "w": "teléfono.",
+          "startSec": 21.04,
+          "endSec": 21.52,
+          "startFrame": 1262,
+          "endFrame": 1291
+        },
+        {
+          "w": "Cuando",
+          "startSec": 21.92,
+          "endSec": 22.08,
+          "startFrame": 1315,
+          "endFrame": 1325
+        },
+        {
+          "w": "escuchó",
+          "startSec": 22.16,
+          "endSec": 22.427,
+          "startFrame": 1330,
+          "endFrame": 1346
+        },
+        {
+          "w": "el",
+          "startSec": 22.453,
+          "endSec": 22.48,
+          "startFrame": 1347,
+          "endFrame": 1349
+        },
+        {
+          "w": "sonido",
+          "startSec": 22.56,
+          "endSec": 22.8,
+          "startFrame": 1354,
+          "endFrame": 1368
+        },
+        {
+          "w": "del",
+          "startSec": 22.88,
+          "endSec": 22.96,
+          "startFrame": 1373,
+          "endFrame": 1378
+        },
+        {
+          "w": "ascensor,",
+          "startSec": 23.04,
+          "endSec": 23.76,
+          "startFrame": 1382,
+          "endFrame": 1426
+        },
+        {
+          "w": "dio",
+          "startSec": 23.84,
+          "endSec": 23.92,
+          "startFrame": 1430,
+          "endFrame": 1435
+        },
+        {
+          "w": "un",
+          "startSec": 23.96,
+          "endSec": 24,
+          "startFrame": 1438,
+          "endFrame": 1440
+        },
+        {
+          "w": "paso",
+          "startSec": 24.08,
+          "endSec": 24.24,
+          "startFrame": 1445,
+          "endFrame": 1454
+        },
+        {
+          "w": "afuera",
+          "startSec": 24.32,
+          "endSec": 24.64,
+          "startFrame": 1459,
+          "endFrame": 1478
+        },
+        {
+          "w": "sin",
+          "startSec": 24.72,
+          "endSec": 24.8,
+          "startFrame": 1483,
+          "endFrame": 1488
+        },
+        {
+          "w": "levantar",
+          "startSec": 24.88,
+          "endSec": 25.2,
+          "startFrame": 1493,
+          "endFrame": 1512
+        },
+        {
+          "w": "la",
+          "startSec": 25.28,
+          "endSec": 25.36,
+          "startFrame": 1517,
+          "endFrame": 1522
+        },
+        {
+          "w": "vista.",
+          "startSec": 25.4,
+          "endSec": 25.76,
+          "startFrame": 1524,
+          "endFrame": 1546
+        }
+      ]
+    },
+    {
+      "paragraph": 4,
+      "startSec": 26.24,
+      "endSec": 35.28,
+      "startFrame": 1574,
+      "endFrame": 2117,
+      "text": "Caminó hasta su departamento, vio la puerta abierta y se quedó helado. Sentado frente a su propia computadora... estaba él mismo.",
+      "words": [
+        {
+          "w": "Caminó",
+          "startSec": 26.24,
+          "endSec": 26.507,
+          "startFrame": 1574,
+          "endFrame": 1590
+        },
+        {
+          "w": "hasta",
+          "startSec": 26.533,
+          "endSec": 26.72,
+          "startFrame": 1592,
+          "endFrame": 1603
+        },
+        {
+          "w": "su",
+          "startSec": 26.76,
+          "endSec": 26.8,
+          "startFrame": 1606,
+          "endFrame": 1608
+        },
+        {
+          "w": "departamento,",
+          "startSec": 26.88,
+          "endSec": 27.92,
+          "startFrame": 1613,
+          "endFrame": 1675
+        },
+        {
+          "w": "vio",
+          "startSec": 28,
+          "endSec": 28.16,
+          "startFrame": 1680,
+          "endFrame": 1690
+        },
+        {
+          "w": "la",
+          "startSec": 28.2,
+          "endSec": 28.24,
+          "startFrame": 1692,
+          "endFrame": 1694
+        },
+        {
+          "w": "puerta",
+          "startSec": 28.32,
+          "endSec": 28.56,
+          "startFrame": 1699,
+          "endFrame": 1714
+        },
+        {
+          "w": "abierta",
+          "startSec": 28.6,
+          "endSec": 29.04,
+          "startFrame": 1716,
+          "endFrame": 1742
+        },
+        {
+          "w": "y",
+          "startSec": 29.28,
+          "endSec": 29.32,
+          "startFrame": 1757,
+          "endFrame": 1759
+        },
+        {
+          "w": "se",
+          "startSec": 29.36,
+          "endSec": 29.52,
+          "startFrame": 1762,
+          "endFrame": 1771
+        },
+        {
+          "w": "quedó",
+          "startSec": 29.56,
+          "endSec": 29.84,
+          "startFrame": 1774,
+          "endFrame": 1790
+        },
+        {
+          "w": "helado.",
+          "startSec": 30,
+          "endSec": 30.56,
+          "startFrame": 1800,
+          "endFrame": 1834
+        },
+        {
+          "w": "Sentado",
+          "startSec": 31.2,
+          "endSec": 31.68,
+          "startFrame": 1872,
+          "endFrame": 1901
+        },
+        {
+          "w": "frente",
+          "startSec": 31.76,
+          "endSec": 32,
+          "startFrame": 1906,
+          "endFrame": 1920
+        },
+        {
+          "w": "a",
+          "startSec": 32.04,
+          "endSec": 32.08,
+          "startFrame": 1922,
+          "endFrame": 1925
+        },
+        {
+          "w": "su",
+          "startSec": 32.16,
+          "endSec": 32.24,
+          "startFrame": 1930,
+          "endFrame": 1934
+        },
+        {
+          "w": "propia",
+          "startSec": 32.32,
+          "endSec": 32.56,
+          "startFrame": 1939,
+          "endFrame": 1954
+        },
+        {
+          "w": "computadora...",
+          "startSec": 32.64,
+          "endSec": 33.92,
+          "startFrame": 1958,
+          "endFrame": 2035
+        },
+        {
+          "w": "estaba",
+          "startSec": 34.04,
+          "endSec": 34.4,
+          "startFrame": 2042,
+          "endFrame": 2064
+        },
+        {
+          "w": "él",
+          "startSec": 34.64,
+          "endSec": 34.8,
+          "startFrame": 2078,
+          "endFrame": 2088
+        },
+        {
+          "w": "mismo.",
+          "startSec": 34.88,
+          "endSec": 35.28,
+          "startFrame": 2093,
+          "endFrame": 2117
+        }
+      ]
+    },
+    {
+      "paragraph": 5,
+      "startSec": 36,
+      "endSec": 44.72,
+      "startFrame": 2160,
+      "endFrame": 2683,
+      "text": "Corrió al ascensor y logró bajar hasta la calle. Respiró aliviado... hasta que miró su reflejo en la vidriera y notó que se había dejado la cara arriba.",
+      "words": [
+        {
+          "w": "Corrió",
+          "startSec": 36,
+          "endSec": 36.32,
+          "startFrame": 2160,
+          "endFrame": 2179
+        },
+        {
+          "w": "al",
+          "startSec": 36.36,
+          "endSec": 36.4,
+          "startFrame": 2182,
+          "endFrame": 2184
+        },
+        {
+          "w": "ascensor",
+          "startSec": 36.48,
+          "endSec": 36.88,
+          "startFrame": 2189,
+          "endFrame": 2213
+        },
+        {
+          "w": "y",
+          "startSec": 36.96,
+          "endSec": 37.04,
+          "startFrame": 2218,
+          "endFrame": 2222
+        },
+        {
+          "w": "logró",
+          "startSec": 37.12,
+          "endSec": 37.28,
+          "startFrame": 2227,
+          "endFrame": 2237
+        },
+        {
+          "w": "bajar",
+          "startSec": 37.36,
+          "endSec": 37.6,
+          "startFrame": 2242,
+          "endFrame": 2256
+        },
+        {
+          "w": "hasta",
+          "startSec": 37.653,
+          "endSec": 37.76,
+          "startFrame": 2259,
+          "endFrame": 2266
+        },
+        {
+          "w": "la",
+          "startSec": 37.84,
+          "endSec": 37.92,
+          "startFrame": 2270,
+          "endFrame": 2275
+        },
+        {
+          "w": "calle.",
+          "startSec": 38,
+          "endSec": 38.48,
+          "startFrame": 2280,
+          "endFrame": 2309
+        },
+        {
+          "w": "Respiró",
+          "startSec": 38.72,
+          "endSec": 39.093,
+          "startFrame": 2323,
+          "endFrame": 2346
+        },
+        {
+          "w": "aliviado...",
+          "startSec": 39.147,
+          "endSec": 40.24,
+          "startFrame": 2349,
+          "endFrame": 2414
+        },
+        {
+          "w": "hasta",
+          "startSec": 40.28,
+          "endSec": 40.48,
+          "startFrame": 2417,
+          "endFrame": 2429
+        },
+        {
+          "w": "que",
+          "startSec": 40.56,
+          "endSec": 40.64,
+          "startFrame": 2434,
+          "endFrame": 2438
+        },
+        {
+          "w": "miró",
+          "startSec": 40.72,
+          "endSec": 40.88,
+          "startFrame": 2443,
+          "endFrame": 2453
+        },
+        {
+          "w": "su",
+          "startSec": 40.96,
+          "endSec": 41.04,
+          "startFrame": 2458,
+          "endFrame": 2462
+        },
+        {
+          "w": "reflejo",
+          "startSec": 41.12,
+          "endSec": 41.44,
+          "startFrame": 2467,
+          "endFrame": 2486
+        },
+        {
+          "w": "en",
+          "startSec": 41.48,
+          "endSec": 41.52,
+          "startFrame": 2489,
+          "endFrame": 2491
+        },
+        {
+          "w": "la",
+          "startSec": 41.56,
+          "endSec": 41.6,
+          "startFrame": 2494,
+          "endFrame": 2496
+        },
+        {
+          "w": "vidriera",
+          "startSec": 41.68,
+          "endSec": 42.08,
+          "startFrame": 2501,
+          "endFrame": 2525
+        },
+        {
+          "w": "y",
+          "startSec": 42.4,
+          "endSec": 42.48,
+          "startFrame": 2544,
+          "endFrame": 2549
+        },
+        {
+          "w": "notó",
+          "startSec": 42.6,
+          "endSec": 42.8,
+          "startFrame": 2556,
+          "endFrame": 2568
+        },
+        {
+          "w": "que",
+          "startSec": 42.88,
+          "endSec": 42.96,
+          "startFrame": 2573,
+          "endFrame": 2578
+        },
+        {
+          "w": "se",
+          "startSec": 43,
+          "endSec": 43.04,
+          "startFrame": 2580,
+          "endFrame": 2582
+        },
+        {
+          "w": "había",
+          "startSec": 43.12,
+          "endSec": 43.28,
+          "startFrame": 2587,
+          "endFrame": 2597
+        },
+        {
+          "w": "dejado",
+          "startSec": 43.36,
+          "endSec": 43.68,
+          "startFrame": 2602,
+          "endFrame": 2621
+        },
+        {
+          "w": "la",
+          "startSec": 43.76,
+          "endSec": 43.84,
+          "startFrame": 2626,
+          "endFrame": 2630
+        },
+        {
+          "w": "cara",
+          "startSec": 43.92,
+          "endSec": 44.08,
+          "startFrame": 2635,
+          "endFrame": 2645
+        },
+        {
+          "w": "arriba.",
+          "startSec": 44.12,
+          "endSec": 44.72,
+          "startFrame": 2647,
+          "endFrame": 2683
+        }
+      ]
+    }
+  ]
+}
